@@ -19,6 +19,7 @@ import {
   CalendarDays,
   Check,
   ChevronLeft,
+  ChevronRight,
   Flag,
   Globe,
   Link2,
@@ -124,12 +125,15 @@ export function CompanyDetail({
   onPerson,
   onFigure,
   onSignIn,
+  onAddSelf,
 }: {
   company: Company;
   onJob: (job: Job) => void;
   onPerson: (person: Person) => void;
   onFigure: (figure: Figure) => void;
   onSignIn: () => void;
+  /** Opens the viewer's profile form, or sign-in when signed out. */
+  onAddSelf: () => void;
 }) {
   const { jobsAt, peopleAt } = useDirectory();
   const viewer = useViewer();
@@ -179,20 +183,21 @@ export function CompanyDetail({
         <div className="px-5">
           <TabsList>
             <TabsTrigger value="about">About</TabsTrigger>
-            {/* A tab that leads to nothing is not offered. The comps drew
-                INFO / JOBS / PEOPLE on every company regardless. */}
+            {/* An empty Jobs tab leads to nothing, so it is not offered.
+                People always is: an empty one is where somebody who works
+                here finds out they can add themselves. */}
             {jobs.length > 0 && (
               <TabsTrigger value="jobs">
                 Jobs
                 <span className="num text-ink-4">{jobs.length}</span>
               </TabsTrigger>
             )}
-            {people.length > 0 && (
-              <TabsTrigger value="people">
-                People
+            <TabsTrigger value="people">
+              People
+              {people.length > 0 && (
                 <span className="num text-ink-4">{people.length}</span>
-              </TabsTrigger>
-            )}
+              )}
+            </TabsTrigger>
           </TabsList>
         </div>
 
@@ -316,8 +321,17 @@ export function CompanyDetail({
           </TabsContent>
         )}
 
-        {people.length > 0 && (
-          <TabsContent value="people" className="p-2">
+        <TabsContent value="people" className="p-2">
+          {people.length === 0 ? (
+            <div className="px-3 py-2.5">
+              <p className="text-[0.8125rem] text-ink-3">
+                Nobody from {company.name} is in the directory yet.
+              </p>
+              <Button size="sm" className="mt-2.5" onClick={onAddSelf}>
+                Work here? Add yourself
+              </Button>
+            </div>
+          ) : (
             <ul className="grid gap-1">
               {figures.map((f) => (
                 <li key={f.id}>
@@ -369,8 +383,8 @@ export function CompanyDetail({
                 </li>
               ))}
             </ul>
-          </TabsContent>
-        )}
+          )}
+        </TabsContent>
       </Tabs>
 
       {/* Outside the tabs: switching to Jobs mid-claim should not close the
@@ -406,20 +420,34 @@ export function JobDetail({
         <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
           {job.title}
         </h2>
+        {/* The whole card opens the company, not just its name: the logo is
+            what the eye lands on, and a target that small is a miss on a
+            phone. */}
         <button
           type="button"
           onClick={() => onCompany(company)}
-          className="mt-2 flex items-center gap-2.5 rounded-card text-left"
+          className="group mt-3 flex w-full items-center gap-3 rounded-card border border-line-2 px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
         >
-          <Monogram name={company.name} hue={company.hue} className="size-9" />
-          <span className="min-w-0">
-            <span className="block truncate text-sm font-medium text-ink underline-offset-2 hover:underline">
+          <Monogram
+            name={company.name}
+            hue={company.hue}
+            logo={company.logo ?? logoFor(company.id)}
+            className="size-10"
+          />
+          <span className="min-w-0 flex-1">
+            <span className="block truncate text-sm font-medium text-ink">
               {company.name}
             </span>
             <span className="block truncate text-[0.8125rem] text-ink-3">
-              {districtLabel(company.district)} · {sizeBand(company.headcount)}
+              {districtLabel(company.district)}
+              {company.headcount !== null &&
+                ` · ${sizeBand(company.headcount)}`}
             </span>
           </span>
+          <ChevronRight
+            aria-hidden
+            className="size-4 shrink-0 text-ink-4 transition-colors group-hover:text-ink-2"
+          />
         </button>
       </header>
 
@@ -440,10 +468,29 @@ export function JobDetail({
       </div>
 
       <div className="mt-4 flex gap-2">
-        <Button variant="accent" block>
-          Apply
-          <ArrowUpRight />
-        </Button>
+        {/* flex-1, not block: a full-width Apply pushed the save button off
+            the panel's edge. */}
+        {job.applyUrl ? (
+          <Button asChild variant="accent" className="min-w-0 flex-1">
+            <a href={job.applyUrl} target="_blank" rel="noreferrer noopener">
+              Apply
+              <ArrowUpRight />
+            </a>
+          </Button>
+        ) : (
+          /* A posting with no link of its own: the company's site is the
+             honest place to send someone. */
+          <Button asChild variant="accent" className="min-w-0 flex-1">
+            <a
+              href={`https://${company.website}`}
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Apply at {company.website}
+              <ArrowUpRight />
+            </a>
+          </Button>
+        )}
         <Button
           variant={saved ? "subtle" : "outline"}
           size="icon"
@@ -1378,8 +1425,8 @@ function ClaimProfile({
     <section className="mt-6 border-t border-line pt-4">
       <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
       <p className="mt-1 text-[0.8125rem] text-ink-3">
-        Take it over to keep it current yourself. If your email matches the
-        one on file it's instant; otherwise someone checks by hand.
+        Take it over to keep it current yourself. If your email matches the one
+        on file it's instant; otherwise someone checks by hand.
       </p>
       {step === "ask" ? (
         <Button

@@ -527,6 +527,7 @@ function Root() {
             setSelection({ kind: "person", id: person.id })
           }
           onFigure={(f: Figure) => setSelection({ kind: "figure", id: f.id })}
+          onAddSelf={() => openForm("profile")}
         />
       )}
       {selected.kind === "job" && (
