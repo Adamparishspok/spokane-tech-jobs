@@ -1,8 +1,8 @@
 {
   "_about": "Open roles at Spokane-area companies in the directory, each one read off the employer's own board or ATS feed on 2026-10-02 and carrying the URL it came from. title, pay and posted date are the posting's own; pay_posted is the range exactly as the employer wrote it.",
-  "_classification": "discipline, level and workplace are the posting mapped onto this board's closed vocabularies, not facts the employer stated in those words. Where the posting gave no workplace at all the role is left out rather than guessed.",
+  "_classification": "discipline, level and workplace are the posting mapped onto this board's closed vocabularies, not facts the employer stated in those words. Where the posting gave no workplace at all the role is left out rather than guessed. Schweitzer Engineering Laboratories postings name an office (\"This position is located in Pullman, WA\") but no workplace type; those are recorded as On-site.",
   "_expiry": "db/load-jobs.ts expires every row 90 days after the load, or on closes_at where the employer published a closing date, whichever is sooner.",
-  "_excluded": "Seen and left out: IntelliTect 'Product Sales Manager – Case Amplify' and Key Tronic 'Senior Program Manager' (no pay range on the employer's page; the schema requires one). Corporate Tools' Spokane roles (posted as 'Up to $X' with no floor). Itron 'Senior Product Manager' (Austin-primary, no workplace stated). OpenEye 'Technical Product Manager' (no workplace stated). Spiceology 'FSQA Coordinator' (food safety, not a tech role). ENGIE Impact, Gravity Jack and Treasury4 had no verifiable Spokane postings on their own sites.",
+  "_excluded": "Seen and left out: IntelliTect 'Product Sales Manager – Case Amplify' and Key Tronic 'Senior Program Manager' (no pay range on the employer's page; the schema requires one). Corporate Tools' Spokane roles (posted as 'Up to $X' with no floor). Itron 'Senior Product Manager' (Austin-primary, no workplace stated). OpenEye 'Technical Product Manager' (no workplace stated). Spiceology 'FSQA Coordinator' (food safety, not a tech role). ENGIE Impact, Gravity Jack and Treasury4 had no verifiable Spokane postings on their own sites. Also (2026-10-03): OpenEye 'Marketing Program Manager' and 'Associate Inside Sales Representative' (no workplace stated). Nuvodia 'Vice President, Clinical Technology and Integration' (no workplace stated). Executech 'IT Service Director' (Spokane) and 'IT Service Engineer II' (Spokane Valley; Richland) - no pay on the posting. Chief Architect's three Coeur d'Alene roles (no pay, email-only applications). Lightcast's Moscow and remote roles (no pay on any posting). SEL 'Application Engineer - Automation' (req SCADA-Engineer_2026-20380; posting says Burnaby or Calgary). Itron Liberty Lake accounting/tax/FP&A interns and Manufacturing Accountant (not tech roles). Gestalt Diagnostics has no openings. Pyrotek's Washington roles name no city and give no pay.",
   "jobs": [
     {
       "id": "commerce-architects-principal-sales-ae",
@@ -285,6 +285,680 @@
       "posted_at": null,
       "closes_at": null,
       "sources": ["https://job-boards.greenhouse.io/openeye/jobs/8608680002"]
+    },
+    {
+      "id": "openeye-senior-software-qa-specialist-8611878002",
+      "company": "openeye",
+      "title": "Senior Software QA Specialist",
+      "discipline": "Engineering",
+      "level": "Senior",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 25,
+      "pay_high": 30,
+      "hourly": true,
+      "pay_posted": "The pay range for this opportunity is $25.00 - $30.00/hr.",
+      "summary": "Lead quality work across OpenEye's cloud video, AI analytics and hardware-connected products, and mentor the QA team.",
+      "responsibilities": [
+        "Lead quality on complex features and releases across cloud, web, firmware, hardware and AI products",
+        "Build risk-based test strategies from requirements and user stories",
+        "API testing, database checks, log review and root-cause analysis of defects",
+        "Coach QA Specialists and work with SETs to grow automated test suites"
+      ],
+      "requirements": [
+        "8+ years of software QA or testing in Agile environments",
+        "Hands-on API testing with tools like Postman or Swagger",
+        "Working SQL and experience with automated test suites",
+        "Able to work from the Liberty Lake office four days a week"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8611878002",
+      "posted_at": "2026-06-29T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8611878002"
+      ]
+    },
+    {
+      "id": "openeye-software-qa-specialist-ii-8611877002",
+      "company": "openeye",
+      "title": "Software QA Specialist II",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 22,
+      "pay_high": 28,
+      "hourly": true,
+      "pay_posted": "The pay for this opportunity is $22.00 - $28.00 per hour.",
+      "summary": "Test OpenEye's cloud video, AI analytics and hardware-integrated products as part of the Quality Engineering group.",
+      "responsibilities": [
+        "Analyze requirements and user stories to plan test coverage",
+        "Write and run test plans, exploratory tests and regression suites across cloud, web, firmware and hardware",
+        "Reproduce, document and track defects, including customer-reported issues",
+        "API testing, database checks and log analysis; run automated suites with SETs"
+      ],
+      "requirements": [
+        "2+ years of QA or testing in an Agile setting",
+        "Practical API testing with Postman, Swagger or similar",
+        "Working SQL and log-based troubleshooting",
+        "Jira, TestRail, Azure DevOps or similar"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8611877002",
+      "posted_at": "2026-06-29T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8611877002"
+      ]
+    },
+    {
+      "id": "openeye-software-engineer-ii-apex-8608683002",
+      "company": "openeye",
+      "title": "Software Engineer II",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 90000,
+      "pay_high": 125000,
+      "hourly": false,
+      "pay_posted": "$90,000—$125,000 USD",
+      "summary": "Build and maintain OpenEye's Apex Server application on a flexible hybrid schedule from Liberty Lake.",
+      "responsibilities": [
+        "Write new features, changes, bug fixes and unit tests",
+        "Review other developers' code against team standards",
+        "Work with other departments and customers on requirements and support issues",
+        "Help other engineers with process, coding-practice and algorithm questions"
+      ],
+      "requirements": [
+        "Bachelor's in Computer Science or a related field",
+        "2-5 years of related experience",
+        "Strong C++, Java and JavaScript with solid object-oriented design",
+        "A test-first attitude and good teamwork"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8608683002",
+      "posted_at": "2026-06-25T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8608683002"
+      ]
+    },
+    {
+      "id": "openeye-technical-support-representative-8792523002",
+      "company": "openeye",
+      "title": "Technical Support Representative",
+      "discipline": "Support",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 19,
+      "pay_high": 22.5,
+      "hourly": true,
+      "pay_posted": "The pay range for this position is $19.00 - $22.50 per hour.",
+      "summary": "Phone and email support for OpenEye's video security hardware, software and networking products, from the Liberty Lake headquarters.",
+      "responsibilities": [
+        "Troubleshoot network communications, including router, WAN and switch problems",
+        "Diagnose software, hardware, user-process and mechanical issues",
+        "Help customers by phone, email and remote tools",
+        "Write knowledge base articles so customers can self-serve"
+      ],
+      "requirements": [
+        "High school diploma or GED",
+        "2+ years in customer service and troubleshooting DVR and CCTV equipment",
+        "Clear verbal and written communication",
+        "Able to work on site in Liberty Lake, in shifts between 3pm and 8am Pacific"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8792523002",
+      "posted_at": "2026-09-23T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8792523002"
+      ],
+      "_note": "The posting's pay-transparency widget also shows a placeholder '$1—$2 USD'; the body text range is used."
+    },
+    {
+      "id": "openeye-digital-marketing-manager-8659931002",
+      "company": "openeye",
+      "title": "Digital Marketing Manager",
+      "discipline": "Sales",
+      "level": "Lead",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 80000,
+      "pay_high": 120000,
+      "hourly": false,
+      "pay_posted": "$80,000—$120,000 USD",
+      "summary": "Run OpenEye's B2B demand generation, growing qualified leads through digital campaigns and getting the most from the budget.",
+      "responsibilities": [
+        "Create and carry out digital strategies that move prospects through the funnel",
+        "Run and improve email, search, social and display campaigns",
+        "Build marketing automation and nurture workflows",
+        "Manage the digital budget and report on campaign, SEO and SEM results"
+      ],
+      "requirements": [
+        "4+ years in digital marketing",
+        "Bachelor's in marketing, communications, business or similar",
+        "Salesforce and Marketing Cloud Account Engagement (Pardot)",
+        "WordPress, Google Analytics, Search Console and similar tools"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8659931002",
+      "posted_at": "2026-08-10T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8659931002"
+      ]
+    },
+    {
+      "id": "openeye-rma-operations-lead-8853400002",
+      "company": "openeye",
+      "title": "RMA Operations Lead",
+      "discipline": "Operations",
+      "level": "Lead",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 21.5,
+      "pay_high": 22.25,
+      "hourly": true,
+      "pay_posted": "The on-target pay for this opportunity is $21.50 - $22.25 per hour.",
+      "summary": "A working lead who helps run OpenEye's daily returns operations, coordinating processing staff while handling credits, receiving and customer follow-up.",
+      "responsibilities": [
+        "Process customer credits for returned merchandise",
+        "Receive and inspect returned units and set priorities",
+        "Track the department's daily workflow and reassign work",
+        "Act as a customer contact for returns and package units for restock or shipment"
+      ],
+      "requirements": [
+        "High school diploma or equivalent",
+        "2+ years in RMA, warehouse, logistics or customer service",
+        "ERP or order-management systems and Microsoft Office",
+        "Able to lift up to 50 lbs"
+      ],
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8853400002",
+      "posted_at": "2026-09-29T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://boards-api.greenhouse.io/v1/boards/openeye/jobs/8853400002"
+      ]
+    },
+    {
+      "id": "itron-intern-product-marketing-jr102949",
+      "company": "itron",
+      "title": "Intern - Product Marketing & Sales Enablement (Summer 2027)",
+      "discipline": "Sales",
+      "level": "Junior",
+      "employment": "Internship",
+      "workplace": "Hybrid",
+      "pay_low": 17.13,
+      "pay_high": 44.23,
+      "hourly": true,
+      "pay_posted": "Liberty Lake, WA compensation: state minimum wage - $44.23/hr",
+      "summary": "Support go-to-market work and campaigns for Itron's Networked Solutions business, alongside product marketing, product management and sales.",
+      "responsibilities": [
+        "Create campaign content with product management and sales",
+        "Help build go-to-market plans, value propositions and competitive analysis",
+        "Train and inform the sales team through awareness campaigns",
+        "Write collateral such as blogs, whitepapers and web copy, and help with trade shows"
+      ],
+      "requirements": [
+        "Enrolled in a marketing, communications or related degree with two years of coursework done",
+        "Organized and able to work independently",
+        "Professional writing and verbal communication",
+        "Intermediate Word, Excel and PowerPoint"
+      ],
+      "apply_url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Product-Marketing---Sales-Enablement--Summer-2027-_JR102949-1",
+      "posted_at": "2026-10-01T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://itron.wd5.myworkdayjobs.com/wday/cxs/itron/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Product-Marketing---Sales-Enablement--Summer-2027-_JR102949-1",
+        "https://lni.wa.gov/workers-rights/wages/minimum-wage/"
+      ]
+    },
+    {
+      "id": "nuvodia-help-desk-specialist-i-req4184",
+      "company": "nuvodia",
+      "title": "Help Desk Specialist I - Clinical Applications",
+      "discipline": "Support",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "Remote-first",
+      "pay_low": 17.73,
+      "pay_high": 28.5,
+      "hourly": true,
+      "pay_posted": "$17.73 - $28.50",
+      "summary": "First-line phone support for Nuvodia's radiology and clinical application clients, fully remote on a Friday-to-Monday schedule.",
+      "responsibilities": [
+        "Give remote and, when needed, in-person technical support in clinical settings",
+        "Create, prioritize and escalate service tickets",
+        "Install and configure radiology software such as PACS and voice recognition",
+        "Fix workstation operating system, hardware and software issues"
+      ],
+      "requirements": [
+        "Associate degree in a related field or equivalent experience",
+        "One year of technical help desk experience",
+        "One year with workstation, network and cloud technology",
+        "Valid driver's license and proof of insurance"
+      ],
+      "apply_url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Home/Help-Desk-Specialist-I---Clinical-Applications_REQ4184",
+      "posted_at": "2026-09-09T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://inlandimaging.wd5.myworkdayjobs.com/wday/cxs/inlandimaging/Nuvodia_Careers/job/Home/Help-Desk-Specialist-I---Clinical-Applications_REQ4184"
+      ]
+    },
+    {
+      "id": "f5-hybrid-business-development-rep-ii-rp1038459",
+      "company": "f5",
+      "title": "Hybrid Business Development Rep II",
+      "discipline": "Sales",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 53000,
+      "pay_high": 79400,
+      "hourly": false,
+      "pay_posted": "The annual base pay for this position is: $53,000.00 - $79,400.00",
+      "summary": "Find and qualify new prospects for F5 through outbound outreach from Spokane Valley, handing leads to the sales team.",
+      "responsibilities": [
+        "Research and contact prospects to qualify potential customers",
+        "Outbound prospecting, including cold calls and email campaigns",
+        "Hand off and nurture leads with sales",
+        "Hit weekly and monthly activity and pipeline goals and keep CRM records accurate"
+      ],
+      "requirements": [
+        "Bachelor's in business or marketing, or related experience",
+        "2+ years in sales or business development",
+        "Strong communication and organization",
+        "CRM (e.g. Salesforce) and software-industry experience a plus"
+      ],
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Hybrid-Business-Development-Rep-II_RP1038459",
+      "posted_at": "2026-09-22T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/job/Spokane-Valley/Hybrid-Business-Development-Rep-II_RP1038459"
+      ]
+    },
+    {
+      "id": "f5-digital-team-territory-account-manager-rp1036912",
+      "company": "f5",
+      "title": "Digital Team - Territory Account Manager",
+      "discipline": "Sales",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 45100,
+      "pay_high": 67700,
+      "hourly": false,
+      "pay_posted": "The annual base pay for this position is: $45,100.00 - $67,700.00 (60/40 pay mix; total earnings of $75,000 to $112,000 or more at quota)",
+      "summary": "An early-career seat on F5's Spokane digital sales team: train, shadow senior reps and cover territories while account managers are away.",
+      "responsibilities": [
+        "Complete structured onboarding on MEDDPICC, products, territory planning and tools",
+        "Cover live opportunities, customer and partner calls and quotes during leaves or gaps",
+        "Shadow experienced reps on calls, demos and pipeline reviews",
+        "Support active sales teams on live deals"
+      ],
+      "requirements": [
+        "1-3 years of SDR experience, or a year of sales elsewhere",
+        "BA/BS or equivalent experience",
+        "Strong organization and communication",
+        "In the Spokane office Tuesday to Thursday"
+      ],
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager---Flex_RP1036912",
+      "posted_at": "2026-09-15T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager---Flex_RP1036912"
+      ]
+    },
+    {
+      "id": "f5-digital-territory-account-manager-rp1038798",
+      "company": "f5",
+      "title": "Digital Territory Account Manager",
+      "discipline": "Sales",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 60000,
+      "pay_high": 70000,
+      "hourly": false,
+      "pay_posted": "The annual base pay for this position is $60,000–$70,000 (60/40 pay mix; total earnings of $100,000 to $116,600 or more at quota)",
+      "summary": "Own the full sales cycle for F5's security and application products in an assigned territory, from the Spokane office.",
+      "responsibilities": [
+        "Prospect new customers through market and industry research",
+        "Work with resellers and distributors to extend reach",
+        "Drive deals to close with solution engineers and partner reps",
+        "Find upsell and cross-sell openings and keep the pipeline current"
+      ],
+      "requirements": [
+        "One to two years of account management or sales",
+        "Bachelor's degree or equivalent experience",
+        "A record of hitting quota and winning new business",
+        "In the Spokane office Tuesday to Thursday"
+      ],
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager_RP1038798",
+      "posted_at": "2026-09-15T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager_RP1038798"
+      ]
+    },
+    {
+      "id": "sel-software-engineer-full-stack-c-2026-23556",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Software Engineer - Full Stack/ C#",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 81300,
+      "pay_high": 134100,
+      "hourly": false,
+      "pay_posted": "Associate Software Engineer: $81,300 - $122,000; Software Engineer: $89,400 - $134,100",
+      "summary": "Design, build and test firmware and software alongside SEL's hardware engineers in Pullman.",
+      "responsibilities": [
+        "Help design, implement and test firmware and software systems",
+        "Work with hardware engineers on hardware/software interaction",
+        "Produce and maintain design and test documentation",
+        "Mentor associate engineers and technicians"
+      ],
+      "requirements": [
+        "B.S. in Electrical Engineering, Computer Science or equivalent",
+        "Usually 2+ years in embedded firmware, Windows GUI apps (C++, C#, Java) or embedded Linux",
+        "Strong writing, documentation and speaking skills",
+        "Quick to pick up new skills and work on a team"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer---Full-Stack--C-_2026-23556",
+      "posted_at": "2026-09-30T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Software-Engineer---Full-Stack--C-_2026-23556"
+      ]
+    },
+    {
+      "id": "sel-software-engineer-multiple-locations-2026-23291",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Software Engineer (Multiple Locations)",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 81300,
+      "pay_high": 132700,
+      "hourly": false,
+      "pay_posted": "Associate Software Engineer, $81,300 - $122,000. Software Engineer, $88,400 - $132,700.",
+      "summary": "Build React frontends and C# backends that tie SEL's MES/ERP platforms and factory equipment together to automate manufacturing; based in Pullman, Moscow, Post Falls, Nampa or West Lafayette.",
+      "responsibilities": [
+        "Specify, design, build, deploy and test software applications",
+        "Propose and adopt standard development, test and deployment processes",
+        "Write and maintain design and specification documents",
+        "Act as technical contact for internal customers"
+      ],
+      "requirements": [
+        "Bachelor's in Computer Science or related, or equivalent experience",
+        "2+ years of application development with database integration",
+        "C# and Microsoft .NET",
+        "US citizenship required"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer--Multiple-Locations-_2026-23291",
+      "posted_at": "2026-09-28T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Software-Engineer--Multiple-Locations-_2026-23291"
+      ]
+    },
+    {
+      "id": "sel-associate-integration-automation-engineer-2026-20403",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Associate Integration and Automation Engineer",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 92200,
+      "pay_high": 136500,
+      "hourly": false,
+      "pay_posted": "We anticipate filling this position as an Associate Integration and Automation Engineer: $92,200 - $136,500 per year.",
+      "summary": "An entry-level role building, testing and validating communication, protection and automation solutions for electric power systems.",
+      "responsibilities": [
+        "Build, test and validate integration and automation features for SEL products",
+        "Create and run test plans, simulations and lab evaluations",
+        "Investigate customer-reported communications and automation issues",
+        "Support real-time simulation and hardware-in-the-loop validation"
+      ],
+      "requirements": [
+        "Bachelor's in Electrical or Electrical and Computer Engineering",
+        "Problem-solving and analysis",
+        "Strong written and spoken communication",
+        "Transcripts uploaded with the application"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-20403-1",
+      "posted_at": "2026-10-01T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Test-Engineer_2026-20403-1"
+      ]
+    },
+    {
+      "id": "sel-principal-engineer-cybersecurity-2026-23043",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Principal Engineer - Cybersecurity",
+      "discipline": "Engineering",
+      "level": "Staff",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 209000,
+      "pay_high": 270000,
+      "hourly": false,
+      "pay_posted": "Pay Range Data - $209,000 - $270,000 annually",
+      "summary": "Shape SEL's cybersecurity products for substations and OT/ICS networks by connecting customer needs, market insight and new technology; Pullman or Boise.",
+      "responsibilities": [
+        "Find and advance new technologies and growth opportunities",
+        "Lead market research, competitive benchmarking and customer engagement",
+        "Turn opportunities into product requirements with product management and R&D",
+        "Shape product strategy and represent SEL in standards bodies"
+      ],
+      "requirements": [
+        "Bachelor's in Electrical Engineering or related",
+        "15+ years with electric power systems or equivalent",
+        "Proven cybersecurity expertise",
+        "Strong training, speaking and writing skills"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Cybersecurity_2026-23043",
+      "posted_at": "2026-09-30T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Principal-Engineer---Cybersecurity_2026-23043"
+      ]
+    },
+    {
+      "id": "sel-principal-engineer-network-communications-2026-23044",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Principal Engineer – Network & Communications",
+      "discipline": "Engineering",
+      "level": "Staff",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 209000,
+      "pay_high": 270000,
+      "hourly": false,
+      "pay_posted": "Pay Range Data - $209,000 - $270,000 annually",
+      "summary": "Shape SEL's networking and communications products for critical infrastructure; Pullman or Boise.",
+      "responsibilities": [
+        "Find and advance new technologies, applications and growth opportunities",
+        "Lead market research, competitive analysis and customer outreach",
+        "Turn opportunities into product requirements across product, sales and R&D",
+        "Shape strategy and roadmaps and represent SEL in industry forums"
+      ],
+      "requirements": [
+        "Bachelor's in Electrical Engineering or related",
+        "15+ years with electric power systems or equivalent",
+        "Expertise in Ethernet, routing and switching, fiber, wireless and time sync",
+        "Willingness to travel"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Network---Communications_2026-23044",
+      "posted_at": "2026-09-30T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Principal-Engineer---Network---Communications_2026-23044"
+      ]
+    },
+    {
+      "id": "sel-hardware-engineering-intern-2026-23159",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Hardware Engineering Intern",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Internship",
+      "workplace": "On-site",
+      "pay_low": 24.25,
+      "pay_high": 33,
+      "hourly": true,
+      "pay_posted": "Pay Range Data: $24.25 - $33.00 per hour",
+      "summary": "Build and verify VHDL RTL logic for the FPGAs in SEL's communications products: security gateways, network clocks and Ethernet switches.",
+      "responsibilities": [
+        "Analyze, design and code VHDL RTL logic for FPGA systems",
+        "Create and keep up RTL design documentation",
+        "Take part in peer design reviews",
+        "Write test plans and testbenches and evaluate verification results"
+      ],
+      "requirements": [
+        "Enrolled in Computer or Electrical Engineering with two years of coursework done",
+        "Strong writing and documentation",
+        "Quick to learn new skills",
+        "Background check and drug screen"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Hardware-Engineering-Intern_2026-23159",
+      "posted_at": "2026-10-02T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Hardware-Engineering-Intern_2026-23159"
+      ]
+    },
+    {
+      "id": "sel-lead-hardware-engineer-2025-17103",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Lead Hardware Engineer",
+      "discipline": "Engineering",
+      "level": "Lead",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 121100,
+      "pay_high": 178900,
+      "hourly": false,
+      "pay_posted": "We anticipate filling this position as a Lead Hardware Engineer: $121,100 - $178,900.",
+      "summary": "Design analog and digital circuit hardware at SEL's Pullman headquarters, lead projects and mentor engineers and technicians.",
+      "responsibilities": [
+        "Design and analyze analog and digital circuits and run design reviews",
+        "Write hardware and system-level specifications",
+        "Create and run test plans and assess results",
+        "Lead hardware projects and coordinate with purchasing and manufacturing"
+      ],
+      "requirements": [
+        "US citizenship",
+        "Bachelor's in electrical engineering or equivalent",
+        "5+ years across areas such as analog/digital design, microprocessor/FPGA systems and switching power supplies",
+        "PCB layout, EMC and prototyping a plus"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Hardware-Design-Engineer_2025-17103",
+      "posted_at": "2026-10-01T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Lead-Hardware-Design-Engineer_2025-17103"
+      ]
+    },
+    {
+      "id": "sel-product-engineer-2026-23014",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Product Engineer",
+      "discipline": "Product",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 100600,
+      "pay_high": 148700,
+      "hourly": false,
+      "pay_posted": "We anticipate filling this position as a Product Engineer: $100,600 - $148,700 per year.",
+      "summary": "Represent customers in SEL's wildfire-mitigation work, turning their needs into product features, documentation and validated solutions; Pullman or Lynnwood.",
+      "responsibilities": [
+        "Lead wildfire research partnerships",
+        "Turn customer workflows into requirements with R&D engineers",
+        "Build skills in InfluxDB, Telegraf and Grafana for monitoring",
+        "Write manuals, release notes and training and run validation testing"
+      ],
+      "requirements": [
+        "Bachelor's in EE, Computer Engineering, Computer Science or related",
+        "2+ years in automation, communications, software integration or utility systems",
+        "Time-series databases and visualization tools",
+        "Strong presentation and writing"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Product-Engineer_2026-23014",
+      "posted_at": "2026-10-01T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Product-Engineer_2026-23014"
+      ]
+    },
+    {
+      "id": "sel-research-engineer-power-system-protection-2026-21862",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Research Engineer - Power System Protection",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 100600,
+      "pay_high": 148700,
+      "hourly": false,
+      "pay_posted": "We anticipate filling this position as a Research Engineer: $100,600 — $148,700.",
+      "summary": "Investigate, document and protect new power-system protection ideas at SEL in Pullman.",
+      "responsibilities": [
+        "Investigate new concepts and draft specifications for new products",
+        "Write white papers, application notes and conference papers",
+        "Analyze competing products",
+        "Prepare patent and copyright filings"
+      ],
+      "requirements": [
+        "Bachelor's or master's in EE, CS, CompE or related",
+        "2+ years in power systems, utility automation, DSP or data analytics",
+        "Transient, load-flow and short-circuit simulation; Matlab or Simulink",
+        "Willing to travel about 25%"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Research-Engineer---Power-Systems_2026-21862",
+      "posted_at": "2026-10-01T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Research-Engineer---Power-Systems_2026-21862"
+      ]
+    },
+    {
+      "id": "sel-senior-protection-engineer-2026-19856",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Senior Protection Engineer",
+      "discipline": "Engineering",
+      "level": "Senior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 155100,
+      "pay_high": 232700,
+      "hourly": false,
+      "pay_posted": "Pay Range Data: Senior Engineer $155,100 - $232,700 annually.",
+      "summary": "Guide the fault and event analysis tools in SEL's Synchrowave software as a seasoned power-system protection expert.",
+      "responsibilities": [
+        "Lead definition, design and validation of grid fault-analysis tools",
+        "Examine fault and power-quality data from relays, DFRs and meters",
+        "Train customers on the tools",
+        "Write technical papers and present at conferences"
+      ],
+      "requirements": [
+        "Bachelor's in electrical engineering or related",
+        "8+ years in power-system protection, fault analysis and fault location",
+        "Hands-on Synchrowave and SEL products",
+        "Willing to travel about 20%"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Engineer---Fault-Analysis_2026-19856",
+      "posted_at": "2026-09-25T00:00:00Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Lead-Engineer---Fault-Analysis_2026-19856"
+      ]
     }
   ]
 }
