@@ -26,7 +26,7 @@
  * draws its monogram — the same thing it does for a listing nobody has added a
  * website for.
  */
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
 
 const url = process.env.DATABASE_URL;
@@ -126,7 +126,72 @@ async function fromLogoDev(domain: string) {
   }
 }
 
+/* Hosts many organisations share: a group's page on Meetup, an organiser's
+   on Eventbrite. What they serve is the platform's mark, and five groups all
+   wearing Meetup's "m" say nothing about any of them — the monogram does. */
+const SHARED_HOSTS = new Set(["meetup.com", "eventbrite.com"]);
+
+/* Marks picked by eye from the organisation's own site (or, with no site,
+   its own organiser page) and trimmed to the mark on a square, where every
+   source above gave something worse: somebody else's mark, a wordmark too
+   small to read at 40px, a mark cut off at the edge, or a favicon blown up
+   into a smudge. A re-run keeps these files rather than fetching over them.
+   Keyed by path under public/logos/. */
+const HAND_PICKED = new Set([
+  "anatek-labs.png", // its leaf mark; the fetched one was a smudge
+  "daher-aircraft-kodiak.png", // Daher's D; the Kodiak wordmark was a sliver
+  "free-rein-marketing.png", // the pegasus, sharp, on the dark it was drawn for
+  "granite-aviation.png", // logo.dev served Squarespace's mark
+  "hardtarget.png", // logo.dev served a screenshot of the site
+  "helveticka.png", // its asterisk, not a type specimen
+  "ithos-wellness.png", // logo.dev served WordPress's mark
+  "quisenberry.png", // its Q pennant, not the background pattern
+  "sprig-herbals.png", // the 250px icon rather than the 48px one
+  "orgs/carte-coffee.png", // the cup from its horizontal lockup
+  "orgs/cowles-ventures.png", // the V roundel without the wordmark
+  "orgs/evergreen-bioscience-innovation-cluster.png", // no site; its Eventbrite mark
+  "orgs/first-avenue-coffee.png", // the FA script, not the wordmark
+  "orgs/health-sciences-and-services-authority-hssa.png", // the hexagons
+  "orgs/inch360-cybersecurity-and-ai-conference.png", // INCH360's own mark
+  "orgs/inch360.png", // its roundel; logo.dev served an event banner
+  "orgs/interface-spokane.png", // the event's mark, not its organiser's
+  "orgs/jupiters-eye-book-cafe.png", // the eye, not the wordmark
+  "orgs/little-garden-cafe-waikiki.png", // the cup and tulips
+  "orgs/one-world-cafe.png", // the whole roundel, uncropped
+  "orgs/saa-talks.png", // the Spokane Angel Alliance's series, its roundel
+  "orgs/spokane-angel-alliance.png", // its own roundel, from its own site
+  "orgs/spokanetech-org.png", // its apple-touch-icon, not a blurred favicon
+  "places/first-avenue-coffee.png",
+  "places/jupiter-s-eye-book-cafe.png",
+  "places/little-garden-cafe-waikiki.png",
+  "places/one-world-cafe.png",
+]);
+
+/* Listings where nothing fetched is theirs, so they draw a monogram (or, for
+   a place, its kind's icon). Keyed like HAND_PICKED, without the extension. */
+const NO_LOGO = new Set([
+  /* Ignite Northwest programmes with no mark of their own: Ignite's would
+     make four rows look like one organisation. */
+  "orgs/ignite-25-5-awards",
+  "orgs/kick-start-seed-funds",
+  "orgs/sparks-weekend",
+  /* Somebody else's mark: logo.dev answers with another company's, and the
+     two coffee shops' sites serve their site builder's stand-in. */
+  "orgs/fuel-coworking",
+  "places/fuel-coworking",
+  "orgs/eastern-coffee-roasters",
+  "places/eastern-coffee-roasters",
+  "orgs/the-plaza-downtown",
+  "places/the-plaza-downtown",
+  "orgs/spokane-ux", // a screenshot of its header
+]);
+
+/** The hand-picked file for this path, if there is one. See HAND_PICKED. */
+const handPicked = (path: string) =>
+  HAND_PICKED.has(path) && existsSync(out + path) ? `/logos/${path}` : null;
+
 async function grab(domain: string) {
+  if (SHARED_HOSTS.has(domain)) return null;
   const dev = await fromLogoDev(domain);
   if (dev) return dev;
 
@@ -175,6 +240,13 @@ const placesOnly = process.argv.includes("--places");
 const manifest: Record<string, string> = {};
 let found = 0;
 for (const c of placesOnly ? [] : rows) {
+  const hand = handPicked(`${c.id}.png`);
+  if (hand) {
+    manifest[c.id] = hand;
+    await sql`update companies set logo_url = ${hand} where id = ${c.id}`;
+    found++;
+    continue;
+  }
   const domain = domainOf(c.website);
   const got = await grab(domain);
   if (!got) {
@@ -224,7 +296,12 @@ if (!placesOnly) {
   mkdirSync(orgOut, { recursive: true });
   const orgManifest: Record<string, string> = {};
   for (const o of organisations) {
-    if (!o.website) continue;
+    const hand = handPicked(`orgs/${o.id}.png`);
+    if (hand) {
+      orgManifest[o.id] = hand;
+      continue;
+    }
+    if (!o.website || NO_LOGO.has(`orgs/${o.id}`)) continue;
     const got = await grab(domainOf(o.website));
     if (!got) continue;
     const file = `${o.id}.${got.ext}`;
@@ -251,6 +328,12 @@ const placeOut = out + "places/";
 mkdirSync(placeOut, { recursive: true });
 const placeManifest: Record<string, string> = {};
 for (const p of placeRows) {
+  const hand = handPicked(`places/${p.id}.png`);
+  if (hand) {
+    placeManifest[p.id] = hand;
+    continue;
+  }
+  if (NO_LOGO.has(`places/${p.id}`)) continue;
   const got = await grab(domainOf(p.website));
   if (!got) {
     console.log(`  ${p.name.padEnd(30)} none — kind icon`);

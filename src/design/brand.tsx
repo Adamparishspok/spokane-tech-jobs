@@ -128,13 +128,18 @@ export function Monogram({
       >
         {/* Edge to edge. The logos are square icons (logo.dev serves them at
             256px), so filling the shape crops nothing that matters, and a
-            logo floating in a padded well reads as a thumbnail of a logo. */}
+            logo floating in a padded well reads as a thumbnail of a logo.
+
+            On white, in both themes. A logo with a transparent ground was
+            drawn for a light page — a black wordmark on the dark panel is
+            simply gone — and white is the ground its owner chose. One that
+            brings its own ground covers this entirely. */}
         <img
           src={logo}
           alt=""
           loading="lazy"
           decoding="async"
-          className="size-full object-cover"
+          className="size-full bg-white object-cover"
           onError={() => {
             FAILED.add(logo);
             setFailed(true);
