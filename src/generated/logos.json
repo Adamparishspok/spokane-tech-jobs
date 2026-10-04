@@ -131,7 +131,7 @@
   "retokens": "/logos/retokens.png",
   "revival-tea-company": "/logos/revival-tea-company.png",
   "rocky-mountain-construction": "/logos/rocky-mountain-construction.png",
-  "seven2": "/logos/seven2.ico",
+  "seven2": "/logos/seven2.png",
   "safeguard-equipment": "/logos/safeguard-equipment.png",
   "sandpoint-computers": "/logos/sandpoint-computers.png",
   "saudara-ai": "/logos/saudara-ai.png",
@@ -171,5 +171,9 @@
   "yb-marketing-yakima-branding": "/logos/yb-marketing-yakima-branding.png",
   "helveticka": "/logos/helveticka.png",
   "xcraft": "/logos/xcraft.png",
-  "berleben": "/logos/berleben.png"
+  "berleben": "/logos/berleben.png",
+  "cascadia-custom-molding": "/logos/cascadia-custom-molding.png",
+  "global-navigation-sciences": "/logos/global-navigation-sciences.png",
+  "pacific-microdevices": "/logos/pacific-microdevices.png",
+  "qualterra": "/logos/qualterra.png"
 }

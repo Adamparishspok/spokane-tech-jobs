@@ -161,6 +161,30 @@ const HAND_PICKED = new Set([
   "orgs/saa-talks.png", // the Spokane Angel Alliance's series, its roundel
   "orgs/spokane-angel-alliance.png", // its own roundel, from its own site
   "orgs/spokanetech-org.png", // its apple-touch-icon, not a blurred favicon
+  "cascadia-custom-molding.png", // its diamond, from its own archived site
+  "global-navigation-sciences.png", // its compass roundel; live site is walled
+  "pacific-microdevices.png", // the arcs from its header logo
+  "qualterra.png", // its leaf, from qualterraag.com
+  "seven2.png", // the crossed flags from its header SVG, not a 48px .ico
+  /* Coffee shops and groups with no site, or none with a mark on it: from
+     their own social profiles, or for the .NET group its sponsor's page. */
+  "orgs/atticus-coffee-and-gifts.png",
+  "orgs/cedar-coffee.png",
+  "orgs/coffee-perk.png",
+  "orgs/eastern-coffee-roasters.png", // its beans, from easternroasters.com
+  "orgs/neills-coffee-and-ice-cream.png", // the script, without the tagline
+  "orgs/north-town-coffeehouse.png",
+  "orgs/spokane-net-users-group.png",
+  "orgs/thomas-hammer-coffee-roasters-pullman.png",
+  "places/atticus-coffee-and-gifts.png",
+  "places/cedar-coffee.png",
+  "places/coffee-perk.png",
+  "places/eastern-coffee-roasters.png",
+  "places/health-sciences-and-services-authority-of-spokane-county-hssa.png",
+  "places/neill-s-coffee-and-ice-cream.png",
+  "places/north-town-coffeehouse.png",
+  "places/spokane-net-users-group.png",
+  "places/thomas-hammer-coffee-roasters-pullman.png",
   "places/first-avenue-coffee.png",
   "places/jupiter-s-eye-book-cafe.png",
   "places/little-garden-cafe-waikiki.png",
@@ -176,11 +200,9 @@ const NO_LOGO = new Set([
   "orgs/kick-start-seed-funds",
   "orgs/sparks-weekend",
   /* Somebody else's mark: logo.dev answers with another company's, and the
-     two coffee shops' sites serve their site builder's stand-in. */
+     coffee shop's site serves its site builder's stand-in. */
   "orgs/fuel-coworking",
   "places/fuel-coworking",
-  "orgs/eastern-coffee-roasters",
-  "places/eastern-coffee-roasters",
   "orgs/the-plaza-downtown",
   "places/the-plaza-downtown",
   "orgs/spokane-ux", // a screenshot of its header
@@ -321,9 +343,11 @@ if (!placesOnly) {
    a place without a logo draws its kind's icon, which is a good mark for a
    coffee shop in a way a monogram is not for a company, so nothing reading
    the data needs to know which places have one. */
+/* Every place, not only those with a website: a coffee shop with no site of
+   its own can still have a hand-picked mark from its own social profile. */
 const placeRows = (await sql`
-  select id, name, website from places where website is not null order by name
-`) as { id: string; name: string; website: string }[];
+  select id, name, website from places order by name
+`) as { id: string; name: string; website: string | null }[];
 const placeOut = out + "places/";
 mkdirSync(placeOut, { recursive: true });
 const placeManifest: Record<string, string> = {};
@@ -333,7 +357,7 @@ for (const p of placeRows) {
     placeManifest[p.id] = hand;
     continue;
   }
-  if (NO_LOGO.has(`places/${p.id}`)) continue;
+  if (!p.website || NO_LOGO.has(`places/${p.id}`)) continue;
   const got = await grab(domainOf(p.website));
   if (!got) {
     console.log(`  ${p.name.padEnd(30)} none — kind icon`);
