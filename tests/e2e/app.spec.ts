@@ -102,7 +102,10 @@ test.describe("community and people", () => {
     await openApp(page);
     await tab(page, "People");
     await page.getByRole("button", { name: "Riley Unclaimed" }).click();
-    await expect(page.getByText("Are you Riley?")).toBeVisible();
+    await expect(page.getByText("Is this you?")).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: "Sign in to claim" }),
+    ).toBeVisible();
     for (const invented of ["Between roles", "0 years", "Get in touch"])
       await expect(page.getByText(invented)).toHaveCount(0);
   });
