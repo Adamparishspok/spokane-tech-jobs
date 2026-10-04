@@ -20,13 +20,13 @@
     {
       "name": "Innovation Collective",
       "website": "innovationcollective.co",
-      "address": null,
+      "address": "418 E Lakeside Avenue",
       "city": "Coeur d'Alene",
       "state": "ID",
-      "zip": null,
+      "zip": "83814",
       "district": "coeur-dalene",
-      "lng": null,
-      "lat": null,
+      "lng": -116.78014,
+      "lat": 47.674096,
       "phone": null,
       "founded": 2013,
       "headcount": null,
@@ -38,7 +38,9 @@
         "https://innovationcollective.co/build/",
         "https://innovationcollective.co/contact/",
         "https://www.buildcities.com",
-        "https://cdapress.com/news/2026/jul/28/nibj-leadership-nick-smoot-shares-leadership-principles-innovation-insights/"
+        "https://cdapress.com/news/2026/jul/28/nibj-leadership-nick-smoot-shares-leadership-principles-innovation-insights/",
+        "https://www.spokanejournal.com/local-news/innovation-collective-brings-coeur-dalene-edifice-to-life/",
+        "https://historik.com/terms"
       ]
     }
   ],

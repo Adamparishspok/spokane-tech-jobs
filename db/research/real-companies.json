@@ -98,17 +98,17 @@
     {
       "name": "Commerce Architects",
       "website": "commerce-architects.com",
-      "address": null,
-      "city": "Spokane", "state": "WA", "zip": null,
-      "district": "downtown",
-      "lng": -117.425030, "lat": 47.659017,
+      "address": "601 E Riverside Avenue, Suite 530",
+      "city": "Spokane", "state": "WA", "zip": "99202",
+      "district": "university",
+      "lng": -117.402166, "lat": 47.65838,
       "phone": null,
       "founded": 2008, "headcount": 45,
       "public_ticker": null,
       "what": "Ecommerce software development: application development, cloud modernisation and commerce platform work. B Corp.",
-      "note": "Publishes no street address. Coordinates are the Spokane city centroid, and the UI must say 'Spokane, WA' rather than imply a street. HAS A LIVE LEVER FEED.",
+      "note": "Address on company site.",
       "ats": { "provider": "lever", "slug": "commercearchitects", "feed": "https://api.lever.co/v0/postings/commercearchitects?mode=json" },
-      "sources": ["https://www.commerce-architects.com/", "https://builtin.com/company/commerce-architects"]
+      "sources": ["https://www.commerce-architects.com/", "https://builtin.com/company/commerce-architects", "https://commerce-architects.com/contact-us"]
     },
     {
       "name": "Spiceology",
@@ -636,15 +636,15 @@
     {
       "name": "Saudara AI",
       "website": "saudara.ai",
-      "address": null,
-      "city": "Spokane", "state": "WA", "zip": null,
+      "address": "522 W Riverside Ave, Suite N",
+      "city": "Spokane", "state": "WA", "zip": "99201",
       "district": "downtown",
-      "lng": -117.425030, "lat": 47.659017,
+      "lng": -117.420757, "lat": 47.658233,
       "phone": null,
       "founded": 2025, "headcount": null, "stage": "Seed",
       "public_ticker": null,
       "what": "AI-assisted sourcing broker connecting US brands with vetted Indonesian factories, handling quotes and negotiation.",
-      "note": "Y Combinator Spring 2026; undisclosed seed round. YC lists San Francisco, the Spokane Journal and the company say Spokane. Its published address is a registered agent's, so no street address. Coordinates are the Spokane centroid.",
+      "note": "From schema.org PostalAddress on company homepage.",
       "sources": ["https://saudara.ai/", "https://www.spokanejournal.com/articles/18734-spokane-cos-draw-outside-interest-capital", "https://www.ycombinator.com/companies/saudara-ai"]
     },
     {
@@ -731,16 +731,16 @@
     {
       "name": "AquiPor Technologies",
       "website": "aquipor.com",
-      "address": null,
-      "city": "Spokane", "state": "WA", "zip": null,
+      "address": "1325 W 1st Avenue, Suite 218",
+      "city": "Spokane", "state": "WA", "zip": "99201",
       "district": "downtown",
-      "lng": -117.425030, "lat": 47.659017,
+      "lng": -117.432183, "lat": 47.656344,
       "phone": null,
       "founded": 2015, "headcount": null, "stage": null,
       "public_ticker": null,
       "what": "Permeable concrete pavement that absorbs, filters and redirects stormwater, with a lower-CO2 formulation than conventional concrete.",
-      "note": "Funded through equity crowdfunding. Its address has changed across filings, so no street address. Coordinates are the Spokane centroid.",
-      "sources": ["https://www.spokanejournal.com/articles/16111-catching-up-with-porous-paver-startup-aquipor", "https://www.sec.gov/Archives/edgar/data/1765489/000176548926000003/"]
+      "note": "Issuer address on Feb 2026 Form C. (EDGAR 'business' field holds an older South Hill street address, which looks residential and was ignored.)",
+      "sources": ["https://www.spokanejournal.com/articles/16111-catching-up-with-porous-paver-startup-aquipor", "https://www.sec.gov/Archives/edgar/data/1765489/000176548926000003/", "https://www.sec.gov/Archives/edgar/data/1765489/000176548926000001/primary_doc.xml", "https://data.sec.gov/submissions/CIK0001765489.json"]
     },
     {
       "name": "Credit Gnomes",
@@ -772,16 +772,16 @@
     {
       "name": "Code Lexica",
       "website": "codelexica.com",
-      "address": null,
-      "city": "Spokane", "state": "WA", "zip": null,
+      "address": "809 W Main Avenue, Suite 212",
+      "city": "Spokane", "state": "WA", "zip": "99201",
       "district": "downtown",
-      "lng": -117.425030, "lat": 47.659017,
+      "lng": -117.424353, "lat": 47.658737,
       "phone": null,
       "founded": null, "headcount": null, "stage": null,
       "public_ticker": null,
       "what": "Tracks and cuts teams' AI coding-assistant spend, with a background sidecar for Claude Code, Codex and Cursor and a free usage dashboard.",
-      "note": "On Ignite Northwest's 2026 25+5 list. No street address published. Coordinates are the Spokane centroid.",
-      "sources": ["https://www.spokanejournal.com/articles/17989-spokanes-future-depends-on-success-of-startup-ecosystem", "https://codelexica.com/changelog"]
+      "note": "HQ address in privacy policy and terms.",
+      "sources": ["https://www.spokanejournal.com/articles/17989-spokanes-future-depends-on-success-of-startup-ecosystem", "https://codelexica.com/changelog", "https://codelexica.com/privacy", "https://codelexica.com/terms"]
     },
     {
       "name": "Ithos Wellness",
@@ -842,16 +842,16 @@
     {
       "name": "Sport Scope",
       "website": "sportscope.com",
-      "address": null,
-      "city": "Spokane Valley", "state": "WA", "zip": null,
+      "address": "15310 E Marietta Ave, Suites 5 & 6",
+      "city": "Spokane Valley", "state": "WA", "zip": "99216",
       "district": "valley",
-      "lng": -117.239500, "lat": 47.656800,
+      "lng": -117.19899, "lat": 47.68132,
       "phone": null,
       "founded": 2012, "headcount": null, "stage": null,
       "public_ticker": null,
       "what": "Pole-mounted end-zone cameras and replay systems for sporting events, plus livestreaming software.",
-      "note": "Newest press coverage is from 2022; its live site (2026) has a 509 support line. No street address published. Coordinates are the Spokane Valley centroid.",
-      "sources": ["https://www.spokanejournal.com/articles/1385-sports-scope-racks-up-points-with-streaming-service", "https://www.spokanejournal.com/articles/363-rising-star-derek-taylor-scoping-out-an-untapped-sports-niche", "https://sportscope.com"]
+      "note": "Labeled 'Mailing Address' on own contact page but suite numbers in an industrial park indicate business premises. Census coords (Mapbox matched 'Marietta Lane').",
+      "sources": ["https://www.spokanejournal.com/articles/1385-sports-scope-racks-up-points-with-streaming-service", "https://www.spokanejournal.com/articles/363-rising-star-derek-taylor-scoping-out-an-untapped-sports-niche", "https://sportscope.com", "https://sportscope.com/contact.php"]
     }
   ]
 }

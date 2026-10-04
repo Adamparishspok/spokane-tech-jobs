@@ -26,13 +26,13 @@
       "name": "InnovateINW (LaunchPad INW)",
       "kind": "organization",
       "website": "innovateinw.com",
-      "address": null,
-      "city": "Spokane",
+      "address": "2110 N Molter Rd",
+      "city": "Liberty Lake",
       "state": "WA",
-      "zip": null,
-      "district": "downtown",
-      "lng": null,
-      "lat": null,
+      "zip": "99019",
+      "district": "liberty-lake",
+      "lng": -117.08509,
+      "lat": 47.674051,
       "why": "LaunchPad Inland Northwest runs the InnovateINW Initiative and its Springboard founder program, and hosts regional innovation events such as the InnovateINW Pitch Jam at Hagadone Technologies in Coeur d'Alene on Oct. 8, 2026, where founders share a short pitch and get feedback.",
       "schedule": null,
       "venue": null,
@@ -40,7 +40,8 @@
         "https://innovateinw.com/",
         "https://innovateinw.com/events",
         "https://www.spokanejournal.com/articles/17743-launchpad-inw-to-kick-off-initiative-inspired-by-momentum-87",
-        "https://spokanetech.org/techgroups/18/"
+        "https://spokanetech.org/techgroups/18/",
+        "https://www.spokanejournal.com/articles/16146-launchpad-inw-moves-headquarters-to-liberty-lake"
       ],
       "note": " No office address sourced; placed at the Spokane default (downtown)."
     },
@@ -377,20 +378,21 @@
       "name": "What is Crypto Currency (Crypto, Conspiracy Theories and Emerging Technologies)",
       "kind": "meetup",
       "website": null,
-      "address": null,
+      "address": "851 E 4th Ave",
       "city": "Post Falls",
       "state": "ID",
-      "zip": null,
+      "zip": "83854",
       "district": "post-falls",
-      "lng": null,
-      "lat": null,
+      "lng": -116.936801,
+      "lat": 47.71132,
       "why": "A weekly round-table on blockchain, cryptocurrencies and emerging technologies, \"Crypto Chatter\" from 8 to 10am; no RSVP needed, and a core group attends every week.",
       "schedule": "weekly, Saturdays 8-10am",
       "venue": "Kindred & Co.",
       "sources": [
         "https://www.meetup.com/what-is-crypto-currency/",
         "https://spokanetech.org/techgroups/23/",
-        "https://startupspokane.com/events/sSjkxJogppcgRMOgWACq/"
+        "https://startupspokane.com/events/sSjkxJogppcgRMOgWACq/",
+        "https://kindredandcompany.com/"
       ]
     }
   ]

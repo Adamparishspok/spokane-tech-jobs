@@ -305,20 +305,21 @@
     {
       "name": "Historik",
       "website": "historik.com",
-      "address": null,
+      "address": "418 E Lakeside Avenue, Suite 224",
       "city": "Coeur d'Alene",
       "state": "ID",
-      "zip": null,
+      "zip": "83814",
       "district": "coeur-dalene",
-      "lng": null,
-      "lat": null,
+      "lng": -116.78014,
+      "lat": 47.674096,
       "phone": null,
       "founded": null,
       "headcount": null,
       "industry": "Education",
       "what": "Mobile app and CMS platform that brings local history to life where it happened, now focused on Coeur d'Alene.",
       "sources": [
-        "https://historik.com/"
+        "https://historik.com/",
+        "https://historik.com/terms"
       ]
     },
     {
@@ -367,13 +368,13 @@
     {
       "name": "Rocky Mountain Construction",
       "website": "rockymtnconstruction.com",
-      "address": null,
+      "address": "11470 N Carisa Ct",
       "city": "Hayden",
       "state": "ID",
-      "zip": null,
+      "zip": "83835",
       "district": "hayden",
-      "lng": null,
-      "lat": null,
+      "lng": -116.799239,
+      "lat": 47.77592,
       "phone": null,
       "founded": 2001,
       "headcount": null,
@@ -382,7 +383,8 @@
       "sources": [
         "https://rockymtnconstruction.com/about-us",
         "https://www.spokanejournal.com/articles/8370-north-idaho-roller-coaster-maker-expands-to-accommodate-innovations",
-        "https://www.cdaedc.org/post/business-spotlight-rocky-mountain-construction"
+        "https://www.cdaedc.org/post/business-spotlight-rocky-mountain-construction",
+        "https://rockymtnconstruction.com/"
       ]
     },
     {
@@ -569,13 +571,13 @@
     {
       "name": "Tractor Beverage Co.",
       "website": "drinktractor.com",
-      "address": null,
-      "city": "Coeur d'Alene",
+      "address": "568 West Buckles Road, Suite 2",
+      "city": "Hayden",
       "state": "ID",
-      "zip": null,
-      "district": "coeur-dalene",
-      "lng": null,
-      "lat": null,
+      "zip": "83835",
+      "district": "hayden",
+      "lng": -116.794115,
+      "lat": 47.7766,
       "phone": null,
       "founded": 2014,
       "headcount": null,
@@ -584,7 +586,8 @@
       "sources": [
         "https://drinktractor.com/",
         "https://www.spokanejournal.com/articles/15268-tractor-beverage-tracks-sustainability-as-it-grows",
-        "https://www.spokanejournal.com/articles/16322-seven-inw-companies-make-inc-magazines-fastest-growing-list"
+        "https://www.spokanejournal.com/articles/16322-seven-inw-companies-make-inc-magazines-fastest-growing-list",
+        "https://www.cbinsights.com/company/tractor-soda-co"
       ]
     }
   ]

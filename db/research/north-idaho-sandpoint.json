@@ -44,13 +44,13 @@
     {
       "name": "Litehouse Foods",
       "website": "litehousefoods.com",
-      "address": null,
+      "address": "100 Litehouse Dr",
       "city": "Sandpoint",
       "state": "ID",
-      "zip": null,
+      "zip": "83864",
       "district": "sandpoint",
-      "lng": null,
-      "lat": null,
+      "lng": -116.526578,
+      "lat": 48.311149,
       "phone": "1-800-669-3169",
       "founded": 1963,
       "headcount": null,
@@ -59,7 +59,9 @@
       "sources": [
         "https://www.litehousefoods.com/about",
         "https://www.litehousefoods.com/contact",
-        "https://bonnercountydailybee.com/news/2026/feb/20/litehouse-foods-announces-new-name-corporate-identity/"
+        "https://bonnercountydailybee.com/news/2026/feb/20/litehouse-foods-announces-new-name-corporate-identity/",
+        "https://www.cbinsights.com/investor/litehouse-foods",
+        "https://www.naics.com/company-profile-page/?co=2152"
       ]
     },
     {
@@ -105,13 +107,13 @@
     {
       "name": "Timberline Helicopters",
       "website": "timberlinehelicopters.com",
-      "address": null,
+      "address": "1926 Industrial Dr",
       "city": "Sandpoint",
       "state": "ID",
-      "zip": null,
+      "zip": "83864",
       "district": "sandpoint",
-      "lng": null,
-      "lat": null,
+      "lng": -116.56227,
+      "lat": 48.29211,
       "phone": null,
       "founded": null,
       "headcount": null,
@@ -120,7 +122,8 @@
       "sources": [
         "https://www.timberlinehelicopters.com/",
         "https://sandpointreader.com/timberline-helicopters-announces-expansion-of-sandpoint-operations/",
-        "https://bonnercountydailybee.com/news/2025/may/22/timberline-kicks-off-13m-expansion-project/"
+        "https://bonnercountydailybee.com/news/2025/may/22/timberline-kicks-off-13m-expansion-project/",
+        "https://helijobs.net/2023/07/uh-60-vrll-fire-utility-aerial-work-pic-idaho/"
       ]
     },
     {
@@ -286,13 +289,13 @@
     {
       "name": "Sno Trac",
       "website": "sno-trac.com",
-      "address": null,
+      "address": "6379 Kootenai Street",
       "city": "Bonners Ferry",
       "state": "ID",
-      "zip": null,
+      "zip": "83805",
       "district": "bonners-ferry",
-      "lng": null,
-      "lat": null,
+      "lng": -116.311005,
+      "lat": 48.696965,
       "phone": null,
       "founded": null,
       "headcount": null,
@@ -300,26 +303,29 @@
       "what": "Small-batch manufacturer that re-engineered the 1950s Swedish Snow Trac into a modern, American-made tracked snow vehicle, designed, fabricated and assembled in Bonners Ferry.",
       "sources": [
         "https://bonnercountydailybee.com/news/2026/feb/11/n-idaho-company-revives-legendary-snow-vehicle/",
-        "https://sno-trac.com"
+        "https://sno-trac.com",
+        "https://sno-trac.com/"
       ]
     },
     {
       "name": "Überleben",
       "website": "uberleben.com",
-      "address": null,
+      "address": "188 Plato Drive",
       "city": "Bonners Ferry",
       "state": "ID",
-      "zip": null,
+      "zip": "83805",
       "district": "bonners-ferry",
-      "lng": null,
-      "lat": null,
+      "lng": -116.305095,
+      "lat": 48.728884,
       "phone": null,
       "founded": null,
       "headcount": null,
       "industry": "E-commerce",
       "what": "Outdoor and bushcraft gear brand known for ferrocerium fire starters, sold online from its Bonners Ferry base.",
       "sources": [
-        "https://uberleben.com"
+        "https://uberleben.com",
+        "https://uberleben.co/policies/contact-information",
+        "https://uberleben.co/policies/privacy-policy"
       ]
     },
     {

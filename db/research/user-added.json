@@ -24,13 +24,13 @@
     {
       "name": "Innovation Collective",
       "website": "innovationcollective.co",
-      "address": null,
+      "address": "418 E Lakeside Avenue",
       "city": "Coeur d'Alene",
       "state": "ID",
-      "zip": null,
+      "zip": "83814",
       "district": "coeur-dalene",
-      "lng": null,
-      "lat": null,
+      "lng": -116.78014,
+      "lat": 47.674096,
       "phone": null,
       "founded": 2013,
       "headcount": null,
@@ -41,7 +41,9 @@
         "https://innovationcollective.co/build/",
         "https://innovationcollective.co/contact/",
         "https://www.buildcities.com",
-        "https://cdapress.com/news/2026/jul/28/nibj-leadership-nick-smoot-shares-leadership-principles-innovation-insights/"
+        "https://cdapress.com/news/2026/jul/28/nibj-leadership-nick-smoot-shares-leadership-principles-innovation-insights/",
+        "https://www.spokanejournal.com/local-news/innovation-collective-brings-coeur-dalene-edifice-to-life/",
+        "https://historik.com/terms"
       ]
     },
     {
@@ -105,21 +107,22 @@
     {
       "name": "Qurrent",
       "website": "qurrent.co",
-      "address": null,
+      "address": "418 E Lakeside Avenue, Suite 200",
       "city": "Coeur d'Alene",
       "state": "ID",
-      "zip": null,
+      "zip": "83814",
       "district": "coeur-dalene",
-      "lng": null,
-      "lat": null,
+      "lng": -116.78014,
+      "lat": 47.674096,
       "phone": null,
       "founded": null,
       "headcount": null,
       "what": "Coeur d'Alene startup building Tomahawk, an electric boat.",
-      "note": "Andy Huska and Cody Peterson work here, per the directory's owner. Its site gives Coeur d'Alene but no street address, so the pin is the city's centre.",
+      "note": "Qurrent LLC SEC Form D business address (2018 filing). qurrent.co site map pin (47.67404,-116.78023) matches this building. Caveat: a separate Qurrent, Inc. (qurrent.ai/qurrent.com, Delaware) files from San Francisco; confirm which entity the directory means.",
       "sources": [
         "https://qurrent.co/",
-        "Directory owner, 2026-10-03: Qurrent is an electric boat company; team per LinkedIn"
+        "Directory owner, 2026-10-03: Qurrent is an electric boat company; team per LinkedIn",
+        "https://data.sec.gov/submissions/CIK0001754191.json"
       ]
     }
   ]

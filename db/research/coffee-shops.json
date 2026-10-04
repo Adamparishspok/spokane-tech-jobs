@@ -275,18 +275,20 @@
     {
       "name": "Neill's Coffee and Ice Cream",
       "website": null,
-      "address": null,
+      "address": "230 E Main St",
       "city": "Pullman",
       "state": "WA",
-      "zip": null,
+      "zip": "99163",
       "district": "pullman",
-      "lng": null,
-      "lat": null,
+      "lng": -117.180735,
+      "lat": 46.729937,
       "phone": null,
       "why": "The owner calls it a place to use the wifi and get work done, and the Daily Evergreen says it has plenty of room for studying.",
       "sources": [
         "https://dailyevergreen.com/120199/life/coffee-corner-hot-drinks-and-cold-scoops/",
-        "https://dailyevergreen.com/187511/life/column-a-comprehensive-guide-to-the-pullman-caffeine-scene/"
+        "https://dailyevergreen.com/187511/life/column-a-comprehensive-guide-to-the-pullman-caffeine-scene/",
+        "https://www.toasttab.com/local/order/neills-coffee-house/r-302d4bb0-f6bb-4f08-b9d5-042513654492",
+        "https://dailyevergreen.com/79018/life/neills-coffee-and-ice-cream-to-replace-daily-grind-on-main-street/"
       ]
     },
     {

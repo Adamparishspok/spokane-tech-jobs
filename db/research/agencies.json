@@ -156,20 +156,21 @@
     {
       "name": "Treatment Creative",
       "website": "wearetreatment.com",
-      "address": null,
+      "address": "628 1/2 N Monroe St, #303",
       "city": "Spokane",
       "state": "WA",
-      "zip": null,
+      "zip": "99201",
       "district": "downtown",
-      "lng": null,
-      "lat": null,
+      "lng": -117.426323,
+      "lat": 47.663604,
       "phone": null,
       "founded": 2015,
       "headcount": null,
       "what": "Worker-owned creative agency doing brand, design and creative strategy, a member of the Spokane Workers Cooperative.",
       "sources": [
         "https://wearetreatment.com/",
-        "https://wearetreatment.com/who-we-are"
+        "https://wearetreatment.com/who-we-are",
+        "https://www.wearetreatment.com/contact"
       ]
     },
     {
