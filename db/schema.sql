@@ -306,6 +306,67 @@ $$;
 revoke all on function claim_person(text) from public;
 grant execute on function claim_person(text) to authenticated;
 
+-- When there is no address on file, or the person signed up with a different
+-- one, the email match has nothing to go on. Then claiming a profile works the
+-- way claiming a company does: a request somebody checks by hand, approved
+-- with approve_person_claim() from a server connection. Nothing here lets the
+-- requester write `people.user_id` themselves.
+create table if not exists person_claims (
+  id         uuid primary key default gen_random_uuid(),
+  person_id  text not null references people(id) on delete cascade,
+  user_id    text not null,
+  email      text not null,
+  note       text not null default '',
+  status     review_status not null default 'pending',
+  created_at timestamptz not null default now(),
+  unique (person_id, user_id)
+);
+alter table person_claims enable row level security;
+
+drop policy if exists person_claims_read_own on person_claims;
+create policy person_claims_read_own on person_claims
+  for select to authenticated
+  using (user_id = auth.user_id());
+
+-- Only for a profile nobody holds yet. A request for a claimed profile would
+-- sit in the queue with nothing an approval could do.
+drop policy if exists person_claims_insert_own on person_claims;
+create policy person_claims_insert_own on person_claims
+  for insert to authenticated
+  with check (
+    user_id = auth.user_id()
+    and status = 'pending'
+    and exists (
+      select 1 from people p
+      where p.id = person_claims.person_id and p.user_id is null
+    )
+  );
+
+grant select, insert on person_claims to authenticated;
+
+-- Approval, for whoever reviews the queue. Not granted to the API roles. It
+-- refuses an account that already holds a profile and a profile somebody else
+-- took in the meantime, rather than overwriting either.
+create or replace function approve_person_claim(claim uuid) returns text
+language plpgsql as $$
+declare
+  c person_claims%rowtype;
+begin
+  select * into c from person_claims where id = claim and status = 'pending';
+  if not found then return 'no-pending-claim'; end if;
+  if exists (select 1 from people where user_id = c.user_id) then
+    return 'has-profile';
+  end if;
+  update people set user_id = c.user_id
+    where id = c.person_id and user_id is null;
+  if not found then return 'taken'; end if;
+  update person_claims set status = 'published' where id = claim;
+  return 'claimed';
+end;
+$$;
+
+revoke all on function approve_person_claim(uuid) from public;
+
 -- Hourly ranges in Washington are posted to the cent ("$31.57 - $50.76"), and
 -- a board that rounds them is quoting a number the employer never published.
 -- The views read j.*, so they are dropped here and recreated below — Postgres

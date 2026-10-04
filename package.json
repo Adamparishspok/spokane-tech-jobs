@@ -18,7 +18,8 @@
     "db:districts": "bun --env-file=.env.local run db/districts.ts",
     "db:community": "bun --env-file=.env.local run db/load-community.ts",
     "db:people": "bun --env-file=.env.local run db/load-people.ts",
-    "db:logos": "bun --env-file=.env.local run db/fetch-logos.ts"
+    "db:logos": "bun --env-file=.env.local run db/fetch-logos.ts",
+    "db:person-claims": "bun --env-file=.env.local run db/person-claims.ts"
   },
   "dependencies": {
     "@neondatabase/neon-js": "^0.7.0-beta",

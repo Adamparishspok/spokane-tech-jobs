@@ -572,6 +572,7 @@ function Root() {
           onCompany={(c: Company) =>
             setSelection({ kind: "company", id: c.id })
           }
+          onSignIn={() => setAuthOpen(true)}
         />
       )}
     </>

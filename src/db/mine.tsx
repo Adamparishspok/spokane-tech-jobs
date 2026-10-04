@@ -9,11 +9,17 @@ import {
 } from "react";
 import { useViewer } from "./auth";
 import { explain, hasBackend } from "./client";
-import { listMyClaims, listSavedJobIds, saveJob, unsaveJob } from "./mutations";
+import {
+  listMyClaims,
+  listMyPersonClaims,
+  listSavedJobIds,
+  saveJob,
+  unsaveJob,
+} from "./mutations";
 
 /**
- * The two things the directory knows about *you*: the jobs you saved and the
- * listings you have asked to claim.
+ * What the directory knows about *you*: the jobs you saved, the listings you
+ * have asked to claim, and the profiles you have asked to be reviewed for.
  *
  * Both are read back from the database rather than kept only in the component
  * that wrote them — a saved job that disappears on reload is worse than one
@@ -34,6 +40,8 @@ export type Mine = {
   hasClaimRequest: (companyId: string) => boolean;
   /** Called by the claim form on success, so the button stops offering. */
   noteClaimRequest: (companyId: string) => void;
+  hasPersonClaimRequest: (personId: string) => boolean;
+  notePersonClaimRequest: (personId: string) => void;
 };
 
 const MineCtx = createContext<Mine | null>(null);
@@ -48,6 +56,8 @@ export function MineProvider({ children }: { children: ReactNode }) {
 
   const [savedIds, setSavedIds] = useState<ReadonlySet<string>>(EMPTY);
   const [claimIds, setClaimIds] = useState<ReadonlySet<string>>(EMPTY);
+  const [personClaimIds, setPersonClaimIds] =
+    useState<ReadonlySet<string>>(EMPTY);
   const [ready, setReady] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [savingJobId, setSavingJobId] = useState<string | null>(null);
@@ -56,6 +66,7 @@ export function MineProvider({ children }: { children: ReactNode }) {
     if (!hasBackend || !viewerId) {
       setSavedIds(EMPTY);
       setClaimIds(EMPTY);
+      setPersonClaimIds(EMPTY);
       setError(null);
       setReady(true);
       return;
@@ -65,13 +76,15 @@ export function MineProvider({ children }: { children: ReactNode }) {
     setReady(false);
     void (async () => {
       try {
-        const [jobs, claims] = await Promise.all([
+        const [jobs, claims, personClaims] = await Promise.all([
           listSavedJobIds(viewerId),
           listMyClaims(viewerId),
+          listMyPersonClaims(viewerId),
         ]);
         if (!live) return;
         setSavedIds(new Set(jobs));
         setClaimIds(new Set(claims));
+        setPersonClaimIds(new Set(personClaims));
         setError(null);
       } catch (e) {
         if (live) setError(explain(e));
@@ -127,6 +140,10 @@ export function MineProvider({ children }: { children: ReactNode }) {
     setClaimIds((prev) => new Set(prev).add(companyId));
   }, []);
 
+  const notePersonClaimRequest = useCallback((personId: string) => {
+    setPersonClaimIds((prev) => new Set(prev).add(personId));
+  }, []);
+
   const value = useMemo<Mine>(
     () => ({
       ready,
@@ -136,11 +153,15 @@ export function MineProvider({ children }: { children: ReactNode }) {
       savingJobId,
       hasClaimRequest: (companyId: string) => claimIds.has(companyId),
       noteClaimRequest,
+      hasPersonClaimRequest: (personId: string) => personClaimIds.has(personId),
+      notePersonClaimRequest,
     }),
     [
       claimIds,
       error,
       noteClaimRequest,
+      notePersonClaimRequest,
+      personClaimIds,
       ready,
       savedIds,
       savingJobId,

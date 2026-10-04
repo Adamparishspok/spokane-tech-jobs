@@ -1,12 +1,14 @@
 import { cn } from "@kit/lib/cn";
 import {
   Button,
+  FieldRow,
   Input,
   Separator,
   Tabs,
   TabsContent,
   TabsList,
   TabsTrigger,
+  Textarea,
 } from "@kit/ui";
 import {
   ArrowUpRight,
@@ -58,7 +60,12 @@ import {
   type PastCompany,
 } from "../ecosystem";
 import { useMine } from "../db/mine";
-import { claimPerson, refreshJob, type ClaimResult } from "../db/mutations";
+import {
+  claimPerson,
+  refreshJob,
+  requestPersonClaim,
+  type ClaimResult,
+} from "../db/mutations";
 import { Monogram, logoFor, orgLogoFor } from "../design/brand";
 import { Fact, Panel, Tag } from "./chrome";
 import { ClaimListing } from "./forms";
@@ -526,10 +533,12 @@ export function PersonDetail({
   person,
   company,
   onCompany,
+  onSignIn,
 }: {
   person: Person;
   company: Company | null;
   onCompany: (company: Company) => void;
+  onSignIn: () => void;
 }) {
   /* A profile somebody else listed says only what was sourced: no years
      defaulted to zero, no "between roles" read into a missing company, no
@@ -616,7 +625,7 @@ export function PersonDetail({
         </>
       )}
 
-      {!person.userId && <ClaimProfile person={person} />}
+      {!person.userId && <ClaimProfile person={person} onSignIn={onSignIn} />}
     </article>
   );
 }
@@ -1182,11 +1191,9 @@ function Expiry({ job }: { job: Job }) {
 }
 
 const CLAIM_SAYS: Record<
-  Exclude<ClaimResult, "claimed" | "unverified">,
+  Exclude<ClaimResult, "claimed" | "unverified" | "no-match">,
   string
 > = {
-  "no-match":
-    "Your account's email doesn't match the one we have for this profile. Sign in with that address to claim it.",
   "has-profile": "Your account already has a profile.",
   taken: "Somebody has already claimed this profile.",
   "signed-out": "Sign in first.",
@@ -1195,16 +1202,28 @@ const CLAIM_SAYS: Record<
 /**
  * "Is this you?" on a profile nobody has claimed.
  *
- * The proof is an email address: the profile has one on file, privately, and
- * an account whose verified address matches it takes the profile over. An
- * account signed up with a password has not verified anything yet, so the
- * first attempt may ask for a six-digit code — after which the same button
- * works.
+ * Two ways in. The quick one is an email address: when the profile has one on
+ * file, privately, an account whose verified address matches it takes the
+ * profile over on the spot. An account signed up with a password has not
+ * verified anything yet, so the first attempt may ask for a six-digit code —
+ * after which the same button works.
+ *
+ * Most listed profiles have no address on file, and a person may have signed
+ * up with a different one. Then the match has nothing to go on, and the button
+ * turns into a request somebody checks by hand — the same deal as claiming a
+ * company, in person_claims rather than claims.
  */
-function ClaimProfile({ person }: { person: Person }) {
+function ClaimProfile({
+  person,
+  onSignIn,
+}: {
+  person: Person;
+  onSignIn: () => void;
+}) {
   const viewer = useViewer();
   const { refresh } = useDirectory();
-  const [step, setStep] = useState<"ask" | "code">("ask");
+  const { hasPersonClaimRequest, notePersonClaimRequest } = useMine();
+  const [step, setStep] = useState<"ask" | "code" | "request">("ask");
   const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState<string | null>(null);
@@ -1213,9 +1232,23 @@ function ClaimProfile({ person }: { person: Person }) {
 
   if (!viewer)
     return (
+      <section className="mt-6 border-t border-line pt-4">
+        <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
+        <p className="mt-1 text-[0.8125rem] text-ink-3">
+          Sign in to claim this profile and keep it current yourself.
+        </p>
+        <Button variant="outline" size="sm" className="mt-3" onClick={onSignIn}>
+          <ShieldCheck />
+          Sign in to claim
+        </Button>
+      </section>
+    );
+
+  if (hasPersonClaimRequest(person.id))
+    return (
       <p className="mt-6 border-t border-line pt-4 text-[0.8125rem] text-ink-3">
-        Are you {first}? Sign in with the email address this profile was listed
-        under to take it over.
+        You have asked to claim this profile. Someone checks it by hand —
+        usually within a day.
       </p>
     );
 
@@ -1231,17 +1264,29 @@ function ClaimProfile({ person }: { person: Person }) {
     }
   };
 
+  const settle = async (result: ClaimResult) => {
+    if (result === "claimed") return refresh();
+    if (result === "no-match") {
+      setStep("request");
+      return;
+    }
+    if (result === "unverified") {
+      setNote("That code didn't verify your email. Try sending a new one.");
+      return;
+    }
+    setNote(CLAIM_SAYS[result]);
+  };
+
   const claim = () =>
     run(async () => {
       const result = await claimPerson(person.id);
-      if (result === "claimed") return refresh();
       if (result === "unverified") {
         await sendVerificationCode(viewer.email);
         setStep("code");
         setNote(`We sent a six-digit code to ${viewer.email}.`);
         return;
       }
-      setNote(CLAIM_SAYS[result]);
+      await settle(result);
     });
 
   const verify = () =>
@@ -1249,21 +1294,92 @@ function ClaimProfile({ person }: { person: Person }) {
       await verifyEmailCode(viewer.email, code.trim());
       setStep("ask");
       setCode("");
-      const result = await claimPerson(person.id);
-      if (result === "claimed") return refresh();
-      setNote(
-        result === "unverified"
-          ? "That code didn't verify your email. Try sending a new one."
-          : CLAIM_SAYS[result],
-      );
+      await settle(await claimPerson(person.id));
     });
+
+  const request = (data: FormData) =>
+    run(async () => {
+      await requestPersonClaim(
+        person.id,
+        String(data.get("person-claim-email") ?? "").trim(),
+        String(data.get("person-claim-note") ?? "").trim(),
+        viewer.id,
+      );
+      notePersonClaimRequest(person.id);
+    });
+
+  if (step === "request")
+    return (
+      <section className="mt-6 border-t border-line pt-4">
+        <h3 className="text-sm font-semibold text-ink">
+          Ask to claim {first}'s profile
+        </h3>
+        <p className="mt-1 text-[0.8125rem] text-ink-3">
+          We don't have an address on file that matches your account, so a
+          person checks this by hand. Tell us how to confirm it's you.
+        </p>
+        <form
+          className="mt-3 grid gap-3"
+          onSubmit={(e) => {
+            e.preventDefault();
+            request(new FormData(e.currentTarget));
+          }}
+        >
+          <FieldRow
+            label="Email to reach you"
+            htmlFor="person-claim-email"
+            hint="A work address or one on your own site makes this quick."
+          >
+            <Input
+              id="person-claim-email"
+              name="person-claim-email"
+              type="email"
+              required
+              defaultValue={viewer.email}
+              autoComplete="email"
+            />
+          </FieldRow>
+          <FieldRow
+            label="Anything that helps"
+            htmlFor="person-claim-note"
+            hint="Optional. A LinkedIn, GitHub or team page that shows it's you."
+          >
+            <Textarea
+              id="person-claim-note"
+              name="person-claim-note"
+              rows={3}
+            />
+          </FieldRow>
+          <div className="flex gap-2">
+            <Button
+              type="button"
+              size="sm"
+              onClick={() => {
+                setStep("ask");
+                setNote(null);
+              }}
+            >
+              Cancel
+            </Button>
+            <Button type="submit" variant="accent" size="sm" disabled={busy}>
+              {busy ? "Sending…" : "Request claim"}
+            </Button>
+          </div>
+        </form>
+        {note && (
+          <p role="status" className="mt-2 text-[0.8125rem] text-ink-3">
+            {note}
+          </p>
+        )}
+      </section>
+    );
 
   return (
     <section className="mt-6 border-t border-line pt-4">
       <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
       <p className="mt-1 text-[0.8125rem] text-ink-3">
-        If your account's email matches the one this profile was listed under,
-        you can take it over and edit it.
+        Take it over to keep it current yourself. If your email matches the
+        one on file it's instant; otherwise someone checks by hand.
       </p>
       {step === "ask" ? (
         <Button

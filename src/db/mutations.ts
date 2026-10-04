@@ -146,6 +146,35 @@ export async function claimPerson(personId: string): Promise<ClaimResult> {
   return data as ClaimResult;
 }
 
+/**
+ * Ask for a profile by hand, when the email on the account and the one on
+ * file (if any) do not match. A row somebody reads; see person_claims in
+ * schema.sql.
+ */
+export async function requestPersonClaim(
+  personId: string,
+  email: string,
+  note: string,
+  viewerId: string,
+) {
+  const { error } = await db().from("person_claims").insert({
+    person_id: personId,
+    user_id: viewerId,
+    email,
+    note,
+  });
+  if (error) throw error;
+}
+
+export async function listMyPersonClaims(viewerId: string): Promise<string[]> {
+  const { data, error } = await db()
+    .from("person_claims")
+    .select("person_id")
+    .eq("user_id", viewerId);
+  if (error) throw error;
+  return (data ?? []).map((r: { person_id: string }) => r.person_id);
+}
+
 export type ProfileInput = {
   name: string;
   role: string;
