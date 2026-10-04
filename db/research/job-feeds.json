@@ -1,0 +1,181 @@
+{
+  "_about": "Public job-board feeds of directory companies, read by db/fetch-jobs.ts. Mapped 2026-10-04 from each company's own careers page. remote_ok: the company is headquartered in the region, so its remote roles count as local openings; for the rest only roles located in the region are kept.",
+  "_skipped": {
+    "paytrace": "parent North American Bancard's board; postings are not PayTrace's own",
+    "berg-companies": "HDT Global's board, not Berg's own",
+    "ground-force-worldwide": "Federal Signal's board, not Ground Force's own"
+  },
+  "feeds": [
+    {
+      "company": "116-and-west",
+      "provider": "bamboohr",
+      "board": "116andwest",
+      "remote_ok": true
+    },
+    {
+      "company": "4-degrees-real-estate",
+      "provider": "paylocity",
+      "board": "74c5b2b3-f576-43bc-92b1-1eb79c420cb0",
+      "remote_ok": true
+    },
+    {
+      "company": "advanced-input-systems",
+      "provider": "bamboohr",
+      "board": "advancedinput",
+      "remote_ok": true
+    },
+    {
+      "company": "atomic",
+      "provider": "ashby",
+      "board": "atomic-financial",
+      "remote_ok": false
+    },
+    {
+      "company": "buck-knives",
+      "provider": "paylocity",
+      "board": "4d5d1298-fc95-4ab8-a58a-9625facba559",
+      "remote_ok": true
+    },
+    {
+      "company": "buywander",
+      "provider": "paylocity",
+      "board": "c4347eed-ce12-4d82-bcb0-4172534b8e4e",
+      "remote_ok": true
+    },
+    {
+      "company": "commerce-architects",
+      "provider": "lever",
+      "board": "commercearchitects",
+      "remote_ok": true
+    },
+    {
+      "company": "continuous-composites",
+      "provider": "bamboohr",
+      "board": "continuouscomposites",
+      "remote_ok": true
+    },
+    {
+      "company": "daher-aircraft-kodiak",
+      "provider": "workday",
+      "endpoint": "https://wd3.myworkdaysite.com/wday/cxs/daher/Daher",
+      "search": "Sandpoint",
+      "remote_ok": false
+    },
+    {
+      "company": "ednetics",
+      "provider": "paylocity",
+      "board": "006934dc-ae7f-44c1-8ab0-d84d3e0f51b7",
+      "remote_ok": true
+    },
+    {
+      "company": "empire-airlines",
+      "provider": "paylocity",
+      "board": "9ca75aad-6dd5-498d-92de-8e2436d281f4",
+      "remote_ok": true
+    },
+    {
+      "company": "encoder-products-company",
+      "provider": "paylocity",
+      "board": "a31a1861-45de-42b8-b336-d7797d1b5a6b",
+      "remote_ok": true
+    },
+    {
+      "company": "f5",
+      "provider": "workday",
+      "endpoint": "https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs",
+      "remote_ok": false
+    },
+    {
+      "company": "gravity-jack",
+      "provider": "smartrecruiters",
+      "boards": [
+        "GravityJack"
+      ],
+      "remote_ok": true
+    },
+    {
+      "company": "hi-rel-laboratories",
+      "provider": "paylocity",
+      "board": "30e440c2-4a4a-4c2c-9678-e2553c72a519",
+      "remote_ok": true
+    },
+    {
+      "company": "itron",
+      "provider": "workday",
+      "endpoint": "https://itron.wd5.myworkdayjobs.com/wday/cxs/itron/itron",
+      "remote_ok": true
+    },
+    {
+      "company": "kochava",
+      "provider": "lever",
+      "board": "kochava",
+      "remote_ok": true
+    },
+    {
+      "company": "lightcast",
+      "provider": "lever",
+      "board": "economicmodeling",
+      "remote_ok": true
+    },
+    {
+      "company": "nrs",
+      "provider": "bamboohr",
+      "board": "nrs",
+      "remote_ok": true
+    },
+    {
+      "company": "nuvodia",
+      "provider": "workday",
+      "endpoint": "https://inlandimaging.wd5.myworkdayjobs.com/wday/cxs/inlandimaging/Nuvodia_Careers",
+      "remote_ok": true,
+      "local_names": [
+        "Sullivan Valley Commons"
+      ]
+    },
+    {
+      "company": "openeye",
+      "provider": "greenhouse",
+      "board": "openeye",
+      "remote_ok": true
+    },
+    {
+      "company": "pyrotek",
+      "provider": "smartrecruiters",
+      "boards": [
+        "Pyrotek1",
+        "Pyrotek3"
+      ],
+      "remote_ok": true
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "provider": "workday",
+      "endpoint": "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL",
+      "remote_ok": true
+    },
+    {
+      "company": "selkirk-sport",
+      "provider": "rippling",
+      "board": "selkirk-sport",
+      "remote_ok": true
+    },
+    {
+      "company": "slate-dental",
+      "provider": "workable",
+      "board": "slate-flosser",
+      "remote_ok": true
+    },
+    {
+      "company": "wagstaff",
+      "provider": "paylocity",
+      "board": "922a365c-e2f9-4a44-a008-88fdfcd0f0ac",
+      "remote_ok": true
+    },
+    {
+      "company": "wipliance",
+      "provider": "bamboohr",
+      "board": "wipliance",
+      "remote_ok": true
+    }
+  ]
+}

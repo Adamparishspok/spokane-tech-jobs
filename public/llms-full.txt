@@ -3,7 +3,7 @@
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
 Generated: 2026-10-04
-Companies: 178. Open roles: 12.
+Companies: 178. Open roles: 114.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -223,6 +223,7 @@ Permeable concrete pavement that absorbs, filters and redirects stormwater, with
 
 Industry: Cleantech
 District: Downtown
+Address: 1325 W 1st Avenue, Suite 218, Spokane, WA 99201
 Founded: 2015
 Website: aquipor.com
 
@@ -423,6 +424,7 @@ Tracks and cuts teams' AI coding-assistant spend, with a background sidecar for 
 
 Industry: Developer tools
 District: Downtown
+Address: 809 W Main Avenue, Suite 212, Spokane, WA 99201
 Website: codelexica.com
 
 Open roles: none listed
@@ -458,7 +460,8 @@ Page: https://spokanetechjobs.com/companies/coffee-crafters.html
 Ecommerce software development: application development, cloud modernisation and commerce platform work. B Corp.
 
 Industry: E-commerce
-District: Downtown
+District: University District
+Address: 601 E Riverside Avenue, Suite 530, Spokane, WA 99202
 Team: 45 people
 Founded: 2008
 Website: commerce-architects.com
@@ -592,7 +595,7 @@ Address: 1200 Turbine Drive, Sandpoint, ID 83864
 Website: kodiak.aero
 Phone: (208) 263-1111
 
-Open roles: none listed
+Open roles: Senior Tooling Designer, Senior Manufacturing Engineer, Manufacturing Engineer Final Assembly & Aircraft Systems, Manufacturing Engineer (Mid-Level), IT Business Analyst
 Page: https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html
 
 ## Dice Throne
@@ -749,7 +752,7 @@ Founded: 1996
 Website: f5.com
 Phone: (509) 343-3500
 
-Open roles: none listed
+Open roles: Hybrid Business Development Rep II, Digital Territory Account Manager, Digital Team - Territory Account Manager
 Page: https://spokanetechjobs.com/companies/f5.html
 
 ## FMI-EPS
@@ -1051,6 +1054,7 @@ Mobile app and CMS platform that brings local history to life where it happened,
 
 Industry: Education
 District: Coeur d'Alene
+Address: 418 E Lakeside Avenue, Suite 224, Coeur d'Alene, ID 83814
 Website: historik.com
 
 Open roles: none listed
@@ -1111,6 +1115,7 @@ Builds innovation economies for cities. It works across economic development, co
 
 Industry: Business software
 District: Coeur d'Alene
+Address: 418 E Lakeside Avenue, Coeur d'Alene, ID 83814
 Founded: 2013
 Website: innovationcollective.co
 
@@ -1167,7 +1172,7 @@ Founded: 1977
 Website: itron.com
 Phone: (509) 924-9900
 
-Open roles: Intern - Artificial Intelligence, Intern - Data Science, Distributed Intelligence
+Open roles: Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Data Science, Distributed Intelligence, Intern - Artificial Intelligence
 Page: https://spokanetechjobs.com/companies/itron.html
 
 ## Jubilant HollisterStier
@@ -1203,6 +1208,7 @@ Mobile attribution and marketing analytics platform for advertisers and publishe
 
 Industry: Data & analytics
 District: Sandpoint
+Address: 201 Church St, Sandpoint, ID 83864
 Founded: 2011
 Website: kochava.com
 
@@ -1292,6 +1298,7 @@ Employee-owned maker of salad dressings, sauces, condiments, cheese and dips, wi
 
 Industry: Food & beverage
 District: Sandpoint
+Address: 100 Litehouse Dr, Sandpoint, ID 83864
 Founded: 1963
 Website: litehousefoods.com
 Phone: 1-800-669-3169
@@ -1488,7 +1495,7 @@ Address: 801 S Stevens St, Spokane, WA 99204
 Website: nuvodia.com
 Phone: (509) 461-2596
 
-Open roles: Deployment Systems Engineer II
+Open roles: Deployment Systems Engineer II (NUVO), Help Desk Specialist I - Clinical Applications, Deployment Systems Engineer II
 Page: https://spokanetechjobs.com/companies/nuvodia.html
 
 ## Omniscia AI
@@ -1514,7 +1521,7 @@ Founded: 1999
 Website: openeye.net
 Phone: (509) 232-5261
 
-Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II
+Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II, RMA Operations Lead, Technical Support Representative, Digital Marketing Manager, Software QA Specialist II, Senior Software QA Specialist, Software Engineer II, Technical Product Manager
 Page: https://spokanetechjobs.com/companies/openeye.html
 
 ## OrganicNearby
@@ -1689,6 +1696,7 @@ Agtech company doing plant propagation, plant disease testing, biomass processin
 
 Industry: Agtech
 District: Pullman
+Address: 1610 NE Eastgate Blvd, Suite 801, Pullman, WA 99163
 Team: 38 people
 Founded: 2010
 
@@ -1713,6 +1721,7 @@ Coeur d'Alene startup building Tomahawk, an electric boat.
 
 Industry: Advanced manufacturing
 District: Coeur d'Alene
+Address: 418 E Lakeside Avenue, Suite 200, Coeur d'Alene, ID 83814
 Website: qurrent.co
 
 Open roles: none listed
@@ -1751,6 +1760,7 @@ Designs, builds and services roller coasters, including its patented I-Box steel
 
 Industry: Advanced manufacturing
 District: Hayden
+Address: 11470 N Carisa Ct, Hayden, ID 83835
 Founded: 2001
 Website: rockymtnconstruction.com
 
@@ -1804,6 +1814,7 @@ AI-assisted sourcing broker connecting US brands with vetted Indonesian factorie
 
 Industry: Logistics
 District: Downtown
+Address: 522 W Riverside Ave, Suite N, Spokane, WA 99201
 Founded: 2025
 Website: saudara.ai
 
@@ -1821,7 +1832,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: none listed
+Open roles: Hardware Engineering Intern, Project Manager III, Mechanical Engineer, Lead Mechanical Engineer, Power Engineer, Research Engineer - Power System Protection, Associate Project Engineer - Design, Lead Hardware Engineer, Product Engineer, Associate Integration and Automation Engineer, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Associate Project Engineer - Automation, Principal Engineer – Industrial, Principal Engineer - Special Protection Systems, Principal Engineer - Data Center, Principal Engineer - Automation, Principal Engineer - Protection, Power Engineer, Welding Engineer, Software Engineer (Multiple Locations), Engineering Intern, Engineering Support Specialist (Multiple Openings), Lead Mechanical Engineer, Lead Quality Engineer, Mechanical Engineer, Process Engineer- Inspection Systems, Senior Protection Engineer, Designer Intern, Engineering Support Specialist (Weekend Shift), Application Engineer - Automation, Power System Protection Engineer, Mechanical/Robotics Engineer, Mechanical Engineer, Mechanical/Robotics Engineering Technician I, Mechanical Engineer - Component Development, Lead Instructional Designer, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineering Technician, Development Lead Engineer - Power Distribution & Reclosing, Lead Software Engineer — R&D Productivity Tools, RTL Engineer, Lead Firmware Engineer, Firmware Engineer - Protection Systems Platforms, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Project Manager, Project Engineer - Protection, Test Engineer, Lead Electrical Engineer - Test Emphasis, Project Engineer I, Associate Automation Engineer/PE I, Process Engineer, Associate Research Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Hardware Engineer, Lead Process Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries
@@ -1882,6 +1893,7 @@ Small-batch manufacturer that re-engineered the 1950s Swedish Snow Trac into a m
 
 Industry: Advanced manufacturing
 District: Bonners Ferry
+Address: 6379 Kootenai Street, Bonners Ferry, ID 83805
 Website: sno-trac.com
 
 Open roles: none listed
@@ -1920,6 +1932,7 @@ Pole-mounted end-zone cameras and replay systems for sporting events, plus lives
 
 Industry: Advanced manufacturing
 District: Spokane Valley
+Address: 15310 E Marietta Ave, Suites 5 & 6, Spokane Valley, WA 99216
 Founded: 2012
 Website: sportscope.com
 
@@ -2037,6 +2050,7 @@ Heavy-lift helicopter services, aerial firefighting and external-load work with 
 
 Industry: Aerospace
 District: Sandpoint
+Address: 1926 Industrial Dr, Sandpoint, ID 83864
 Website: timberlinehelicopters.com
 
 Open roles: none listed
@@ -2047,7 +2061,8 @@ Page: https://spokanetechjobs.com/companies/timberline-helicopters.html
 Organic craft soft drinks, sustainably sourced, with an organic impact tracker that measures the environmental footprint of its ingredients.
 
 Industry: Food & beverage
-District: Coeur d'Alene
+District: Hayden
+Address: 568 West Buckles Road, Suite 2, Hayden, ID 83835
 Founded: 2014
 Website: drinktractor.com
 
@@ -2074,6 +2089,7 @@ Worker-owned creative agency doing brand, design and creative strategy, a member
 
 Industry: Marketing & design
 District: Downtown
+Address: 628 1/2 N Monroe St, #303, Spokane, WA 99201
 Founded: 2015
 Website: wearetreatment.com
 
@@ -2195,7 +2211,7 @@ Founded: 1946
 Website: wagstaff.com
 Phone: (509) 922-1404
 
-Open roles: none listed
+Open roles: AT QA Support Technician, Electrical Engineering Manager, Electrical Engineer - R&D, Metallurgical Engineer 1 TS
 Page: https://spokanetechjobs.com/companies/wagstaff.html
 
 ## Wassoc
@@ -2221,7 +2237,7 @@ Address: 12410 E Mirabeau Pkwy, Ste 100, Spokane Valley, WA 99216
 Website: wipliance.com
 Phone: (509) 893-5588
 
-Open roles: none listed
+Open roles: Smart Home Outside Sales Representative
 Page: https://spokanetechjobs.com/companies/wipliance.html
 
 ## Wonderboy Creative
@@ -2282,6 +2298,7 @@ Outdoor and bushcraft gear brand known for ferrocerium fire starters, sold onlin
 
 Industry: E-commerce
 District: Bonners Ferry
+Address: 188 Plato Drive, Bonners Ferry, ID 83805
 Website: uberleben.com
 
 Open roles: none listed

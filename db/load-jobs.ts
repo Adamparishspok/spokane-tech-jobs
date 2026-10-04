@@ -17,6 +17,12 @@
  * restarts the ninety days; a listing dropped from the research file simply
  * runs its clock out. Where the employer published a closing date and it comes
  * sooner, that wins — a listing should not outlive the posting it points at.
+ *
+ * db/research/feed-jobs.json, written by db/fetch-jobs.ts, loads the same way
+ * with a shorter clock: twenty-one days. Those rows are read off a feed rather
+ * than checked by hand, so a role the employer has closed should drop off
+ * within weeks unless the fetch runs again and still sees it. Where a role is
+ * in both files, the hand-researched row wins.
  */
 import { readFileSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
@@ -48,9 +54,24 @@ type ResearchedJob = {
   sources: string[];
 };
 
-const file = JSON.parse(
-  readFileSync(new URL("./research/real-jobs.json", import.meta.url), "utf8"),
-) as { jobs: ResearchedJob[] };
+const read = (name: string) =>
+  JSON.parse(
+    readFileSync(new URL(`./research/${name}`, import.meta.url), "utf8"),
+  ) as { jobs: ResearchedJob[] };
+
+const researched = read("real-jobs.json").jobs;
+const known = new Set(
+  researched.flatMap((j) => [j.apply_url, `${j.company}|${j.title}`]),
+);
+const fromFeeds = read("feed-jobs.json").jobs.filter(
+  (j) => !known.has(j.apply_url) && !known.has(`${j.company}|${j.title}`),
+);
+const file = {
+  jobs: [
+    ...researched.map((j) => ({ ...j, days: 90 })),
+    ...fromFeeds.map((j) => ({ ...j, days: 21 })),
+  ],
+};
 
 /**
  * The same slug → UUID derivation db/seed.ts uses, so the load is idempotent:
@@ -78,6 +99,7 @@ const companies = new Set(
 );
 
 const ninetyDays = Date.now() + 90 * 24 * 60 * 60 * 1000;
+const day = 24 * 60 * 60 * 1000;
 
 let loaded = 0;
 for (const j of file.jobs) {
@@ -90,7 +112,10 @@ for (const j of file.jobs) {
   }
   const postedAt = j.posted_at ?? new Date().toISOString();
   const expiresAt = new Date(
-    Math.min(ninetyDays, j.closes_at ? Date.parse(j.closes_at) : Infinity),
+    Math.min(
+      Date.now() + j.days * day,
+      j.closes_at ? Date.parse(j.closes_at) : Infinity,
+    ),
   ).toISOString();
   if (Date.parse(expiresAt) <= Date.now()) {
     console.log(`  skip  ${j.id} — closed ${j.closes_at}`);
@@ -128,6 +153,6 @@ for (const j of file.jobs) {
 }
 
 console.log(
-  `  jobs  ${loaded} sourced, expiring by ${new Date(ninetyDays).toISOString().slice(0, 10)}`,
+  `  jobs  ${loaded} sourced (${fromFeeds.length} from feeds), expiring by ${new Date(ninetyDays).toISOString().slice(0, 10)}`,
 );
 console.log("ok");
