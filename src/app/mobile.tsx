@@ -35,7 +35,7 @@ import type { Viewer } from "../db/auth";
 import { DISCIPLINES, INDUSTRIES, SIZE_BANDS, WORKPLACES } from "../domain";
 import { ORG_KINDS } from "../ecosystem";
 import type { RailItem } from "./chrome";
-import { plural } from "./chrome";
+import { DISCORD_INVITE, plural } from "./chrome";
 import { EMPTY_QUERY, isFiltered, type Query } from "./filters";
 import type { Tab } from "./browse";
 
@@ -673,6 +673,11 @@ export function MobileMenu({
         <MenuSeparator />
         <MenuItem asChild>
           <a href="/employers/">For employers</a>
+        </MenuItem>
+        <MenuItem asChild>
+          <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
+            Join the Spokane Tech Discord
+          </a>
         </MenuItem>
         <MenuItem asChild>
           <a href="/terms/">Terms of Use</a>

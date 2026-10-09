@@ -161,6 +161,10 @@ export function Rail({
   );
 }
 
+/** The community's shared Discord. This is the never-expiring invite that
+    spokanetech.org links to; a shared invite usually lasts only seven days. */
+export const DISCORD_INVITE = "https://discord.gg/wHrSJNgpnP";
+
 /* The static pages, reachable from inside the app. Plain links: they are
    separate documents, and opening one should be an ordinary navigation. */
 function SiteMenu() {
@@ -174,6 +178,11 @@ function SiteMenu() {
       <MenuContent side="right" align="end">
         <MenuItem asChild>
           <a href="/employers/">For employers</a>
+        </MenuItem>
+        <MenuItem asChild>
+          <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
+            Join the Spokane Tech Discord
+          </a>
         </MenuItem>
         <MenuSeparator />
         <MenuItem asChild>
