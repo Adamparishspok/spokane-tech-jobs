@@ -124,6 +124,49 @@
         "Directory owner, 2026-10-03: Qurrent is an electric boat company; team per LinkedIn",
         "https://data.sec.gov/submissions/CIK0001754191.json"
       ]
+    },
+    {
+      "name": "Enverus",
+      "website": "enverus.com",
+      "address": null,
+      "city": "Spokane",
+      "state": "WA",
+      "zip": null,
+      "district": "downtown",
+      "lng": null,
+      "lat": null,
+      "phone": null,
+      "founded": null,
+      "headcount": null,
+      "what": "Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software — distribution, substation and broadband tools on AutoCAD, Inventor and Revit — and is hiring for that team in Spokane.",
+      "note": "Headquartered outside the region. Listed because SBS posts roles located in Spokane, WA, and an SBS engineer said on 2026-09-25 that more Spokane-based listings are coming. No Spokane street address published, so the pin is Spokane's centre, not an office.",
+      "sources": [
+        "https://jobs.jobvite.com/drillinginfo/job/osQKAfwm",
+        "https://www.enverus.com/solutions/design-utility-infrastructure/",
+        "https://pulse2.com/enverus-acquisition-of-spatial-business-systems-to-expand-ai-driven-utility-planning-and-engineering-platform/amp/",
+        "Directory owner, 2026-10-08: hiring note from an SBS team member"
+      ]
+    },
+    {
+      "name": "HAIWAVE",
+      "website": "haiwave.ai",
+      "address": null,
+      "city": "Spokane",
+      "state": "WA",
+      "zip": null,
+      "district": "downtown",
+      "lng": null,
+      "lat": null,
+      "phone": null,
+      "founded": null,
+      "headcount": null,
+      "what": "Builds an agentic supply chain protocol: each company's AI agent coordinates with its trading partners' agents across the company boundary, with sensitive operational data handled in a cryptographic clean room.",
+      "note": "Listed for its Spokane co-founder and CTO, Sam Fleming, per the directory's owner; the site gives no location, so the pin is Spokane's centre, not an office.",
+      "sources": [
+        "https://haiwave.ai/index.html",
+        "https://haiwave.ai/company.html",
+        "Directory owner, 2026-10-08: Sam Fleming is working on HAIWAVE"
+      ]
     }
   ]
 }

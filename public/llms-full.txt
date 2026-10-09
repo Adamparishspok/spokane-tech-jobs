@@ -2,8 +2,8 @@
 
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
-Generated: 2026-10-04
-Companies: 178. Open roles: 114.
+Generated: 2026-10-09
+Companies: 180. Open roles: 116.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -251,7 +251,7 @@ Address: 1411 E Mission Ave, Spokane, WA 99202
 Founded: 1889
 Website: myavista.com
 
-Open roles: Integrations Developer
+Open roles: none listed
 Page: https://spokanetechjobs.com/companies/avista.html
 
 ## Bay Shore Systems
@@ -595,7 +595,7 @@ Address: 1200 Turbine Drive, Sandpoint, ID 83864
 Website: kodiak.aero
 Phone: (208) 263-1111
 
-Open roles: Senior Tooling Designer, Senior Manufacturing Engineer, Manufacturing Engineer Final Assembly & Aircraft Systems, Manufacturing Engineer (Mid-Level), IT Business Analyst
+Open roles: Senior Tooling Designer, Manufacturing Engineer Final Assembly & Aircraft Systems, Senior Manufacturing Engineer, Manufacturing Engineer (Mid-Level), IT Business Analyst
 Page: https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html
 
 ## Dice Throne
@@ -716,6 +716,17 @@ Phone: (509) 416-6221
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/enleaf.html
 
+## Enverus
+
+Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software — distribution, substation and broadband tools on AutoCAD, Inventor and Revit — and is hiring for that team in Spokane.
+
+Industry: Data & analytics
+District: Downtown
+Website: enverus.com
+
+Open roles: Test Automation Engineer (T-Plan Robot) - Distribution Tools
+Page: https://spokanetechjobs.com/companies/enverus.html
+
 ## ExceptioNULL Games
 
 Independent game developer making mobile and web games, including the boxing games Election Year Knockout and Knockout 2: Wrath of the Karen, plus word and puzzle games.
@@ -752,7 +763,7 @@ Founded: 1996
 Website: f5.com
 Phone: (509) 343-3500
 
-Open roles: Hybrid Business Development Rep II, Digital Territory Account Manager, Digital Team - Territory Account Manager
+Open roles: Hybrid Business Development Rep II, Digital Team - Territory Account Manager, Digital Territory Account Manager
 Page: https://spokanetechjobs.com/companies/f5.html
 
 ## FMI-EPS
@@ -918,7 +929,7 @@ Founded: 2011
 Website: gototags.com
 Phone: (844) 632-8247
 
-Open roles: none listed
+Open roles: Sales and Customer Service Representative, Marketing Technical Evangelist
 Page: https://spokanetechjobs.com/companies/gototags.html
 
 ## Grand Fir Analytics
@@ -984,6 +995,17 @@ Phone: (888) 900-4549
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/h-source.html
+
+## HAIWAVE
+
+Builds an agentic supply chain protocol: each company's AI agent coordinates with its trading partners' agents across the company boundary, with sensitive operational data handled in a cryptographic clean room.
+
+Industry: Logistics
+District: Downtown
+Website: haiwave.ai
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/haiwave.html
 
 ## Haploos
 
@@ -1172,7 +1194,7 @@ Founded: 1977
 Website: itron.com
 Phone: (509) 924-9900
 
-Open roles: Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Data Science, Distributed Intelligence, Intern - Artificial Intelligence
+Open roles: Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Artificial Intelligence, Intern - Data Science, Distributed Intelligence
 Page: https://spokanetechjobs.com/companies/itron.html
 
 ## Jubilant HollisterStier
@@ -1521,7 +1543,7 @@ Founded: 1999
 Website: openeye.net
 Phone: (509) 232-5261
 
-Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II, RMA Operations Lead, Technical Support Representative, Digital Marketing Manager, Software QA Specialist II, Senior Software QA Specialist, Software Engineer II, Technical Product Manager
+Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II, RMA Operations Lead, Technical Support Representative, Digital Marketing Manager, Senior Software QA Specialist, Software QA Specialist II, Software Engineer II, Technical Product Manager
 Page: https://spokanetechjobs.com/companies/openeye.html
 
 ## OrganicNearby
@@ -1832,7 +1854,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: Hardware Engineering Intern, Project Manager III, Mechanical Engineer, Lead Mechanical Engineer, Power Engineer, Research Engineer - Power System Protection, Associate Project Engineer - Design, Lead Hardware Engineer, Product Engineer, Associate Integration and Automation Engineer, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Associate Project Engineer - Automation, Principal Engineer – Industrial, Principal Engineer - Special Protection Systems, Principal Engineer - Data Center, Principal Engineer - Automation, Principal Engineer - Protection, Power Engineer, Welding Engineer, Software Engineer (Multiple Locations), Engineering Intern, Engineering Support Specialist (Multiple Openings), Lead Mechanical Engineer, Lead Quality Engineer, Mechanical Engineer, Process Engineer- Inspection Systems, Senior Protection Engineer, Designer Intern, Engineering Support Specialist (Weekend Shift), Application Engineer - Automation, Power System Protection Engineer, Mechanical/Robotics Engineer, Mechanical Engineer, Mechanical/Robotics Engineering Technician I, Mechanical Engineer - Component Development, Lead Instructional Designer, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineering Technician, Development Lead Engineer - Power Distribution & Reclosing, Lead Software Engineer — R&D Productivity Tools, RTL Engineer, Lead Firmware Engineer, Firmware Engineer - Protection Systems Platforms, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Project Manager, Project Engineer - Protection, Test Engineer, Lead Electrical Engineer - Test Emphasis, Project Engineer I, Associate Automation Engineer/PE I, Process Engineer, Associate Research Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Hardware Engineer, Lead Process Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
+Open roles: Project Manager III, Hardware Engineering Intern, Mechanical Engineer, Lead Mechanical Engineer, Associate Integration and Automation Engineer, Lead Hardware Engineer, Power Engineer, Research Engineer - Power System Protection, Product Engineer, Associate Project Engineer - Design, Principal Engineer - Protection, Principal Engineer - Automation, Power Engineer, Principal Engineer - Data Center, Principal Engineer - Special Protection Systems, Principal Engineer – Industrial, Associate Project Engineer - Automation, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Welding Engineer, Software Engineer (Multiple Locations), Engineering Support Specialist (Multiple Openings), Engineering Intern, Process Engineer- Inspection Systems, Lead Mechanical Engineer, Mechanical Engineer, Senior Protection Engineer, Lead Quality Engineer, Designer Intern, Engineering Support Specialist (Weekend Shift), Power System Protection Engineer, Application Engineer - Automation, Mechanical/Robotics Engineering Technician I, Mechanical Engineer, Mechanical/Robotics Engineer, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineering Technician, Lead Instructional Designer, Mechanical Engineer - Component Development, Development Lead Engineer - Power Distribution & Reclosing, RTL Engineer, Lead Firmware Engineer, Lead Software Engineer — R&D Productivity Tools, Firmware Engineer - Protection Systems Platforms, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Project Manager, Project Engineer - Protection, Associate Automation Engineer/PE I, Project Engineer I, Test Engineer, Lead Electrical Engineer - Test Emphasis, Associate Research Engineer, Process Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Lead Process Engineer, Hardware Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries

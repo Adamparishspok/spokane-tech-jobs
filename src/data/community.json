@@ -297,12 +297,12 @@
    ]
   },
   {
-   "id": "june-swatzel",
-   "name": "June Swatzel",
-   "role": "Co-founder, OrganicNearby",
-   "summary": "Co-runs the Spokane startup OrganicNearby with Adam Parish.",
+   "id": "june-swatzell",
+   "name": "June Swatzell",
+   "role": "Founder, OrganicNearby",
+   "summary": "Founder of OrganicNearby, a Spokane startup run with Adam Parish.",
    "roles": [
-    "Co-founder, OrganicNearby"
+    "Founder, OrganicNearby"
    ],
    "companies": [
     "organicnearby"
@@ -310,7 +310,8 @@
    "history": [],
    "links": [],
    "sources": [
-    "Directory owner, 2026-10-03"
+    "Directory owner, 2026-10-03",
+    "Directory owner, 2026-10-08: June Swatzell founded OrganicNearby"
    ]
   },
   {
@@ -363,18 +364,33 @@
   {
    "id": "sam-fleming",
    "name": "Sam Fleming",
-   "role": "Formerly at XpenseOne",
-   "summary": "Part of the XpenseOne team.",
+   "role": "Co-founder & CTO, HAIWAVE",
+   "summary": "Co-founder and CTO of HAIWAVE, which builds an agentic supply chain protocol. Before that he was CTO of Spokane's Moat Metrics and, from 2018, of Aon IP Solutions. Earlier he built a company acquired by Next IT, worked on supply chain technology at Amphenol/Telect, and was part of the XpenseOne team.",
    "roles": [
+    "Co-founder & CTO, HAIWAVE",
+    "CTO, Moat Metrics (2024–)",
+    "CTO, Aon IP Solutions (2018–)",
+    "Imprezzio",
+    "Amphenol/Telect",
     "XpenseOne"
    ],
-   "companies": [],
+   "companies": [
+    "haiwave"
+   ],
    "history": [
     "xpenseone"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "HAIWAVE",
+     "url": "https://haiwave.ai/company.html"
+    }
+   ],
    "sources": [
-    "Directory owner, 2026-10-03"
+    "Directory owner, 2026-10-03",
+    "Directory owner, 2026-10-08: formerly CTO at Moat Metrics, now building HAIWAVE",
+    "https://haiwave.ai/company.html",
+    "https://www.spokanejournal.com/articles/16152-former-lee-and-hayes-execs-launch-moat-metrics"
    ]
   },
   {
@@ -526,6 +542,2664 @@
    "sources": [
     "Directory owner, 2026-10-03: Qurrent team (from LinkedIn)"
    ]
+  },
+  {
+   "id": "lewis-lee",
+   "name": "Lewis Lee",
+   "role": "CEO, Moat Metrics",
+   "summary": "Co-founder of Spokane intellectual property law firm Lee & Hayes. When Aon acquired 601West, a Lee & Hayes business unit, he became CEO of Aon IP Solutions. In 2024 he led the group that acquired Aon's Innovation Alpha platform and launched Moat Metrics, a Spokane SaaS company that reads companies' innovation behaviour for investors.",
+   "roles": [
+    "CEO, Moat Metrics (2024–)",
+    "CEO, Aon IP Solutions",
+    "Co-founder, Lee & Hayes"
+   ],
+   "companies": [
+    "moat-metrics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Moat Metrics",
+     "url": "https://moatmetrics.com/"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16152-former-lee-and-hayes-execs-launch-moat-metrics",
+    "Directory owner, 2026-10-08: Moat Metrics is still active and run by Lewis Lee"
+   ]
+  },
+  {
+   "id": "bill-kalivas",
+   "name": "Bill Kalivas",
+   "role": "Co-Founder and Executive Director, InnovateINW / LaunchPad INW",
+   "summary": "Bill Kalivas co-founded LaunchPad Inland Northwest, which held its first Spokane event in 2001 while he worked at Cisco Systems, and with Allen Battle built it into an online professional network before selling it to Greater Spokane Incorporated in 2012 and buying the name back in 2022. In late 2025 LaunchPad launched InnovateINW, a regional private-public collaboration inspired by Spokane's Momentum '87 to connect the area's innovation assets, which Kalivas leads.",
+   "roles": [
+    "Co-Founder and Executive Director, InnovateINW",
+    "Co-Founder, LaunchPad Inland Northwest (2001-present)",
+    "Google Cloud (until April 2025)",
+    "Senior Sales Executive, 2nd Watch (2012)",
+    "Cisco Systems (2001)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "InnovateINW",
+     "url": "https://innovateinw.com/about.html"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/billkalivas/"
+    }
+   ],
+   "sources": [
+    "https://innovateinw.com/about.html",
+    "https://www.spokanejournal.com/articles/17743-launchpad-inw-to-kick-off-initiative-inspired-by-momentum-87",
+    "https://www.spokanejournal.com/articles/15547-first-innovation-summit-set-for-next-week",
+    "https://www.spokanejournal.com/articles/7609-leadership-shift-planned-at-launchpad-inw"
+   ]
+  },
+  {
+   "id": "allen-battle",
+   "name": "Allen Battle",
+   "role": "Co-Founder and Board Member, InnovateINW / LaunchPad INW",
+   "summary": "Allen Battle partnered with Bill Kalivas in 2008 to build LaunchPad INW as an online networking hub for Inland Northwest professionals, and took over its day-to-day operations in 2012. The pair sold LaunchPad to Greater Spokane Incorporated in 2012 and revived it in 2022. At InnovateINW he supports special initiatives and regional program delivery to widen access to innovation resources.",
+   "roles": [
+    "Co-Founder and Board Member, InnovateINW",
+    "Co-Founder, LaunchPad Inland Northwest (2008-present)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "InnovateINW",
+     "url": "https://innovateinw.com/about.html"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/allen-battle-959a534/"
+    }
+   ],
+   "sources": [
+    "https://innovateinw.com/about.html",
+    "https://www.spokanejournal.com/articles/15547-first-innovation-summit-set-for-next-week",
+    "https://www.spokanejournal.com/articles/7609-leadership-shift-planned-at-launchpad-inw"
+   ]
+  },
+  {
+   "id": "tim-krauss",
+   "name": "Tim Krauss",
+   "role": "Director of Springboard, InnovateINW",
+   "summary": "Tim Krauss runs InnovateINW's Springboard program, helping Inland Northwest founder teams move through coaching, readiness work and practical next steps toward commercialization.",
+   "roles": [
+    "Director of Springboard, InnovateINW"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "InnovateINW",
+     "url": "https://innovateinw.com/about.html"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/timkrauss/"
+    }
+   ],
+   "sources": [
+    "https://innovateinw.com/about.html"
+   ],
+   "note": "Thin: only the InnovateINW team bio. A 'Founder, NeedsMet Inc' title appeared only on an unofficial staging copy of the site and was left out."
+  },
+  {
+   "id": "richard-denenny",
+   "name": "Richard Denenny",
+   "role": "President, Moat Metrics; Board Member, Ignite Northwest",
+   "summary": "Richard Denenny joined Ignite Northwest's board in 2018 and, as board chairman in 2019, helped restructure the Spokane startup accelerator and bring in Tom Simpson as CEO. At the time he was president of IP-focused law firm Lee & Hayes; by 2024 he was president of Moat Metrics Inc. and still on Ignite's board.",
+   "roles": [
+    "President, Moat Metrics Inc. (2024)",
+    "Board Member, Ignite Northwest (2018-present; Board Chairman 2019)",
+    "President, Lee & Hayes PC (2019)"
+   ],
+   "companies": [
+    "moat-metrics"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://spokanejournal.com/local-news/tom-simpson-to-lead-ignite-northwest",
+    "https://www.spokanejournal.com/articles/16432-ignite-northwest-shifts-focus-to-incubating-new-startups"
+   ],
+   "note": "Board start inferred from his 2019 quote 'I joined Ignite's board last fall'."
+  },
+  {
+   "id": "brent-schneider",
+   "name": "Brent Schneider",
+   "role": "Lead Organizer, Spokane UX; Director of Product Design",
+   "summary": "Brent Schneider is a Spokane design leader with more than 20 years of experience building accessible, user-centered products across government, enterprise and startup settings, including contributions to the CMS Design System. He leads the Spokane UX meetup, a community of nearly 300 members that brings UX professionals and learners together, and says he has mentored more than 150 designers.",
+   "roles": [
+    "Lead Organizer, Spokane UX",
+    "Director of Product Design"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://brentschneider.com/"
+    },
+    {
+     "label": "Spokane UX",
+     "url": "https://www.spokaneux.com"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/thebrentschneider/"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/brentschneider"
+    }
+   ],
+   "sources": [
+    "https://www.spokaneux.com",
+    "https://www.meetup.com/spokane-ux/",
+    "https://brentschneider.com/",
+    "https://brentschneider.com/about"
+   ],
+   "note": "His own site does not name a current employer. LinkedIn link appears on both his own site and spokaneux.com."
+  },
+  {
+   "id": "tyreil-poosri",
+   "name": "Tyreil Poosri",
+   "role": "Co-organizer, Spokane UX; UI/UX Designer, Corporate Tools",
+   "summary": "Tyreil Poosri is a Spokane product designer who leads UX for the Domain Registry at Corporate Tools. He was previously sole designer on Innovation Alpha, a patent and product-data platform, through its spinout from Aon into Moat Metrics, and designed the federal Made in America waiver site with GSA and OMB at Ad Hoc. He studied Visual Communication Design at Eastern Washington University and co-organizes the Spokane UX meetup.",
+   "roles": [
+    "Co-organizer, Spokane UX",
+    "UI/UX Designer, Corporate Tools (2025-present)",
+    "Principal UX Designer, Moat Metrics (2024)",
+    "Principal UX Designer, Aon Intellectual Property Solutions (2022-2024)",
+    "Senior UX Designer, Ad Hoc LLC (2021-2022)",
+    "UX Designer, Fresh Consulting (2019-2021)"
+   ],
+   "companies": [
+    "corporate-tools"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://tyreil.com"
+    },
+    {
+     "label": "Spokane UX",
+     "url": "https://www.spokaneux.com"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/tyreil/"
+    }
+   ],
+   "sources": [
+    "https://www.spokaneux.com",
+    "https://tyreil.com/about/",
+    "https://tyreil.com/career/"
+   ],
+   "note": "His personal site gives only the first name 'Tyreil'; it is matched to the Spokane UX listing for Tyreil Poosri by the shared 'tyreil' handle and Spokane location."
+  },
+  {
+   "id": "chandima-bandaranayaka",
+   "name": "Chandima Bandaranayaka",
+   "role": "Co-founder and President, Riverside Biotech Hub; CEO, Precision Quantomics",
+   "summary": "Chandima Bandaranayaka co-founded Riverside Biotech Hub, a downtown Spokane life-science incubator with about 1,900 square feet of shared wet lab space that opened in 2025 to lower the barriers startups face in reaching proof of concept. He has led Photon Biosciences since 2019 and became CEO of Precision Quantomics in 2024, and he serves on the board of Spokane County's Health Sciences & Services Authority. At Precision Quantomics he is building a proteomics database and a portfolio of LC-MS assay kits to speed up drug development.",
+   "roles": [
+    "Co-founder and President, Riverside Biotech Hub (2025-present)",
+    "CEO, Precision Quantomics (2024-present)",
+    "CEO, Photon Biosciences (2019-present)",
+    "Board Member, Health Sciences & Services Authority of Spokane County"
+   ],
+   "companies": [
+    "precision-quantomics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Precision Quantomics team",
+     "url": "https://precisionquantomics.com/team/"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/cabandara/"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17598-life-sciences-industry-gets-another-boost",
+    "https://precisionquantomics.com/team/"
+   ],
+   "note": "Precision Quantomics' team page names him Chandi Bandara."
+  },
+  {
+   "id": "kevin-lewis",
+   "name": "Kevin Lewis",
+   "role": "Co-founder, Riverside Biotech Hub; Lead Scientist, Photon Biosciences",
+   "summary": "Kevin Lewis co-founded Riverside Biotech Hub, a downtown Spokane incubator offering shared wet lab space to life-science startups, alongside Chandima Bandaranayaka. He is the lead scientist for Photon Biosciences.",
+   "roles": [
+    "Co-founder, Riverside Biotech Hub (2025-present)",
+    "Lead Scientist, Photon Biosciences"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17598-life-sciences-industry-gets-another-boost"
+   ],
+   "note": "Thin: a single Spokane Journal article; no other professional sourcing found."
+  },
+  {
+   "id": "dan-stewart",
+   "name": "Dan Stewart",
+   "role": "Director, Hogan Entrepreneurial Leadership Program, Gonzaga University",
+   "summary": "Dan Stewart is Professor of Entrepreneurship at Gonzaga University and directs its Hogan Entrepreneurial Leadership Program. A Stanford Ph.D., his research has appeared in the American Sociological Review, Organization Science and Nature Energy, and he co-edited two leading volumes on Native American business. He is a member of the Spokane Angel Alliance, leads the Hoover Institution's Indigenous Student Seminar at Stanford, and was selected for the CNBC Disruptor 50 Advisory Board.",
+   "roles": [
+    "Director, Hogan Entrepreneurial Leadership Program, Gonzaga University",
+    "Professor of Entrepreneurship, Gonzaga University",
+    "Director, Indigenous Student Seminar, Hoover Institution at Stanford",
+    "Member, Spokane Angel Alliance",
+    "Member, CNBC Disruptor 50 Advisory Board"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Gonzaga profile",
+     "url": "https://pure.gonzaga.edu/p/en/persons/daniel-stewart"
+    }
+   ],
+   "sources": [
+    "https://pure.gonzaga.edu/p/en/persons/daniel-stewart"
+   ]
+  },
+  {
+   "id": "doug-forkner",
+   "name": "Doug Forkner",
+   "role": "Strategic Investment Business Partner, Avista Development",
+   "summary": "Doug Forkner joined Avista as an intern in 2011 and an engineer in 2013, working on dams, gas systems and downtown underground structures and building the utility's wildfire modeling systems before moving into investing at Avista Development. There he finds early-stage energy companies to back, and helped fund wildfire-suppression startup Blaze Barrier. A Gonzaga civil engineering graduate and former adjunct there, he sits on the Spokane Angel Alliance board, has co-organized Sparks Weekend (formerly Startup Weekend) for about a decade, and was a 2024 Journal of Business Rising Star.",
+   "roles": [
+    "Strategic Investment Business Partner, Avista Development (Avista Corp.)",
+    "Engineer, Avista (2013-2024)",
+    "Board Member, Spokane Angel Alliance",
+    "Co-organizer, Sparks Weekend",
+    "Adjunct Professor of Engineering, Gonzaga University (about five years)"
+   ],
+   "companies": [
+    "avista"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16342-2024-rising-stars-doug-forkner",
+    "https://www.spokanejournal.com/articles/16193-2024-journal-of-business-rising-stars"
+   ],
+   "note": "End year of his engineering role is approximate; the 2024 profile says he had recently moved into investment work."
+  },
+  {
+   "id": "erin-williams-hueter",
+   "name": "Erin Williams Hueter",
+   "role": "Executive Director, Health Sciences & Services Authority of Spokane County",
+   "summary": "Erin Williams Hueter has led the Health Sciences & Services Authority of Spokane County since January 2023, after nearly 22 years with Lutheran Community Services Northwest, most recently as its Inland Northwest director. Under her leadership HSSA awarded 19 nondilutive matching grants for bioscience-based economic development in 2024, totaling $5.7 million, up from $1.9 million in 2023. The Spokane Journal of Business named her one of its 2026 People of Influence.",
+   "roles": [
+    "Executive Director, Health Sciences & Services Authority of Spokane County (2023-present)",
+    "Inland Northwest Director, Lutheran Community Services Northwest"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokaneudistrict.org/news/2231/hssa-hires-erin-williams-hueteras-executive-director",
+    "https://www.spokanejournal.com/articles/17922-2026-people-of-influence-erin-willians-heuter-hssa-executive-director"
+   ]
+  },
+  {
+   "id": "heather-stratford",
+   "name": "Heather Stratford",
+   "role": "Founder and CEO, Drip7; lead, INCH360",
+   "summary": "Heather Stratford is founder and CEO of Drip7, a Spokane enterprise software company for cybersecurity and compliance education, and leads the regional cybersecurity nonprofit INCH360. She previously founded Stronger International, a Spokane provider of cybersecurity consulting, corporate training and educational programs. She has consulted and spoken for the U.S. Department of Commerce, Morgan Stanley, Stanford and General Motors, and is a National Tory Burch Fellow and Women in Business Leadership Award winner.",
+   "roles": [
+    "Founder and CEO, Drip7",
+    "Lead, INCH360",
+    "Founder and CEO, Stronger International"
+   ],
+   "companies": [
+    "drip7"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://pnpeg.starchapter.com/meetinginfo.php?id=70",
+    "https://www.securityinfowatch.com/21204156"
+   ],
+   "note": "Her exact INCH360 title wasn't found; the 2025 source calls her 'the lead' of the nonprofit."
+  },
+  {
+   "id": "latisha-hill",
+   "name": "Latisha Hill",
+   "role": "Board Chair, Novara Energy Alliance; VP Community Affairs and Chief Customer Officer, Avista",
+   "summary": "Latisha Hill chairs the board of Novara Energy Alliance, launched in Spokane in May 2026 from the merger of Urbanova and INTENT. At Avista, where she has worked since 2005, she became Vice President of Community Affairs and Chief Customer Officer in 2023 after serving as Vice President of Community and Economic Vitality and earlier as Senior Vice President of Avista Development. She holds a bachelor's from Washington State University and a master's in urban and regional planning from Eastern Washington University, and was a 2017 Journal of Business Rising Star.",
+   "roles": [
+    "Board Chair, Novara Energy Alliance (2026-present)",
+    "Vice President of Community Affairs and Chief Customer Officer, Avista (2023-present)",
+    "Vice President of Community and Economic Vitality, Avista (2020-2023)",
+    "Senior Vice President, Avista Development (2017)"
+   ],
+   "companies": [
+    "avista"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://energydigital.com/globenewswire/3290269",
+    "https://investor.avistacorp.com/node/27376",
+    "https://www.spokanejournal.com/articles/3849-rising-stars-latisha-hlll-of-avista-development"
+   ],
+   "note": "The Novara press release and Avista officer release timed out or returned 403 on fetch; their facts come from search-result text. The 2017 Journal profile was fetched directly."
+  },
+  {
+   "id": "kim-pearman-gillman",
+   "name": "Kim Pearman-Gillman",
+   "role": "Community and economic development leader, Spokane",
+   "summary": "Kim Pearman-Gillman has more than 30 years of public- and private-sector leadership in Spokane, including roles as senior vice president of Avista Development, executive vice president of marketing at Itron, and partner at McKinstry, which she joined in 2009. She served as the City of Spokane's first economic development advisor and helped lead the formation of Spokane's University District. Governor Jay Inslee appointed her to Eastern Washington University's Board of Trustees in 2018.",
+   "roles": [
+    "Senior Vice President, Numerica Credit Union",
+    "Trustee, Eastern Washington University Board of Trustees (2018-)",
+    "Partner and Business Development Executive, McKinstry (2009-)",
+    "Executive VP of Marketing, Itron",
+    "Senior Vice President, Avista Development",
+    "Economic Development Advisor to the Mayor, City of Spokane"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokaneudistrict.org/news/710/ud-board-member-kim-pearman-gillman-appointed-to-ewus-board-of-trustees-by-gov-inslee",
+    "https://www.spokaneudistrict.org/uploads/content/files/01-12-17_University_District_2017_Board_Announcement_final.pdf",
+    "https://investor.avistacorp.com/node/8206"
+   ],
+   "note": "The Itron, Numerica and University District details come from search-result text of EWU and Spokesman pages; Numerica titles vary across sources."
+  },
+  {
+   "id": "michaele-armstrong",
+   "name": "Michaele Armstrong",
+   "role": "Executive Director, Evergreen Bioscience Innovation Cluster",
+   "summary": "Michaele Armstrong became executive director of the Evergreen Bioscience Innovation Cluster (Evergreen Bio) in spring 2024, after co-founding and leading SP3NW, Washington State University's business incubator, and serving as WSU's academic partner on the cluster's board. In 2025 she opened a 5,000-square-foot bioscience incubator in north Spokane that gives early-stage companies flexible office and wet lab space. She holds a doctorate in human genetics and an MBA.",
+   "roles": [
+    "Executive Director, Evergreen Bioscience Innovation Cluster (2024-present)",
+    "Co-founder, SP3NW, Washington State University (2020-2024)",
+    "Board Member (WSU academic partner), Evergreen Bioscience Innovation Cluster (2021-2024)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://spokanejournal.com/articles/15999-meet-and-greet-michaele-armstrong-executive-director-for-evergreen-bioscience-innovation-cluster",
+    "https://www.spokanejournal.com/articles/17410-catching-up-with-michaele-armstrong-executive-director-of-evergreen-bioscience-innovation-cluster"
+   ]
+  },
+  {
+   "id": "skye-henderson",
+   "name": "Skye Henderson",
+   "role": "Vice President of Venture Investments, Cowles Ventures; FUEL Coworking",
+   "summary": "Skye Henderson manages the corporate venture portfolio for the Cowles Company as vice president of venture investments at Cowles Ventures. Henderson led the creation of FUEL, a downtown Spokane coworking space at 809 W. Main built for high-growth startups and anchor tenants. A CPA and former Cowles Co. corporate controller, Henderson joined Ignite Northwest's reorganized board in 2019.",
+   "roles": [
+    "Vice President of Venture Investments, Cowles Ventures",
+    "Lead, FUEL Coworking (2025-present)",
+    "Investment Manager, Cowles Ventures",
+    "Board Member, Ignite Northwest (2019)",
+    "Corporate Controller, Cowles Co. (2019)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://spokanejournal.com/articles/16421-coworking-envisioned-at-old-downtown-muv-fitness",
+    "https://events.wsu.edu/event/lunch-and-learn-family-office/",
+    "https://spokanejournal.com/local-news/tom-simpson-to-lead-ignite-northwest"
+   ],
+   "note": "Cowles Ventures and FUEL aren't in the directory company list."
+  },
+  {
+   "id": "dan-roark",
+   "name": "Dan Roark",
+   "role": "CEO, Gestalt Diagnostics",
+   "summary": "Dan Roark leads Gestalt Diagnostics, a Spokane company building AI-driven digital pathology software. He has founded and led several life-sciences technology companies through acquisition: he was CEO of Matrical Bioscience (acquired by Brooks Automation) and founded CCS Instruments (acquired by Packard Bioscience, later part of PerkinElmer). He holds B.S. degrees in biochemistry from Whitworth University and in chemical engineering from Washington State University, and he invests in and mentors startups.",
+   "roles": [
+    "Chief Executive Officer, Gestalt Diagnostics",
+    "CEO, Matrical Bioscience",
+    "Founder, CCS Instruments",
+    "VP & General Manager, PerkinElmer (after the CCS acquisition)",
+    "Leadership roles, Tecan Group"
+   ],
+   "companies": [
+    "gestalt-diagnostics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Gestalt bio",
+     "url": "https://gestaltdiagnostics.com/team/danroark/"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/dan-roark-665723/"
+    }
+   ],
+   "sources": [
+    "https://gestaltdiagnostics.com/team/",
+    "https://gestaltdiagnostics.com/team/danroark/"
+   ]
+  },
+  {
+   "id": "brian-napora",
+   "name": "Brian Napora",
+   "role": "Chief Technical Officer, Gestalt Diagnostics",
+   "summary": "Brian Napora leads product development of the Gestalt PathFlow digital pathology platform, which automates workflow for pathology labs. Earlier he was lead software architect at Nuvodia, where he co-invented RadWorkFlow to bring digital workflow automation to radiology imaging. He also served as CIO of Columbia Medical Associates and held roles at Allscripts.",
+   "roles": [
+    "Chief Technical Officer, Gestalt Diagnostics",
+    "Lead Software Architect, Nuvodia",
+    "Chief Information Officer, Columbia Medical Associates",
+    "Allscripts"
+   ],
+   "companies": [
+    "gestalt-diagnostics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Gestalt bio",
+     "url": "https://gestaltdiagnostics.com/team/briannapora/"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/brian-napora-16262632/"
+    }
+   ],
+   "sources": [
+    "https://gestaltdiagnostics.com/team/",
+    "https://gestaltdiagnostics.com/team/briannapora/"
+   ]
+  },
+  {
+   "id": "mark-michaelis",
+   "name": "Mark Michaelis",
+   "role": "Co-founder, IntelliTect",
+   "summary": "Mark Michaelis co-founded IntelliTect, a Spokane software and AI consulting firm. The company describes him as a technical expert who works to improve developers' day-to-day lives and as a leader in the Microsoft developer community. IntelliTect also publishes the Essential C# online book.",
+   "roles": [
+    "Co-founder & Owner, IntelliTect"
+   ],
+   "companies": [
+    "intellitect"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "IntelliTect team",
+     "url": "https://intellitect.com/about/intelliteam/"
+    }
+   ],
+   "sources": [
+    "https://intellitect.com/about/",
+    "https://intellitect.com/about/intelliteam/",
+    "https://intellitect.com/about/careers/"
+   ]
+  },
+  {
+   "id": "brandon-tanner",
+   "name": "Brandon Tanner",
+   "role": "CEO, Omniscia AI",
+   "summary": "Brandon Tanner is CEO of Omniscia AI, a Spokane conversational-AI health company. He has more than 20 years of experience driving growth and strategy in technology, SaaS cloud and business development, including at Vega Cloud, Reynolds and Reynolds and Next IT. Omniscia says he has led organizations through successful acquisitions in several industries.",
+   "roles": [
+    "Chief Executive Officer, Omniscia AI",
+    "Vega Cloud",
+    "The Reynolds and Reynolds Company",
+    "Next IT"
+   ],
+   "companies": [
+    "omniscia-ai"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.omnisciahealth.com/about-us"
+   ]
+  },
+  {
+   "id": "steve-helmbrecht",
+   "name": "Steve Helmbrecht",
+   "role": "Co-founder & CEO, Treasury4",
+   "summary": "Steve Helmbrecht co-founded Treasury4, a Spokane fintech that builds treasury software, and oversees its strategy and operations. From 2005 to 2014 he was EVP and CFO of Itron, and earlier he spent more than three years in London setting up international operations for SS&C Technologies. He serves on the board of Washington Trust Bank and the Gonzaga University Board of Regents.",
+   "roles": [
+    "Co-founder & CEO, Treasury4",
+    "CEO, Lakeside Capital Group",
+    "EVP & CFO, Itron (2005-2014)",
+    "SVP International, SS&C Technologies (1993-2000)"
+   ],
+   "companies": [
+    "treasury4"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Treasury4 leadership",
+     "url": "https://www.treasury4.com/company/about-treasury4/"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/stevehelmbrecht/"
+    }
+   ],
+   "sources": [
+    "https://www.treasury4.com/company/about-treasury4/"
+   ]
+  },
+  {
+   "id": "dave-haldi",
+   "name": "Dave Haldi",
+   "role": "Co-founder, President & CEO, Credit Gnomes",
+   "summary": "Dave Haldi co-founded Credit Gnomes, a Liberty Lake fintech that reports rent payments to credit bureaus to help renters build credit. He started in credit reporting in 2015, when he founded Rental Payment Reporting/CredHub and grew it into a profitable business. He has more than 20 years in sales, marketing and leadership, mostly spent launching and scaling SaaS, fintech and proptech companies.",
+   "roles": [
+    "Co-founder, President & CEO, Credit Gnomes",
+    "Founder, Rental Payment Reporting/CredHub (2015)"
+   ],
+   "companies": [
+    "credit-gnomes"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Credit Gnomes story",
+     "url": "https://creditgnomes.com/our-story/"
+    }
+   ],
+   "sources": [
+    "https://creditgnomes.com/our-story/"
+   ]
+  },
+  {
+   "id": "joe-gellatly",
+   "name": "Joe Gellatly",
+   "role": "Co-founder & Founding Partner, Medcurity",
+   "summary": "Joe Gellatly co-founded Medcurity in Spokane with Amanda Hepper to help healthcare organizations with HIPAA security risk analysis and compliance. Medcurity offers an AI-powered compliance platform and network vulnerability assessments. Drip7 also lists him as one of its HIPAA subject-matter experts.",
+   "roles": [
+    "Co-founder & Founding Partner, Medcurity"
+   ],
+   "companies": [
+    "medcurity"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://medcurity.com/about-us/",
+    "https://drip7.com/about"
+   ]
+  },
+  {
+   "id": "roger-gerdes",
+   "name": "Roger Gerdes",
+   "role": "Co-founder & CEO, Incluud",
+   "summary": "Roger Gerdes co-founded Incluud, a Coeur d'Alene software company, and sets its solution strategy and product vision. Before that he co-founded Azaleos, a remote-management services company for Microsoft Exchange, SharePoint and Lync that Avanade later acquired. Earlier, at Microsoft, he grew new and underperforming businesses into billion-dollar divisions.",
+   "roles": [
+    "Co-founder & CEO, Incluud",
+    "Co-founder, Azaleos",
+    "Microsoft"
+   ],
+   "companies": [
+    "incluud"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Incluud team",
+     "url": "https://incluud.com/about-us/"
+    }
+   ],
+   "sources": [
+    "https://incluud.com/about-us/"
+   ]
+  },
+  {
+   "id": "jd-claridge",
+   "name": "JD Claridge",
+   "role": "Co-founder & CEO, xCraft",
+   "summary": "JD Claridge co-founded xCraft, a North Idaho drone maker that grew from the X PLUS ONE prototypes he built in his garage. In 2005 he built a fixed-wing drone from hobby parts to film real estate. xCraft now makes PANADRONE, a tethered drone system, and builds drones for defense, energy, security and public safety.",
+   "roles": [
+    "Co-founder & CEO, xCraft"
+   ],
+   "companies": [
+    "xcraft"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "xCraft story",
+     "url": "https://xcraft.io/about/"
+    }
+   ],
+   "sources": [
+    "https://xcraft.io/about/"
+   ]
+  },
+  {
+   "id": "nick-guida",
+   "name": "Nick Guida",
+   "role": "CEO & Founder, Tamarack Aerospace Group",
+   "summary": "Nick Guida founded Tamarack Aerospace Group in Sandpoint. In 2009 he came up with the idea behind ATLAS load-alleviation technology and Active Winglets, which improve aircraft efficiency. After a six-year development and certification program, the first Active Winglets were installed on a Citation CJ1 in 2015, and the company now holds more than 30 patents.",
+   "roles": [
+    "CEO & Founder, Tamarack Aerospace Group"
+   ],
+   "companies": [
+    "tamarack-aerospace-group"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Tamarack leadership",
+     "url": "https://www.tamarackaero.com/about"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://www.linkedin.com/in/nick-guida-2b5a9b89"
+    }
+   ],
+   "sources": [
+    "https://www.tamarackaero.com/about"
+   ],
+   "note": "Regional presence rests on Tamarack's Sandpoint headquarters; the source does not state where he is based."
+  },
+  {
+   "id": "luke-richey",
+   "name": "Luke Richey",
+   "role": "Founder, Gravity Jack",
+   "summary": "Luke Richey founded Gravity Jack in November 2009 to build mobile augmented reality, and he made it a leader in the field with a strong patent portfolio and a dedicated research team. He began coding at 14, including work for NASA and NASDAQ, and has started several companies. He studied mathematics, business and computer science at Eastern Washington University.",
+   "roles": [
+    "Founder, Gravity Jack (2009-)"
+   ],
+   "companies": [
+    "gravity-jack"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Gravity Jack leadership",
+     "url": "https://www.gravityjack.com/leadership/"
+    }
+   ],
+   "sources": [
+    "https://www.gravityjack.com/leadership/"
+   ]
+  },
+  {
+   "id": "jennifer-richey",
+   "name": "Jennifer Richey",
+   "role": "Co-founder, Gravity Jack",
+   "summary": "Jennifer Richey co-founded Gravity Jack, the Spokane-area augmented and virtual reality studio, in 2009. She has led gaming projects for companies including Meta, World of Tanks, Intel and Oreo, and she speaks publicly and advises Congress on technology. Before Gravity Jack she was CFO of Tometa Software (acquired in 2007) and of gaming company PlayXpert.",
+   "roles": [
+    "Co-founder, Gravity Jack (2009-)",
+    "CFO, PlayXpert",
+    "CFO, Tometa Software"
+   ],
+   "companies": [
+    "gravity-jack"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Gravity Jack leadership",
+     "url": "https://www.gravityjack.com/leadership/"
+    }
+   ],
+   "sources": [
+    "https://www.gravityjack.com/leadership/"
+   ]
+  },
+  {
+   "id": "craig-tadlock",
+   "name": "Craig Tadlock",
+   "role": "Founder & CEO, GoToTags",
+   "summary": "Craig Tadlock, a Spokane native, founded GoToTags in Seattle in 2011 with $50,000 of his own savings and later moved it to Spokane. The company sells software, tags and hardware for NFC, QR codes, UHF RFID and other 'connected things' technology. He calls this the field of 'connected things': technology that links the physical and digital worlds.",
+   "roles": [
+    "Founder & CEO, GoToTags (2011-)"
+   ],
+   "companies": [
+    "gototags"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Spokane Journal profile",
+     "url": "https://spokanejournal.com/local-news/gototags-tags-spokane-as-place-to-grow"
+    }
+   ],
+   "sources": [
+    "https://spokanejournal.com/local-news/gototags-tags-spokane-as-place-to-grow",
+    "https://gototags.com/about/"
+   ],
+   "note": "Spokane Journal piece is from 2019; current title also seen in GoToTags press results."
+  },
+  {
+   "id": "charles-manning",
+   "name": "Charles Manning",
+   "role": "Founder & CEO, Kochava",
+   "summary": "Charles Manning founded Kochava, the Sandpoint-based mobile attribution and analytics platform, which integrates with more than 3,500 networks and publishers. Before Kochava he founded PLAYXPERT, a gaming technology platform licensed to Razer. He started his career at Oracle and held executive roles at M-Code and Managed Objects.",
+   "roles": [
+    "Founder & CEO, Kochava",
+    "Founder, PLAYXPERT",
+    "Executive roles, M-Code and Managed Objects",
+    "Oracle"
+   ],
+   "companies": [
+    "kochava"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://mmaglobal.com/node/29757",
+    "https://mrweb.com/drno/news31822.htm"
+   ],
+   "note": "Regional presence rests on Kochava's Sandpoint headquarters; the sources do not state where he is based."
+  },
+  {
+   "id": "kris-bliesner",
+   "name": "Kris Bliesner",
+   "role": "Co-founder & CEO, Vega Cloud",
+   "summary": "Kris Bliesner leads Vega Cloud, a Liberty Lake cloud automation and optimization company that he launched with former colleagues. He previously co-founded the Liberty Lake cloud-computing company 2nd Watch. The Spokane Journal of Business named him one of its 2025 People of Influence. He holds a B.S. in computer science from Eastern Washington University.",
+   "roles": [
+    "Co-founder & CEO, Vega Cloud",
+    "Co-founder, 2nd Watch"
+   ],
+   "companies": [
+    "vega-cloud"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Spokane Journal profile",
+     "url": "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner"
+   ]
+  },
+  {
+   "id": "greg-johnson",
+   "name": "Greg Johnson",
+   "role": "CEO & Co-founder, AquiPor Technologies",
+   "summary": "Greg Johnson co-founded AquiPor Technologies in Spokane in 2015 with Kevin Kunz. The company is developing a patented porous paving material that absorbs, filters and diverts stormwater runoff. As of 2024 he was leading pilot projects, including a sidewalk demonstration in Spokane.",
+   "roles": [
+    "CEO & Co-founder, AquiPor Technologies (2015-)"
+   ],
+   "companies": [
+    "aquipor-technologies"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Spokane Journal profile",
+     "url": "https://www.spokanejournal.com/articles/16111-catching-up-with-porous-paver-startup-aquipor"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16111-catching-up-with-porous-paver-startup-aquipor"
+   ]
+  },
+  {
+   "id": "mark-russell",
+   "name": "Mark Russell",
+   "role": "Founder & CEO, General Hypersonics",
+   "summary": "Mark Russell founded General Hypersonics to advance hypervelocity applications; the company says it took a reusable launch system beyond Mach 4. He was a lead engineer and manager at Blue Origin and holds a master's degree in aeronautics and astronautics from Stanford.",
+   "roles": [
+    "Founder & CEO, General Hypersonics",
+    "Lead engineer & manager, Blue Origin"
+   ],
+   "companies": [
+    "general-hypersonics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "General Hypersonics",
+     "url": "https://generalhypersonics.com/"
+    }
+   ],
+   "sources": [
+    "https://generalhypersonics.com/",
+    "https://www.deep-tech-week.com/speakers/7d403fcd-d051-4483-83ec-12162b6ad237"
+   ],
+   "note": "Regional presence rests on General Hypersonics being listed in Spokane; search results also tie him to Spokane's HyperSciences, but I could not open those articles, so they are left out."
+  },
+  {
+   "id": "chris-whalen",
+   "name": "Chris Whalen",
+   "role": "Founder & CEO, Historik",
+   "summary": "Chris Whalen founded Historik, a Coeur d'Alene company that builds mobile apps that open up local history. Through a partnership with the Museum of North Idaho, the app shows users historic scenes on location, such as where a USO Club once stood in City Park.",
+   "roles": [
+    "Founder & CEO, Historik"
+   ],
+   "companies": [
+    "historik"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://cdapress.com/photos/2022/dec/17/406157"
+   ],
+   "note": "Only source is a 2022 Coeur d'Alene Press photo caption and story title; current title not reconfirmed."
+  },
+  {
+   "id": "rand-miller",
+   "name": "Rand Miller",
+   "role": "Co-founder & CEO, Cyan",
+   "summary": "Rand Miller co-founded Cyan with Robyn Miller and serves as its CEO. Cyan's 'Myst' became the best-selling computer game of the 20th century and was followed by 'Riven'. His earlier children's game 'The Manhole' won the Software Publishers Association award for Best New Use of a Computer in 1987.",
+   "roles": [
+    "CEO & Co-founder, Cyan"
+   ],
+   "companies": [
+    "cyan"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Computer History Museum profile",
+     "url": "https://computerhistory.org/profile/rand-miller/"
+    }
+   ],
+   "sources": [
+    "https://computerhistory.org/profile/rand-miller/"
+   ],
+   "note": "The CHM profile is older (from the Uru era); it says he is based in Spokane and is CEO, but I could not reconfirm his current title on Cyan's own site (it blocked fetches)."
+  },
+  {
+   "id": "nate-chatellier",
+   "name": "Nate Chatellier",
+   "role": "Founder & CEO, Nerd Ninjas; Co-founder, Dice Throne",
+   "summary": "Nate Chatellier co-created Dice Throne with Manny Trembley and is its lead game designer. He also founded and leads Nerd Ninjas, a game studio that works with partners such as Niantic and Meta and is building the official Dice Throne Digital. He is also co-founder and CEO of Op Digital Media, which turns board games into digital games.",
+   "roles": [
+    "Founder & CEO, Nerd Ninjas",
+    "Co-founder & Lead Game Designer, Dice Throne",
+    "Co-founder & CEO, Op Digital Media"
+   ],
+   "companies": [
+    "nerd-ninjas",
+    "dice-throne"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Dice Throne team",
+     "url": "https://dicethrone.com/about/"
+    }
+   ],
+   "sources": [
+    "https://dicethrone.com/about/",
+    "https://en.wikipedia.org/wiki/Dice_Throne",
+    "https://nerdninjas.com/press/dice-throne-digital-announcement/"
+   ],
+   "note": "Dice Throne's about page lists him as 'Nate C.'; his full name comes from Wikipedia and the Nerd Ninjas press release (seen in search results)."
+  },
+  {
+   "id": "vange-ocasio-hochheimer",
+   "name": "Vange M. Ocasio Hochheimer",
+   "role": "CEO & Chief Economist, Grand Fir Analytics",
+   "summary": "Dr. Vange Ocasio Hochheimer leads Grand Fir Analytics, a Spokane firm that brings economic and statistical analysis to communities, governments and businesses. She is a tenured professor of economics and finance at Whitworth University and an affiliate professor of law and economics at Gonzaga University School of Law. She earned her Ph.D. in economics from Colorado State University.",
+   "roles": [
+    "CEO & Chief Economist, Grand Fir Analytics",
+    "Professor of Economics & Finance, Whitworth University",
+    "Affiliate Professor of Law and Economics, Gonzaga University School of Law"
+   ],
+   "companies": [
+    "grand-fir-analytics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Grand Fir Analytics team",
+     "url": "https://grandfiranalytics.com/our-team/"
+    }
+   ],
+   "sources": [
+    "https://grandfiranalytics.com/our-story-and-mission/",
+    "https://grandfiranalytics.com/our-team/"
+   ]
+  },
+  {
+   "id": "sean-harrell",
+   "name": "Sean Harrell",
+   "role": "CEO, Nuvodia",
+   "summary": "Sean Harrell is CEO of Nuvodia, the Spokane managed IT, staffing and healthcare IT company. He joined Nuvodia in 2010 as a project manager and worked in roles serving its managed IT, staffing and healthcare customers before becoming CEO. He holds a philosophy degree and an MBA in finance from Gonzaga University.",
+   "roles": [
+    "CEO, Nuvodia",
+    "Project Manager, Nuvodia (from 2010)"
+   ],
+   "companies": [
+    "nuvodia"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Nuvodia team",
+     "url": "https://nuvodia.com/team/"
+    }
+   ],
+   "sources": [
+    "https://nuvodia.com/team/"
+   ]
+  },
+  {
+   "id": "david-slusser",
+   "name": "David Slusser",
+   "role": "Builder of SpokaneTech.org and the Spokane Python User Group site",
+   "summary": "David Slusser is the main contributor to the open-source code behind SpokaneTech.org, a community project meant to be one place for the Inland Northwest's tech groups and events. He also built the Spokane Python User Group (SPUG) website and wrote the 'Building Spokane Tech' blog series. He published the code for SPUG's March 18, 2025 meetup.",
+   "roles": [
+    "Maintainer, SpokaneTech.org (open source)",
+    "Contributor, Spokane Python User Group website"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://www.dbslusser.com"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/davidslusser"
+    },
+    {
+     "label": "SpokaneTech.org",
+     "url": "https://www.spokanetech.org/"
+    }
+   ],
+   "sources": [
+    "https://github.com/davidslusser",
+    "https://github.com/SpokaneTech/SpokaneTechWeb",
+    "https://github.com/SpokaneTech/SpokanePythonWeb",
+    "https://github.com/SpokaneTech/blog",
+    "https://github.com/SpokaneTech/spug_20250318",
+    "https://www.meetup.com/python-spokane/"
+   ],
+   "note": "His GitHub profile gives his location as Spokane. The SPUG Meetup page names an organizer called 'David' with no surname, so he is not listed as SPUG organizer. All roles come from GitHub contribution data."
+  },
+  {
+   "id": "joshua-willis",
+   "name": "Joshua Willis",
+   "role": "Co-organizer, Spokane Rust User Group",
+   "summary": "Joshua Willis co-organizes the Spokane Rust User Group with Nathan Teoh. In 2024 he gave the group's talk on building full-stack web apps in Rust with Axum, Diesel and Yew. He and Nathan also co-led a beginner workshop that took attendees from cargo new to a working command-line calculator.",
+   "roles": [
+    "Co-organizer, Spokane Rust User Group (2024–)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/JWillisNetDev"
+    },
+    {
+     "label": "Spokane Rust",
+     "url": "https://spokanerust.com/"
+    }
+   ],
+   "sources": [
+    "https://github.com/JWillisNetDev",
+    "https://spokanerust.com/",
+    "https://github.com/SpokaneTech/SpokaneRustUserGroup"
+   ],
+   "note": "His GitHub bio names PropertySync as his employer. It isn't in companies.tsv, so it is not linked."
+  },
+  {
+   "id": "nathan-teoh",
+   "name": "Nathan Teoh",
+   "role": "Co-organizer, Spokane Rust User Group",
+   "summary": "Nathan Teoh co-organizes the Spokane Rust User Group. In March 2024 he gave the group's 'Brilliance in Borrowing' session on Rust's borrow checker at IntelliTect, and he co-led its first hands-on Rust workshop. He writes about Rust and entity-component-system architecture on his own site.",
+   "roles": [
+    "Co-organizer, Spokane Rust User Group (2024–)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://nathanteoh.com"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/nathan-teoh"
+    }
+   ],
+   "sources": [
+    "https://spokanerust.com/",
+    "https://github.com/JWillisNetDev",
+    "https://github.com/nathan-teoh",
+    "https://nathanteoh.com"
+   ],
+   "note": "spokanerust.com lists him as 'Nathan T.'. Joshua Willis's GitHub bio names @nathan-teoh as co-organizer, and that GitHub profile gives Spokane, WA."
+  },
+  {
+   "id": "dan-olvera",
+   "name": "Dan Olvera",
+   "role": "Organizer, Spokane .NET User Group",
+   "summary": "Dan Olvera is a software engineer at IntelliTect who works on .NET and Angular. His GitHub profile says he runs the Spokane .NET User Group and invites people to attend. The group is part of the .NET Foundation and meets monthly in hybrid format at IntelliTect, with recent sessions on Aspire and agentic development.",
+   "roles": [
+    "Organizer, Spokane .NET User Group",
+    "Software Engineer, IntelliTect"
+   ],
+   "companies": [
+    "intellitect"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/daolvera"
+    },
+    {
+     "label": "Spokane .NET Users Group",
+     "url": "https://www.meetup.com/spokane-net-user-group/"
+    }
+   ],
+   "sources": [
+    "https://github.com/daolvera",
+    "https://www.meetup.com/spokane-net-user-group/"
+   ],
+   "note": "His organizer role comes from his own GitHub bio. The Meetup page lists 'Spokane Tech and 3 others' without naming them."
+  },
+  {
+   "id": "kevin-bost",
+   "name": "Kevin Bost",
+   "role": "Microsoft MVP, open-source maintainer and EWU C# co-instructor",
+   "summary": "Kevin Bost is a Spokane-based senior software architect and Microsoft MVP. He founded the Velopack installer and update framework and maintains MaterialDesignInXAML, XAMLTest and Moq.AutoMocker. He live-codes on YouTube and Twitch and co-teaches EWU's Essential C# course (CSCD 371) for Fall 2026.",
+   "roles": [
+    "Co-instructor, EWU CSCD 371 Essential C# (Fall 2026)",
+    "Maintainer, MaterialDesignInXAML",
+    "Founder, Velopack (open source)",
+    "Microsoft MVP"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Links",
+     "url": "https://allmylinks.com/keboo"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Keboo"
+    },
+    {
+     "label": "Blog",
+     "url": "https://blog.keboo.dev"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://youtube.keboo.dev"
+    },
+    {
+     "label": "LinkedIn",
+     "url": "https://linkedin.keboo.dev"
+    }
+   ],
+   "sources": [
+    "https://allmylinks.com/keboo",
+    "https://github.com/Keboo",
+    "https://github.com/IntelliTect-Samples/EWU-CSCD371-2026-Fall"
+   ],
+   "note": "His own page doesn't name an employer, so companies is empty. The course repo is run by IntelliTect. The LinkedIn link comes from his own link page."
+  },
+  {
+   "id": "benjamin-michaelis",
+   "name": "Benjamin Michaelis",
+   "role": "EWU C# co-instructor, IntelliTect",
+   "summary": "Benjamin Michaelis is a Spokane developer at IntelliTect. He co-teaches Eastern Washington University's Essential C# course (CSCD 371) for Fall 2026, built around the Essential C# book and its open-source examples. He is the main contributor to the course repository.",
+   "roles": [
+    "Co-instructor, EWU CSCD 371 Essential C# (Fall 2026)",
+    "Developer, IntelliTect"
+   ],
+   "companies": [
+    "intellitect"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://benjamin.michaelis.net"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/BenjaminMichaelis"
+    }
+   ],
+   "sources": [
+    "https://github.com/BenjaminMichaelis",
+    "https://github.com/IntelliTect-Samples/EWU-CSCD371-2026-Fall"
+   ],
+   "note": "His personal site was behind a bot checkpoint and could not be read. Every fact comes from GitHub."
+  },
+  {
+   "id": "stephan-t-lavavej",
+   "name": "Stephan T. Lavavej",
+   "role": "Maintainer, Microsoft C++ Standard Library (MSVC STL)",
+   "summary": "Stephan T. Lavavej ('STL') is a Principal Software Development Engineer at Microsoft, where he maintains Visual Studio's C++ Standard Library. He is the top contributor to the open-source microsoft/STL repository. He also publishes a long-running MinGW distribution on his site, nuwen.net.",
+   "roles": [
+    "Principal Software Development Engineer, Microsoft (maintainer, MSVC STL)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Website",
+     "url": "https://nuwen.net/stl.html"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/StephanTLavavej"
+    }
+   ],
+   "sources": [
+    "https://nuwen.net/stl.html",
+    "https://github.com/StephanTLavavej",
+    "https://github.com/microsoft/STL"
+   ],
+   "note": "His own site and his GitHub profile place him in Spokane. He commits to microsoft/STL through 2026."
+  },
+  {
+   "id": "graham-morehead",
+   "name": "Graham Morehead",
+   "role": "AI professor, Gonzaga University, and regional AI speaker",
+   "summary": "Graham Morehead teaches AI at Gonzaga University and has built AI and machine-learning solutions for more than 25 years. He wrote 'The Shape of Thought: Why your brain is so different from AI'. In 2025 he spoke at the Innovator Connect AI event at EWU's Catalyst Building (January 29) and to the Pacific Northwest Public Purchasing Group in Spokane (September 16).",
+   "roles": [
+    "Professor teaching AI, Gonzaga University",
+    "Founder and CEO, Pangeon",
+    "CTO, Topologe"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://pnpeg.starchapter.com/meetinginfo.php?id=75",
+    "https://events.vtools.ieee.org/m/462697"
+   ],
+   "note": "He is also a company founder (Pangeon). He is listed here for his teaching and public speaking. The January 29 event page gives no year, but search results place it in 2025."
+  },
+  {
+   "id": "shanchieh-jay-yang",
+   "name": "Shanchieh \"Jay\" Yang",
+   "role": "Director, Gonzaga Institute for Informatics and Applied Technology",
+   "summary": "Jay Yang joined Gonzaga in August 2024 as the first director of its Institute for Informatics and Applied Technology, which was founded with a $5 million gift. The institute focuses on academic innovation, interdisciplinary research and strategic partnerships around AI, and it co-organized Gonzaga's April 2025 'Value and Responsibility in AI Technologies' conference. Before Gonzaga, he was research director at RIT's Global Cybersecurity Institute and head of its Computer Engineering department.",
+   "roles": [
+    "Director, Institute for Informatics and Applied Technology, Gonzaga University (2024–)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://thefigtree.org/may25/050125guinformatics.html"
+   ],
+   "note": "His Gonzaga announcement page returned 403. The Fig Tree article (May 2025) is the source."
+  },
+  {
+   "id": "stu-steiner",
+   "name": "Stu Steiner",
+   "role": "Director, EWU Cybersecurity Institute",
+   "summary": "Stu Steiner is an associate professor of computer science at Eastern Washington University. He founded and directs EWU's Center for Network Computing and Cybersecurity, and he received the university's Trustees' Medal in 2024. In 2025 he saw the first graduates of EWU's new B.S. in Computer Science Cyber Operations and M.S. in Cyber Defense. In March 2026 the NSA named EWU a National Center of Academic Excellence in Cyber Operations.",
+   "roles": [
+    "Associate Professor of Computer Science and Director, Cybersecurity Institute, Eastern Washington University"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.ewu.edu/news/ewu-graduates-include-alumni-who-earned-two-new-cyber-degrees/",
+    "https://ewu.edu/news/tag/cybersecurity"
+   ],
+   "note": "The NSA designation comes from a March 4, 2026 EWU headline. That listing does not say whether Steiner is quoted in the article."
+  },
+  {
+   "id": "mark-neufville",
+   "name": "Mark Neufville",
+   "role": "Program lead, SFCC AI certificate and Cyber Center",
+   "summary": "Mark Neufville is a cybersecurity professor at Spokane Falls Community College. He leads development of SFCC's artificial intelligence certificate, which is funded by a $152,000 state grant and starts in fall 2026. The program prepares students for AI work in cybersecurity, healthcare and manufacturing, and SFCC also offers $65 community courses in General AI and AI in Healthcare.",
+   "roles": [
+    "Cybersecurity Professor and AI Program Lead, Spokane Falls Community College (2025–)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://shared.spokane.edu/Content-Items/News-Articles/2025/Spokane-Colleges-Launches-AI-Programs",
+    "https://www.sbctc.edu/blogs/news-links/2025/august/2025-08-28.aspx"
+   ]
+  },
+  {
+   "id": "sue-kane",
+   "name": "Sue Kane",
+   "role": "CEO, NCW Tech Alliance (Wenatchee)",
+   "summary": "Sue Kane, Ph.D., is CEO of NCW Tech Alliance. The nonprofit has connected people and technology resources in North Central Washington since 1999, working on technology, entrepreneurship and STEM education. The Alliance hosts more than 45 events a year, including the Flywheel Investment Conference and the Innovator Awards Luncheon. In 2024 it opened a second office at Big Bend Community College in Moses Lake.",
+   "roles": [
+    "CEO, NCW Tech Alliance (2023–)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "NCW Tech Alliance",
+     "url": "https://www.ncwtech.org/"
+    }
+   ],
+   "sources": [
+    "https://ncwtech.org/about/",
+    "https://www.yoursourceone.com/columbia_basin/ncw-tech-alliance-opens-second-office-in-grant-county-at-big-bend-community-college/article_6e6ca4e0-33f8-11ef-bb44-93d94e9ece6c.html",
+    "https://www.wenatcheeschools.org/news/1774640/wsd-executive-director-of-technology-safety-and-security-to-receive-ncw-tech-alliance-lifetime-achievement-award"
+   ],
+   "note": "The 2023 start date comes from a Wenatchee School District item (Sept 2023) that calls her CEO. The Moses Lake office quote was seen only in a search result, not a fetched page."
+  },
+  {
+   "id": "john-novell",
+   "name": "John Novell",
+   "role": "Community Group Leader, Salesforce User Group Spokane",
+   "summary": "John Novell of Actus Consulting Group leads the Salesforce User Group in Spokane. Its 2026 calendar included a February vision-planning meetup, networking nights at a Gonzaga watch party and a Spokane Indians game, and a Post-Dreamforce meeting on September 24, 2026.",
+   "roles": [
+    "Community Group Leader, Salesforce User Group Spokane",
+    "Actus Consulting Group"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Salesforce User Group Spokane",
+     "url": "https://trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states"
+    }
+   ],
+   "sources": [
+    "https://trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states",
+    "https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-user-group-spokane-united-states-presents-salesforce-happy-hour-mixer-at-flatstick-pub-wednesday-september-17"
+   ]
+  },
+  {
+   "id": "jason-mayer",
+   "name": "Jason Mayer",
+   "role": "Organizer, Salesforce User Group Spokane",
+   "summary": "Jason Mayer co-organizes the Salesforce User Group in Spokane with John Novell. The group held four events in 2026, including a Post-Dreamforce meeting on September 24. He is listed as an engineering manager at Schweitzer Engineering Laboratories.",
+   "roles": [
+    "Organizer, Salesforce User Group Spokane",
+    "Engineering Manager, Schweitzer Engineering Laboratories"
+   ],
+   "companies": [
+    "schweitzer-engineering-laboratories"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Salesforce User Group Spokane",
+     "url": "https://trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states"
+    }
+   ],
+   "sources": [
+    "https://trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states"
+   ],
+   "note": "The group page shows his title as 'Engineering Manager I'. The 'I' may be a job level or a rendering artifact."
+  },
+  {
+   "id": "john-shovic",
+   "name": "John Shovic",
+   "role": "Director, U of I Center for Intelligent Industrial Robotics (Coeur d'Alene)",
+   "summary": "John Shovic is a robotics professor at University of Idaho Coeur d'Alene. He directs the Center for Intelligent Industrial Robotics, home to about 40 robots and the lab's 'Crown of Destruction' award for breaking things brilliantly. His team's Project Evergreen built a robot that zaps weeds in U.S. Forest Service tree nurseries. He gave a 2025 U of I POP Talk on how failure fuels innovation.",
+   "roles": [
+    "Research Faculty and Director, Center for Intelligent Industrial Robotics, University of Idaho Coeur d'Alene"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.uidaho.edu/newsroom/pop-2025-shovic",
+    "https://www.uidaho.edu/engr/our-people/john-shovic"
+   ]
+  },
+  {
+   "id": "andrew-hite",
+   "name": "Andrew Hite",
+   "role": "CEO of CDL PowerSuite, Spokane Valley trucking-education software; 2026 Rising Star",
+   "summary": "Andrew Hite leads CDL PowerSuite, a Spokane Valley software provider for truck driving schools and CDL training, management and compliance. He co-founded Spokane-based Tribe Media Lab, which CDL PowerSuite acquired in late 2024, and was then hired as CEO. The Journal of Business named him a 2026 Rising Star.",
+   "roles": [
+    "CEO, CDL PowerSuite (2024-present)",
+    "Co-founder, Tribe Media Lab"
+   ],
+   "companies": [
+    "cdl-powersuite"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/18662-2026-rising-stars-andrew-hite"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/18662-2026-rising-stars-andrew-hite",
+    "https://www.spokanejournal.com/articles/18514-journal-of-business-announces-rising-stars-for-2026"
+   ]
+  },
+  {
+   "id": "james-connelly",
+   "name": "James Connelly",
+   "role": "CEO of Impact Laboratories and My Green Lab; 2025 Rising Star",
+   "summary": "James Connelly is CEO of Spokane-based My Green Lab, whose certification program has been used by more than 4,500 labs in 52 countries, and of its for-profit subsidiary Impact Laboratories, launched under his leadership. In 2025 Impact Laboratories raised a nearly $5 million Series A led by investors including the Spokane Angel Alliance. The Journal of Business named him a 2025 Rising Star.",
+   "roles": [
+    "CEO, Impact Laboratories",
+    "CEO, My Green Lab (2021-present)",
+    "Board member, My Green Lab (2019-2021)"
+   ],
+   "companies": [
+    "impact-laboratories"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/17495-2025-rising-stars-james-connelly"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17495-2025-rising-stars-james-connelly",
+    "https://www.geekwire.com/2025/spokane-startup-that-gives-labs-a-green-seal-of-approval-raises-5m/",
+    "https://www.spokanejournal.com/articles/17340-journal-names-its-2025-rising-stars-class"
+   ]
+  },
+  {
+   "id": "joey-gunning",
+   "name": "Joey Gunning",
+   "role": "Director of economic development at Greater Spokane Incorporated; 2025 Rising Star",
+   "summary": "Joey Gunning is director of economic development at Greater Spokane Incorporated, the region's combined chamber of commerce and economic development council. He joined GSI as business growth coordinator in 2019 and helped distribute emergency grants to local small businesses. The Journal of Business named him a 2025 Rising Star.",
+   "roles": [
+    "Director of Economic Development, Greater Spokane Incorporated",
+    "Business Growth Coordinator, Greater Spokane Incorporated (2019)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/17471-2025-rising-stars-joey-gunning-greater-spokane-incorporated"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17471-2025-rising-stars-joey-gunning-greater-spokane-incorporated",
+    "https://www.spokanejournal.com/articles/17340-journal-names-its-2025-rising-stars-class"
+   ]
+  },
+  {
+   "id": "ryan-arnold",
+   "name": "Ryan Arnold",
+   "role": "Coeur d'Alene-based VP of investments and partnerships at My Green Lab; built NIC's Venture Network",
+   "summary": "Ryan Arnold was named a 2023 Rising Star while serving as Coeur d'Alene-based vice president of investments and partnerships at My Green Lab. As director of regional entrepreneurial strategy at North Idaho College from 2017 to 2022, he helped create the Venture Network entrepreneurship hub, home to the Avista Center for Entrepreneurship, the North Idaho SBDC, Gizmo-CdA and a prototype lab. He spearheaded a $750,000 grant that funded that prototype lab.",
+   "roles": [
+    "Vice President of Investments and Partnerships, My Green Lab (2023)",
+    "Director of Regional Entrepreneurial Strategy, North Idaho College (2017-2022)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/15230-2023-rising-star-ryan-arnold-startup-mindset-leads-to-global-focus"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15230-2023-rising-star-ryan-arnold-startup-mindset-leads-to-global-focus",
+    "https://www.spokanejournal.com/articles/15339-journal-of-business-selects-its-2023-class-of-rising-stars"
+   ],
+   "note": "Most recent source is from 2023; current role not confirmed."
+  },
+  {
+   "id": "tony-reed",
+   "name": "Tony Reed",
+   "role": "Spiceology culinary innovation leader; 2023 Rising Star",
+   "summary": "Tony Reed, Spiceology's longest-standing employee, was executive director of culinary innovation when the Journal of Business named him a 2023 Rising Star. He created the company's food service channel, which became its number-one sales channel, and developed blends such as its Korean BBQ rub. He also helped place Spiceology products on national cooking shows.",
+   "roles": [
+    "Executive Director of Culinary Innovation, Spiceology (2023)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/15232-2023-rising-star-tony-reed-blending-culinary-skills-innovative-thinking"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15232-2023-rising-star-tony-reed-blending-culinary-skills-innovative-thinking",
+    "https://www.spokanejournal.com/articles/15339-journal-of-business-selects-its-2023-class-of-rising-stars"
+   ],
+   "note": "The class announcement lists him as senior director of innovations and partnerships; profile says executive director of culinary innovation. Current role not confirmed after 2023."
+  },
+  {
+   "id": "lucas-desgrosellier",
+   "name": "Lucas Desgrosellier",
+   "role": "Founder and CEO of GhoulzTube, Spokane Valley digital media studio; 2025 Rising Star",
+   "summary": "Lucas Desgrosellier, known online as Ghoulz, founded GhoulzTube LLC and has built an audience of more than 3.5 million subscribers and followers, with videos topping 1 billion views. Production runs from a 5,000-square-foot Spokane Valley warehouse, with four full-time employees and 11 long-term subcontractors. The Journal of Business named him a 2025 Rising Star.",
+   "roles": [
+    "Founder and CEO, GhoulzTube LLC"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/17489-lucas-desgrosellier"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17489-lucas-desgrosellier",
+    "https://www.spokanejournal.com/articles/17340-journal-names-its-2025-rising-stars-class"
+   ],
+   "note": "Digital media/creator business rather than software; included as a regional startup."
+  },
+  {
+   "id": "greg-green",
+   "name": "Greg Green",
+   "role": "Telecom entrepreneur; Fatbeam co-founder, now leading Tahoe Network Infrastructure",
+   "summary": "Greg Green co-founded Coeur d'Alene-based fiber company Fatbeam in 2010; it was acquired by Basalt Capital in 2023 for $235 million. He has built fiber networks in Spokane three times, through Fatbeam, OneEighty Networks and Nextlink Communications. His Spokane-based Tahoe Network Infrastructure, with an office at Ignite Northwest, acquires and expands small fiber internet providers.",
+   "roles": [
+    "Leader, Tahoe Network Infrastructure LLC",
+    "Co-founder, Fatbeam (2010)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/16028-catching-up-with-telecom-entrepreneur-greg-green"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16028-catching-up-with-telecom-entrepreneur-greg-green"
+   ]
+  },
+  {
+   "id": "luke-kjar",
+   "name": "Luke Kjar",
+   "role": "Founder of MODE Campus Liberty Lake, home of LaunchPad INW; 2025 Person of Influence",
+   "summary": "Luke (Lucas) Kjar is president and founder of MODE, which turned a 220,000-square-foot building on the Meadowwood Technology Campus in Liberty Lake into a campus with coworking, office suites for tech and other firms, and an academy. In 2024 LaunchPad Inland Northwest moved its headquarters to MODE's LaunchMode coworking space, where 15,000 square feet are dedicated to work with startups. The Journal of Business named him a 2025 Person of Influence.",
+   "roles": [
+    "President and Founder, MODE Campus Liberty Lake (2022-present)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/16699-2025-people-of-influence-lucas-kjar-owner-mode-campus-liberty-lake"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16699-2025-people-of-influence-lucas-kjar-owner-mode-campus-liberty-lake",
+    "https://www.spokanejournal.com/articles/16146-launchpad-inw-moves-headquarters-to-liberty-lake",
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/",
+    "https://www.spokanejournal.com/articles/16617-journal-names-its-25-people-of-influence-in-2025"
+   ]
+  },
+  {
+   "id": "susan-newman",
+   "name": "Susan Newman",
+   "role": "CEO of Integrated Lipid Biofuels, a WSU spinoff",
+   "summary": "Susan Newman is CEO of Integrated Lipid Biofuels, a Washington State University spinoff. GeekWire highlighted her as one of the newcomers fueling Spokane's startup ecosystem, and she spoke on a 2024 LaunchPad Inland Northwest panel in Liberty Lake.",
+   "roles": [
+    "CEO, Integrated Lipid Biofuels"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+   ]
+  },
+  {
+   "id": "jim-morrisroe",
+   "name": "Jim Morrisroe",
+   "role": "CEO of 15Five; Spokane-area newcomer",
+   "summary": "Jim Morrisroe is CEO of 15Five, a performance management platform for HR leaders and managers. GeekWire highlighted him as one of the newcomers to the Spokane region, and he spoke on a 2024 LaunchPad Inland Northwest panel in Liberty Lake.",
+   "roles": [
+    "CEO, 15Five"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+   ]
+  },
+  {
+   "id": "jessica-simpkins",
+   "name": "Jessica Simpkins",
+   "role": "Founder of Let's Build a Community",
+   "summary": "Jessica Simpkins founded the nonprofit Let's Build a Community after moving to Spokane. In 2024 she co-moderated a LaunchPad Inland Northwest panel on strengthening the region's tech ecosystem.",
+   "roles": [
+    "Founder, Let's Build a Community"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+   ]
+  },
+  {
+   "id": "nathan-brown",
+   "name": "Nathan Brown",
+   "role": "Treasury4 co-founder; wrote the 2003 Inland Northwest innovation strategy",
+   "summary": "Nathan Brown is a co-founder of Treasury4, the Spokane financial and treasury data analytics startup based in the Wonder Building. Earlier in his career he wrote a 2003 consulting report laying out a strategic plan for Spokane's innovation economy. LaunchPad Inland Northwest planned in 2024 to revisit and update that report.",
+   "roles": [
+    "Co-founder, Treasury4"
+   ],
+   "companies": [
+    "treasury4"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+   ]
+  },
+  {
+   "id": "mark-pond",
+   "name": "Mark Pond",
+   "role": "Business research librarian who oversees Startup Spokane",
+   "summary": "Mark Pond oversees Startup Spokane at the Spokane Public Library, which offers free coworking and access to business tools such as the Bloomberg Terminal and PitchBook. A business research librarian there since 2006, he has been building out a community business calendar and exploring a local investment platform for Spokane-area investors.",
+   "roles": [
+    "Business Research Librarian, Spokane Public Library (2006-present)",
+    "Lead, Startup Spokane"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/",
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "darby-mclean",
+   "name": "Darby McLean",
+   "role": "CEO of Spiceology",
+   "summary": "Darby McLean is CEO of Spokane-based Spiceology. GeekWire's 2024 tour showed the company's innovations, including customizable automated production lines and nitrogen-dosed spice cans. She was also named among the women leaders in the region's growing C-suite support network.",
+   "roles": [
+    "CEO, Spiceology"
+   ],
+   "companies": [
+    "spiceology"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/notes-from-the-tech-frontier-whats-next-for-innovation-in-spokane-and-the-inland-northwest/",
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "april-needham",
+   "name": "April Needham",
+   "role": "Director of SP3NW, WSU's business incubator in Spokane",
+   "summary": "April Needham directs SP3NW, a Washington State University business incubator that works with several universities. It offers coworking space, wet labs, advisors and coaching to startups.",
+   "roles": [
+    "Director, SP3NW (WSU)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "matt-iversen",
+   "name": "Matt Iversen",
+   "role": "Co-founder of AppRabbit, a Spokane no-code app platform",
+   "summary": "Matt Iversen co-founded AppRabbit, a no-code platform for building custom apps. It raised $500,000 in 2023 from Cowles Ventures and the Kick-Start fund. He has called for a dedicated space where Spokane tech founders can work side by side.",
+   "roles": [
+    "Co-founder, AppRabbit"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "joy-tang",
+   "name": "Joy Tang",
+   "role": "Founder and CEO of Markable AI",
+   "summary": "Joy Tang is founder and CEO of Markable AI, which helps social media creators and influencers automate their workflows. She relocated to Spokane from the Bay Area, and her team spans Spokane, Seattle, the Bay Area and China. GeekWire named her among the women leaders in Spokane's tech community.",
+   "roles": [
+    "Founder and CEO, Markable AI"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/",
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "martin-tobias",
+   "name": "Martin Tobias",
+   "role": "Venture capitalist at Incisive Ventures, based in Spokane",
+   "summary": "Martin Tobias is a longtime Seattle investor, entrepreneur and tech executive who moved to Spokane early in the pandemic and invests through Incisive Ventures. He backs business-to-business software companies worldwide and, as of 2024, had backed three Spokane startups.",
+   "roles": [
+    "Venture Capitalist, Incisive Ventures"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+   ]
+  },
+  {
+   "id": "megan-hulsey",
+   "name": "Megan Hulsey",
+   "role": "Spokane-based VP and business lender at Craft3",
+   "summary": "Megan Hulsey is a Spokane-based vice president and business lender with Craft3, a nonprofit community development financial institution. GeekWire quoted her in 2024 on efforts, including Ignite Northwest's, to engage remote tech workers in the local ecosystem.",
+   "roles": [
+    "Vice President and Business Lender, Craft3"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+   ]
+  },
+  {
+   "id": "mark-harrell",
+   "name": "Mark Harrell",
+   "role": "Founder and CEO of Chapterly, an author software startup",
+   "summary": "Mark Harrell is founder and CEO of Chapterly, founded in 2021, which gives authors tools to design, plan, research, write and publish their books. He moved the startup to Spokane from Austin, and it had more than 2,700 authors as of 2024. He told GeekWire he is increasingly optimistic about hiring engineers in Spokane.",
+   "roles": [
+    "Founder and CEO, Chapterly (2021-present)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+   ]
+  },
+  {
+   "id": "devin-miller",
+   "name": "Devin Miller",
+   "role": "Co-founder and CEO of SecureSave, based in Spokane",
+   "summary": "Devin Miller is co-founder and CEO of SecureSave, a fintech startup that came out of Pioneer Square Labs. He is a former president and COO of Guidant Financial and has led the fully remote company from Spokane since 2022. He has argued that Spokane will grow as successful founders reinvest in the next generation of entrepreneurs.",
+   "roles": [
+    "Co-founder and CEO, SecureSave",
+    "President and COO, Guidant Financial"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+   ]
+  },
+  {
+   "id": "jeff-stockdale",
+   "name": "Jeff Stockdale",
+   "role": "Engineering leader who built F5's Spokane-area hardware team",
+   "summary": "In 1999 F5 recruited Jeff Stockdale to build its hardware business, and he did it in Spokane, drawing on the region's networking hardware talent from companies such as Packet Engines and HP-Agilent. By the time he left seven years later, the team had 75 people. F5 has since grown to about 250 employees in Liberty Lake.",
+   "roles": [
+    "Hardware engineering leader, F5 (from 1999, about seven years)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+   ]
+  },
+  {
+   "id": "steve-lloyd",
+   "name": "Steve Lloyd",
+   "role": "Spokane-based director of operations, trust and safety at Rover",
+   "summary": "Steve Lloyd is Rover's Spokane-based director of operations, trust and safety. The company opened its first Spokane office in 2017, moved to the Wonder Building in 2019, and had about 70 Spokane-area employees in 2024 across legal, IT, product, customer service and trust and safety.",
+   "roles": [
+    "Director of Operations, Trust and Safety, Rover"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/the-hidden-link-between-seattle-and-spokane-tech-companies-find-success-on-both-sides-of-the-state/"
+   ]
+  },
+  {
+   "id": "clint-schroeder",
+   "name": "Clint Schroeder",
+   "role": "Hagadone media executive co-leading a North Idaho startup investment group",
+   "summary": "Clint Schroeder oversees the Hagadone Corporation's media properties across the Northwest and Hawaii. In 2025 he co-launched an investment group with Nick Smoot and Helo Hancock to identify, mentor and back high-growth startups that want to scale in North Idaho. The group launched at a Pitch Day during the Build Summit in Coeur d'Alene.",
+   "roles": [
+    "President and Executive Publisher, Hagadone media properties",
+    "Co-lead, North Idaho startup investment group (2025)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://cdapress.com/news/2025/apr/25/new-investment-group-launches-to-back-scalable-startups-in-north-idaho/"
+    }
+   ],
+   "sources": [
+    "https://cdapress.com/news/2025/apr/25/new-investment-group-launches-to-back-scalable-startups-in-north-idaho/"
+   ]
+  },
+  {
+   "id": "helo-hancock",
+   "name": "Helo Hancock",
+   "role": "Coeur d'Alene Tribe representative in a North Idaho startup investment group",
+   "summary": "Helo Hancock represents the Coeur d'Alene Tribe in a startup investment group launched in 2025 with Nick Smoot and Clint Schroeder to back founders scaling in North Idaho. He said the effort is about homegrown innovation and backing founders who keep their roots in the region.",
+   "roles": [
+    "Co-lead, North Idaho startup investment group, representing the Coeur d'Alene Tribe (2025)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://cdapress.com/news/2025/apr/25/new-investment-group-launches-to-back-scalable-startups-in-north-idaho/"
+    }
+   ],
+   "sources": [
+    "https://cdapress.com/news/2025/apr/25/new-investment-group-launches-to-back-scalable-startups-in-north-idaho/"
+   ]
+  },
+  {
+   "id": "alan-rich",
+   "name": "Alan Rich",
+   "role": "Original Macintosh engineer mentoring founders at the Innovation Collective",
+   "summary": "Alan Rich is a Silicon Valley veteran who worked on the original Macintosh computer with Steve Jobs. He now mentors entrepreneurs at the Innovation Collective (build_ Coeur d'Alene), helping them make products more manufacturable and easier to market.",
+   "roles": [
+    "Mentor, Innovation Collective / build_ Coeur d'Alene"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://cdapress.com/news/2025/feb/16/inside-build_-coeur-dalenes-innovation-collective-where-teen-ceos-and-apple-veterans-reimagine-entreprenuership/"
+    }
+   ],
+   "sources": [
+    "https://cdapress.com/news/2025/feb/16/inside-build_-coeur-dalenes-innovation-collective-where-teen-ceos-and-apple-veterans-reimagine-entreprenuership/"
+   ]
+  },
+  {
+   "id": "alisha-benson",
+   "name": "Alisha Benson",
+   "role": "CEO of Greater Spokane Incorporated",
+   "summary": "Alisha Benson has spent 18 years at Greater Spokane Incorporated and became its CEO in 2019. GSI is the region's combined chamber of commerce and economic development council. She was named a 2026 Person of Influence by the Journal of Business, and she is a past Journal Rising Star.",
+   "roles": [
+    "CEO, Greater Spokane Incorporated (2019-present)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/17907-2026-people-of-influence-alisha-benson-greater-spokane-inc-ceo"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17907-2026-people-of-influence-alisha-benson-greater-spokane-inc-ceo",
+    "https://www.spokanejournal.com/articles/16193-2024-journal-of-business-rising-stars"
+   ]
+  },
+  {
+   "id": "kelly-fukai",
+   "name": "Kelly Fukai",
+   "role": "Spokane-based CEO of the Washington Technology Industry Association",
+   "summary": "Kelly Fukai of Spokane joined the Washington Technology Industry Association in 2022, became COO in April 2024, and took over as CEO on Jan. 1, 2025. WTIA represents about 1,000 technology companies statewide. She has served on boards including WSU Spokane Advisory and the Greater Spokane Valley Chamber, and was named a 2025 Person of Influence.",
+   "roles": [
+    "CEO, Washington Technology Industry Association (2025-present)",
+    "COO, WTIA (2024)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/16685-2025-people-of-influence-washington-technology-industry-association-ceo-kelly-fukui"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16685-2025-people-of-influence-washington-technology-industry-association-ceo-kelly-fukui",
+    "https://www.spokanejournal.com/articles/16617-journal-names-its-25-people-of-influence-in-2025"
+   ]
+  },
+  {
+   "id": "linda-underwood",
+   "name": "Linda Underwood",
+   "role": "Banner Bank SVP; Spokane Angel Alliance board member",
+   "summary": "Linda Underwood is SVP and commercial banking manager at Banner Bank and sits on the Spokane Angel Alliance board. GeekWire named her among the leaders of an emerging support network for women in the C-suite in the Spokane area.",
+   "roles": [
+    "SVP and Commercial Banking Manager, Banner Bank",
+    "Board of Directors, Spokane Angel Alliance"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokaneangelalliance.com"
+    }
+   ],
+   "sources": [
+    "https://www.spokaneangelalliance.com",
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "rick-repp",
+   "name": "Rick Repp",
+   "role": "Witherspoon Brajcich McPhee partner; Ignite Northwest and Spokane Angel Alliance board member",
+   "summary": "Rick Repp is a partner at Witherspoon Brajcich McPhee. He serves on the boards of both Ignite Northwest and the Spokane Angel Alliance, the region's largest angel group, whose members have invested more than $87 million in 84 companies.",
+   "roles": [
+    "Partner, Witherspoon Brajcich McPhee",
+    "Board member, Ignite Northwest",
+    "Board of Directors, Spokane Angel Alliance"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.spokanejournal.com/articles/16432-ignite-northwest-shifts-focus-to-incubating-new-startups"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16432-ignite-northwest-shifts-focus-to-incubating-new-startups",
+    "https://www.spokaneangelalliance.com"
+   ]
+  },
+  {
+   "id": "mike-mcbride",
+   "name": "Mike McBride",
+   "role": "Labor economist and business and industry analyst at the Spokane Workforce Council",
+   "summary": "Mike McBride is the Spokane Workforce Council's business and industry analyst. The council's data tracks the region's tech workforce, including a 13% rise in Spokane County IT jobs from 2018 to 2023. In 2024 he told GeekWire that the rising cost of living is driven largely by housing.",
+   "roles": [
+    "Business and Industry Analyst, Spokane Workforce Council"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Profile",
+     "url": "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/"
+    }
+   ],
+   "sources": [
+    "https://www.geekwire.com/2024/destination-spokane-how-remote-work-and-new-arrivals-are-changing-one-tech-community/",
+    "https://www.geekwire.com/2024/from-timber-to-tech-spokanes-startup-scene-is-ready-for-its-big-breakthrough/"
+   ]
+  },
+  {
+   "id": "pete-chase",
+   "name": "Pete Chase",
+   "role": "CEO and co-founder, EasyStreet Systems",
+   "summary": "Pete Chase co-founded Purcell Systems, the Spokane-area maker of telecom cabinets and enclosures, and led it as president and CEO. He says Purcell had $140 million in revenue when it was sold in 2013. In 2022 he co-founded EasyStreet Systems in Spokane Valley, which makes lightweight, patented composite poles for small cell networks. In 2014 he also launched Columbia International Finance, an EB-5 regional center.",
+   "roles": [
+    "CEO and co-founder, EasyStreet Systems (2022-)",
+    "Founder, Columbia International Finance (2014-)",
+    "President and CEO, Purcell Systems",
+    "Co-founder, Purcell Systems"
+   ],
+   "companies": [],
+   "history": [
+    "purcell-systems"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15671-whats-happening-with-pete-chase",
+    "https://www.spokanejournal.com/articles/12639-purcell-systems-to-lease-additional-space-in-sbip"
+   ]
+  },
+  {
+   "id": "tod-byers",
+   "name": "Tod Byers",
+   "role": "Co-founder and president, Servatron",
+   "summary": "Tod Byers was one of the four founders who started Servatron as a spinoff of Itron in 2000, and he served as its president. Under his leadership the Spokane Valley contract manufacturer earned AS9100 aerospace and ISO 13485 medical certifications and grew to about 170 employees and more than 40 customers worldwide. He and other Servatron principals also founded ClearRF, a maker of cellular signal amplifiers that Siyata Mobile acquired in 2021.",
+   "roles": [
+    "President, Servatron",
+    "Co-founder, ClearRF (2009)",
+    "Co-founder, Servatron (2000)"
+   ],
+   "companies": [],
+   "history": [
+    "servatron"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/3941-servatron-stays-on-growth-track",
+    "https://www.spokanejournal.com/articles/8986-servatron-spawns-new-enterprise",
+    "https://www.spokanejournal.com/articles/1244-canadian-company-acquires-clearrf"
+   ]
+  },
+  {
+   "id": "steven-tabacek",
+   "name": "Steven Tabacek",
+   "role": "Co-founder, RiskLens; founder, IT-Lifeline",
+   "summary": "Steven Tabacek founded IT-Lifeline, a Spokane data backup and vaulting company that he sold to Rentsys Recovery Systems in 2013. In 2011 he and Jack Jones co-founded the cyber risk software company RiskLens, which he led as president. RiskLens stayed in Spokane, hired engineers from local universities, and by 2018 counted 40 Fortune 500 companies among its clients.",
+   "roles": [
+    "President and co-founder, RiskLens (2011-)",
+    "Founder, president and CEO, IT-Lifeline (c. 2003-2013)"
+   ],
+   "companies": [],
+   "history": [
+    "risklens"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/4336-spokane-cyber-risk-company-hits-its-stride",
+    "https://www.spokanejournal.com/articles/3825-risklens-secures-5-million-in-new-capital",
+    "https://www.spokanejournal.com/articles/3377-spokane-cybersecurity-provider-reports-sales-client-surge",
+    "https://www.spokanejournal.com/articles/13302-tiny-it-lifeline-grows-by-backing-up-big-boys"
+   ]
+  },
+  {
+   "id": "jack-jones",
+   "name": "Jack Jones",
+   "role": "Creator of FAIR; co-founder, RiskLens",
+   "summary": "Jack Jones developed FAIR, a method for measuring and managing cyber risk in business terms, and co-founded RiskLens in Spokane in 2011 to build software on it. He was previously chief information security officer at Nationwide Mutual Insurance and served as RiskLens' executive vice president of research and development. When Safe Security acquired RiskLens in 2023, he joined Safe as chief research scientist and continued as chairman of the FAIR Institute.",
+   "roles": [
+    "Chief research scientist, Safe Security (2023-)",
+    "Chairman, FAIR Institute",
+    "EVP of research and development and co-founder, RiskLens (2011-2023)",
+    "Chief information security officer, Nationwide Mutual Insurance"
+   ],
+   "companies": [],
+   "history": [
+    "risklens"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15291-risklens-acquired-by-california-company",
+    "https://www.spokanejournal.com/articles/4336-spokane-cyber-risk-company-hits-its-stride"
+   ]
+  },
+  {
+   "id": "wayne-williams",
+   "name": "Wayne Williams",
+   "role": "Former president and CEO, Telect; business coach and advisor",
+   "summary": "Wayne Williams was Telect's first employee when the company started in 1982. He became president in 1994 and later CEO, and led the Liberty Lake telecom equipment maker until after Amphenol acquired it in 2017. He now coaches entrepreneurs and advises family-owned businesses on succession and preparing for a sale. He also hosts the podcast Grab Another Gear.",
+   "roles": [
+    "Business coach and advisor; host, Grab Another Gear podcast",
+    "President and CEO, Telect (president from 1994)",
+    "First employee, Telect (1982)"
+   ],
+   "companies": [],
+   "history": [
+    "telect"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15829-catching-up-with-former-telect-ceo-wayne-williams",
+    "https://spokesman.com/stories/2017/jul/26/telect-history",
+    "https://www.spokanejournal.com/articles/2668-icons-bill-and-judi-williams-telect-founders-build-business-for-the-generations"
+   ]
+  },
+  {
+   "id": "bill-williams",
+   "name": "Bill Williams",
+   "role": "Co-founder, Telect",
+   "summary": "Bill Williams co-founded Telect in Spokane Valley in 1982 to design, build and sell telecom products for the independent carriers that emerged after the Bell breakup. He led sales and product development and served as chairman and CEO. By 2000 Telect operated in four countries with more than 2,000 employees. He was named to the Journal of Business' first class of Business Icons.",
+   "roles": [
+    "Chairman and CEO, Telect",
+    "Co-founder, Telect (1982)",
+    "Vari-Tronics"
+   ],
+   "companies": [],
+   "history": [
+    "telect"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2668-icons-bill-and-judi-williams-telect-founders-build-business-for-the-generations",
+    "https://spokesman.com/stories/2017/jul/26/telect-history"
+   ]
+  },
+  {
+   "id": "judi-williams",
+   "name": "Judi Williams",
+   "role": "Co-founder, Telect",
+   "summary": "Judi Williams co-founded Telect in 1982 and ran its accounting and human resources as the company grew to 30 employees and $4 million in sales by 1984. She later led Telect's community involvement and served on Whitworth University's board of trustees. She was named to the Journal of Business' first class of Business Icons.",
+   "roles": [
+    "Trustee, Whitworth University",
+    "Co-founder; accounting and HR lead, Telect (1982)"
+   ],
+   "companies": [],
+   "history": [
+    "telect"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2668-icons-bill-and-judi-williams-telect-founders-build-business-for-the-generations",
+    "https://spokesman.com/stories/2017/jul/26/telect-history"
+   ]
+  },
+  {
+   "id": "spencer-williams",
+   "name": "Spencer Williams",
+   "role": "General manager, Amphenol Network Solutions",
+   "summary": "Spencer Williams moved through product, business development and sales leadership roles at Telect. In November 2018 he became general manager of Amphenol Telect, which became Amphenol Network Solutions in Liberty Lake. At 29 he was the youngest of Amphenol's more than 100 general managers, and the Journal of Business named him a 2019 Rising Star.",
+   "roles": [
+    "General manager, Amphenol Network Solutions (2018-)",
+    "VP of sales, marketing and product, Telect",
+    "Fiber optics product manager, Telect"
+   ],
+   "companies": [
+    "amphenol-network-solutions"
+   ],
+   "history": [
+    "telect"
+   ],
+   "links": [
+    {
+     "label": "Amphenol Network Solutions",
+     "url": "https://amphenol-ns.com"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2281-2019-rising-stars-spencer-williams",
+    "https://www.spokanejournal.com/articles/15829-catching-up-with-former-telect-ceo-wayne-williams"
+   ]
+  },
+  {
+   "id": "matt-frey",
+   "name": "Matt Frey",
+   "role": "Former president and COO, World Wide Packets",
+   "summary": "Matt Frey was president and chief operating officer of World Wide Packets, the Spokane Valley carrier Ethernet company that Ciena acquired in 2008 for about $296 million. After the deal he became a Spokane-based senior vice president with Ciena and committed to keeping and growing the engineering operation in Spokane.",
+   "roles": [
+    "Senior vice president, Ciena (2008)",
+    "President and COO, World Wide Packets"
+   ],
+   "companies": [],
+   "history": [
+    "world-wide-packets"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/11703-world-wide-packets-will-remain-here"
+   ],
+   "note": "Ciena role is as of 2008; current role not sourced."
+  },
+  {
+   "id": "steve-gevurtz",
+   "name": "Steve Gevurtz",
+   "role": "Co-founder and former CEO, Itronix; sculptor",
+   "summary": "Steve Gevurtz co-founded Itronix, the Spokane maker of rugged field computers that Itron spun off in the early 1990s. He led it as CEO until it had about 400 employees. In retirement he built a second career as a bronze sculptor, with public commissions that include works for the Village at Regal Pond and the Coeur d'Alene library.",
+   "roles": [
+    "Sculptor, A Moment in Time Fine Arts",
+    "CEO and founding officer, Itronix"
+   ],
+   "companies": [],
+   "history": [
+    "itronix"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/12263-sculpting-a-new-career"
+   ]
+  },
+  {
+   "id": "bassem-bejjani",
+   "name": "Bassem Bejjani",
+   "role": "Co-founder, Signature Genomic Laboratories",
+   "summary": "Dr. Bassem Bejjani co-founded Signature Genomic Laboratories in Spokane with Lisa Shaffer in 2003, after the two left Baylor College of Medicine. He served as its chief medical officer. Signature was the first lab to offer microarray-based diagnostic testing for people with developmental disabilities, and PerkinElmer acquired it in 2010 for $90 million.",
+   "roles": [
+    "Chief medical officer and co-founder, Signature Genomic Laboratories (2003-2010)",
+    "Medical director, cytogenetics lab, Baylor College of Medicine"
+   ],
+   "companies": [],
+   "history": [
+    "signature-genomics"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.labmanager.com/perkinelmer-enters-into-agreement-to-acquire-signature-genomic-laboratories-19714",
+    "https://www.spokanejournal.com/articles/11558-biotech-concern-pushes-frontiers-signature-genomic-expects"
+   ]
+  },
+  {
+   "id": "jen-snell",
+   "name": "Jen Snell",
+   "role": "Marketing leader; formerly Next IT and Verint",
+   "summary": "Jen Snell joined Next IT in its startup days, built its marketing function and stayed for 12 years, becoming vice president of product marketing for Verint's intelligent self-service unit after Verint acquired Next IT. She worked on Next IT's AI health coach and was its 2014 Innovator of the Year. The Journal of Business named her a 2018 Rising Star, and by 2022 she was senior vice president of marketing at AI company Babel Street.",
+   "roles": [
+    "SVP of marketing, Babel Street (2022)",
+    "VP of product marketing, Verint (2017-)",
+    "Marketing lead, Next IT (c. 2006-2017)"
+   ],
+   "companies": [],
+   "history": [
+    "next-it"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2959-2018-rising-stars-jen-snell",
+    "https://www.spokanejournal.com/articles/480-journal-names-2022-class-of-rising-stars"
+   ],
+   "note": "Most recent sourced role is from 2022."
+  },
+  {
+   "id": "ryan-cameron",
+   "name": "Ryan Cameron",
+   "role": "Former CEO, Rohinni",
+   "summary": "Ryan Cameron became CEO of Rohinni in 2021 after 27 years at ON Semiconductor, where he was vice president and general manager of the industrial and offline power division. He moved the mini LED placement company to Liberty Lake, nearly tripling its lab space. He also led the launch of its r/series placement machine through BOE Pixy, a joint venture with BOE Technology Group.",
+   "roles": [
+    "CEO, Rohinni (2021-)",
+    "VP and GM, industrial and offline power division, ON Semiconductor"
+   ],
+   "companies": [],
+   "history": [
+    "rohinni"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1085-rohinni-hires-new-ceo-plans-move-to-liberty-lake",
+    "https://www.spokanejournal.com/articles/256-what-s-happening-with-led-tech-maker-rohinni"
+   ]
+  },
+  {
+   "id": "nick-mclain",
+   "name": "Nick McLain",
+   "role": "Co-founder, Doorsey; founder, OddJobbers",
+   "summary": "Nick McLain co-founded OddJobbers as a Gonzaga student in 2018. The Spokane startup matched college students with odd jobs, and nearly 2,000 students had completed jobs through it by 2020. In 2021 he joined Jordan Allen and Matt Melville to launch Ruumr, the home-bidding platform later renamed Doorsey, which raised $4.1 million in seed funding.",
+   "roles": [
+    "Co-founder, Doorsey (Ruumr) (2021-)",
+    "CEO and co-founder, OddJobbers (2018-)"
+   ],
+   "companies": [],
+   "history": [
+    "doorsey"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/858-doorsey-raises-capital-to-move-past-beta-phase",
+    "https://www.spokanejournal.com/articles/1159-stay-alfred-founder-forms-new-venture",
+    "https://www.spokanejournal.com/articles/1762-oddjobbers-captures-attention-of-vc-community"
+   ]
+  },
+  {
+   "id": "matt-gerber",
+   "name": "Matt Gerber",
+   "role": "Former CEO, Rohinni and IT-Lifeline",
+   "summary": "Matt Gerber was vice president of sales and marketing at Itronix until 2006 and served on the team that reviewed acquisition bids for the company. He later became CEO of IT-Lifeline in Liberty Lake and then CEO of Rohinni, leaving in 2021 to join an Ontario-based web-hosting company.",
+   "roles": [
+    "Ontario-based web-hosting company (2021-)",
+    "CEO, Rohinni (until 2021)",
+    "CEO, IT-Lifeline (2013)",
+    "VP of sales and marketing, Itronix (until 2006)"
+   ],
+   "companies": [],
+   "history": [
+    "itronix",
+    "rohinni"
+   ],
+   "links": [],
+   "sources": [
+    "https://spokesman.com/stories/2013/may/02/era-of-itronix-comes-to-an-end",
+    "https://www.spokanejournal.com/articles/1085-rohinni-hires-new-ceo-plans-move-to-liberty-lake"
+   ]
+  },
+  {
+   "id": "dave-whitehead",
+   "name": "Dave Whitehead",
+   "role": "President and CEO, Schweitzer Engineering Laboratories (Pullman)",
+   "summary": "Dave Whitehead joined Schweitzer Engineering Laboratories in 1994 as a hardware engineer and led its research and development division for more than a decade before becoming chief operating officer and then CEO. In January 2025 he added the title of president of the Pullman-based, employee-owned power-grid protection company. In 2026 he was named to the Federal Reserve Bank of San Francisco's Twelfth District Economic Advisory Council.",
+   "roles": [
+    "President and CEO, Schweitzer Engineering Laboratories (president since 2025)",
+    "Chief Operating Officer, Schweitzer Engineering Laboratories",
+    "Research and development lead, Schweitzer Engineering Laboratories",
+    "Hardware Engineer, Schweitzer Engineering Laboratories (from 1994)"
+   ],
+   "companies": [
+    "schweitzer-engineering-laboratories"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "SEL",
+     "url": "https://selinc.com"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16701-schweitzer-engineering-labs-makes-leadership-changes",
+    "https://www.spokesman.com/stories/2026/jan/29/schweitzer-engineering-president-named-to-fed-advi/"
+   ]
+  },
+  {
+   "id": "edmund-o-schweitzer-iii",
+   "name": "Edmund O. Schweitzer III",
+   "role": "Founder, Schweitzer Engineering Laboratories (Pullman)",
+   "summary": "Dr. Edmund O. Schweitzer III founded Schweitzer Engineering Laboratories, the 100 percent employee-owned Pullman company that has made power-system protection, automation and control products in the United States since 1984. In 2025 he handed the president role to Dave Whitehead and took the formal title of founder, saying he wanted to contribute more as a mentor, inventor, collaborator and teacher.",
+   "roles": [
+    "Founder, Schweitzer Engineering Laboratories (1984 to present)",
+    "President, Schweitzer Engineering Laboratories (until 2025)"
+   ],
+   "companies": [
+    "schweitzer-engineering-laboratories"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "SEL",
+     "url": "https://selinc.com"
+    }
+   ],
+   "sources": [
+    "https://selinc.com/company/about/",
+    "https://www.spokanejournal.com/articles/16701-schweitzer-engineering-labs-makes-leadership-changes"
+   ]
+  },
+  {
+   "id": "joey-nestegard",
+   "name": "Joey Nestegard",
+   "role": "Executive Vice President, Schweitzer Engineering Laboratories (Pullman)",
+   "summary": "Joey Nestegard joined Schweitzer Engineering Laboratories in 2002 as a finance professional and was named chief business and financial officer in 2017. In January 2025 he became the company's executive vice president, and he managed SEL's transition to 100 percent employee ownership.",
+   "roles": [
+    "Executive Vice President, Schweitzer Engineering Laboratories (2025 to present)",
+    "Chief Business and Financial Officer, Schweitzer Engineering Laboratories (2017 to 2025)",
+    "Finance, Schweitzer Engineering Laboratories (from 2002)"
+   ],
+   "companies": [
+    "schweitzer-engineering-laboratories"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "SEL",
+     "url": "https://selinc.com"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16701-schweitzer-engineering-labs-makes-leadership-changes"
+   ]
+  },
+  {
+   "id": "bill-roth",
+   "name": "Bill Roth",
+   "role": "Co-founder and CEO, HARDTARGET (Coeur d'Alene)",
+   "summary": "Bill Roth is co-founder and chief executive officer of HARDTARGET, a Coeur d'Alene cybersecurity company that builds digital protection around high-profile individuals and families. He leads the company's strategy, partnerships and entrepreneurial direction.",
+   "roles": [
+    "Co-founder and CEO, HARDTARGET"
+   ],
+   "companies": [
+    "hardtarget"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "HARDTARGET",
+     "url": "https://hardtarget.ai"
+    }
+   ],
+   "sources": [
+    "https://hardtarget.ai/about"
+   ]
+  },
+  {
+   "id": "anwar-visram",
+   "name": "Anwar Visram",
+   "role": "Co-founder and Chief Security Officer, HARDTARGET (Coeur d'Alene)",
+   "summary": "Anwar Visram is co-founder and chief security officer of HARDTARGET in Coeur d'Alene. He leads the company's cybersecurity direction and operational oversight, bringing threat-intelligence judgment to client protection.",
+   "roles": [
+    "Co-founder and Chief Security Officer, HARDTARGET"
+   ],
+   "companies": [
+    "hardtarget"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "HARDTARGET",
+     "url": "https://hardtarget.ai"
+    }
+   ],
+   "sources": [
+    "https://hardtarget.ai/about"
+   ]
+  },
+  {
+   "id": "sarah-gerdes",
+   "name": "Sarah Gerdes",
+   "role": "Co-founder and COO, Incluud (Coeur d'Alene)",
+   "summary": "Sarah Gerdes is co-founder and chief operating officer of Incluud, leading its business development, alliances and go-to-market work. She is known for business partnerships with companies such as Microsoft, IBM, HBO and Amazon, and has helped facilitate more than $500 million in capital raises.",
+   "roles": [
+    "Co-founder and COO, Incluud"
+   ],
+   "companies": [
+    "incluud"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Incluud",
+     "url": "https://incluud.com"
+    }
+   ],
+   "sources": [
+    "https://incluud.com/about"
+   ]
+  },
+  {
+   "id": "steve-starner",
+   "name": "Steve Starner",
+   "role": "CEO, Continuous Composites (Coeur d'Alene)",
+   "summary": "Steve Starner is CEO of Continuous Composites, the Coeur d'Alene company behind CF3D continuous-fiber 3D printing. He leads its growth and strategic direction, focusing on scaling additive manufacturing and composites for aerospace and defense.",
+   "roles": [
+    "CEO, Continuous Composites"
+   ],
+   "companies": [
+    "continuous-composites"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Continuous Composites",
+     "url": "https://www.continuouscomposites.com"
+    }
+   ],
+   "sources": [
+    "https://www.continuouscomposites.com/company/team/"
+   ]
+  },
+  {
+   "id": "julian-guthrie",
+   "name": "Julian Guthrie",
+   "role": "Founder and CEO, Alphy (Coeur d'Alene)",
+   "summary": "Julian Guthrie is the founder and CEO of Alphy, a Coeur d'Alene AI startup whose HarmCheck tool flags harmful workplace language in real time. A Pulitzer Prize-nominated journalist who spent two decades at the San Francisco Chronicle and bestselling author of 'Alpha Girls', she built Alphy with backing from investors including Microsoft CTO Kevin Scott and Jim Goetz.",
+   "roles": [
+    "Founder and CEO, Alphy (founded 2021)",
+    "Reporter, San Francisco Chronicle"
+   ],
+   "companies": [
+    "alphy"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Alphy",
+     "url": "https://alphyco.com"
+    }
+   ],
+   "sources": [
+    "https://cdapress.com/news/2025/apr/13/journalism-ai-and-building-a-better-future-lessons-from-local-innovator-julian-guthrie/"
+   ]
+  },
+  {
+   "id": "shawn-swanby",
+   "name": "Shawn Swanby",
+   "role": "CEO, Ednetics (Post Falls)",
+   "summary": "Shawn Swanby is chief executive officer of Ednetics, the Post Falls technology firm that has served K-12 schools, higher education, government and libraries for more than 25 years with networking, data center, cybersecurity and community-network solutions.",
+   "roles": [
+    "CEO, Ednetics"
+   ],
+   "companies": [
+    "ednetics"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Ednetics",
+     "url": "https://www.ednetics.com"
+    }
+   ],
+   "sources": [
+    "https://www.ednetics.com/about/"
+   ]
+  },
+  {
+   "id": "tom-deitrich",
+   "name": "Tom Deitrich",
+   "role": "President and CEO, Itron (Liberty Lake)",
+   "summary": "Tom Deitrich has led Liberty Lake-based Itron as president and CEO since August 2019, after joining in 2015 as executive vice president and COO. He shaped the company's innovation, product and delivery strategies, and in July 2026 reported record gross margin for the quarter.",
+   "roles": [
+    "President and CEO, Itron (2019 to present)",
+    "Executive Vice President and COO, Itron (2015 to 2019)"
+   ],
+   "companies": [
+    "itron"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Itron",
+     "url": "https://www.itron.com"
+    }
+   ],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000780571/000117184326004912/exh_991.htm",
+    "https://na.itron.com/w/itron-names-tom-deitrich-president-and-chief-executive-officer"
+   ],
+   "note": "Itron is headquartered in Liberty Lake; the sources do not say where he personally is based."
+  },
+  {
+   "id": "brett-larsen",
+   "name": "Brett Larsen",
+   "role": "President and CEO, Key Tronic (Spokane Valley)",
+   "summary": "Brett Larsen has been president and CEO of Key Tronic, the Spokane Valley contract manufacturer, since July 2024. He spent most of two decades in the company's finance leadership, serving as executive vice president of administration, CFO and treasurer from 2015 to 2024. He is a certified public accountant with accounting degrees from Brigham Young University.",
+   "roles": [
+    "President and CEO, Key Tronic (2024 to present)",
+    "EVP of Administration, CFO and Treasurer, Key Tronic (2015 to 2024)",
+    "VP of Finance and Controller, Key Tronic (2010 to 2015)",
+    "CFO, FLSmidth Spokane (2008 to 2010)"
+   ],
+   "companies": [
+    "key-tronic"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Key Tronic",
+     "url": "https://www.keytronic.com"
+    }
+   ],
+   "sources": [
+    "https://www.keytronic.com/about-us/our-team/"
+   ]
+  },
+  {
+   "id": "monte-larsen",
+   "name": "Monte Larsen",
+   "role": "CEO, Proto Technologies (Liberty Lake)",
+   "summary": "Monte Larsen is chief executive officer of Proto Technologies, the Liberty Lake rapid prototyping and manufacturing shop that is AS9100 and ISO 9001 certified and serves aerospace customers.",
+   "roles": [
+    "CEO, Proto Technologies"
+   ],
+   "companies": [
+    "proto-technologies"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Proto Technologies",
+     "url": "https://prototech.com"
+    }
+   ],
+   "sources": [
+    "https://prototech.com/about-us/"
+   ]
+  },
+  {
+   "id": "brock-kowalchuk",
+   "name": "Brock Kowalchuk",
+   "role": "Co-founder and CFO, BuyWander (Spokane Valley)",
+   "summary": "Brock Kowalchuk is co-founder and chief financial officer of BuyWander, the Spokane Valley online auction and liquidation marketplace.",
+   "roles": [
+    "Co-founder and CFO, BuyWander"
+   ],
+   "companies": [
+    "buywander"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "BuyWander",
+     "url": "https://buywander.com"
+    }
+   ],
+   "sources": [
+    "https://buywander.com/about"
+   ]
+  },
+  {
+   "id": "deb-gracio",
+   "name": "Deb Gracio",
+   "role": "Director, Pacific Northwest National Laboratory (Richland)",
+   "summary": "Deb Gracio is director of Pacific Northwest National Laboratory, leading its $1.7 billion research budget and 6,000 staff. Over more than 35 years at PNNL she helped launch two DOE Office of Science user facilities and pioneered data-intensive methods across science and national security. She holds electrical engineering degrees from Washington State University and is a fellow of the Washington State Academy of Sciences and AAAS.",
+   "roles": [
+    "Director, Pacific Northwest National Laboratory",
+    "Researcher and leader, PNNL (35+ years)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "PNNL profile",
+     "url": "https://www.pnnl.gov/people/deb-gracio"
+    }
+   ],
+   "sources": [
+    "https://www.pnnl.gov/people/deb-gracio"
+   ],
+   "note": "Current role taken from PNNL's profile page as fetched in October 2026."
+  },
+  {
+   "id": "karl-dye",
+   "name": "Karl Dye",
+   "role": "President and CEO, TRIDEC (Tri-Cities)",
+   "summary": "Karl Dye is president and CEO of the Tri-City Development Council (TRIDEC), the Kennewick-based economic development organization that helps businesses grow, connect and locate in the Tri-Cities, with target sectors including energy.",
+   "roles": [
+    "President and CEO, TRIDEC"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "TRIDEC",
+     "url": "https://www.tridec.org"
+    }
+   ],
+   "sources": [
+    "https://www.tridec.org/about-tridec/our-staff/"
+   ],
+   "note": "Current role taken from TRIDEC's staff page as fetched in October 2026."
+  },
+  {
+   "id": "erik-ralston",
+   "name": "Erik Ralston",
+   "role": "Co-founder and CTO, Soundbite.ai; co-founder, Fuse (Richland)",
+   "summary": "Erik Ralston is co-founder and CTO of Soundbite.ai, a short-form communication platform for Microsoft 365 with more than 40 corporate clients and nearly 200,000 users. He co-founded Fuse, a business and community accelerator in Richland, where he has mentored for years. Earlier he was U.S. technical leader for the Australian startup LiveTiles, and he holds a computer science degree from Washington State University.",
+   "roles": [
+    "Co-founder and CTO, Soundbite.ai (2020 to present)",
+    "Co-founder and mentor, Fuse (Richland)",
+    "U.S. Technical Leader, LiveTiles (from 2015)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [
+    {
+     "label": "Journal of Business profile",
+     "url": "https://www.tricitiesbusinessnews.com/articles/ralston"
+    }
+   ],
+   "sources": [
+    "https://www.tricitiesbusinessnews.com/articles/ralston"
+   ],
+   "note": "Most recent source is August 2024."
   }
  ]
 }

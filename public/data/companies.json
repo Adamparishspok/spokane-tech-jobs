@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-04T16:21:42.740Z",
+  "generated": "2026-10-09T06:02:43.857Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "companies": [
     {
@@ -1162,6 +1162,27 @@
       "industry": "Marketing & design"
     },
     {
+      "id": "enverus",
+      "name": "Enverus",
+      "tagline": "Energy-dedicated SaaS and analytics company",
+      "about": "Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software — distribution, substation and broadband tools on AutoCAD, Inventor and Revit — and is hiring for that team in Spokane.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "enverus.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Data & analytics"
+    },
+    {
       "id": "exceptionull-games",
       "name": "ExceptioNULL Games",
       "tagline": "Independent game developer making mobile and web games, including the boxing games Election Year Knockout and Knockout 2",
@@ -1601,6 +1622,27 @@
       "city": "Spokane",
       "state": "WA",
       "industry": "Health tech"
+    },
+    {
+      "id": "haiwave",
+      "name": "HAIWAVE",
+      "tagline": "Builds an agentic supply chain protocol",
+      "about": "Builds an agentic supply chain protocol: each company's AI agent coordinates with its trading partners' agents across the company boundary, with sensitive operational data handled in a cryptographic clean room.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "haiwave.ai",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Logistics"
     },
     {
       "id": "haploos",

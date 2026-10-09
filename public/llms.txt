@@ -68,6 +68,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Empire Airlines](https://spokanetechjobs.com/companies/empire-airlines.html): Regional airline and heavy aircraft maintenance operation at Coeur d'Alene Airport, which has also developed agricultural drone operations
 - [Encoder Products Company](https://spokanetechjobs.com/companies/encoder-products-company.html): Designs and manufactures incremental and absolute rotary encoders for motion control, from its Sagle headquarters
 - [Enleaf](https://spokanetechjobs.com/companies/enleaf.html): Digital marketing agency doing SEO, PPC and web design
+- [Enverus](https://spokanetechjobs.com/companies/enverus.html): Energy-dedicated SaaS and analytics company
 - [ExceptioNULL Games](https://spokanetechjobs.com/companies/exceptionull-games.html): Independent game developer making mobile and web games, including the boxing games Election Year Knockout and Knockout 2
 - [Executech](https://spokanetechjobs.com/companies/executech.html): Managed IT services and IT support provider; this is its Spokane office
 - [F5](https://spokanetechjobs.com/companies/f5.html): Application delivery and security: load balancing, API security, fraud prevention and zero-trust access for multicloud applications
@@ -89,6 +90,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Gravity Jack](https://spokanetechjobs.com/companies/gravity-jack.html): Augmented and virtual reality studio that builds AR/VR experiences, mobile apps and websites for clients
 - [Ground Force Worldwide](https://spokanetechjobs.com/companies/ground-force-worldwide.html): Engineers mining support equipment, including water trucks, fuel and lube bodies, dump bodies and cable-handling systems, from an 80,000 sq ft Post Falls factory
 - [H-Source](https://spokanetechjobs.com/companies/h-source.html): Runs an online marketplace where hospitals and surgery centers buy and sell surplus medical supplies, devices and equipment with each other
+- [HAIWAVE](https://spokanetechjobs.com/companies/haiwave.html): Builds an agentic supply chain protocol
 - [Haploos](https://spokanetechjobs.com/companies/haploos.html): Virtual-card and payment services for government agencies and public housing authorities
 - [HardTarget](https://spokanetechjobs.com/companies/hardtarget.html): Cybersecurity governance for pro athletes, entertainers, high-net-worth families and family offices, taught through gamified learning
 - [Hatch Advertising](https://spokanetechjobs.com/companies/hatch-advertising.html): Advertising agency doing traditional and digital advertising, graphic and website design, and event marketing
