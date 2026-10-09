@@ -3,7 +3,7 @@
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
 Generated: 2026-10-09
-Companies: 180. Open roles: 116.
+Companies: 179. Open roles: 116.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -2208,19 +2208,6 @@ Website: vaagentimbers.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/vaagen-timbers.html
-
-## Vega Cloud
-
-Cloud cost optimization and automation software for multi-cloud environments.
-
-Industry: Developer tools
-District: Liberty Lake
-Address: 2780 N Eagle Ln, Liberty Lake, WA 99019
-Website: vegacloud.io
-Phone: (855) 701-8342
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/vega-cloud.html
 
 ## Wagstaff
 

@@ -1309,16 +1309,16 @@
   {
    "id": "kris-bliesner",
    "name": "Kris Bliesner",
-   "role": "Co-founder & CEO, Vega Cloud",
-   "summary": "Kris Bliesner leads Vega Cloud, a Liberty Lake cloud automation and optimization company that he launched with former colleagues. He previously co-founded the Liberty Lake cloud-computing company 2nd Watch. The Spokane Journal of Business named him one of its 2025 People of Influence. He holds a B.S. in computer science from Eastern Washington University.",
+   "role": "Co-founder, Vega Cloud and 2nd Watch",
+   "summary": "Co-founded Liberty Lake cloud-computing company 2nd Watch in 2010 and served as its CTO. In 2020 he and five former 2nd Watch colleagues started Vega Cloud, a FinOps software company he led as CEO, raising $2.3M and then a $9M round and growing it to 30 people. The Spokane Journal of Business named him one of its 2025 People of Influence. He holds a B.S. in computer science from Eastern Washington University.",
    "roles": [
-    "Co-founder & CEO, Vega Cloud",
-    "Co-founder, 2nd Watch"
+    "Co-founder & CEO, Vega Cloud (2020–2026)",
+    "Co-founder & CTO, 2nd Watch (2010–2017)"
    ],
-   "companies": [
+   "companies": [],
+   "history": [
     "vega-cloud"
    ],
-   "history": [],
    "links": [
     {
      "label": "Spokane Journal profile",
@@ -1326,7 +1326,9 @@
     }
    ],
    "sources": [
-    "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner"
+    "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner",
+    "https://www.spokanejournal.com/articles/1699-former-2nd-watch-colleagues-start-vega",
+    "https://www.spokanejournal.com/articles/338-vega-cloud-completes-9m-funding-round"
    ]
   },
   {
@@ -3200,6 +3202,25 @@
     "https://www.tricitiesbusinessnews.com/articles/ralston"
    ],
    "note": "Most recent source is August 2024."
+  },
+  {
+   "id": "jason-foster",
+   "name": "Jason Foster",
+   "role": "Founding team, Vega Cloud",
+   "summary": "One of the former 2nd Watch colleagues who started Vega Cloud in Liberty Lake in 2020, where he served as cloud strategy lead across sales, onboarding and product strategy.",
+   "roles": [
+    "Cloud strategy lead, Vega Cloud (2020)",
+    "2nd Watch"
+   ],
+   "companies": [],
+   "history": [
+    "vega-cloud"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1699-former-2nd-watch-colleagues-start-vega"
+   ],
+   "note": "The only source is from 2020; what he does now is not sourced."
   }
  ]
 }

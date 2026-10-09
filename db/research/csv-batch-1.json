@@ -254,25 +254,6 @@
         "https://www.medcurity.com/contact",
         "https://www.spokanejournal.com/articles/1817-medcurity-plans-to-add-staff-move"
       ]
-    },
-    {
-      "name": "Vega Cloud",
-      "website": "vegacloud.io",
-      "address": "2780 N Eagle Ln",
-      "city": "Liberty Lake",
-      "state": "WA",
-      "zip": "99019",
-      "district": "liberty-lake",
-      "lng": -117.081732,
-      "lat": 47.68139,
-      "phone": "(855) 701-8342",
-      "founded": null,
-      "headcount": null,
-      "what": "Cloud cost optimization and automation software for multi-cloud environments.",
-      "sources": [
-        "https://www.vegacloud.io/",
-        "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner"
-      ]
     }
   ]
 }

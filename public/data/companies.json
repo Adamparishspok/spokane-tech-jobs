@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-09T06:02:43.857Z",
+  "generated": "2026-10-09T07:08:46.869Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "companies": [
     {
@@ -3596,27 +3596,6 @@
       "city": "Colville",
       "state": "WA",
       "industry": "Advanced manufacturing"
-    },
-    {
-      "id": "vega-cloud",
-      "name": "Vega Cloud",
-      "tagline": "Cloud cost optimization and automation software for multi-cloud environments",
-      "about": "Cloud cost optimization and automation software for multi-cloud environments.",
-      "headcount": null,
-      "founded": null,
-      "stage": null,
-      "workplace": null,
-      "address": "2780 N Eagle Ln",
-      "zip": "99019",
-      "lng": -117.081732,
-      "lat": 47.68139,
-      "website": "vegacloud.io",
-      "phone": "(855) 701-8342",
-      "logo_url": "/logos/vega-cloud.png",
-      "district": "Liberty Lake",
-      "city": "Liberty Lake",
-      "state": "WA",
-      "industry": "Developer tools"
     },
     {
       "id": "wagstaff",

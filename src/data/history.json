@@ -1,6 +1,6 @@
 {
  "_about": "Spokane-area tech companies that were acquired (exits) or shut down (the graveyard), researched from public sources 2026-10-02. Every entry carries its sources. A founding year nobody published is null, and so is an end year nobody published. lng/lat are present only where a street address was sourced. district is the area the company was in, from its sourced city or neighbourhood; an entry without lng/lat is drawn at that area's centre and labelled as approximate.",
- "_excluded": "2nd Watch (Liberty Lake; now part of Ollion) — current structure only sourced from aggregators. Pacinian — Coeur d'Alene, outside the map. Triumph Composite Systems — wind-down year not sourced. Vega Cloud — in receivership in 2026, which is not the same as closed.",
+ "_excluded": "2nd Watch (Liberty Lake; now part of Ollion) — current structure only sourced from aggregators. Pacinian — Coeur d'Alene, outside the map. Triumph Composite Systems — wind-down year not sourced.",
  "companies": [
   {
    "id": "stay-alfred",
@@ -343,6 +343,29 @@
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0000817720/000119312512449129/d415185d10q.htm",
     "Directory owner, 2026-10-03: co-founders"
+   ]
+  },
+  {
+   "id": "vega-cloud",
+   "name": "Vega Cloud",
+   "kind": "closed",
+   "founded": 2020,
+   "year": 2026,
+   "place": "Liberty Lake",
+   "district": "liberty-lake",
+   "lng": -117.081732,
+   "lat": 47.68139,
+   "what": "FinOps software that automated cloud cost optimization for multi-cloud environments, started in April 2020 by Kris Bliesner and five colleagues from 2nd Watch.",
+   "outcome": "Stopped operating in January 2026 when a planned sale to a strategic buyer fell through, and went into receivership. It had raised $2.3M in 2020 and a $9M round in 2022, and grew to 30 people.",
+   "people": [
+    "kris-bliesner",
+    "jason-foster"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1699-former-2nd-watch-colleagues-start-vega",
+    "https://www.spokanejournal.com/articles/1600-vega-cloud-secures-2-3-million-in-venture-capital",
+    "https://www.spokanejournal.com/articles/338-vega-cloud-completes-9m-funding-round",
+    "https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future"
    ]
   }
  ]

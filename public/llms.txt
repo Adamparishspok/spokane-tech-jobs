@@ -184,7 +184,6 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [VATA7](https://spokanetechjobs.com/companies/vata7.html): Makes app-controlled smart LED visibility gear, including helmets and visors, for outdoor and road use
 - [VMRD](https://spokanetechjobs.com/companies/vmrd.html): Develops and manufactures veterinary diagnostic test kits and reagents, and provides biologics testing services
 - [Vaagen Timbers](https://spokanetechjobs.com/companies/vaagen-timbers.html): Manufactures cross-laminated timber and glue-laminated mass timber products
-- [Vega Cloud](https://spokanetechjobs.com/companies/vega-cloud.html): Cloud cost optimization and automation software for multi-cloud environments
 - [Wagstaff](https://spokanetechjobs.com/companies/wagstaff.html): Builds direct-chill casting machinery, automation and technology for aluminium billet and ingot production
 - [Wassoc](https://spokanetechjobs.com/companies/wassoc.html): Subsea engineering firm making underwater imaging and lighting systems, sensors, geotechnical tools and seafloor drilling systems for ocean science and offshore work
 - [Wipliance](https://spokanetechjobs.com/companies/wipliance.html): Home automation, audio-video and lighting-control integrator with a Spokane Valley showroom
