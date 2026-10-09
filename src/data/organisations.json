@@ -282,12 +282,14 @@
       "cadence": null,
       "focus": null,
       "people": [
-        "Skye Henderson (Cowles Ventures)"
+        "Skye Henderson (Cowles Ventures)",
+        "Blake Gibson (Manager)"
       ],
       "lastActive": "Remote Workers Mixer, 8 October 2026",
       "sources": [
         "https://www.fuelcoworking.com/",
-        "https://spokanejournal.com/articles/16421-coworking-envisioned-at-old-downtown-muv-fitness"
+        "https://spokanejournal.com/articles/16421-coworking-envisioned-at-old-downtown-muv-fitness",
+        "https://www.linkedin.com/in/blake-gibson1/"
       ]
     },
     {
@@ -1359,6 +1361,38 @@
       "lastActive": "Live site, October 2026",
       "sources": [
         "https://ncwtech.org/about/"
+      ]
+    },
+    {
+      "id": "inland-northwest-tech-jobs",
+      "name": "Inland Northwest Tech Jobs",
+      "kind": "Group",
+      "what": "Facebook group for posting and finding tech jobs across Spokane, Eastern Washington and North Idaho. Posting has been quiet lately; join and share an opening to wake it up.",
+      "website": "facebook.com/groups/inlandnorthwesttechjobs",
+      "address": null,
+      "city": "Spokane",
+      "cadence": null,
+      "focus": null,
+      "people": [],
+      "lastActive": null,
+      "sources": [
+        "https://www.facebook.com/groups/inlandnorthwesttechjobs"
+      ]
+    },
+    {
+      "id": "inland-northwest-technologists",
+      "name": "Inland Northwest Technologists",
+      "kind": "Group",
+      "what": "Facebook page for technologists in the Inland Northwest: news, events and chatter for the region's tech people. Quiet lately; a follow still helps when something is posted.",
+      "website": "facebook.com/InlandNorthwestTechnologists",
+      "address": null,
+      "city": "Spokane",
+      "cadence": null,
+      "focus": null,
+      "people": [],
+      "lastActive": null,
+      "sources": [
+        "https://www.facebook.com/InlandNorthwestTechnologists"
       ]
     }
   ]
