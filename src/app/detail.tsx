@@ -308,7 +308,9 @@ export function CompanyDetail({
                       {job.title}
                     </h4>
                     <div className="mt-1.5 flex flex-wrap items-center gap-1">
-                      <Tag tone="brand">{payRange(job)}</Tag>
+                      <Tag tone={job.payLow === null ? "neutral" : "brand"}>
+                        {payRange(job)}
+                      </Tag>
                       <Tag>{job.workplace}</Tag>
                       <span className="num ml-auto text-[0.75rem] text-ink-4">
                         {postedLabel(job.posted)}

@@ -42,8 +42,9 @@ type ResearchedJob = {
   level: string;
   employment: string;
   workplace: string;
-  pay_low: number;
-  pay_high: number;
+  /** Null, both together, where the employer's posting names no pay. */
+  pay_low: number | null;
+  pay_high: number | null;
   hourly: boolean;
   summary: string;
   responsibilities: string[];

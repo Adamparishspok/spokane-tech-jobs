@@ -130,9 +130,12 @@ export type Job = {
   level: Level;
   employment: Employment;
   workplace: Workplace;
-  /** Annual, in dollars. Contract and apprentice roles quote hourly — see `hourly`. */
-  payLow: number;
-  payHigh: number;
+  /**
+   * Annual, in dollars. Contract and apprentice roles quote hourly — see
+   * `hourly`. Null, both together, where the employer's posting names no pay.
+   */
+  payLow: number | null;
+  payHigh: number | null;
   hourly?: boolean;
   /**
    * Days since the listing went up. Derived from `postedAt` on the way in —
@@ -258,6 +261,7 @@ export {
  */
 
 export function payRange(job: Job): string {
+  if (job.payLow === null || job.payHigh === null) return "Pay not posted";
   /* Hourly rates are quoted as posted, cents included where there are any —
      "$31.57" is the employer's number, and "$15.9" is nobody's. */
   const hr = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;

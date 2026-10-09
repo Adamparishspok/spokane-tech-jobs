@@ -87,8 +87,8 @@ type JobRow = {
   level: Level;
   employment: Employment;
   workplace: Workplace;
-  pay_low: number;
-  pay_high: number;
+  pay_low: number | null;
+  pay_high: number | null;
   hourly: boolean;
   summary: string;
   responsibilities: string[];
@@ -149,8 +149,8 @@ const toJob = (row: JobRow): Job => ({
   employment: row.employment,
   workplace: row.workplace,
   /* numeric(10,2) in the table, so a cent-precise hourly rate survives. */
-  payLow: Number(row.pay_low),
-  payHigh: Number(row.pay_high),
+  payLow: row.pay_low === null ? null : Number(row.pay_low),
+  payHigh: row.pay_high === null ? null : Number(row.pay_high),
   hourly: row.hourly,
   /* The fixture stored "days ago" and the table stores a timestamp. The
      interface still wants the number, so the conversion happens once here

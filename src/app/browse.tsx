@@ -496,7 +496,9 @@ function JobRow({
         <div className="mt-1.5 flex flex-wrap items-center gap-1">
           {/* Pay is on the row, not behind a click. A job board that makes you
               open a listing to find out is wasting everybody's afternoon. */}
-          <Tag tone="brand">{payRange(job)}</Tag>
+          <Tag tone={job.payLow === null ? "neutral" : "brand"}>
+            {payRange(job)}
+          </Tag>
           <Tag>{job.workplace}</Tag>
           {job.employment !== "Full-time" && <Tag>{job.employment}</Tag>}
           <span className="num ml-auto text-[0.75rem] text-ink-4">

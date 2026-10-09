@@ -1,8 +1,8 @@
 {
-  "_about": "Open roles at Spokane-area companies in the directory, each one read off the employer's own board or ATS feed on 2026-10-02 and carrying the URL it came from. title, pay and posted date are the posting's own; pay_posted is the range exactly as the employer wrote it.",
+  "_about": "Open roles at Spokane-area companies in the directory, each one read off the employer's own board or ATS feed on 2026-10-02 and carrying the URL it came from. title, pay and posted date are the posting's own; pay_posted is the range exactly as the employer wrote it. Rows added 2026-10-08 (Enverus, GoToTags) were read that day; their employers publish no pay range, so pay_low, pay_high and pay_posted are null and the board shows 'Pay not posted'.",
   "_classification": "discipline, level and workplace are the posting mapped onto this board's closed vocabularies, not facts the employer stated in those words. Where the posting gave no workplace at all the role is left out rather than guessed. Schweitzer Engineering Laboratories postings name an office (\"This position is located in Pullman, WA\") but no workplace type; those are recorded as On-site.",
   "_expiry": "db/load-jobs.ts expires every row 90 days after the load, or on closes_at where the employer published a closing date, whichever is sooner.",
-  "_excluded": "Seen and left out: IntelliTect 'Product Sales Manager – Case Amplify' and Key Tronic 'Senior Program Manager' (no pay range on the employer's page; the schema requires one). Corporate Tools' Spokane roles (posted as 'Up to $X' with no floor). Itron 'Senior Product Manager' (Austin-primary, no workplace stated). OpenEye 'Technical Product Manager' (no workplace stated). Spiceology 'FSQA Coordinator' (food safety, not a tech role). ENGIE Impact, Gravity Jack and Treasury4 had no verifiable Spokane postings on their own sites. Also (2026-10-03): OpenEye 'Marketing Program Manager' and 'Associate Inside Sales Representative' (no workplace stated). Nuvodia 'Vice President, Clinical Technology and Integration' (no workplace stated). Executech 'IT Service Director' (Spokane) and 'IT Service Engineer II' (Spokane Valley; Richland) - no pay on the posting. Chief Architect's three Coeur d'Alene roles (no pay, email-only applications). Lightcast's Moscow and remote roles (no pay on any posting). SEL 'Application Engineer - Automation' (req SCADA-Engineer_2026-20380; posting says Burnaby or Calgary). Itron Liberty Lake accounting/tax/FP&A interns and Manufacturing Accountant (not tech roles). Gestalt Diagnostics has no openings. Pyrotek's Washington roles name no city and give no pay.",
+  "_excluded": "Seen and left out: IntelliTect 'Product Sales Manager – Case Amplify' and Key Tronic 'Senior Program Manager' (no pay range on the employer's page; the schema requires one). Corporate Tools' Spokane roles (posted as 'Up to $X' with no floor). Itron 'Senior Product Manager' (Austin-primary, no workplace stated). OpenEye 'Technical Product Manager' (no workplace stated). Spiceology 'FSQA Coordinator' (food safety, not a tech role). ENGIE Impact, Gravity Jack and Treasury4 had no verifiable Spokane postings on their own sites. Also (2026-10-03): OpenEye 'Marketing Program Manager' and 'Associate Inside Sales Representative' (no workplace stated). Nuvodia 'Vice President, Clinical Technology and Integration' (no workplace stated). Executech 'IT Service Director' (Spokane) and 'IT Service Engineer II' (Spokane Valley; Richland) - no pay on the posting. Chief Architect's three Coeur d'Alene roles (no pay, email-only applications). Lightcast's Moscow and remote roles (no pay on any posting). SEL 'Application Engineer - Automation' (req SCADA-Engineer_2026-20380; posting says Burnaby or Calgary). Itron Liberty Lake accounting/tax/FP&A interns and Manufacturing Accountant (not tech roles). Gestalt Diagnostics has no openings. Pyrotek's Washington roles name no city and give no pay. Also (2026-10-08): F5 'Sr Software Development Engineer' (RP1038531) and 'Software Development Engineer II' (RP1038530), Spokane Valley — Workday returns them as no longer posted.",
   "jobs": [
     {
       "id": "commerce-architects-principal-sales-ae",
@@ -958,6 +958,102 @@
       "closes_at": null,
       "sources": [
         "https://selinc.wd1.myworkdayjobs.com/wday/cxs/selinc/SEL/job/Washington---Pullman/Lead-Engineer---Fault-Analysis_2026-19856"
+      ]
+    },
+    {
+      "id": "enverus-test-automation-engineer-26-360",
+      "company": "enverus",
+      "title": "Test Automation Engineer (T-Plan Robot) - Distribution Tools",
+      "discipline": "Engineering",
+      "level": "Senior",
+      "employment": "Full-time",
+      "workplace": "Remote-first",
+      "pay_low": null,
+      "pay_high": null,
+      "hourly": false,
+      "pay_posted": null,
+      "summary": "A dedicated automation seat on SBS's Distribution Tools team: turn manual regression suites for CAD-based desktop utility design software into reliable automated tests, using T-Plan Robot and AI-assisted test authoring.",
+      "responsibilities": [
+        "Automate existing manual regression suites with T-Plan Robot for CAD desktop GUI testing",
+        "Design reusable test frameworks for desktop and Revit-integrated applications",
+        "Build generate-then-validate workflows so AI-written tests stay repeatable",
+        "Run suites in CI/CD (GitHub Actions / Azure DevOps) and report coverage and time saved"
+      ],
+      "requirements": [
+        "Five or more years of combined manual and automated testing of desktop or engineering software",
+        "T-Plan Robot or a comparable image/OCR-based GUI automation tool",
+        "Applied use of AI and LLM tools in a development or QA workflow",
+        "A general-purpose test framework such as NUnit, Selenium or WinAppDriver"
+      ],
+      "apply_url": "https://jobs.jobvite.com/drillinginfo/job/osQKAfwm/apply",
+      "posted_at": null,
+      "closes_at": null,
+      "sources": [
+        "https://jobs.jobvite.com/drillinginfo/job/osQKAfwm"
+      ]
+    },
+    {
+      "id": "gototags-marketing-technical-evangelist",
+      "company": "gototags",
+      "title": "Marketing Technical Evangelist",
+      "discipline": "Sales",
+      "level": "Lead",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": null,
+      "pay_high": null,
+      "hourly": false,
+      "pay_posted": null,
+      "summary": "Lead GoToTags' small marketing team and be the voice behind its NFC, RFID and robotics products: blog posts, help articles, store content and YouTube videos, produced through an AI-assisted pipeline.",
+      "responsibilities": [
+        "Plan and execute a marketing strategy with product owners, reporting to the CEO",
+        "Own the AI-based content pipeline and four blog posts a month",
+        "Build out technical help content and ecommerce product pages, including video",
+        "Track content performance with Google Analytics and Search Console"
+      ],
+      "requirements": [
+        "Prior technical marketing experience, including content writing",
+        "Strong SEO understanding and eagerness to use AI fully",
+        "WordPress and ecommerce platform experience",
+        "Video production and basic web skills (Markdown, HTML, CSS)"
+      ],
+      "apply_url": "https://gototags.com/careers#evangelist",
+      "posted_at": null,
+      "closes_at": null,
+      "sources": [
+        "https://gototags.com/careers"
+      ]
+    },
+    {
+      "id": "gototags-sales-and-customer-service-representative",
+      "company": "gototags",
+      "title": "Sales and Customer Service Representative",
+      "discipline": "Sales",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": null,
+      "pay_high": null,
+      "hourly": false,
+      "pay_posted": null,
+      "summary": "First point of contact for GoToTags customers: qualify inbound leads, answer technical questions about NFC and RFID products, and own accounts from inquiry to completed sale.",
+      "responsibilities": [
+        "Handle inbound chat, phone and email from customers and prospects",
+        "Qualify leads from the online store and grow existing accounts",
+        "Place and track orders and start fulfilment workflows",
+        "Keep lead, contact and sales-activity records current"
+      ],
+      "requirements": [
+        "Clear written and spoken communication, and a willingness to go deep on technical products",
+        "Strong organization and attention to detail",
+        "A year in a customer-facing, ecommerce or software role is a plus",
+        "Available to work from the Spokane office starting 7–8 AM"
+      ],
+      "apply_url": "https://gototags.com/careers",
+      "posted_at": null,
+      "closes_at": null,
+      "sources": [
+        "https://gototags.com/careers"
       ]
     }
   ]

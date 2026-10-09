@@ -132,10 +132,12 @@ create table if not exists jobs (
   level            seniority not null,
   employment       employment not null default 'Full-time',
   workplace        workplace not null,
-  -- Required, both of them. Washington law requires a range on a posting and
-  -- a board that makes it optional is a board where nobody fills it in.
-  pay_low          int not null check (pay_low > 0),
-  pay_high         int not null check (pay_high > 0),
+  -- Both or neither. The posting form still requires a range — a board that
+  -- makes it optional is a board where nobody fills it in — but a role read
+  -- off an employer's own page that names no pay is listed as "not posted"
+  -- rather than left off or given a guessed range.
+  pay_low          int check (pay_low > 0),
+  pay_high         int check (pay_high > 0),
   hourly           boolean not null default false,
   summary          text not null default '',
   responsibilities text[] not null default '{}',
@@ -376,6 +378,14 @@ drop view if exists company_open_roles;
 drop view if exists live_jobs;
 alter table jobs alter column pay_low  type numeric(10,2);
 alter table jobs alter column pay_high type numeric(10,2);
+
+-- Pay became optional for sourced listings whose employer posted none; see the
+-- jobs table. Both columns are null together or set together.
+alter table jobs alter column pay_low  drop not null;
+alter table jobs alter column pay_high drop not null;
+alter table jobs drop constraint if exists jobs_pay_both;
+alter table jobs add constraint jobs_pay_both
+  check ((pay_low is null) = (pay_high is null));
 
 -- ------------------------------------------------------------ claims
 -- Claiming a listing is a request, not an action. Approving it is the one
