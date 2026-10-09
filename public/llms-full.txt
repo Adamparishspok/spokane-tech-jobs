@@ -3,7 +3,7 @@
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
 Generated: 2026-10-09
-Companies: 179. Open roles: 116.
+Companies: 179. Open roles: 125.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -595,7 +595,7 @@ Address: 1200 Turbine Drive, Sandpoint, ID 83864
 Website: kodiak.aero
 Phone: (208) 263-1111
 
-Open roles: Senior Tooling Designer, Manufacturing Engineer Final Assembly & Aircraft Systems, Senior Manufacturing Engineer, Manufacturing Engineer (Mid-Level), IT Business Analyst
+Open roles: Senior Tooling Designer, Senior Manufacturing Engineer, Manufacturing Engineer Final Assembly & Aircraft Systems, Manufacturing Engineer (Mid-Level), IT Business Analyst
 Page: https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html
 
 ## Dice Throne
@@ -763,7 +763,7 @@ Founded: 1996
 Website: f5.com
 Phone: (509) 343-3500
 
-Open roles: Hybrid Business Development Rep II, Digital Team - Territory Account Manager, Digital Territory Account Manager
+Open roles: Hybrid Business Development Rep II, Digital Territory Account Manager, Digital Team - Territory Account Manager
 Page: https://spokanetechjobs.com/companies/f5.html
 
 ## FMI-EPS
@@ -1854,7 +1854,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: Project Manager III, Hardware Engineering Intern, Mechanical Engineer, Lead Mechanical Engineer, Associate Integration and Automation Engineer, Lead Hardware Engineer, Power Engineer, Research Engineer - Power System Protection, Product Engineer, Associate Project Engineer - Design, Principal Engineer - Protection, Principal Engineer - Automation, Power Engineer, Principal Engineer - Data Center, Principal Engineer - Special Protection Systems, Principal Engineer – Industrial, Associate Project Engineer - Automation, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Welding Engineer, Software Engineer (Multiple Locations), Engineering Support Specialist (Multiple Openings), Engineering Intern, Process Engineer- Inspection Systems, Lead Mechanical Engineer, Mechanical Engineer, Senior Protection Engineer, Lead Quality Engineer, Designer Intern, Engineering Support Specialist (Weekend Shift), Power System Protection Engineer, Application Engineer - Automation, Mechanical/Robotics Engineering Technician I, Mechanical Engineer, Mechanical/Robotics Engineer, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineering Technician, Lead Instructional Designer, Mechanical Engineer - Component Development, Development Lead Engineer - Power Distribution & Reclosing, RTL Engineer, Lead Firmware Engineer, Lead Software Engineer — R&D Productivity Tools, Firmware Engineer - Protection Systems Platforms, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Project Manager, Project Engineer - Protection, Associate Automation Engineer/PE I, Project Engineer I, Test Engineer, Lead Electrical Engineer - Test Emphasis, Associate Research Engineer, Process Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Lead Process Engineer, Hardware Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
+Open roles: Firmware Engineer - Protection Systems Platforms, Power Engineer, Associate Hardware Engineer, Engineering Support Specialist, Electrical Engineering Intern, UX Designer, Lead Instructional Designer, Lead Mechanical Engineer, Power Engineer, Associate Research Engineer - Power Systems, Hardware Engineer, Mechanical Engineer, Associate Project Engineer - Design, Engineering Intern, Project Manager III, Associate Business Intelligence Analyst - Quality, Associate User Experience Designer, Hardware Engineering Intern, Research Engineer - Power System Protection, Lead Hardware Engineer, Product Engineer, Associate Integration and Automation Engineer, Principal Engineer - Protection, Principal Engineer - Data Center, Software Engineer - Full Stack/ C#, Principal Engineer - Special Protection Systems, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Principal Engineer - Automation, Principal Engineer – Industrial, Associate Project Engineer - Automation, Welding Engineer, Engineering Intern, Engineering Support Specialist (Multiple Openings), Software Engineer (Multiple Locations), Mechanical Engineer, Lead Mechanical Engineer, Lead Quality Engineer, Senior Protection Engineer, Process Engineer- Inspection Systems, Designer Intern, Engineering Support Specialist (Weekend Shift), Power System Protection Engineer, Application Engineer - Automation, Mechanical Engineer, Mechanical/Robotics Engineer, Mechanical/Robotics Engineering Technician I, Mechanical Engineering Technician, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineer - Component Development, RTL Engineer, Lead Software Engineer - Full Stack + Kubernetes, Development Lead Engineer - Power Distribution & Reclosing, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Lead Software Engineer — R&D Productivity Tools, Lead Firmware Engineer, Project Manager, Project Engineer - Protection, Test Engineer, Lead Electrical Engineer - Test Emphasis, Associate Automation Engineer/PE I, Project Engineer I, Process Engineer, Associate Research Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Lead Process Engineer, Hardware Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries
