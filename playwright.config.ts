@@ -55,12 +55,12 @@ export default defineConfig({
   webServer: [
     {
       /* An empty token in the environment wins over .env.local. */
-      command: "VITE_MAPBOX_TOKEN= npx vite --port 5210 --strictPort",
+      command: "VITE_MAPBOX_TOKEN= VITE_WEEKLY_EMAIL=on npx vite --port 5210 --strictPort",
       url: "http://localhost:5210",
       reuseExistingServer: !process.env.CI,
     },
     {
-      command: "npx vite --port 5211 --strictPort",
+      command: "VITE_WEEKLY_EMAIL=on npx vite --port 5211 --strictPort",
       url: "http://localhost:5211",
       reuseExistingServer: !process.env.CI,
     },

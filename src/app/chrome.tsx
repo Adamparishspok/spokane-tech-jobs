@@ -13,9 +13,10 @@ import {
   MenuTrigger,
 } from "@kit/ui";
 import { Info, LogIn, Monitor, Moon, Sun } from "lucide-react";
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import type { Viewer } from "../db/auth";
 import { Monogram, Pine } from "../design/brand";
+import { WEEKLY_EMAIL, WeeklyEmail } from "./forms";
 
 /**
  * The shell.
@@ -168,31 +169,42 @@ export const DISCORD_INVITE = "https://discord.gg/wHrSJNgpnP";
 /* The static pages, reachable from inside the app. Plain links: they are
    separate documents, and opening one should be an ordinary navigation. */
 function SiteMenu() {
+  /* The dialog sits beside the menu, not inside it: a menu item that owned
+     the dialog would unmount it the moment the menu closed. */
+  const [weekly, setWeekly] = useState(false);
   return (
-    <Menu>
-      <MenuTrigger asChild>
-        <Button variant="ghost" size="icon" aria-label="About this site">
-          <Info />
-        </Button>
-      </MenuTrigger>
-      <MenuContent side="right" align="end">
-        <MenuItem asChild>
-          <a href="/employers/">For employers</a>
-        </MenuItem>
-        <MenuItem asChild>
-          <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
-            Join the Spokane Tech Discord
-          </a>
-        </MenuItem>
-        <MenuSeparator />
-        <MenuItem asChild>
-          <a href="/terms/">Terms of Use</a>
-        </MenuItem>
-        <MenuItem asChild>
-          <a href="/privacy/">Privacy Policy</a>
-        </MenuItem>
-      </MenuContent>
-    </Menu>
+    <>
+      <Menu>
+        <MenuTrigger asChild>
+          <Button variant="ghost" size="icon" aria-label="About this site">
+            <Info />
+          </Button>
+        </MenuTrigger>
+        <MenuContent side="right" align="end">
+          <MenuItem asChild>
+            <a href="/employers/">For employers</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
+              Join the Spokane Tech Discord
+            </a>
+          </MenuItem>
+          {WEEKLY_EMAIL && (
+            <MenuItem onSelect={() => setWeekly(true)}>
+              Get the weekly email
+            </MenuItem>
+          )}
+          <MenuSeparator />
+          <MenuItem asChild>
+            <a href="/terms/">Terms of Use</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href="/privacy/">Privacy Policy</a>
+          </MenuItem>
+        </MenuContent>
+      </Menu>
+      <WeeklyEmail open={weekly} onOpenChange={setWeekly} />
+    </>
   );
 }
 

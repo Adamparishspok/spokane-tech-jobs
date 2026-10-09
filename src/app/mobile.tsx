@@ -37,6 +37,7 @@ import { ORG_KINDS } from "../ecosystem";
 import type { RailItem } from "./chrome";
 import { DISCORD_INVITE, plural } from "./chrome";
 import { EMPTY_QUERY, isFiltered, type Query } from "./filters";
+import { WEEKLY_EMAIL, WeeklyEmail } from "./forms";
 import type { Tab } from "./browse";
 
 /**
@@ -639,53 +640,62 @@ export function MobileMenu({
   onSignOut: () => void;
 }) {
   const { setTheme } = useTheme();
+  const [weekly, setWeekly] = useState(false);
   return (
-    <Menu>
-      <MenuTrigger asChild>
-        <button
-          type="button"
-          aria-label="Menu"
-          className="glass grid size-12 shrink-0 place-items-center rounded-full border text-ink shadow-[var(--shadow-card)]"
-        >
-          <MenuIcon className="size-[1.125rem]" />
-        </button>
-      </MenuTrigger>
-      <MenuContent align="end" className="min-w-56">
-        {viewer ? (
-          <>
-            <MenuLabel>{viewer.email}</MenuLabel>
-            <MenuItem onSelect={onAccount}>Your profile</MenuItem>
-            <MenuItem onSelect={onSignOut}>Sign out</MenuItem>
-          </>
-        ) : (
-          <MenuItem onSelect={onSignIn}>Sign in</MenuItem>
-        )}
-        <MenuSeparator />
-        <MenuItem onSelect={() => setTheme("light")}>
-          <Sun /> Light
-        </MenuItem>
-        <MenuItem onSelect={() => setTheme("dark")}>
-          <Moon /> Dark
-        </MenuItem>
-        <MenuItem onSelect={() => setTheme("system")}>
-          <Monitor /> System
-        </MenuItem>
-        <MenuSeparator />
-        <MenuItem asChild>
-          <a href="/employers/">For employers</a>
-        </MenuItem>
-        <MenuItem asChild>
-          <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
-            Join the Spokane Tech Discord
-          </a>
-        </MenuItem>
-        <MenuItem asChild>
-          <a href="/terms/">Terms of Use</a>
-        </MenuItem>
-        <MenuItem asChild>
-          <a href="/privacy/">Privacy Policy</a>
-        </MenuItem>
-      </MenuContent>
-    </Menu>
+    <>
+      <Menu>
+        <MenuTrigger asChild>
+          <button
+            type="button"
+            aria-label="Menu"
+            className="glass grid size-12 shrink-0 place-items-center rounded-full border text-ink shadow-[var(--shadow-card)]"
+          >
+            <MenuIcon className="size-[1.125rem]" />
+          </button>
+        </MenuTrigger>
+        <MenuContent align="end" className="min-w-56">
+          {viewer ? (
+            <>
+              <MenuLabel>{viewer.email}</MenuLabel>
+              <MenuItem onSelect={onAccount}>Your profile</MenuItem>
+              <MenuItem onSelect={onSignOut}>Sign out</MenuItem>
+            </>
+          ) : (
+            <MenuItem onSelect={onSignIn}>Sign in</MenuItem>
+          )}
+          <MenuSeparator />
+          <MenuItem onSelect={() => setTheme("light")}>
+            <Sun /> Light
+          </MenuItem>
+          <MenuItem onSelect={() => setTheme("dark")}>
+            <Moon /> Dark
+          </MenuItem>
+          <MenuItem onSelect={() => setTheme("system")}>
+            <Monitor /> System
+          </MenuItem>
+          <MenuSeparator />
+          <MenuItem asChild>
+            <a href="/employers/">For employers</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer">
+              Join the Spokane Tech Discord
+            </a>
+          </MenuItem>
+          {WEEKLY_EMAIL && (
+            <MenuItem onSelect={() => setWeekly(true)}>
+              Get the weekly email
+            </MenuItem>
+          )}
+          <MenuItem asChild>
+            <a href="/terms/">Terms of Use</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href="/privacy/">Privacy Policy</a>
+          </MenuItem>
+        </MenuContent>
+      </Menu>
+      <WeeklyEmail open={weekly} onOpenChange={setWeekly} />
+    </>
   );
 }

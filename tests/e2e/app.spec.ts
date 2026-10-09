@@ -132,3 +132,58 @@ test.describe("community and people", () => {
     ).toBeVisible();
   });
 });
+
+test.describe("the weekly email", () => {
+  test.beforeEach(async ({ page }) => useFixtures(page));
+
+  test("the menu opens the sign-up, and sending it asks you to confirm", async ({
+    page,
+  }) => {
+    let sent: unknown = null;
+    await page.route("**/api/subscribe", async (route) => {
+      sent = route.request().postDataJSON();
+      await route.fulfill({
+        contentType: "application/json",
+        body: JSON.stringify({
+          ok: true,
+          message: "Check your inbox to confirm.",
+        }),
+      });
+    });
+    await openApp(page);
+    await page.getByRole("button", { name: "About this site" }).click();
+    await page.getByRole("menuitem", { name: "Get the weekly email" }).click();
+    const dialog = page.getByRole("dialog", { name: "Get the weekly email" });
+    await expect(dialog).toBeVisible();
+    await dialog.getByLabel("Email").fill("reader@example.com");
+    await dialog.getByRole("button", { name: "Subscribe" }).click();
+    await expect(
+      dialog.getByText("Check your inbox to confirm."),
+    ).toBeVisible();
+    /* The honeypot goes too, empty — a person never sees it. */
+    expect(sent).toEqual({ email: "reader@example.com", website: "" });
+  });
+
+  test("a refused address says why and keeps the form", async ({ page }) => {
+    await page.route("**/api/subscribe", (route) =>
+      route.fulfill({
+        status: 400,
+        contentType: "application/json",
+        body: JSON.stringify({
+          ok: false,
+          message: "That doesn't look like an email address.",
+        }),
+      }),
+    );
+    await openApp(page);
+    await page.getByRole("button", { name: "About this site" }).click();
+    await page.getByRole("menuitem", { name: "Get the weekly email" }).click();
+    const dialog = page.getByRole("dialog", { name: "Get the weekly email" });
+    await dialog.getByLabel("Email").fill("reader@example.com");
+    await dialog.getByRole("button", { name: "Subscribe" }).click();
+    await expect(dialog.getByRole("alert")).toHaveText(
+      "That doesn't look like an email address.",
+    );
+    await expect(dialog.getByLabel("Email")).toBeVisible();
+  });
+});

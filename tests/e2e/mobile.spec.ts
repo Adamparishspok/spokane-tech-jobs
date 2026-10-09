@@ -14,7 +14,9 @@ const sheetTop = (page: import("@playwright/test").Page) =>
     .getByRole("region", { name: "Results" })
     .evaluate((el) => el.getBoundingClientRect().top);
 
-test("the list is a sheet over the map, and the button swaps them", async ({ page }) => {
+test("the list is a sheet over the map, and the button swaps them", async ({
+  page,
+}) => {
   const half = await sheetTop(page);
   await page.getByRole("button", { name: /^List/ }).click();
   await expect.poll(() => sheetTop(page)).toBeLessThan(half - 100);
@@ -28,26 +30,52 @@ test("sections are chips across the top", async ({ page }) => {
   await expect(page.getByText("72 organisations")).toBeVisible();
 });
 
-test("filters open full-screen and say how many results they leave", async ({ page }) => {
+test("filters open full-screen and say how many results they leave", async ({
+  page,
+}) => {
   await page.getByRole("button", { name: /^Filters/ }).click();
   await page.getByRole("button", { name: "Cleantech", exact: true }).click();
-  await expect(page.getByRole("button", { name: /Show 1 company/ })).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: /Show 1 company/ }),
+  ).toBeVisible();
   await page.getByRole("button", { name: /Show 1 company/ }).click();
-  await expect(page.getByRole("button", { name: "Filters, 1 on" })).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Filters, 1 on" }),
+  ).toBeVisible();
   await expect(page.getByText("1 company", { exact: true })).toBeVisible();
 });
 
-test("tapping a company opens its detail as a sheet, and it closes", async ({ page }) => {
-  await page.getByRole("region", { name: "Results" }).getByRole("button", { name: "Itron" }).click();
+test("tapping a company opens its detail as a sheet, and it closes", async ({
+  page,
+}) => {
+  await page
+    .getByRole("region", { name: "Results" })
+    .getByRole("button", { name: "Itron" })
+    .click();
   const detail = page.getByRole("dialog", { name: "Details" });
-  await expect(detail.getByRole("heading", { name: "Itron", level: 2 })).toBeVisible();
+  await expect(
+    detail.getByRole("heading", { name: "Itron", level: 2 }),
+  ).toBeVisible();
   await detail.getByRole("button", { name: "Close" }).click();
   await expect(detail).toBeHidden();
 });
 
-test("the search field is 16px, so iOS does not zoom on focus", async ({ page }) => {
+test("the search field is 16px, so iOS does not zoom on focus", async ({
+  page,
+}) => {
   const size = await page
     .getByRole("searchbox", { name: "Search" })
     .evaluate((el) => getComputedStyle(el).fontSize);
+  expect(parseFloat(size)).toBeGreaterThanOrEqual(16);
+});
+
+test("the weekly email is in the menu, with a 16px field", async ({ page }) => {
+  await page.getByRole("button", { name: "Menu" }).click();
+  await page.getByRole("menuitem", { name: "Get the weekly email" }).click();
+  const field = page
+    .getByRole("dialog", { name: "Get the weekly email" })
+    .getByLabel("Email");
+  await expect(field).toBeVisible();
+  const size = await field.evaluate((el) => getComputedStyle(el).fontSize);
   expect(parseFloat(size)).toBeGreaterThanOrEqual(16);
 });

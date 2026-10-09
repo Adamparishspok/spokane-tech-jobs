@@ -1153,3 +1153,144 @@ export function ClaimListing({
     </Sheetish>
   );
 }
+
+/**
+ * The Monday email. No account needed — an address is the whole sign-up, and
+ * the confirmation email is what makes it a subscription (api/subscribe.ts),
+ * so this form only has to get the address there and say what happens next.
+ */
+/**
+ * Whether to offer the weekly email at all. Signing up sends a confirmation
+ * through Resend, so until the domain is verified and the keys are set in
+ * Vercel every attempt would fail — the offer stays hidden until then.
+ */
+export const WEEKLY_EMAIL = import.meta.env.VITE_WEEKLY_EMAIL === "on";
+
+export function WeeklyEmail({
+  open,
+  onOpenChange,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [sent, setSent] = useState(false);
+
+  /* Opening it again starts over rather than showing last time's answer. */
+  useEffect(() => {
+    if (open) {
+      setSent(false);
+      setError(null);
+    }
+  }, [open]);
+
+  const submit = async (data: FormData) => {
+    setBusy(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: str(data, "weekly-email"),
+          website: str(data, "website"),
+        }),
+      });
+      const body = (await res.json().catch(() => ({}))) as {
+        message?: string;
+      };
+      if (!res.ok)
+        throw new Error(body.message ?? "That didn't go through. Try again?");
+      setSent(true);
+    } catch (e) {
+      setError(
+        e instanceof Error && e.message !== "Failed to fetch"
+          ? e.message
+          : "That didn't go through. Try again?",
+      );
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <Sheetish
+      open={open}
+      onOpenChange={onOpenChange}
+      title="Get the weekly email"
+      description="Every Monday morning: the week's new jobs, company news and what's on in the community."
+      onSubmit={submit}
+      busy={busy}
+      error={error}
+      footer={
+        sent ? (
+          <Button
+            type="button"
+            className="ml-auto"
+            onClick={() => onOpenChange(false)}
+          >
+            Done
+          </Button>
+        ) : (
+          <>
+            <p className="text-[0.8125rem] text-ink-3">
+              Unsubscribe from any email in one click.
+            </p>
+            <div className="ml-auto flex gap-2">
+              <Button type="button" onClick={() => onOpenChange(false)}>
+                Cancel
+              </Button>
+              <Button type="submit" variant="accent" disabled={busy}>
+                {busy ? "Sending…" : "Subscribe"}
+              </Button>
+            </div>
+          </>
+        )
+      }
+    >
+      {sent ? (
+        <div role="status" className="grid gap-1.5">
+          <p className="text-sm font-semibold text-ink">
+            Check your inbox to confirm.
+          </p>
+          <p className="text-sm text-ink-3">
+            We sent a link to make sure the address is yours. Nothing arrives on
+            Monday until you click it.
+          </p>
+        </div>
+      ) : (
+        <div className="grid gap-4">
+          <FieldRow label="Email" htmlFor="weekly-email">
+            {/* 16px, so iOS does not zoom the page when the field takes focus. */}
+            <Input
+              id="weekly-email"
+              name="weekly-email"
+              type="email"
+              required
+              autoComplete="email"
+              placeholder="you@example.com"
+              className="h-10 text-base"
+            />
+          </FieldRow>
+          {/* A field people never see and bots fill in. Off-screen rather
+              than display:none, which some bots skip; out of the tab order
+              and hidden from screen readers. */}
+          <div
+            aria-hidden
+            className="absolute -left-[9999px] h-px w-px overflow-hidden"
+          >
+            <label htmlFor="weekly-website">Website</label>
+            <input
+              id="weekly-website"
+              name="website"
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+            />
+          </div>
+        </div>
+      )}
+    </Sheetish>
+  );
+}

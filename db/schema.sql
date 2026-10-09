@@ -403,6 +403,50 @@ create table if not exists claims (
   unique (company_id, user_id)
 );
 
+-- ------------------------------------------------------- weekly email
+-- Who asked for the Monday email. Nothing here needs an account: an address
+-- and the token in its links are the whole relationship. Like person_emails,
+-- RLS is on with no policies and no grants — the /api functions reach it with
+-- DATABASE_URL, and the browser never can, so the list cannot be read off the
+-- Data API.
+--
+-- Double opt-in: a row starts `pending` and becomes `confirmed` only from the
+-- link mailed to the address, so nobody can sign up somebody else. An
+-- unsubscribe keeps the row, marked, rather than deleting it — a resubscribe
+-- then starts again at pending instead of silently resuming.
+
+do $$ begin
+  create type subscriber_status as enum ('pending', 'confirmed', 'unsubscribed');
+exception when duplicate_object then null; end $$;
+
+create table if not exists subscribers (
+  id                uuid primary key default gen_random_uuid(),
+  email             text not null unique check (email = lower(email)),
+  -- Random, 32 bytes, base64url. The only credential in the confirm and
+  -- unsubscribe links; rotated on every new sign-up.
+  token             text not null unique,
+  status            subscriber_status not null default 'pending',
+  created_at        timestamptz not null default now(),
+  -- When the last confirmation email went out, so a form submitted ten times
+  -- does not mail somebody ten times.
+  confirm_sent_at   timestamptz,
+  confirmed_at      timestamptz,
+  unsubscribed_at   timestamptz
+);
+alter table subscribers enable row level security;
+revoke all on subscribers from anonymous, authenticated;
+
+-- One row per Monday that went out. The cron runs twice on a Monday (UTC
+-- does not keep Pacific time across DST) and Vercel may retry, so the week
+-- is the key that stops a second send.
+create table if not exists digest_sends (
+  week        date primary key,
+  sent_at     timestamptz not null default now(),
+  recipients  int not null default 0
+);
+alter table digest_sends enable row level security;
+revoke all on digest_sends from anonymous, authenticated;
+
 -- --------------------------------------------------------------- views
 --
 -- `live_*` is what the public reads. Expiry is a fact about time, not a column
