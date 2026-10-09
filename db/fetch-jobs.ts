@@ -33,6 +33,8 @@ type Feed = {
   boards?: string[];
   endpoint?: string;
   search?: string;
+  /** ADP's career-center id, which its links carry alongside the client id. */
+  ccid?: string;
   /** Site names a board uses for its offices here, e.g. a clinic's name. */
   local_names?: string[];
   remote_ok: boolean;
@@ -374,6 +376,161 @@ const READ: Record<string, (f: Feed) => Promise<Raw[]>> = {
       },
     );
   },
+
+  /* ADP Workforce Now: the JSON its own career-center widget reads. `board`
+     is the client id in the widget's embed code, `ccid` its career center. */
+  async adp(f) {
+    const api = `https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions`;
+    const q = `cid=${f.board}&lang=en_US&locale=en_US`;
+    const list: any[] = [];
+    for (let skip = 0; ; skip += 50) {
+      const d = await getJson(`${api}?${q}&$top=50&$skip=${skip}`);
+      list.push(...(d.jobRequisitions ?? []));
+      if ((d.jobRequisitions ?? []).length < 50) break;
+    }
+    return pooled(list, 2, async (j: any) => {
+      const p = await getJson(`${api}/${j.itemID}?${q}`);
+      const field = (name: string) =>
+        p.customFieldGroup?.stringFields?.find(
+          (s: any) => s.nameCode?.codeValue === name,
+        )?.stringValue;
+      const range = p.payGradeRange ?? j.payGradeRange;
+      const low = range?.minimumRate?.amountValue;
+      const high = range?.maximumRate?.amountValue;
+      return {
+        title: p.requisitionTitle,
+        location: (p.requisitionLocations ?? [])
+          .map((l: any) =>
+            [l.address?.cityName, l.address?.countrySubdivisionLevel1?.codeValue]
+              .filter(Boolean)
+              .join(", "),
+          )
+          .join("; "),
+        remote: null,
+        hybrid: null,
+        html: p.requisitionDescription ?? "",
+        url: `https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=${f.board}${f.ccid ? `&ccId=${f.ccid}` : ""}&jobId=${field("ExternalJobID") ?? j.itemID}&lang=en_US`,
+        posted_at: p.postDate ?? null,
+        employment: p.workLevelCode?.shortName ?? null,
+        pay:
+          low && high
+            ? {
+                low,
+                high,
+                hourly: /hour/i.test(
+                  p.customFieldGroup?.codeFields?.find(
+                    (c: any) => c.nameCode?.codeValue === "SalaryType",
+                  )?.shortName ?? "",
+                ),
+              }
+            : null,
+      };
+    });
+  },
+
+  /* JazzHR (applytojob.com) publishes each board as an XML export. */
+  async jazzhr(f) {
+    const xml = await getText(`https://app.jazz.co/feeds/export/jobs/${f.board}`);
+    const tag = (job: string, name: string) =>
+      new RegExp(`<${name}><!\\[CDATA\\[([\\s\\S]*?)\\]\\]></${name}>`).exec(
+        job,
+      )?.[1] ?? "";
+    return [...xml.matchAll(/<job>([\s\S]*?)<\/job>/g)]
+      .map((m) => m[1])
+      .filter((job) => tag(job, "status") === "Open")
+      .map((job) => {
+        /* No posted date in the feed, but the id is stamped with it:
+           job_20260929143802_… */
+        const at = /^job_(\d{4})(\d\d)(\d\d)/.exec(tag(job, "id"));
+        return {
+          title: tag(job, "title"),
+          location: [tag(job, "city"), tag(job, "state")]
+            .filter(Boolean)
+            .join(", "),
+          remote: null,
+          hybrid: null,
+          html: tag(job, "description"),
+          url: tag(job, "url"),
+          posted_at: at ? `${at[1]}-${at[2]}-${at[3]}` : null,
+          employment: tag(job, "type") || null,
+        };
+      });
+  },
+
+  /* iCIMS has no list API, but each portal publishes a sitemap of its open
+     postings, and every posting embeds its schema.org JobPosting. */
+  async icims(f) {
+    const base = `https://${f.board}.icims.com`;
+    const map = await getText(`${base}/sitemap.xml`);
+    const urls = [
+      ...map.matchAll(/<loc>(https:[^<]*\/jobs\/\d+\/[^<]*\/job)<\/loc>/g),
+    ].map((m) => m[1]);
+    return pooled(urls, 2, async (url) => {
+      const ld = jobPosting(await getText(`${url}?in_iframe=1`)) ?? {};
+      const known = (s: string | undefined) =>
+        s && s !== "UNAVAILABLE" ? s : null;
+      const pay = ld.baseSalary?.value;
+      return {
+        title: ld.title ?? "",
+        location: (ld.jobLocation ?? [])
+          .map((l: any) =>
+            [known(l.address?.addressLocality), known(l.address?.addressRegion)]
+              .filter(Boolean)
+              .join(", "),
+          )
+          .join("; "),
+        remote: ld.jobLocationType === "TELECOMMUTE" || null,
+        hybrid: null,
+        html: ld.description ?? "",
+        url,
+        posted_at: ld.datePosted ?? null,
+        employment: ld.employmentType ?? null,
+        pay:
+          pay?.minValue && pay?.maxValue
+            ? {
+                low: Number(pay.minValue),
+                high: Number(pay.maxValue),
+                hourly: /hour/i.test(pay.unitText ?? ""),
+              }
+            : null,
+      };
+    });
+  },
+
+  /* Pinpoint: the JSON its own embeddable jobs widget reads. */
+  async pinpoint(f) {
+    const d = await getJson(`https://${f.board}.pinpointhq.com/postings.json`);
+    return d.data.map((j: any) => ({
+      title: j.title,
+      location: [j.location?.city ?? j.location?.name, j.location?.province]
+        .filter(Boolean)
+        .join(", "),
+      remote: j.workplace_type ? j.workplace_type === "remote" : null,
+      hybrid: j.workplace_type ? j.workplace_type === "hybrid" : null,
+      html: [
+        j.description,
+        j.key_responsibilities &&
+          `<h3>${j.key_responsibilities_header ?? "Responsibilities"}</h3>${j.key_responsibilities}`,
+        j.skills_knowledge_expertise &&
+          `<h3>${j.skills_knowledge_expertise_header ?? "Requirements"}</h3>${j.skills_knowledge_expertise}`,
+      ]
+        .filter(Boolean)
+        .join(""),
+      url: j.url,
+      posted_at: null,
+      employment: j.employment_type_text ?? null,
+      pay:
+        j.compensation_visible &&
+        j.compensation_minimum &&
+        j.compensation_maximum
+          ? {
+              low: Number(j.compensation_minimum),
+              high: Number(j.compensation_maximum),
+              hourly: /hour/i.test(j.compensation_frequency ?? ""),
+            }
+          : null,
+    }));
+  },
 };
 
 /* ---------- the rules ---------- */
@@ -673,16 +830,113 @@ for (const f of feeds) {
   );
 }
 
+/* ---------- leads from Adzuna ---------- */
+
+/*
+ * Adzuna indexes most of the region's postings, including employers whose
+ * board no feed above reads. But its link is its own redirect, and its site
+ * turns away anything that is not a browser, so a row cannot be followed to
+ * the employer's posting from here. Adzuna rows are therefore leads, never
+ * jobs: a role at a directory company, written to `leads` for someone to find
+ * on the employer's own board and add to real-jobs.json.
+ *
+ * Needs a free key from developer.adzuna.com in ADZUNA_APP_ID and
+ * ADZUNA_APP_KEY; without them this is skipped. The free tier allows a few
+ * hundred calls a day, so this makes a few dozen.
+ */
+const leads: any[] = [];
+const { ADZUNA_APP_ID: appId, ADZUNA_APP_KEY: appKey } = process.env;
+if (appId && appKey) {
+  const name = (s: string) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .replace(/\b(inc|llc|corp|corporation|co|company|ltd|the)\b/g, "")
+      .replace(/[^a-z0-9]/g, "");
+  const directory = new Map(
+    (
+      JSON.parse(
+        readFileSync(
+          new URL("../public/data/companies.json", import.meta.url),
+          "utf8",
+        ),
+      ).companies as { id: string; name: string }[]
+    ).map((c) => [name(c.name), c.id]),
+  );
+  /* A company with a feed above is read from its own board already. */
+  const fed = new Set(feeds.map((f) => f.company));
+  const listed = new Set(jobs.map((j) => `${j.company}|${j.title}`));
+  const centers = [
+    "Spokane, WA",
+    "Sandpoint, ID",
+    "Pullman, WA",
+    "Lewiston, ID",
+    "Wenatchee, WA",
+    "Kennewick, WA",
+    "Walla Walla, WA",
+  ];
+  adzuna: for (const where of centers) {
+    for (let page = 1; page <= 5; page++) {
+      let d: any;
+      try {
+        d = await getJson(
+          `https://api.adzuna.com/v1/api/jobs/us/search/${page}?app_id=${appId}&app_key=${appKey}&results_per_page=50&max_days_old=30&distance=60&where=${encodeURIComponent(where)}`,
+        );
+      } catch (e) {
+        /* The error carries the URL, and this file is committed: no keys. */
+        const error = String(e).replace(/app_(id|key)=[^&]*/g, "app_$1=…");
+        failed.push({ company: `adzuna (${where})`, error });
+        console.log(`  fail  adzuna ${where} — ${error}`);
+        /* A bad key fails every call the same way. */
+        if (/\b40[13]\b/.test(error)) break adzuna;
+        break;
+      }
+      /* Adzuna asks for no more than a call every couple of seconds. */
+      await Bun.sleep(2500);
+      for (const r of d.results ?? []) {
+        const company = directory.get(name(r.company?.display_name ?? ""));
+        const at = [r.location?.display_name, ...(r.location?.area ?? [])].join(
+          ", ",
+        );
+        if (!company || fed.has(company) || !inRegion(at)) continue;
+        if (!discipline(r.title ?? "")) continue;
+        const key = `${company}|${(r.title ?? "").trim()}`;
+        if (listed.has(key)) continue;
+        listed.add(key);
+        leads.push({
+          company,
+          title: r.title.trim(),
+          location: r.location?.display_name ?? "",
+          /* Adzuna estimates pay where a posting gives none; only a stated
+             figure is the posting's own. */
+          pay_low: r.salary_is_predicted === "0" ? r.salary_min : null,
+          pay_high: r.salary_is_predicted === "0" ? r.salary_max : null,
+          posted_at: r.created ?? null,
+          adzuna_url: r.redirect_url,
+        });
+      }
+      if ((d.results ?? []).length < 50) break;
+    }
+  }
+  console.log(`  ${String(leads.length).padStart(4)}  leads from Adzuna`);
+} else {
+  console.log("  skip  Adzuna — ADZUNA_APP_ID and ADZUNA_APP_KEY are not set");
+}
+
 const out = {
-  _about: `Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on ${new Date().toISOString().slice(0, 10)}. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.`,
+  _about: `Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on ${new Date().toISOString().slice(0, 10)}. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.`,
   jobs,
   excluded,
   failed,
+  leads,
 };
 writeFileSync(
   new URL("./research/feed-jobs.json", import.meta.url),
   JSON.stringify(out, null, 2) + "\n",
 );
+/* Pay is the rule most worth revisiting, so say what it costs. */
+const unpaid = excluded.filter((x) => x.reason.startsWith("no pay")).length;
 console.log(
-  `\n  ${jobs.length} kept, ${excluded.length} left out, ${failed.length} feeds failed → db/research/feed-jobs.json`,
+  `\n  ${jobs.length} kept, ${excluded.length} left out (${unpaid} only for naming no pay), ${failed.length} feeds failed → db/research/feed-jobs.json`,
 );

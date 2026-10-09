@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-10-09. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-10-09. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-principal-sales-account-executive-470a1c50aa9a",
@@ -3291,6 +3291,12 @@
       "reason": "not in the region (Seattle, WA)"
     },
     {
+      "company": "cerium-networks",
+      "title": "Avaya Solution Architect (Seattle, WA or Portland, OR)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4532990",
+      "reason": "no pay range on the posting"
+    },
+    {
       "company": "continuous-composites",
       "title": "Controller",
       "url": "https://continuouscomposites.bamboohr.com/careers/126",
@@ -3511,6 +3517,42 @@
       "title": "Assembler",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3796668",
       "reason": "not a role this board lists"
+    },
+    {
+      "company": "executech",
+      "title": "IT Service Engineer II",
+      "url": "https://executech.applytojob.com/apply/E46ZANTa23/IT-Service-Engineer-II",
+      "reason": "not in the region (Seattle, WA)"
+    },
+    {
+      "company": "executech",
+      "title": "Account Executive",
+      "url": "https://executech.applytojob.com/apply/VR3kINYiqW/Account-Executive",
+      "reason": "not in the region (Salt Lake City, UT)"
+    },
+    {
+      "company": "executech",
+      "title": "IT Service Engineer II",
+      "url": "https://executech.applytojob.com/apply/5VWWW6GV0F/IT-Service-Engineer-II",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "executech",
+      "title": "IT Service Engineer II",
+      "url": "https://executech.applytojob.com/apply/NA2hNqT6af/IT-Service-Engineer-II",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "executech",
+      "title": "IT Service Engineer II",
+      "url": "https://executech.applytojob.com/apply/02kb1S1pNq/IT-Service-Engineer-II",
+      "reason": "not in the region (Santa Anna, CA)"
+    },
+    {
+      "company": "executech",
+      "title": "IT Service Engineer II",
+      "url": "https://executech.applytojob.com/apply/nKPpRoakEo/IT-Service-Engineer-II",
+      "reason": "not in the region (Phoenix, AZ)"
     },
     {
       "company": "f5",
@@ -4833,6 +4875,30 @@
       "reason": "no pay range on the posting"
     },
     {
+      "company": "intermax-networks",
+      "title": "MSP Field Technician",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4535217",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "intermax-networks",
+      "title": "Help Desk Analyst",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3534920",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "intermax-networks",
+      "title": "Field Marketing Associate",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2476443",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "intermax-networks",
+      "title": "Technology Sales Professional – Direct Sales (Outside Sales)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4178434",
+      "reason": "no pay range on the posting"
+    },
+    {
       "company": "itron",
       "title": "Distribution Coordinator I - Materials - B Shift",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/Distribution-Coordinator-I---Materials---B-Shift_JR103017-1",
@@ -5064,12 +5130,6 @@
       "company": "itron",
       "title": "Sr Software Engineer (Fullstack Developer)",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/India-Bangalore/Sr-Software-Engineer--Fullstack-Developer-_JR102679",
-      "reason": "not in the region (India, Bangalore)"
-    },
-    {
-      "company": "itron",
-      "title": "Logistics Specialist",
-      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/India-Bangalore/Logistics-Specialist_JR102736",
       "reason": "not in the region (India, Bangalore)"
     },
     {
@@ -7017,6 +7077,60 @@
       "reason": "not in the region (South Korea - Seoul)"
     },
     {
+      "company": "scout-discoveries",
+      "title": "Senior Geologist",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/fa03a640-fd29-404a-ad09-26f689bc3641",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Exploration Core Driller",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/ac624eb4-fa1d-4904-a5be-4bf3cc070791",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Exploration Core Drill Helper",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/1e8f24e9-9d0a-4715-a740-ad5c31f5199a",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Safety Coordinator (Field Safety Coordinator)",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/2a105fbc-aeef-4021-b7c7-1e3e683797ad",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "General Application — Join Our Talent Community",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/566199e9-02ad-4a7c-a786-229c3a3fdced",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Exploration Geologist",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/47674b66-9b4b-4883-85e6-74ff8bafcaac",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Accounts Payable Specialist",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/22fe2b82-d8a8-4bb0-aa0b-841e3b5e37d1",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Exploration Geotechnician",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/c30dd830-a27c-4060-bee1-3f027bb11cdf",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "scout-discoveries",
+      "title": "Expeditor",
+      "url": "https://scoutdiscoveries.pinpointhq.com/en/postings/ab61fd50-1e81-44cc-ad0a-fb3499f66733",
+      "reason": "not a role this board lists"
+    },
+    {
       "company": "selkirk-sport",
       "title": "Programs Specialist",
       "url": "https://ats.rippling.com/selkirk-sport/jobs/e7566c6d-6d03-4434-920e-428f7f402c29",
@@ -7161,6 +7275,90 @@
       "reason": "not a role this board lists"
     },
     {
+      "company": "tierpoint",
+      "title": "Senior Client Executive",
+      "url": "https://careers-tierpoint.icims.com/jobs/3059/senior-client-executive/job",
+      "reason": "not in the region (no location)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Senior Client Executive",
+      "url": "https://careers-tierpoint.icims.com/jobs/3066/senior-client-executive/job",
+      "reason": "not in the region (FL; FL)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "HDS Support Analyst",
+      "url": "https://careers-tierpoint.icims.com/jobs/3062/hds-support-analyst/job",
+      "reason": "not in the region (no location)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Operations Technician I",
+      "url": "https://careers-tierpoint.icims.com/jobs/3065/operations-technician-i/job",
+      "reason": "not in the region (Tulsa, OK)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Website & SEO/AEO Manager",
+      "url": "https://careers-tierpoint.icims.com/jobs/3060/website-%26-seo-aeo-manager/job",
+      "reason": "not in the region (no location)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "MEP Technician II",
+      "url": "https://careers-tierpoint.icims.com/jobs/3057/mep-technician-ii/job",
+      "reason": "not in the region (Dallas, TX)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "EOC Support Analyst",
+      "url": "https://careers-tierpoint.icims.com/jobs/3056/eoc-support-analyst/job",
+      "reason": "not in the region (Saint Louis, MO; Norristown, PA)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Operations Technician I",
+      "url": "https://careers-tierpoint.icims.com/jobs/3045/operations-technician-i/job",
+      "reason": "not in the region (Baltimore, MD)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Sr Revenue Assurance Analyst",
+      "url": "https://careers-tierpoint.icims.com/jobs/3039/sr-revenue-assurance-analyst/job",
+      "reason": "not in the region (no location)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Operations Technician I",
+      "url": "https://careers-tierpoint.icims.com/jobs/3036/operations-technician-i/job",
+      "reason": "not in the region (Philadelphia, PA)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Manager, Accounting",
+      "url": "https://careers-tierpoint.icims.com/jobs/3010/manager%2c-accounting/job",
+      "reason": "not in the region (Saint Louis, MO)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Operations Technician II",
+      "url": "https://careers-tierpoint.icims.com/jobs/3034/operations-technician-ii/job",
+      "reason": "not in the region (Fort Worth, TX)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "Operations Specialist",
+      "url": "https://careers-tierpoint.icims.com/jobs/3029/operations-specialist/job",
+      "reason": "not in the region (Hawthorne, NY)"
+    },
+    {
+      "company": "tierpoint",
+      "title": "MEP Technician II",
+      "url": "https://careers-tierpoint.icims.com/jobs/2962/mep-technician-ii/job",
+      "reason": "not in the region (Saint Louis, MO)"
+    },
+    {
       "company": "wagstaff",
       "title": "Refractory Technician",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478309",
@@ -7263,5 +7461,6 @@
       "reason": "not a role this board lists"
     }
   ],
-  "failed": []
+  "failed": [],
+  "leads": []
 }
