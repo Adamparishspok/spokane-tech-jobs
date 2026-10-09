@@ -153,24 +153,6 @@
       ]
     },
     {
-      "name": "Fisher's Technology",
-      "website": "fisherstech.com",
-      "address": "7322 E Broadway Ave",
-      "city": "Spokane Valley",
-      "state": "WA",
-      "zip": "99212",
-      "district": "millwood",
-      "lng": -117.30581,
-      "lat": 47.6637,
-      "phone": "(509) 922-4600",
-      "founded": null,
-      "headcount": null,
-      "what": "Office technology dealer providing copiers, printers, document management and managed IT services; this is its Spokane-area branch.",
-      "sources": [
-        "https://fisherstech.com/locations"
-      ]
-    },
-    {
       "name": "Absco Solutions",
       "website": "abscosolutions.com",
       "address": "1821 W 5th Ave, Ste 106",
@@ -297,25 +279,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Cyan_Worlds",
         "https://www.spokanejournal.com/local-news/cyan-inc-will-double-its-work-force-office-space/"
-      ]
-    },
-    {
-      "name": "Vaagen Timbers",
-      "website": "vaagentimbers.com",
-      "address": "1245 N Highway",
-      "city": "Colville",
-      "state": "WA",
-      "zip": "99114",
-      "district": "colville",
-      "lng": -117.921836,
-      "lat": 48.554703,
-      "phone": null,
-      "founded": null,
-      "headcount": null,
-      "what": "Manufactures cross-laminated timber and glue-laminated mass timber products.",
-      "sources": [
-        "https://vaagentimbers.com/",
-        "https://vaagentimbers.com/contact/"
       ]
     }
   ]

@@ -194,13 +194,13 @@
    "place": "Spokane",
    "district": "downtown",
    "what": "Avista subsidiary providing energy and utility expense management for multi-site businesses; renamed Ecova in 2011.",
-   "outcome": "Avista sold Ecova to a subsidiary of GDF SUEZ (now ENGIE) for $335M in cash in July 2014. It continues as ENGIE Impact.",
-   "acquirer": "GDF SUEZ (ENGIE)",
-   "successor": "engie-impact",
+   "outcome": "Avista sold Ecova to a subsidiary of GDF SUEZ (now ENGIE) for $335M in cash in July 2014. It continued as ENGIE Impact, which Arcadia acquired in May 2026 to form a combined energy management platform.",
+   "acquirer": "GDF SUEZ (ENGIE), then Arcadia",
    "people": [],
    "sources": [
     "https://investor.avistacorp.com/node/17061/html",
-    "https://www.engieimpact.com/office/spokane-wa"
+    "https://www.engieimpact.com/office/spokane-wa",
+    "https://www.esgdive.com/news/arcadia-acquires-engie-impact-unified-energy-management-platform/819341/"
    ]
   },
   {
@@ -366,6 +366,82 @@
     "https://www.spokanejournal.com/articles/1600-vega-cloud-secures-2-3-million-in-venture-capital",
     "https://www.spokanejournal.com/articles/338-vega-cloud-completes-9m-funding-round",
     "https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future"
+   ]
+  },
+  {
+   "id": "staffready",
+   "name": "StaffReady / Maplewood Software",
+   "kind": "exited",
+   "founded": 1995,
+   "year": 2026,
+   "place": "Downtown Spokane",
+   "district": "downtown",
+   "lng": -117.419042,
+   "lat": 47.658801,
+   "what": "Cloud-based clinical workforce management software for hospital departments, built by the Spokane company that began as Maplewood Software.",
+   "outcome": "Dallas-based Exa Capital acquired Maplewood Software and its spin-off StaffReady in April 2026.",
+   "acquirer": "Exa Capital",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/18142-maplewood-staffready-acquired-by-dallas-company",
+    "https://www.staffready.com/about-us/"
+   ]
+  },
+  {
+   "id": "fisher-s-technology",
+   "name": "Fisher's Technology",
+   "kind": "exited",
+   "founded": null,
+   "year": 2026,
+   "place": "Millwood",
+   "district": "millwood",
+   "lng": -117.30581,
+   "lat": 47.6637,
+   "what": "Office technology dealer providing copiers, printers, document management and managed IT services, with locations across Idaho, Montana, Utah and Spokane.",
+   "outcome": "Acquired by Loffler Companies in July 2026; it keeps operating under its own name.",
+   "acquirer": "Loffler Companies",
+   "people": [],
+   "sources": [
+    "https://www.prnewswire.com/news-releases/loffler-companies-acquires-fishers-technology-expanding-into-the-intermountain-west-and-pacific-northwest-302820510.html",
+    "https://fisherstech.com/locations"
+   ]
+  },
+  {
+   "id": "coffee-crafters",
+   "name": "Coffee Crafters",
+   "kind": "exited",
+   "founded": null,
+   "year": 2025,
+   "place": "Post Falls",
+   "district": "post-falls",
+   "lng": -117.012155,
+   "lat": 47.700075,
+   "what": "Maker of fluid-bed coffee roasters, accessories and resources for starting or growing a roasting business.",
+   "outcome": "Hermetheus Coffee founder Jason Scott took over ownership in December 2025. In June 2026 it launched the Duo, a compact all-electric two-pound roaster.",
+   "acquirer": "Hermetheus Coffee",
+   "people": [],
+   "sources": [
+    "https://dailycoffeenews.com/2025/12/15/hermetheus-coffee-acquires-roaster-maker-coffee-crafters/",
+    "https://dailycoffeenews.com/2026/06/30/coffee-crafters-returns-to-its-roots-with-new-2-pound-roaster-the-duo/"
+   ]
+  },
+  {
+   "id": "vaagen-timbers",
+   "name": "Vaagen Timbers",
+   "kind": "exited",
+   "founded": null,
+   "year": 2025,
+   "place": "Colville",
+   "district": "colville",
+   "lng": -117.921836,
+   "lat": 48.554703,
+   "what": "Manufacturer of cross-laminated timber and glue-laminated mass timber products.",
+   "outcome": "Acquired by Vaagen Brothers Lumber in November 2025, bringing both Colville companies under the same ownership.",
+   "acquirer": "Vaagen Brothers Lumber",
+   "people": [],
+   "sources": [
+    "https://www.building-products.com/vaagen-bros-acquires-vaagen-timbers/",
+    "https://vaagentimbers.com/"
    ]
   }
  ]

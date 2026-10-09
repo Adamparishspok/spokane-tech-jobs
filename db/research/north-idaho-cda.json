@@ -448,26 +448,6 @@
       ]
     },
     {
-      "name": "Coffee Crafters",
-      "website": "coffeecrafters.com",
-      "address": "708 S Clearwater Loop, Suite 105",
-      "city": "Post Falls",
-      "state": "ID",
-      "zip": "83854",
-      "district": "post-falls",
-      "lng": -117.012155,
-      "lat": 47.700075,
-      "phone": "(509) 228-6916",
-      "founded": null,
-      "headcount": null,
-      "industry": "Advanced manufacturing",
-      "what": "Fluid-bed coffee roasters, accessories and resources for starting or growing a roasting business.",
-      "sources": [
-        "https://coffeecrafters.com/contact/",
-        "https://coffeecrafters.com/"
-      ]
-    },
-    {
       "name": "Cascadia Custom Molding",
       "website": "cascadiacustommolding.com",
       "address": "3474 W Industrial Loop",

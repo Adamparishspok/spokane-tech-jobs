@@ -3,7 +3,7 @@
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
 Generated: 2026-10-09
-Companies: 179. Open roles: 126.
+Companies: 174. Open roles: 126.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -442,19 +442,6 @@ Website: codespeed.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/codespeed.html
 
-## Coffee Crafters
-
-Fluid-bed coffee roasters, accessories and resources for starting or growing a roasting business.
-
-Industry: Advanced manufacturing
-District: Post Falls
-Address: 708 S Clearwater Loop, Suite 105, Post Falls, ID 83854
-Website: coffeecrafters.com
-Phone: (509) 228-6916
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/coffee-crafters.html
-
 ## Commerce Architects
 
 Ecommerce software development: application development, cloud modernisation and commerce platform work. B Corp.
@@ -595,7 +582,7 @@ Address: 1200 Turbine Drive, Sandpoint, ID 83864
 Website: kodiak.aero
 Phone: (208) 263-1111
 
-Open roles: Senior Tooling Designer, Senior Manufacturing Engineer, Manufacturing Engineer Final Assembly & Aircraft Systems, Manufacturing Engineer (Mid-Level), IT Business Analyst
+Open roles: Senior Tooling Designer, Manufacturing Engineer Final Assembly & Aircraft Systems, Senior Manufacturing Engineer, Manufacturing Engineer (Mid-Level), IT Business Analyst
 Page: https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html
 
 ## Dice Throne
@@ -649,18 +636,6 @@ Phone: (509) 703-5400
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/drip7.html
-
-## ENGIE Impact
-
-Sustainability and energy-spend analytics for large enterprises. Formerly Ecova.
-
-Industry: Data & analytics
-District: Kendall Yards
-Address: 1313 N Atlantic St, Suite 5000, Spokane, WA 99201
-Website: engieimpact.com
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/engie-impact.html
 
 ## Ednetics
 
@@ -763,7 +738,7 @@ Founded: 1996
 Website: f5.com
 Phone: (509) 343-3500
 
-Open roles: Hybrid Business Development Rep II, Digital Territory Account Manager, Digital Team - Territory Account Manager
+Open roles: Hybrid Business Development Rep II, Digital Team - Territory Account Manager, Digital Territory Account Manager
 Page: https://spokanetechjobs.com/companies/f5.html
 
 ## FMI-EPS
@@ -791,19 +766,6 @@ Website: fatbeamfiber.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/fatbeam.html
-
-## Fisher's Technology
-
-Office technology dealer providing copiers, printers, document management and managed IT services; this is its Spokane-area branch.
-
-Industry: IT services
-District: Millwood
-Address: 7322 E Broadway Ave, Millwood, WA 99212
-Website: fisherstech.com
-Phone: (509) 922-4600
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/fisher-s-technology.html
 
 ## Flame Innovation
 
@@ -1854,7 +1816,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: Electrical Engineering Intern, Associate Hardware Engineer, Power Engineer, UX Designer, Firmware Engineer - Protection Systems Platforms, Engineering Support Specialist, Lead Instructional Designer, Hardware Engineer, Associate Project Engineer - Design, Lead Mechanical Engineer, Mechanical Engineer, Power Engineer, Associate Research Engineer - Power Systems, Associate Business Intelligence Analyst - Quality, Project Manager III, Engineering Intern, Associate User Experience Designer, Hardware Engineering Intern, Lead Hardware Engineer, Associate Integration and Automation Engineer, Research Engineer - Power System Protection, Product Engineer, Principal Engineer - Data Center, Principal Engineer - Protection, Principal Engineer - Automation, Principal Engineer - Cybersecurity, Software Engineer - Full Stack/ C#, Principal Engineer – Network & Communications, Associate Project Engineer - Automation, Principal Engineer – Industrial, Principal Engineer - Special Protection Systems, Welding Engineer, Engineering Intern, Engineering Support Specialist (Multiple Openings), Software Engineer (Multiple Locations), Lead Quality Engineer, Senior Protection Engineer, Process Engineer- Inspection Systems, Lead Mechanical Engineer, Mechanical Engineer, Designer Intern, Engineering Support Specialist (Weekend Shift), Power System Protection Engineer, Application Engineer - Automation, Mechanical/Robotics Engineering Technician I, Mechanical Engineer, Mechanical/Robotics Engineer, Mechanical Engineering Technician, Research & Development Project Manager III, Associate Hardware Engineer, Mechanical Engineer - Component Development, Engineering Manager – Product Security – Software Supply Chain, RTL Engineer, Development Lead Engineer - Power Distribution & Reclosing, Lead Software Engineer — R&D Productivity Tools, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineering Manager, Lead Firmware Engineer, Project Engineer - Protection, Project Manager, Project Engineer I, Associate Automation Engineer/PE I, Lead Electrical Engineer - Test Emphasis, Test Engineer, Associate Research Engineer, Process Engineer, Process Engineering Technician 1 (3rd Shift), Engineering Manager I, Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Hardware Engineer, Lead Process Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
+Open roles: Engineering Support Specialist, UX Designer, Associate Hardware Engineer, Power Engineer, Firmware Engineer - Protection Systems Platforms, Electrical Engineering Intern, Lead Instructional Designer, Associate Research Engineer - Power Systems, Hardware Engineer, Mechanical Engineer, Power Engineer, Associate Project Engineer - Design, Lead Mechanical Engineer, Project Manager III, Associate Business Intelligence Analyst - Quality, Associate User Experience Designer, Engineering Intern, Hardware Engineering Intern, Lead Hardware Engineer, Associate Integration and Automation Engineer, Product Engineer, Research Engineer - Power System Protection, Principal Engineer – Industrial, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Principal Engineer - Automation, Principal Engineer - Protection, Principal Engineer - Data Center, Principal Engineer - Special Protection Systems, Associate Project Engineer - Automation, Welding Engineer, Engineering Support Specialist (Multiple Openings), Software Engineer (Multiple Locations), Engineering Intern, Process Engineer- Inspection Systems, Lead Mechanical Engineer, Senior Protection Engineer, Lead Quality Engineer, Mechanical Engineer, Engineering Support Specialist (Weekend Shift), Designer Intern, Application Engineer - Automation, Power System Protection Engineer, Mechanical Engineer, Mechanical/Robotics Engineering Technician I, Mechanical/Robotics Engineer, Research & Development Project Manager III, Mechanical Engineering Technician, Mechanical Engineer - Component Development, Associate Hardware Engineer, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Lead Software Engineer — R&D Productivity Tools, Lead Firmware Engineer, Development Lead Engineer - Power Distribution & Reclosing, RTL Engineer, Lead Software Engineer - Full Stack + Kubernetes, Project Manager, Project Engineer - Protection, Project Engineer I, Associate Automation Engineer/PE I, Lead Electrical Engineer - Test Emphasis, Test Engineer, Process Engineer, Associate Research Engineer, Engineering Manager I, Process Engineering Technician 1 (3rd Shift), Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Lead Process Engineer, Hardware Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries
@@ -1973,20 +1935,6 @@ Phone: (986) 285-8388
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/sprig-herbals.html
-
-## StaffReady
-
-Cloud-based clinical workforce management software for hospital departments, built by the Spokane company that began as Maplewood Software.
-
-Industry: Health tech
-District: Downtown
-Address: 421 W Main Ave #201, Spokane, WA 99201
-Founded: 1995
-Website: staffready.com
-Phone: 1-877-229-5230
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/staffready.html
 
 ## StanCraft Boats
 
@@ -2196,18 +2144,6 @@ Phone: (509) 334-5815
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/vmrd.html
-
-## Vaagen Timbers
-
-Manufactures cross-laminated timber and glue-laminated mass timber products.
-
-Industry: Advanced manufacturing
-District: Colville
-Address: 1245 N Highway, Colville, WA 99114
-Website: vaagentimbers.com
-
-Open roles: none listed
-Page: https://spokanetechjobs.com/companies/vaagen-timbers.html
 
 ## Wagstaff
 

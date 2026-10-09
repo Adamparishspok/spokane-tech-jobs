@@ -2,26 +2,6 @@
   "_about": "Companies the directory's owner asked for by name, researched to the same rules as real-companies.json: every row carries its sources, and a field that could not be sourced is null. Industries are chosen in csv-industries.json.",
   "companies": [
     {
-      "name": "StaffReady",
-      "website": "staffready.com",
-      "address": "421 W Main Ave #201",
-      "city": "Spokane",
-      "state": "WA",
-      "zip": "99201",
-      "district": "downtown",
-      "lng": -117.419042,
-      "lat": 47.658801,
-      "phone": "1-877-229-5230",
-      "founded": 1995,
-      "headcount": null,
-      "what": "Cloud-based clinical workforce management software for hospital departments, built by the Spokane company that began as Maplewood Software.",
-      "note": "Asked for as Maplewood Software, which is StaffReady's former name. Address and phone are from maplewoodsoftware.com as archived on 2023-06-02; maplewoodsoftware.com now returns 502 and staffready.com lists no street address. Founded 1995 per StaffReady's own history; the old Maplewood site said 'since 1996'.",
-      "sources": [
-        "https://www.staffready.com/about-us/",
-        "http://web.archive.org/web/20230602221445/https://www.maplewoodsoftware.com/"
-      ]
-    },
-    {
       "name": "Innovation Collective",
       "website": "innovationcollective.co",
       "address": "418 E Lakeside Avenue",

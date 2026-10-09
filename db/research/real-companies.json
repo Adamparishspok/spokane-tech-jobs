@@ -44,19 +44,6 @@
       "sources": ["https://www.corporatetools.com/contact/", "https://builtin.com/company/corporate-tools-llc/offices"]
     },
     {
-      "name": "ENGIE Impact",
-      "website": "engieimpact.com",
-      "address": "1313 N Atlantic St, Suite 5000",
-      "city": "Spokane", "state": "WA", "zip": "99201",
-      "district": "kendall-yards",
-      "lng": -117.413467, "lat": 47.669409,
-      "phone": null,
-      "founded": null, "headcount": null,
-      "public_ticker": null,
-      "what": "Sustainability and energy-spend analytics for large enterprises. Formerly Ecova.",
-      "sources": ["https://www.engieimpact.com/office/spokane-wa"]
-    },
-    {
       "name": "Avista",
       "website": "myavista.com",
       "address": "1411 E Mission Ave",
