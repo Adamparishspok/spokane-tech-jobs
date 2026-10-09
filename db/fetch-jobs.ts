@@ -481,8 +481,12 @@ function payOf(body: string) {
   for (const m of body.matchAll(re)) {
     const lead = body.slice(Math.max(0, m.index! - 60), m.index! + m[0].length);
     if (/commission|bonus|on.target|\bote\b/i.test(lead)) continue;
-    const num = (n: string, k?: string) =>
-      Number(n.replace(/,/g, "")) * (k ? 1000 : 1);
+    /* "$110,000k" is a typo for $110,000, not $110M: a K only multiplies a
+       number written short. */
+    const num = (n: string, k?: string) => {
+      const v = Number(n.replace(/,/g, ""));
+      return k && v < 1000 ? v * 1000 : v;
+    };
     let low = num(m[2], m[3]);
     const high = num(m[4], m[5]);
     /* "$52 - $83K": the K was written once and means both. */
