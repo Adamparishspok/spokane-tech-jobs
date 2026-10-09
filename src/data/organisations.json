@@ -357,11 +357,14 @@
       "lat": 47.652594,
       "cadence": "First Tuesday monthly, 5pm",
       "focus": null,
-      "people": [],
+      "people": [
+        "Dan Olvera (organizer)"
+      ],
       "lastActive": "Meeting, 6 October 2026",
       "sources": [
         "https://www.meetup.com/spokane-net-user-group/",
-        "https://intellitect.com/developer-tools/user-groups/"
+        "https://intellitect.com/developer-tools/user-groups/",
+        "https://github.com/daolvera"
       ]
     },
     {
@@ -1283,6 +1286,79 @@
         "https://www.meetup.com/what-is-crypto-currency/",
         "https://spokanetech.org/techgroups/23/",
         "https://startupspokane.com/events/sSjkxJogppcgRMOgWACq/"
+      ]
+    },
+    {
+      "id": "spokane-rust",
+      "name": "Spokane Rust",
+      "kind": "Group",
+      "what": "Spokane's Rust user group, for Rustaceans and programming enthusiasts across Eastern Washington: talks on full-stack Rust and the borrow checker, joint nights with the Python user group, and hands-on workshops.",
+      "website": "spokanerust.com",
+      "address": null,
+      "city": "Spokane",
+      "cadence": null,
+      "focus": null,
+      "people": [
+        "Joshua Willis (co-organizer)",
+        "Nathan Teoh (co-organizer)"
+      ],
+      "lastActive": "Workshop announced on its site, October 2026 (undated)",
+      "sources": [
+        "https://spokanerust.com/",
+        "https://github.com/JWillisNetDev"
+      ]
+    },
+    {
+      "id": "salesforce-user-group-spokane",
+      "name": "Salesforce User Group Spokane",
+      "kind": "Group",
+      "what": "Spokane's Salesforce Trailblazer Community group: post-Dreamforce meetings, virtual planning sessions and networking nights for people who build on and run Salesforce.",
+      "website": "trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states",
+      "address": null,
+      "city": "Spokane",
+      "cadence": null,
+      "focus": null,
+      "people": [
+        "John Novell (community group leader)",
+        "Jason Mayer (organizer)"
+      ],
+      "lastActive": "Post-Dreamforce meeting, 24 September 2026",
+      "sources": [
+        "https://trailblazercommunitygroups.com/salesforce-user-group-spokane-united-states"
+      ]
+    },
+    {
+      "id": "crimsoncode",
+      "name": "CrimsonCode Hackathon",
+      "kind": "Event",
+      "what": "Washington State University's annual 24-hour student hackathon, run by the WSU chapter of the ACM: teams of up to four build a project from scratch, with prizes and industry judges and recruiters.",
+      "website": "events.wsu.edu/event/crimsoncode-hackathon-2026/",
+      "address": "The Spark: Academic Innovation Hub, WSU",
+      "city": "Pullman",
+      "cadence": "Annually, February",
+      "focus": null,
+      "people": [],
+      "lastActive": "CrimsonCode 2026, 21–22 February 2026",
+      "sources": [
+        "https://events.wsu.edu/event/crimsoncode-hackathon-2026/"
+      ]
+    },
+    {
+      "id": "ncw-tech-alliance",
+      "name": "NCW Tech Alliance",
+      "kind": "Group",
+      "what": "Nonprofit that has championed technology, entrepreneurship and STEM education in North Central Washington since 1999, serving 165+ business members across six counties with 45+ events a year and the annual Flywheel investment conference.",
+      "website": "ncwtech.org",
+      "address": null,
+      "city": "Wenatchee",
+      "cadence": "45+ events a year",
+      "focus": null,
+      "people": [
+        "Sue Kane (CEO)"
+      ],
+      "lastActive": "Live site, October 2026",
+      "sources": [
+        "https://ncwtech.org/about/"
       ]
     }
   ]
