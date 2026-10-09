@@ -25,6 +25,7 @@ import {
   type PastCompany,
 } from "../ecosystem";
 import { Monogram, logoFor, orgLogoFor } from "../design/brand";
+import { newsDate, type NewsStory } from "../news";
 import { FirstDay, NoResults, Panel, PanelHeader, Tag } from "./chrome";
 import {
   EMPTY_QUERY,
@@ -45,7 +46,8 @@ import {
  * list.
  */
 
-export type Tab = "companies" | "jobs" | "people" | "community" | "history";
+export type Tab =
+  "companies" | "jobs" | "people" | "news" | "community" | "history";
 
 /** The two tabs read from the editorial records rather than the database. */
 export const isEditorial = (tab: Tab) =>
@@ -59,6 +61,11 @@ const TAB_COPY: Record<Tab, { title: string; noun: string; search: string }> = {
   },
   jobs: { title: "Jobs", noun: "role", search: "Search roles, companies…" },
   people: { title: "People", noun: "person", search: "Search people, skills…" },
+  news: {
+    title: "News",
+    noun: "company",
+    search: "Search companies, headlines, sources…",
+  },
   community: {
     title: "Community",
     noun: "organisation",
@@ -81,6 +88,7 @@ export function BrowsePanel({
   figures,
   orgs,
   past,
+  news,
   selectedId,
   hoveredId,
   onSelect,
@@ -100,6 +108,7 @@ export function BrowsePanel({
   figures: Figure[];
   orgs: Org[];
   past: PastCompany[];
+  news: NewsStory[];
   selectedId: string | null;
   hoveredId: string | null;
   onSelect: (id: string) => void;
@@ -123,6 +132,7 @@ export function BrowsePanel({
     companies: companies.length,
     jobs: jobs.length,
     people: figures.length + people.length,
+    news: news.length,
     community: orgs.length,
     history: past.length,
   }[tab];
@@ -155,7 +165,7 @@ export function BrowsePanel({
       {loading && !editorial ? (
         <RowsLoading />
       ) : empty ? (
-        firstDay && !editorial ? (
+        firstDay && !editorial && tab !== "news" ? (
           <FirstDay
             tab={tab as "companies" | "jobs" | "people"}
             onAdd={onAdd}
@@ -218,6 +228,18 @@ export function BrowsePanel({
                   onHover={onHover}
                 />
               ))}
+            {tab === "news" &&
+              news.map((s) => (
+                <NewsRow
+                  key={s.companyId}
+                  story={s}
+                  company={companyOf(s.companyId)}
+                  selected={s.companyId === selectedId}
+                  hovered={s.companyId === hoveredId}
+                  onSelect={onSelect}
+                  onHover={onHover}
+                />
+              ))}
             {tab === "community" &&
               orgs.map((o) => (
                 <OrgRow
@@ -260,7 +282,8 @@ export function BrowsePanel({
         count={loading ? null : count}
         noun={copy.noun}
         actions={
-          !editorial && (
+          !editorial &&
+          tab !== "news" && (
             <Button size="sm" variant="accent" onClick={onAdd}>
               <Plus />
               {/* On the first day there is nothing to post a job against, so
@@ -312,7 +335,10 @@ export function BrowsePanel({
           </div>
         ) : (
           !firstDay &&
-          !editorial && <FilterBar tab={tab} query={query} onQuery={onQuery} />
+          !editorial &&
+          tab !== "news" && (
+            <FilterBar tab={tab} query={query} onQuery={onQuery} />
+          )
         )}
 
         {offMap > 0 && (
@@ -581,6 +607,58 @@ function FigureRow({
             Built {built.join(" · ")}
           </p>
         )}
+      </div>
+    </Row>
+  );
+}
+
+/**
+ * A company that was in the news: its latest story, said the way a reader
+ * scans a feed — headline, publisher, date — with a count of the rest. The
+ * row opens the company, where the whole list is.
+ */
+function NewsRow({
+  story,
+  company,
+  ...rest
+}: {
+  story: NewsStory;
+  company: Company;
+  selected: boolean;
+  hovered: boolean;
+  onSelect: (id: string) => void;
+  onHover: (id: string | null) => void;
+}) {
+  const [latest, ...more] = story.items;
+  return (
+    <Row id={company.id} label={company.name} {...rest}>
+      <Monogram
+        name={company.name}
+        hue={company.hue}
+        logo={company.logo ?? logoFor(company.id)}
+      />
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline gap-2">
+          <h3 className="truncate text-sm font-semibold text-ink">
+            {company.name}
+          </h3>
+          <span className="ml-auto shrink-0">
+            <Tag tone="brand">{latest.kind}</Tag>
+          </span>
+        </div>
+        <p className="line-clamp-2 text-[0.8125rem] leading-snug text-ink-2">
+          {latest.headline}
+        </p>
+        <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+          <span className="truncate">{latest.source}</span>
+          <span aria-hidden>·</span>
+          <span className="num shrink-0">{newsDate(latest.date)}</span>
+          {more.length > 0 && (
+            <span className="num ml-auto shrink-0 font-medium text-ink-3">
+              +{more.length} more
+            </span>
+          )}
+        </p>
       </div>
     </Row>
   );

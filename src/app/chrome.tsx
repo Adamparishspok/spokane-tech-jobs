@@ -256,6 +256,7 @@ export function Panel({
 const IRREGULAR: Record<string, string> = {
   company: "companies",
   person: "people",
+  story: "stories",
 };
 
 export const plural = (noun: string, n: number) =>

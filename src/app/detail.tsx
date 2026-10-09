@@ -43,6 +43,7 @@ import {
   type Job,
   type Person,
 } from "../domain";
+import { newsDate, newsFor } from "../news";
 import { sendVerificationCode, useViewer, verifyEmailCode } from "../db/auth";
 import { useDirectory } from "../db/directory";
 import {
@@ -148,6 +149,7 @@ export function CompanyDetail({
   const [tab, setTab] = useState("about");
   const [claiming, setClaiming] = useState(false);
   const requested = hasClaimRequest(company.id);
+  const stories = newsFor(company.id);
 
   return (
     <article>
@@ -256,6 +258,37 @@ export function CompanyDetail({
               </Fact>
             )}
           </dl>
+
+          {/* Only when there is something to say: an empty "In the news"
+              would read as a company nobody writes about. */}
+          {stories.length > 0 && (
+            <section className="mt-6">
+              <SectionTitle>In the news</SectionTitle>
+              <ul className="mt-2 grid gap-3">
+                {stories.map((n) => (
+                  <li key={n.id}>
+                    <a
+                      href={n.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline text-sm leading-snug font-medium text-ink underline-offset-2 hover:underline"
+                    >
+                      {n.headline}
+                      <ArrowUpRight className="ml-0.5 inline size-3.5 text-ink-4 group-hover:text-ink-2" />
+                    </a>
+                    <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+                      <span className="truncate">{n.source}</span>
+                      <span aria-hidden>·</span>
+                      <span className="num shrink-0">{newsDate(n.date)}</span>
+                      <span className="ml-auto shrink-0">
+                        <Tag>{n.kind}</Tag>
+                      </span>
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <Separator className="my-5" />
 

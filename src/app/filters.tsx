@@ -17,6 +17,7 @@ import {
   type Workplace,
 } from "../domain";
 import type { Figure, Org, OrgKind, PastCompany, PastKind } from "../ecosystem";
+import type { NewsStory } from "../news";
 import { within, type Bounds } from "../map/projection";
 
 /**
@@ -237,6 +238,25 @@ export function filterPast(past: PastCompany[], q: Query): PastCompany[] {
         q.text,
       ),
   );
+}
+
+/**
+ * The News tab's rows. A story about a company the directory no longer lists
+ * has nowhere to open, so it is left out rather than drawn as a dead row.
+ */
+export function filterNews(
+  stories: NewsStory[],
+  q: Query,
+  companyOf: (id: string) => Company | null,
+): NewsStory[] {
+  return stories.filter((s) => {
+    const c = companyOf(s.companyId);
+    if (!c) return false;
+    return match(
+      [c.name, ...s.items.flatMap((n) => [n.headline, n.source])],
+      q.text,
+    );
+  });
 }
 
 export function SearchField({

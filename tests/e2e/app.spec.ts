@@ -1,5 +1,10 @@
 import { expect, test } from "@playwright/test";
 import { openApp, tab, useFixtures, watchErrors } from "./helpers";
+import { readFileSync } from "node:fs";
+
+const news = JSON.parse(
+  readFileSync(new URL("../../src/data/news.json", import.meta.url), "utf8"),
+) as { items: unknown[] };
 
 test.describe("the directory", () => {
   test.beforeEach(async ({ page }) => useFixtures(page));
@@ -27,6 +32,13 @@ test.describe("the directory", () => {
     ).toBeVisible();
     await tab(page, "History");
     await expect(page.getByRole("heading", { name: "History" })).toBeVisible();
+    /* The rows depend on what was in the news this year, so the tab is
+       checked for opening rather than for a particular story — and only
+       when there is news at all, since an empty News tab is not shown. */
+    if (news.items.length > 0) {
+      await tab(page, "News");
+      await expect(page.getByRole("heading", { name: "News" })).toBeVisible();
+    }
   });
 
   test("selecting a company opens its detail, Escape closes it", async ({

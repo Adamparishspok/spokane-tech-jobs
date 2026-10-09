@@ -2,7 +2,14 @@ import { logoFor, orgLogoFor } from "../design/brand";
 import { PortalHost } from "@kit/lib/portal-host";
 import { ThemeProvider, useTheme } from "@kit/lib/theme";
 import { TooltipProvider } from "@kit/ui";
-import { Briefcase, Building2, History, Sparkles, Users } from "lucide-react";
+import {
+  Briefcase,
+  Building2,
+  History,
+  Newspaper,
+  Sparkles,
+  Users,
+} from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { hueFor, type Company, type Job, type Person } from "../domain";
 import {
@@ -18,6 +25,7 @@ import {
   type Org,
   type PastCompany,
 } from "../ecosystem";
+import { newsStories } from "../news";
 import { signOut, useViewer } from "../db/auth";
 import { useDirectory, type Directory } from "../db/directory";
 import { Specimen } from "../design/specimen";
@@ -59,6 +67,7 @@ import {
   filterCompanies,
   filterFigures,
   filterJobs,
+  filterNews,
   filterOrgs,
   filterPast,
   filterPeople,
@@ -91,15 +100,19 @@ const NAV: RailItem[] = [
   { id: "companies", label: "Companies", icon: <Building2 /> },
   { id: "jobs", label: "Jobs", icon: <Briefcase /> },
   { id: "people", label: "People", icon: <Users /> },
+  { id: "news", label: "News", icon: <Newspaper /> },
   { id: "community", label: "Community", icon: <Sparkles /> },
   { id: "history", label: "History", icon: <History /> },
-];
+  /* An empty News tab reads as a broken one, so it appears once there is
+     a story from the past year to show. */
+].filter((t) => t.id !== "news" || newsStories().length > 0);
 
 /* The phone's search placeholder per section. */
 const SEARCH_HINT: Record<Tab, string> = {
   companies: "Search companies",
   jobs: "Search jobs",
   people: "Search people",
+  news: "Search news",
   community: "Search coffee, groups, spaces",
   history: "Search exits and closures",
 };
@@ -259,6 +272,10 @@ function Root() {
   );
   const shownPast = useMemo(() => filterPast(PAST, query), [query]);
   const shownOrgs = useMemo(() => filterOrgs(ORGS, query), [query]);
+  const shownNews = useMemo(
+    () => filterNews(newsStories(), query, (id) => findCompany(id)),
+    [query, findCompany],
+  );
 
   /**
    * Pins.
@@ -298,6 +315,23 @@ function Root() {
           count,
           unit: "matching role",
           hiring: true,
+        };
+      });
+    }
+
+    if (tab === "news") {
+      /* The companies with a story this year, counting their stories. */
+      return shownNews.map((s) => {
+        const c = companyOf(s.companyId);
+        return {
+          id: c.id,
+          at: { lng: c.lng, lat: c.lat },
+          label: c.name,
+          logo: c.logo ?? logoFor(c.id),
+          hue: c.hue,
+          count: s.items.length,
+          unit: "story",
+          hiring: false,
         };
       });
     }
@@ -371,6 +405,7 @@ function Root() {
     shownFigures,
     shownPast,
     shownOrgs,
+    shownNews,
     companyOf,
     findCompany,
   ]);
@@ -599,6 +634,7 @@ function Root() {
       figures={shownFigures}
       orgs={shownOrgs}
       past={shownPast}
+      news={shownNews}
       selectedId={
         selection?.kind === "company" ? selection.id : (selection?.id ?? null)
       }
@@ -633,6 +669,7 @@ function Root() {
     companies: shownCompanies.length,
     jobs: shownJobs.length,
     people: shownPeople.length + shownFigures.length,
+    news: shownNews.length,
     community: shownOrgs.length,
     history: shownPast.length,
   }[tab];
@@ -640,6 +677,7 @@ function Root() {
     companies: "company",
     jobs: "role",
     people: "person",
+    news: "company",
     community: "organisation",
     history: "company",
   }[tab];
@@ -689,7 +727,9 @@ function Root() {
                 }
                 compact={mobile}
                 theme={resolved}
-                onSearchArea={isEditorial(tab) ? undefined : searchArea}
+                onSearchArea={
+                  isEditorial(tab) || tab === "news" ? undefined : searchArea
+                }
                 areaSearched={query.area !== null}
                 /* The strip sits in the same top-centre slot; 44px of pill
                    plus a 12px gap puts "Search this area" under it. */
@@ -707,7 +747,9 @@ function Root() {
                     tab={tab}
                     onTab={changeTab}
                     onFilters={() => setFiltersOpen(true)}
-                    showFilters={!(empty && !isEditorial(tab))}
+                    showFilters={
+                      tab !== "news" && !(empty && !isEditorial(tab))
+                    }
                     menu={
                       <MobileMenu
                         viewer={viewer}
