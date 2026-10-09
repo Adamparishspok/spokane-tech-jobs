@@ -1,4 +1,1065 @@
 {
- "_about": "Recent news about directory companies, from public reporting. Positive and neutral business news only (funding, launches, hires, expansions, awards); each item links to the article it summarises.",
- "items": []
+ "_about": "Recent news about directory companies, 2025-10-09 to 2026-10-09, from public reporting. Positive and neutral business news only (funding, launches, hires, expansions, awards); each item links to the article it summarises.",
+ "items": [
+  {
+   "id": "schweitzer-engineering-laboratories-2026-10-06-wsu-and-schweitzer-engineering-laboratories-launch",
+   "company": "schweitzer-engineering-laboratories",
+   "date": "2026-10-06",
+   "headline": "WSU and Schweitzer Engineering Laboratories launch new wildfire research partnership",
+   "summary": "WSU and Schweitzer Engineering Laboratories launched a wildfire research partnership.",
+   "kind": "Partnership",
+   "source": "WSU Insider",
+   "url": "https://news.wsu.edu/press-release/2026/10/06/wsu-and-schweitzer-engineering-laboratories-launch-new-wildfire-research-partnership/"
+  },
+  {
+   "id": "univision-computers-2026-10-05-univision-computers-acquires-green-up-it",
+   "company": "univision-computers",
+   "date": "2026-10-05",
+   "headline": "Univision Computers Acquires Green Up IT, Expanding Managed IT Services in Helena",
+   "summary": "Univision Computers acquired Helena, Montana IT firm Green Up IT.",
+   "kind": "Acquisition",
+   "source": "EIN Presswire",
+   "url": "https://www.einpresswire.com/article/947491426/univision-computers-acquires-green-up-it-expanding-managed-it-services-in-helena"
+  },
+  {
+   "id": "bay-shore-systems-2026-10-03-bay-shore-systems-inc-donates-over",
+   "company": "bay-shore-systems",
+   "date": "2026-10-03",
+   "headline": "Bay Shore Systems, Inc. donates over $50K to Spoken Outdoors",
+   "summary": "Bay Shore Systems donated more than $50,000 to Spoken Outdoors.",
+   "kind": "Other",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/oct/03/a-day-on-the-river-a-chance-to-breathe/"
+  },
+  {
+   "id": "hi-rel-laboratories-2026-09-29-governor-ferguson-creates-governors-space-council",
+   "company": "hi-rel-laboratories",
+   "date": "2026-09-29",
+   "headline": "Governor Ferguson creates Governor’s Space Council",
+   "summary": "Hi-Rel Laboratories CEO Trevor Devaney was named to Gov. Bob Ferguson's new Governor's Space Council.",
+   "kind": "Other",
+   "source": "Office of Governor Bob Ferguson",
+   "url": "https://governor.wa.gov/news/2026/governor-ferguson-creates-governors-space-council"
+  },
+  {
+   "id": "vata7-2026-09-24-spokane-sees-spate-of-summer-acquisitions",
+   "company": "vata7",
+   "date": "2026-09-24",
+   "headline": "Spokane sees spate of summer acquisitions",
+   "summary": "Motorcycle safety company Vata7 filed an equity offering of up to $1.25 million and had sold $551,500 of it to 15 investors.",
+   "kind": "Funding",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18734-spokane-cos-draw-outside-interest-capital"
+  },
+  {
+   "id": "schweitzer-engineering-laboratories-2026-09-24-manufacturer-invests-150m-in-post-falls",
+   "company": "schweitzer-engineering-laboratories",
+   "date": "2026-09-24",
+   "headline": "Manufacturer invests $150M in Post Falls",
+   "summary": "Schweitzer Engineering Laboratories is investing $150 million in a Post Falls manufacturing facility to meet demand for its power grid protection products.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18739-schweitzer-invests-150-million-in-post-falls-manufacturing"
+  },
+  {
+   "id": "saudara-ai-2026-09-24-spokane-sees-spate-of-summer-acquisitions",
+   "company": "saudara-ai",
+   "date": "2026-09-24",
+   "headline": "Spokane sees spate of summer acquisitions",
+   "summary": "Saudara AI received seed funding in June after taking part in Y Combinator's spring 2026 cohort.",
+   "kind": "Funding",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18734-spokane-cos-draw-outside-interest-capital"
+  },
+  {
+   "id": "buywander-2026-09-24-buywander-secures-21m-in-series-a",
+   "company": "buywander",
+   "date": "2026-09-24",
+   "headline": "BuyWander secures $21M in Series A funding",
+   "summary": "BuyWander raised $21 million in Series A funding to expand into more U.S. cities, invest in technology and build its leadership team.",
+   "kind": "Funding",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18720-buywander-secures-21m-in-capital-funding"
+  },
+  {
+   "id": "scout-discoveries-2026-09-18-scout-discoveries-announces-149-strategic-investment",
+   "company": "scout-discoveries",
+   "date": "2026-09-18",
+   "headline": "Scout Discoveries Announces 14.9% Strategic Investment by Agnico Eagle and an Earn-In Agreement in Idaho; Electrum Increases to 30% Ownership in Combined US$25 Million Private Placement",
+   "summary": "Coeur d'Alene-based Scout Discoveries announced a combined $25 million private placement, with Agnico Eagle investing $14.8 million for a 14.9% stake.",
+   "kind": "Funding",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/scout-discoveries-announces-14-9-142800422.html"
+  },
+  {
+   "id": "openeye-2026-09-15-openeye-and-centegix-integrate-live-video",
+   "company": "openeye",
+   "date": "2026-09-15",
+   "headline": "OpenEye and CENTEGIX Integrate Live Video and Emergency Alerts to Accelerate Incident Response",
+   "summary": "OpenEye and CENTEGIX integrated live video with CrisisAlert emergency alerts, with Florida's School District of Manatee County among the first users.",
+   "kind": "Partnership",
+   "source": "The Manila Times",
+   "url": "https://www.manilatimes.net/2026/09/15/tmt-newswire/globenewswire/openeye-and-centegix-integrate-live-video-and-emergency-alerts-to-accelerate-incident-response/2425633"
+  },
+  {
+   "id": "openeye-2026-09-10-openeye-advances-enterprise-operations-with-its",
+   "company": "openeye",
+   "date": "2026-09-10",
+   "headline": "OpenEye Advances Enterprise Operations With Its Latest AI Capabilities",
+   "summary": "Liberty Lake-based OpenEye added two AI capabilities to its video security platform: AI Visual Search and AI Visual Check.",
+   "kind": "Launch",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openeye-advances-enterprise-operations-latest-130000691.html"
+  },
+  {
+   "id": "cdl-powersuite-2026-09-10-2026-rising-stars-andrew-hite",
+   "company": "cdl-powersuite",
+   "date": "2026-09-10",
+   "headline": "2026 Rising Stars: Andrew Hite",
+   "summary": "CDL PowerSuite CEO Andrew Hite was named one of the Journal of Business's 2026 Rising Stars.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18662-2026-rising-stars-andrew-hite"
+  },
+  {
+   "id": "genius-gourmet-2026-09-09-premier-protein-cofounder-lance-rankin-reenters",
+   "company": "genius-gourmet",
+   "date": "2026-09-09",
+   "headline": "Premier Protein Co-Founder Lance Rankin Re-Enters the Protein Shake Category With New Genius Gourmet 30g Protein Milkshakes",
+   "summary": "Genius Gourmet launched 30-gram protein milkshakes, marking Premier Protein co-founder Lance Rankin's return to the protein shake category.",
+   "kind": "Launch",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20260909500426/en/Premier-Protein-Co-Founder-Lance-Rankin-Re-Enters-the-Protein-Shake-Category-With-New-Genius-Gourmet-30g-Protein-Milkshakes"
+  },
+  {
+   "id": "continuous-composites-2026-09-01-us-navy-awards-cci-contract-for",
+   "company": "continuous-composites",
+   "date": "2026-09-01",
+   "headline": "US Navy awards CCI contract for integrated 3D-printed UAV structures",
+   "summary": "The U.S. Navy awarded Continuous Composites a contract for integrated 3D-printed UAV structures.",
+   "kind": "Other",
+   "source": "Naval Technology",
+   "url": "https://www.naval-technology.com/news/us-navy-continuous-composites/"
+  },
+  {
+   "id": "paytrace-2026-08-31-paytrace-named-one-of-best-microsoft",
+   "company": "paytrace",
+   "date": "2026-08-31",
+   "headline": "PayTrace Named One of Best Microsoft Dynamics ERP Tools for Payment Processing",
+   "summary": "PayTrace was named one of the best Microsoft Dynamics ERP tools for payment processing.",
+   "kind": "Award",
+   "source": "MSDynamicsWorld.com",
+   "url": "https://msdynamicsworld.com/blog-post/paytrace-named-one-best-microsoft-dynamics-erp-tools-payment-processing"
+  },
+  {
+   "id": "vmrd-2026-08-28-vmrd-launches-rapid-horseside-insulin-test",
+   "company": "vmrd",
+   "date": "2026-08-28",
+   "headline": "VMRD Launches Rapid Horse-Side Insulin Test to Decrease Risk of Laminitis in Metabolic Horses",
+   "summary": "Pullman-based VMRD launched a rapid horse-side insulin test to help reduce the risk of laminitis in metabolic horses.",
+   "kind": "Launch",
+   "source": "PR.com",
+   "url": "https://www.pr.com/press-release/977735"
+  },
+  {
+   "id": "atc-manufacturing-2026-08-27-atc-breaks-ground-on-gamechanger-expansion",
+   "company": "atc-manufacturing",
+   "date": "2026-08-27",
+   "headline": "ATC breaks ground on 'gamechanger' expansion project",
+   "summary": "ATC Manufacturing broke ground on a 57,365-square-foot expansion of its Post Falls facility that project officials say could double its workforce capacity.",
+   "kind": "Expansion",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/aug/27/atc-breaks-ground-on-gamechanger-expansion-project/"
+  },
+  {
+   "id": "jubilant-hollisterstier-2026-08-23-jubilant-pharmova-gets-usfda-approval-for",
+   "company": "jubilant-hollisterstier",
+   "date": "2026-08-23",
+   "headline": "Jubilant Pharmova gets USFDA approval for new fill-and-finish line at Spokane facility",
+   "summary": "The FDA approved commercial production on Line 3, a new isolator-based fill-and-finish line at Jubilant HollisterStier's Spokane facility.",
+   "kind": "Other",
+   "source": "CNBC TV18",
+   "url": "https://www.cnbctv18.com/market/jubilant-pharmova-gets-usfda-approval-for-new-fill-and-finish-line-at-spokane-facility-19975080.htm"
+  },
+  {
+   "id": "enleaf-2026-08-20-enleaf-adam-chronisters-authority-engineering-ranks",
+   "company": "enleaf",
+   "date": "2026-08-20",
+   "headline": "Enleaf Adam Chronister's Authority Engineering Ranks Second on 10 Best AI Marketing Books List",
+   "summary": "Enleaf's Adam Chronister's book Authority Engineering ranked second on a list of the 10 best AI marketing books.",
+   "kind": "Award",
+   "source": "Trinidad Express Newspapers",
+   "url": "https://trinidadexpress.com/online_features/press_releases/enleaf-adam-chronisters-authority-engineering-ranks-second-on-10-best-ai-marketing-books-list/article_8affce8f-d0d0-5374-ade2-54d5acb6a1a4.amp.html"
+  },
+  {
+   "id": "buywander-2026-08-18-buywander-moves-hq-from-spokane-to",
+   "company": "buywander",
+   "date": "2026-08-18",
+   "headline": "BuyWander moves HQ from Spokane to Seattle area as retail-returns startup grows team to 325 people",
+   "summary": "Spokane Valley-founded BuyWander moved its headquarters to the Seattle area as the retail-returns startup grew its team to 325 people.",
+   "kind": "Expansion",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/buywander-moves-hq-from-spokane-to-seattle-area-as-retail-returns-startup-grows-team-to-325-people/"
+  },
+  {
+   "id": "intermax-networks-2026-08-17-free-wifi-improvements-made-at-mceuen",
+   "company": "intermax-networks",
+   "date": "2026-08-17",
+   "headline": "Free Wi-Fi improvements made at McEuen Park",
+   "summary": "Intermax Networks upgraded the free public Wi-Fi it provides at Coeur d'Alene's McEuen Park.",
+   "kind": "Other",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/aug/17/free-wi-fi-improvements-made-at-mceuen-park/"
+  },
+  {
+   "id": "rocky-mountain-construction-2026-08-16-lost-island-theme-park-announces-forbidden",
+   "company": "rocky-mountain-construction",
+   "date": "2026-08-16",
+   "headline": "Lost Island Theme Park Announces Forbidden Lair, First Ever RMC Family Shuttle Coaster",
+   "summary": "Lost Island Theme Park in Iowa announced Forbidden Lair, the first Rocky Mountain Construction family shuttle coaster.",
+   "kind": "Launch",
+   "source": "Coaster101.com",
+   "url": "https://www.coaster101.com/2026/08/16/lost-island-theme-park-announces-forbidden-lair-first-ever-rmc-family-shuttle-coaster/"
+  },
+  {
+   "id": "spiceology-2026-08-13-spiceology-makes-inc-5000-for-seventh",
+   "company": "spiceology",
+   "date": "2026-08-13",
+   "headline": "Spiceology Makes Inc. 5000 for Seventh Time as Flavor Brand Expands",
+   "summary": "Spiceology made the Inc. 5000 list of fast-growing companies for the seventh time.",
+   "kind": "Award",
+   "source": "citybiz",
+   "url": "https://www.citybiz.co/article/888901/spiceology-makes-inc-5000-for-seventh-time-as-flavor-brand-expands/"
+  },
+  {
+   "id": "pacific-microdevices-2026-08-13-new-hires-promotions-aug-13",
+   "company": "pacific-microdevices",
+   "date": "2026-08-13",
+   "headline": "New Hires & Promotions: Aug. 13",
+   "summary": "Pacific Microdevices received a $99,960 Spokane Early Stage grant from the Health Sciences and Services Authority of Spokane.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18572-copy-of-new-hires-and-promotions-august-13-2026"
+  },
+  {
+   "id": "ithos-wellness-2026-08-13-new-hires-promotions-aug-13",
+   "company": "ithos-wellness",
+   "date": "2026-08-13",
+   "headline": "New Hires & Promotions: Aug. 13",
+   "summary": "Ithos Wellness received a $100,000 Spokane Early Stage grant from the Health Sciences and Services Authority of Spokane.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18572-copy-of-new-hires-and-promotions-august-13-2026"
+  },
+  {
+   "id": "krambu-2026-08-12-whitefiber-partners-with-krambu-for-100mw",
+   "company": "krambu",
+   "date": "2026-08-12",
+   "headline": "WhiteFiber partners with Krambu for 100MW GPU capacity in 2027",
+   "summary": "WhiteFiber partnered with Krambu for 100 megawatts of GPU capacity planned for 2027.",
+   "kind": "Partnership",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/company-news/whitefiber-partners-with-krambu-for-100mw-gpu-capacity-in-2027-93CH-4855960"
+  },
+  {
+   "id": "avista-2026-08-10-avista-announces-new-vice-president-appointments",
+   "company": "avista",
+   "date": "2026-08-10",
+   "headline": "Avista Announces New Vice President Appointments",
+   "summary": "Avista announced new vice president appointments, effective Oct. 1, 2026, as part of a planned succession strategy.",
+   "kind": "Hire",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/avista-announces-vice-president-appointments-220500300.html"
+  },
+  {
+   "id": "daher-aircraft-kodiak-2026-07-29-daher-aircraft-delivers-the-400th-kodiak",
+   "company": "daher-aircraft-kodiak",
+   "date": "2026-07-29",
+   "headline": "Daher Aircraft delivers the 400th Kodiak, underscoring this airplane family's expanding global reach and mission versatility",
+   "summary": "Daher Aircraft delivered the 400th Kodiak, a Kodiak 100 Series III built at its Sandpoint production facility.",
+   "kind": "Other",
+   "source": "Daher",
+   "url": "https://www.daher.com/en/daher-aircraft-delivers-the-400th-kodiak-underscoring-this-airplane-familys-expanding-global-reach-and-mission-versatility/"
+  },
+  {
+   "id": "itron-2026-07-28-itron-posts-record-margins-as-ai",
+   "company": "itron",
+   "date": "2026-07-28",
+   "headline": "Itron posts record margins as AI, data center buildout reshape long-term prospects",
+   "summary": "Itron beat second-quarter profit expectations and raised its outlook, sending its shares up 25%.",
+   "kind": "Other",
+   "source": "The Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/jul/28/itron-posts-record-margins-as-ai-data-center-build/"
+  },
+  {
+   "id": "innovation-collective-2026-07-28-aug-nibj-nick-smoot-shares-leadership",
+   "company": "innovation-collective",
+   "date": "2026-07-28",
+   "headline": "AUG NIBJ: Nick Smoot shares leadership principles, innovation insights",
+   "summary": "Innovation Collective CEO Nick Smoot shared his approach to leadership, strategic thinking and creativity in a North Idaho Business Journal Q&A.",
+   "kind": "Other",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/jul/28/nibj-leadership-nick-smoot-shares-leadership-principles-innovation-insights/"
+  },
+  {
+   "id": "timberline-helicopters-2026-07-20-timberline-helicopters-inc-delivers-europes-first",
+   "company": "timberline-helicopters",
+   "date": "2026-07-20",
+   "headline": "Timberline Helicopters Inc. delivers Europe’s first Restricted Category N-registered UH-60L Black Hawk",
+   "summary": "Timberline Helicopters delivered Europe's first restricted-category, N-registered UH-60L Black Hawk to Spain's Airworks for wildfire suppression and emergency response.",
+   "kind": "Other",
+   "source": "Vertical Mag",
+   "url": "https://verticalmag.com/press-releases/timberline-helicopters-inc-delivers-europes-first-restricted-category-n-registered-uh-60l-black-hawk/"
+  },
+  {
+   "id": "pend-d-oreille-winery-2026-07-15-chamber-honors-winery-as-julys-top",
+   "company": "pend-d-oreille-winery",
+   "date": "2026-07-15",
+   "headline": "Chamber honors winery as July's top business",
+   "summary": "Pend d'Oreille Winery was named the Greater Sandpoint Chamber of Commerce's July Business of the Month.",
+   "kind": "Award",
+   "source": "Bonner County Daily Bee",
+   "url": "https://bonnercountydailybee.com/news/2026/jul/15/chamber-honors-winery-as-julys-top-business/"
+  },
+  {
+   "id": "fisher-s-technology-2026-07-09-loffler-companies-acquires-fishers-technology-expanding",
+   "company": "fisher-s-technology",
+   "date": "2026-07-09",
+   "headline": "Loffler Companies Acquires Fisher's Technology, Expanding into the Intermountain West and Pacific Northwest",
+   "summary": "Loffler Companies acquired Fisher's Technology, which will keep operating under its own name across its locations in Idaho, Montana, Utah and Spokane.",
+   "kind": "Acquisition",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/loffler-companies-acquires-fishers-technology-expanding-into-the-intermountain-west-and-pacific-northwest-302820510.html"
+  },
+  {
+   "id": "treasury4-2026-07-07-ultimus-private-fund-solutions-partners-with",
+   "company": "treasury4",
+   "date": "2026-07-07",
+   "headline": "Ultimus Private Fund Solutions Partners with Treasury4 to Enhance Fund Payments and Improve Capital Call Visibility",
+   "summary": "Ultimus Private Fund Solutions partnered with Treasury4 to improve fund payments and capital call visibility.",
+   "kind": "Partnership",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20260707034039/en/Ultimus-Private-Fund-Solutions-Partners-with-Treasury4-to-Enhance-Fund-Payments-and-Improve-Capital-Call-Visibility"
+  },
+  {
+   "id": "sleepvibe-2026-07-02-sleepless-nights-inspire-spokane-invention",
+   "company": "sleepvibe",
+   "date": "2026-07-02",
+   "headline": "Sleepless nights inspire Spokane invention",
+   "summary": "SleepVibe has grown sales of its sleep aid device by more than 300% over the past year.",
+   "kind": "Other",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18440-sleepless-nights-inspire-spokane-invention"
+  },
+  {
+   "id": "coffee-crafters-2026-06-30-coffee-crafters-returns-to-its-roots",
+   "company": "coffee-crafters",
+   "date": "2026-06-30",
+   "headline": "Coffee Crafters Returns to its Roots with New 2-Pound Roaster, the Duo",
+   "summary": "Coffee Crafters launched the Duo, a compact all-electric fluid-bed roaster for batches of 200 grams to 2 pounds.",
+   "kind": "Launch",
+   "source": "Daily Coffee News by Roast Magazine",
+   "url": "https://dailycoffeenews.com/2026/06/30/coffee-crafters-returns-to-its-roots-with-new-2-pound-roaster-the-duo/"
+  },
+  {
+   "id": "nrs-2026-06-29-why-two-iconic-rafting-brands-joined",
+   "company": "nrs",
+   "date": "2026-06-29",
+   "headline": "Why Two Iconic Rafting Brands Joined Forces",
+   "summary": "Paddling Magazine reports on NRS acquiring Down River Equipment, bringing two rafting brands together.",
+   "kind": "Acquisition",
+   "source": "Paddling Magazine",
+   "url": "https://paddlingmag.com/paddling-business/nrs-acquires-down-river-equipment/"
+  },
+  {
+   "id": "continuous-composites-2026-06-29-continuous-composites-wins-contract-to-advance",
+   "company": "continuous-composites",
+   "date": "2026-06-29",
+   "headline": "Continuous Composites Wins Contract to Advance Missile Manufacturing",
+   "summary": "Continuous Composites won a U.S. Army contract to advance its CF3D technology for next-generation precision strike missile components.",
+   "kind": "Other",
+   "source": "CompositesWorld",
+   "url": "https://www.compositesworld.com/news/continuous-composites-wins-contract-to-advance-missile-manufacturing"
+  },
+  {
+   "id": "pearson-packaging-systems-2026-06-25-governor-ferguson-creates-economic-development-council",
+   "company": "pearson-packaging-systems",
+   "date": "2026-06-25",
+   "headline": "Governor Ferguson creates Economic Development Council",
+   "summary": "Pearson Packaging Systems chairman and CEO Michael Senske was named to Gov. Bob Ferguson's new Economic Development Council.",
+   "kind": "Other",
+   "source": "Office of Governor Bob Ferguson",
+   "url": "https://governor.wa.gov/news/2026/governor-ferguson-creates-economic-development-council"
+  },
+  {
+   "id": "wagstaff-2026-06-18-wagstaff-adds-shipping-hub-to-support",
+   "company": "wagstaff",
+   "date": "2026-06-18",
+   "headline": "Wagstaff adds shipping hub to support growth",
+   "summary": "Wagstaff opened a new 18,000-square-foot shipping facility to make room for nuclear fabrication work at its Spokane Valley campus.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18405-wagstaff-adds-shipping-hub-for-growth-push"
+  },
+  {
+   "id": "sprig-herbals-2026-06-13-greater-sandpoint-chamber-welcomes-sprig-herbals",
+   "company": "sprig-herbals",
+   "date": "2026-06-13",
+   "headline": "Greater Sandpoint Chamber welcomes Sprig Herbals",
+   "summary": "Sprig Herbals, which makes small-batch herbal extracts and teas, marked its debut with a Greater Sandpoint Chamber ribbon cutting.",
+   "kind": "Launch",
+   "source": "Bonner County Daily Bee",
+   "url": "https://bonnercountydailybee.com/news/2026/jun/13/greater-sandpoint-chamber-welcomes-sprig-herbals/"
+  },
+  {
+   "id": "general-hypersonics-2026-06-05-general-hypersonics-flies-reusable-launch-system",
+   "company": "general-hypersonics",
+   "date": "2026-06-05",
+   "headline": "General Hypersonics Flies Reusable Launch System with Two Mach 4+ Launches in 90 Minutes",
+   "summary": "General Hypersonics flew its reusable launch system past Mach 4 twice from the same launcher within 90 minutes.",
+   "kind": "Other",
+   "source": "EIN Presswire",
+   "url": "https://www.einpresswire.com/article/917485905/general-hypersonics-flies-reusable-launch-system-with-two-mach-4-launches-in-90-minutes"
+  },
+  {
+   "id": "proto-technologies-2026-06-04-around-town-june-4",
+   "company": "proto-technologies",
+   "date": "2026-06-04",
+   "headline": "Around Town: June 4",
+   "summary": "Proto Technologies leased a 21,000-square-foot industrial warehouse in Post Falls.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18337-around-town-june-4"
+  },
+  {
+   "id": "avista-2026-05-28-communitypowered-resilience-spokanes-new-microgrid-at",
+   "company": "avista",
+   "date": "2026-05-28",
+   "headline": "Community-powered resilience: Spokane’s new microgrid at the MLK Community Center",
+   "summary": "Avista Utilities, the MLK Community Center and the state Department of Commerce opened a new microgrid at Spokane's Martin Luther King Jr. Community Center.",
+   "kind": "Launch",
+   "source": "Washington State Department of Commerce",
+   "url": "https://www.commerce.wa.gov/community-powered-resilience-spokanes-new-microgrid-at-the-mlk-community-center/"
+  },
+  {
+   "id": "tamarack-aerospace-group-2026-05-22-tamarack-aerospace-announces-airconnect-ifc-for",
+   "company": "tamarack-aerospace-group",
+   "date": "2026-05-22",
+   "headline": "Tamarack Aerospace Announces AirConnect IFC for Citations, FAA STC Pending",
+   "summary": "Tamarack Aerospace announced AirConnect, an in-flight connectivity system for Cessna Citation jets, with FAA certification pending.",
+   "kind": "Launch",
+   "source": "Aviation International News",
+   "url": "https://www.ainonline.com/aviation-news/aerospace/2026-05-22/tamarack-aerospace-announces-airconnect-ifc-citations"
+  },
+  {
+   "id": "itron-2026-05-21-avistabacked-novara-energy-alliance-to-promote",
+   "company": "itron",
+   "date": "2026-05-21",
+   "headline": "Avista-backed Novara Energy Alliance to promote collaboration in Spokane’s energy sector",
+   "summary": "Itron is one of three founding backers, with Avista and McKinstry, of the new Novara Energy Alliance for Spokane's energy sector.",
+   "kind": "Partnership",
+   "source": "The Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/may/21/avista-backed-novara-energy-alliance-to-promote-co/"
+  },
+  {
+   "id": "kochava-2026-05-13-ooh-delivers-2x-the-performance-lift",
+   "company": "kochava",
+   "date": "2026-05-13",
+   "headline": "OOH delivers 2x the performance lift of TV: New OAAA and Kochava Study",
+   "summary": "A study from the OAAA and Kochava found that out-of-home advertising delivers twice the performance lift of TV.",
+   "kind": "Partnership",
+   "source": "Media4Growth",
+   "url": "https://www.media4growth.com/brands-markets/markets-in-focus/ooh-delivers-2x-the-performance-lift-of-tv-new-oaaa-and-kochava-study-83581"
+  },
+  {
+   "id": "selkirk-sport-2026-05-12-selkirk-sport-acquires-bread-butter-pickleball",
+   "company": "selkirk-sport",
+   "date": "2026-05-12",
+   "headline": "Selkirk Sport Acquires Bread & Butter Pickleball Company",
+   "summary": "Selkirk Sport acquired the Bread & Butter Pickleball Company.",
+   "kind": "Acquisition",
+   "source": "SGB Media",
+   "url": "https://sgbonline.com/selkirk-sport-acquires-bread-butter-pickleball-company/"
+  },
+  {
+   "id": "buck-knives-2026-05-12-buck-knives-launches-2026-new-product",
+   "company": "buck-knives",
+   "date": "2026-05-12",
+   "headline": "Buck Knives Launches 2026 New Product Lineup, Headlined by the 110 & 112 Slim Heritage Elites",
+   "summary": "Post Falls-based Buck Knives released its 2026 lineup, headlined by the 110 and 112 Slim Heritage Elites with MagnaCut steel blades.",
+   "kind": "Launch",
+   "source": "Outdoor Wire",
+   "url": "https://www.theoutdoorwire.com/releases/2026/05/buck-knives-launches-2026-new-product-lineup-headlined-by-the-110-112-slim-heritage-elites"
+  },
+  {
+   "id": "avista-2026-05-07-novara-energy-alliance-launches",
+   "company": "avista",
+   "date": "2026-05-07",
+   "headline": "Novara Energy Alliance launches",
+   "summary": "Avista is a founding mission partner, with Itron and McKinstry, of Novara Energy Alliance, which focuses on challenges where energy and water systems meet.",
+   "kind": "Partnership",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18274-novara-energy-alliance-launches-to-power-energy-innovation"
+  },
+  {
+   "id": "engie-impact-2026-05-05-arcadia-acquires-engie-impact-to-create",
+   "company": "engie-impact",
+   "date": "2026-05-05",
+   "headline": "Arcadia acquires Engie Impact to create unified energy management platform",
+   "summary": "Arcadia acquired ENGIE Impact to create a combined energy management platform serving about a quarter of the Fortune 500.",
+   "kind": "Acquisition",
+   "source": "ESG Dive",
+   "url": "https://www.esgdive.com/news/arcadia-acquires-engie-impact-unified-energy-management-platform/819341/"
+  },
+  {
+   "id": "daher-aircraft-kodiak-2026-04-23-daher-aircraft-brings-its-kodiak-900",
+   "company": "daher-aircraft-kodiak",
+   "date": "2026-04-23",
+   "headline": "Daher Aircraft brings its Kodiak 900 to Europe for a demonstration tour of the Kodiak family’s utility capabilities",
+   "summary": "The Sandpoint-built Kodiak 900 made its European debut at AERO Friedrichshafen at the start of a demonstration tour.",
+   "kind": "Launch",
+   "source": "Daher",
+   "url": "https://www.daher.com/en/daher-aircraft-brings-its-kodiak-900-to-europe-for-a-demonstration-tour-of-the-kodiak-familys-utility-capabilities/"
+  },
+  {
+   "id": "nerd-ninjas-2026-04-14-dice-throne-digital-the-community-takes",
+   "company": "nerd-ninjas",
+   "date": "2026-04-14",
+   "headline": "DICE THRONE DIGITAL: THE COMMUNITY TAKES THE THRONE AS $100K KICKSTARTER GOES LIVE",
+   "summary": "Dice Throne and Spokane studio Nerd Ninjas launched a $100,000 Kickstarter to bring Dice Throne Digital to Steam, mobile and Meta Quest.",
+   "kind": "Launch",
+   "source": "Games Press",
+   "url": "https://www.gamespress.com/en-US/DICE-THRONE-DIGITAL-THE-COMMUNITY-TAKES-THE-THRONE-AS-100K-KICKSTARTER"
+  },
+  {
+   "id": "staffready-2026-04-09-maplewood-software-staffready-acquired",
+   "company": "staffready",
+   "date": "2026-04-09",
+   "headline": "Maplewood Software, StaffReady acquired",
+   "summary": "Dallas-based Exa Capital acquired Spokane's Maplewood Software and its spin-off, StaffReady.",
+   "kind": "Acquisition",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18142-maplewood-staffready-acquired-by-dallas-company"
+  },
+  {
+   "id": "slate-dental-2026-04-09-hssa-awards-five-spokane-startups-325m",
+   "company": "slate-dental",
+   "date": "2026-04-09",
+   "headline": "HSSA awards five Spokane startups $3.25M",
+   "summary": "Slate Dental was one of five Spokane startups awarded grants by the Health Sciences & Services Authority of Spokane County.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18181-hssa-awards-five-spokane-startups-325m"
+  },
+  {
+   "id": "precision-quantomics-2026-04-09-hssa-awards-five-spokane-startups-325m",
+   "company": "precision-quantomics",
+   "date": "2026-04-09",
+   "headline": "HSSA awards five Spokane startups $3.25M",
+   "summary": "Precision Quantomics was one of five Spokane startups awarded grants by the Health Sciences & Services Authority of Spokane County.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18181-hssa-awards-five-spokane-startups-325m"
+  },
+  {
+   "id": "hi-rel-laboratories-2026-04-09-spokane-company-one-of-many-washingtonbased",
+   "company": "hi-rel-laboratories",
+   "date": "2026-04-09",
+   "headline": "Spokane company one of many Washington-based contractors playing crucial role in America's return to the moon",
+   "summary": "Hi-Rel Laboratories' 45-person team in north Spokane tested components supporting America's return to the moon.",
+   "kind": "Other",
+   "source": "The Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/apr/09/spokane-company-one-of-many-washington-based-contr/"
+  },
+  {
+   "id": "credential-network-2026-04-09-hssa-awards-five-spokane-startups-325m",
+   "company": "credential-network",
+   "date": "2026-04-09",
+   "headline": "HSSA awards five Spokane startups $3.25M",
+   "summary": "Credential Network, which works to speed up the health care credentialing process, was one of five Spokane startups awarded grants by the Health Sciences & Services Authority of Spokane County.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18181-hssa-awards-five-spokane-startups-325m"
+  },
+  {
+   "id": "continuous-composites-2026-04-09-continuous-composites-relocates-facility-expands",
+   "company": "continuous-composites",
+   "date": "2026-04-09",
+   "headline": "Continuous Composites relocates facility, expands",
+   "summary": "Continuous Composites moved into a new office and warehouse in the Coeur d'Alene Commerce Park and plans to grow its workforce.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18180-continuous-composites-moves-house-expands"
+  },
+  {
+   "id": "blaze-barrier-2026-04-09-hssa-awards-five-spokane-startups-325m",
+   "company": "blaze-barrier",
+   "date": "2026-04-09",
+   "headline": "HSSA awards five Spokane startups $3.25M",
+   "summary": "Blaze Barrier was one of five Spokane startups awarded grants by the Health Sciences & Services Authority of Spokane County, after closing a $750,000 seed round led by Avista Development and Barton Ventures.",
+   "kind": "Grant",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18181-hssa-awards-five-spokane-startups-325m"
+  },
+  {
+   "id": "atc-manufacturing-2026-04-09-post-falls-manufacturer-snags-air-force",
+   "company": "atc-manufacturing",
+   "date": "2026-04-09",
+   "headline": "Post Falls manufacturer snags Air Force contract",
+   "summary": "ATC Manufacturing was awarded a $7 million Air Force Research Laboratory contract to show that thermoplastic composite components can be scaled up for aerospace and defense uses.",
+   "kind": "Other",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18175-post-falls-manufacturer-snags-air-force-contract"
+  },
+  {
+   "id": "alphy-2026-04-08-alphy-expands-board-as-harmcheck-gains",
+   "company": "alphy",
+   "date": "2026-04-08",
+   "headline": "Alphy Expands Board As HarmCheck Gains Traction In Financial And Legal Sectors",
+   "summary": "Alphy, the company behind HarmCheck, added Monica Alvarez-Mitchell and Dan Skaff to its board of directors.",
+   "kind": "Hire",
+   "source": "Pulse 2.0",
+   "url": "https://pulse2.com/alphy-expands-board-as-harmcheck-gains-traction-in-financial-and-legal-sectors/"
+  },
+  {
+   "id": "propaganda-creative-2026-04-07-a-natural-fit-spokane-astronaut-anne",
+   "company": "propaganda-creative",
+   "date": "2026-04-07",
+   "headline": "‘A natural fit’: Spokane astronaut Anne McClain lends likeness for 2026 Hoopfest promos",
+   "summary": "Propaganda Creative produced the 2026 Hoopfest promos featuring Spokane astronaut Anne McClain.",
+   "kind": "Other",
+   "source": "The Spokesman-Review",
+   "url": "https://www.spokesman.com/stories/2026/apr/07/a-natural-fit-spokane-astronaut-anne-mcclain-lends/"
+  },
+  {
+   "id": "krambu-2026-03-31-40-under-40-travis-jank",
+   "company": "krambu",
+   "date": "2026-03-31",
+   "headline": "40 Under 40: Travis Jank",
+   "summary": "Krambu founder and president Travis Jank was named to the Coeur d'Alene Press 40 Under 40.",
+   "kind": "Award",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/mar/31/40-under-40-travis-jank/"
+  },
+  {
+   "id": "wassoc-2026-03-26-2026-small-business-of-the-year",
+   "company": "wassoc",
+   "date": "2026-03-26",
+   "headline": "2026 Small Business of the Year Finalist: Williamson & Associates Technologies Inc. dba Wassoc",
+   "summary": "Wassoc was named a finalist for Small Business of the Year in the Inland Northwest Business of the Year Awards.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18118-2026-small-business-of-the-year-finalist-williamson-and-associates-technologies-inc-dba-wassoc"
+  },
+  {
+   "id": "omniscia-ai-2026-03-26-2026-small-business-of-the-year",
+   "company": "omniscia-ai",
+   "date": "2026-03-26",
+   "headline": "2026 Small Business of the Year Finalist: Omniscia Health Inc. dba Omniscia AI",
+   "summary": "Omniscia AI was named a finalist for Small Business of the Year in the Inland Northwest Business of the Year Awards.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18099-2026-small-business-of-the-year-finalist-omniscia-ai"
+  },
+  {
+   "id": "jubilant-hollisterstier-2026-03-26-2026-large-business-of-the-year",
+   "company": "jubilant-hollisterstier",
+   "date": "2026-03-26",
+   "headline": "2026 Large Business of the Year Winner: Jubilant HollisterStier LLC",
+   "summary": "Jubilant HollisterStier won the Large Business of the Year category in the Journal of Business's 2026 Inland Northwest Business of the Year Awards.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18126-2026-large-business-of-the-year-winner-jubilant-hollisterstier-llc"
+  },
+  {
+   "id": "glixin-2026-03-26-glixin-aims-to-rein-in-aidriven",
+   "company": "glixin",
+   "date": "2026-03-26",
+   "headline": "Glixin aims to rein in AI-driven risks through AI",
+   "summary": "The Journal of Business profiled Glixin's work using AI to help businesses control AI-driven risk.",
+   "kind": "Other",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18136-glixin-aims-to-rein-in-ai-driven-risk"
+  },
+  {
+   "id": "selkirk-sport-2026-03-17-selkirk-sport-launches-selkirk-academy-setting",
+   "company": "selkirk-sport",
+   "date": "2026-03-17",
+   "headline": "Selkirk Sport launches Selkirk Academy, setting a new standard in professional pickleball education",
+   "summary": "Selkirk Sport launched Selkirk Academy, a professional pickleball education program.",
+   "kind": "Launch",
+   "source": "Endurance Sportswire",
+   "url": "https://www.endurancesportswire.com/selkirk-sport-launches-selkirk-academy-setting-a-new-standard-in-professional-pickleball-education/"
+  },
+  {
+   "id": "slate-dental-2026-03-12-catching-up-with-brynn-maclennan-ceo",
+   "company": "slate-dental",
+   "date": "2026-03-12",
+   "headline": "Catching up with: Brynn MacLennan, CEO of Slate Dental Inc.",
+   "summary": "Slate Dental launched its mini dental flosser in 844 Target stores nationwide.",
+   "kind": "Launch",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/18080-catching-up-with-brynn-maclennan-ceo-of-slate-dental-inc"
+  },
+  {
+   "id": "sno-trac-2026-03-05-n-idaho-company-revives-legendary-snow",
+   "company": "sno-trac",
+   "date": "2026-03-05",
+   "headline": "N. Idaho company revives legendary snow vehicle",
+   "summary": "Sno Trac re-engineered the 1950s Aktiv Snow Trac into a modern, small-batch tracked vehicle built in Bonners Ferry.",
+   "kind": "Launch",
+   "source": "Bonners Ferry Herald",
+   "url": "https://bonnersferryherald.com/news/2026/mar/05/n-idaho-company-revives-legendary-snow-vehicle-bon/"
+  },
+  {
+   "id": "genius-gourmet-2026-03-04-genius-gourmet-partners-with-tapato-to",
+   "company": "genius-gourmet",
+   "date": "2026-03-04",
+   "headline": "Genius Gourmet® Partners with Tapatío® to Launch New Tapatío Protein Puffs",
+   "summary": "Genius Gourmet partnered with Tapatío to launch Tapatío Protein Puffs.",
+   "kind": "Partnership",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20260304437673/en/Genius-Gourmet-Partners-with-Tapato-to-Launch-New-Tapato-Protein-Puffs"
+  },
+  {
+   "id": "enverus-2026-03-04-peak-rock-to-sell-spatial-business",
+   "company": "enverus",
+   "date": "2026-03-04",
+   "headline": "Peak Rock to sell Spatial Business Systems to Blackstone-backed Enverus",
+   "summary": "Enverus agreed to acquire Spatial Business Systems from Peak Rock Capital.",
+   "kind": "Acquisition",
+   "source": "PE Hub",
+   "url": "https://www.pehub.com/peak-rock-to-sell-spatial-business-systems-to-blackstone-backed-enverus/"
+  },
+  {
+   "id": "dice-throne-2026-02-27-universal-distribution-inks-deal-with-dice",
+   "company": "dice-throne",
+   "date": "2026-02-27",
+   "headline": "UNIVERSAL DISTRIBUTION INKS DEAL WITH DICE THRONE, INC.",
+   "summary": "Universal Distribution signed an exclusive deal to distribute Dice Throne games in the U.S. and Canada.",
+   "kind": "Partnership",
+   "source": "ICv2",
+   "url": "https://icv2.com/articles/news/view/61747/universal-distribution-inks-deal-dice-throne-inc"
+  },
+  {
+   "id": "genius-gourmet-2026-02-23-genius-gourmet-launches-pink-lemonade-sparkling",
+   "company": "genius-gourmet",
+   "date": "2026-02-23",
+   "headline": "Genius Gourmet® Launches Pink Lemonade Sparkling Protein Nationwide in Exclusive Target Debut",
+   "summary": "Genius Gourmet launched Pink Lemonade Sparkling Protein nationwide as a Target exclusive.",
+   "kind": "Launch",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20260223548890/en/Genius-Gourmet-Launches-Pink-Lemonade-Sparkling-Protein-Nationwide-in-Exclusive-Target-Debut"
+  },
+  {
+   "id": "tractor-beverage-co-2026-02-20-tractor-beverages-haymaker-earns-clean-label",
+   "company": "tractor-beverage-co",
+   "date": "2026-02-20",
+   "headline": "Tractor Beverage’s Haymaker earns Clean Label Project Certification",
+   "summary": "Tractor Beverage Co.'s Haymaker earned Clean Label Project certification after independent contaminant testing.",
+   "kind": "Award",
+   "source": "Beverage Industry",
+   "url": "https://www.bevindustry.com/articles/98186-tractor-beverages-haymaker-earns-clean-label-project-certification"
+  },
+  {
+   "id": "litehouse-foods-2026-02-20-litehouse-foods-announces-new-name-corporate",
+   "company": "litehouse-foods",
+   "date": "2026-02-20",
+   "headline": "Litehouse Foods announces new name, corporate identity",
+   "summary": "Litehouse Foods unveiled a new name and corporate identity reflecting its growth into a multi-brand, multi-channel food company.",
+   "kind": "Other",
+   "source": "Coeur d'Alene Press",
+   "url": "https://cdapress.com/news/2026/feb/20/litehouse-foods-announces-new-name-corporate-ident/"
+  },
+  {
+   "id": "blaze-barrier-2026-02-16-spokane-startup-blaze-barrier-heats-up",
+   "company": "blaze-barrier",
+   "date": "2026-02-16",
+   "headline": "Spokane startup Blaze Barrier heats up with new funding for quick-deploy wildfire defense system",
+   "summary": "Spokane startup Blaze Barrier raised new funding for its quick-deploy wildfire defense system.",
+   "kind": "Funding",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/spokane-startup-blaze-barrier-heats-up-with-new-funding-for-quick-deploy-wildfire-defense-system/"
+  },
+  {
+   "id": "the-woodshop-2026-02-12-new-hires-promotions-feb-12-2026",
+   "company": "the-woodshop",
+   "date": "2026-02-12",
+   "headline": "New Hires & Promotions: Feb. 12, 2026",
+   "summary": "The Woodshop hired Richard Clark as project manager and promoted Eilis Smith to director of operations and integrator.",
+   "kind": "Hire",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17971-new-hires-and-promotions-feb-12-2026"
+  },
+  {
+   "id": "spiceology-2026-02-12-spiceology-inc-expands-space-brand-partnerships",
+   "company": "spiceology",
+   "date": "2026-02-12",
+   "headline": "Spiceology Inc. expands space, brand partnerships",
+   "summary": "Spiceology is adding space and brand partnerships as it works to manage its growth.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17974-spiceology-expands-space-brand-partnerships"
+  },
+  {
+   "id": "selkirk-sport-2026-02-12-selkirk-sport-receives-30m-equity-investment",
+   "company": "selkirk-sport",
+   "date": "2026-02-12",
+   "headline": "Selkirk Sport receives $30M equity investment",
+   "summary": "Selkirk Sport received a $30 million investment from Bluestone Equity Partners to help it grow into a global sports brand.",
+   "kind": "Funding",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17987-selkirk-sport-receives-30m-growth-equity-investment"
+  },
+  {
+   "id": "carbonquest-2026-02-12-carbonquest-secures-first-carbon-capture-sequestration",
+   "company": "carbonquest",
+   "date": "2026-02-12",
+   "headline": "CarbonQuest secures first carbon capture & sequestration project on Canadian gas compressors",
+   "summary": "CarbonQuest announced its first carbon capture and sequestration project on Canadian gas processing compressors, one of four new milestones for the company.",
+   "kind": "Other",
+   "source": "PR Newswire Canada",
+   "url": "https://www.newswire.ca/news-releases/carbonquest-secures-first-carbon-capture-amp-sequestration-project-on-canadian-gas-compressors-867640816.html"
+  },
+  {
+   "id": "allele-diagnostics-2026-02-12-inherent-biosciences-eyes-further-growth-in",
+   "company": "allele-diagnostics",
+   "date": "2026-02-12",
+   "headline": "Inherent Biosciences eyes further growth in Spokane",
+   "summary": "Salt Lake City-based Inherent Biosciences contracted Spokane startup Allele Diagnostics to help with epigenetics research and development as it grows its Spokane presence.",
+   "kind": "Partnership",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17960-test-inherent-biosciences"
+  },
+  {
+   "id": "pend-d-oreille-winery-2026-02-09-a-longtime-sandpoint-winery-balances-tradition",
+   "company": "pend-d-oreille-winery",
+   "date": "2026-02-09",
+   "headline": "A longtime Sandpoint winery balances tradition with modest changes to its customer experience",
+   "summary": "New owners Jim Bopp and Kylie Presta are making modest changes to the customer experience at the Sandpoint winery, which opened in 1995.",
+   "kind": "Other",
+   "source": "The Inlander",
+   "url": "https://www.inlander.com/annualmanual/food/a-longtime-sandpoint-winery-balances-tradition-with-modest-changes-to-its-customer-experience/article_5b43845a-5e6c-5697-83a2-f28571fa1065.html"
+  },
+  {
+   "id": "dice-throne-2026-02-05-become-your-hero-in-the-digital",
+   "company": "dice-throne",
+   "date": "2026-02-05",
+   "headline": "BECOME YOUR HERO IN THE DIGITAL ARENA - DICE THRONE DIGITAL COMING TO iOS, ANDROID, META QUEST (MIXED REALITY), AND STEAM",
+   "summary": "Dice Throne announced Dice Throne Digital for iOS, Android, Meta Quest and Steam, with a Kickstarter campaign planned for April.",
+   "kind": "Launch",
+   "source": "Games Press",
+   "url": "https://www.gamespress.com/en-US/BECOME-YOUR-HERO-IN-THE-DIGITAL-ARENA-DICE-THRONE-DIGITAL-COMING-TO-iO"
+  },
+  {
+   "id": "tamarack-aerospace-group-2026-02-04-foreflight-rolls-out-tamarack-realworld-performance",
+   "company": "tamarack-aerospace-group",
+   "date": "2026-02-04",
+   "headline": "ForeFlight Rolls Out Tamarack Real-world Performance Modeling for Citations",
+   "summary": "ForeFlight added real-world performance modeling for Tamarack-equipped Citations.",
+   "kind": "Partnership",
+   "source": "Aviation International News",
+   "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-02-04/foreflight-adds-tamarack-real-world-performance-modeling"
+  },
+  {
+   "id": "omniscia-ai-2026-01-29-omniscia-ai-targets-growth-in-new",
+   "company": "omniscia-ai",
+   "date": "2026-01-29",
+   "headline": "Omniscia AI targets growth in new global markets",
+   "summary": "Omniscia AI has expanded beyond health care, landing customers in financial services and sports.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17938-omniscia-ai-set-for-growth-year-in-new-markets"
+  },
+  {
+   "id": "grand-fir-analytics-2026-01-29-2026-people-of-influence-vange-hochheimer",
+   "company": "grand-fir-analytics",
+   "date": "2026-01-29",
+   "headline": "2026 People of Influence: Vange Hochheimer, Whitworth University professor of economics and finance, Grand Fir Analytics CEO, chief economist",
+   "summary": "Grand Fir Analytics CEO and chief economist Vange Hochheimer was named one of the Journal of Business's 2026 People of Influence.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17877-2026-people-of-influence-whitworth-university-professor-of-economics-and-finance-grand-fir-analytics-president-and-ceo-vange-hochheimer"
+  },
+  {
+   "id": "gestalt-diagnostics-2026-01-29-2026-people-of-influence-dan-roark",
+   "company": "gestalt-diagnostics",
+   "date": "2026-01-29",
+   "headline": "2026 People of Influence: Dan Roark, Gestalt Diagnostics Inc. CEO",
+   "summary": "Gestalt Diagnostics CEO Dan Roark was named one of the Journal of Business's 2026 People of Influence.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17892-2026-people-of-influence-dan-roark-gestalt-diagnostics-inc-ceo"
+  },
+  {
+   "id": "general-hypersonics-2026-01-21-hypersciences-dba-general-hypersonics-selected-as",
+   "company": "general-hypersonics",
+   "date": "2026-01-21",
+   "headline": "HyperSciences (dba General Hypersonics) Selected as Prime in Latest Round of MDA’s $151B SHIELD IDIQ Awards",
+   "summary": "General Hypersonics was selected as a prime contractor in the latest round of the Missile Defense Agency's SHIELD IDIQ awards.",
+   "kind": "Other",
+   "source": "The National Law Review",
+   "url": "https://natlawreview.com/press-releases/hypersciences-dba-general-hypersonics-selected-prime-latest-round-mdas-151b"
+  },
+  {
+   "id": "gestalt-diagnostics-2026-01-20-indiana-animal-disease-diagnostic-laboratory-addl",
+   "company": "gestalt-diagnostics",
+   "date": "2026-01-20",
+   "headline": "Indiana Animal Disease Diagnostic Laboratory (ADDL) Selects Gestalt Diagnostics' PathFlow® to Advance Digital Pathology Innovation",
+   "summary": "Indiana's Animal Disease Diagnostic Laboratory selected Gestalt Diagnostics' PathFlow platform for its digital pathology work.",
+   "kind": "Other",
+   "source": "Lelezard",
+   "url": "https://www.lelezard.com/en/news-indiana-animal-disease-diagnostic-laboratory-selects-gestalt-diagnostics-pathflow-to-advance-22083028.html"
+  },
+  {
+   "id": "jubilant-hollisterstier-2026-01-15-jubilant-to-expand-campus-with-185m",
+   "company": "jubilant-hollisterstier",
+   "date": "2026-01-15",
+   "headline": "Jubilant to expand campus with $18.5M Allergens facility",
+   "summary": "Jubilant HollisterStier plans an $18.5 million building on its Spokane campus to house its Allergens Processing Business Unit.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17873-jubilant-to-expand-campus-with-185m-allergens-facility"
+  },
+  {
+   "id": "global-navigation-sciences-2026-01-15-around-town-jan-15",
+   "company": "global-navigation-sciences",
+   "date": "2026-01-15",
+   "headline": "Around Town: Jan. 15",
+   "summary": "Global Navigation Sciences leased 1,500 square feet of office and warehouse space in Post Falls for its new location.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17839-around-town-jan-15"
+  },
+  {
+   "id": "blaze-barrier-2025-12-18-catching-up-with-jacob-schuler-founder",
+   "company": "blaze-barrier",
+   "date": "2025-12-18",
+   "headline": "Catching up with: Jacob Schuler, founder of Blaze Barrier Inc.",
+   "summary": "After a year of product refinement and fundraising, Blaze Barrier is preparing to start manufacturing its wildfire suppression systems at a new West Plains facility.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17812-catching-up-with-jacob-schuler-founder-of-blaze-barrier-inc"
+  },
+  {
+   "id": "coffee-crafters-2025-12-15-hermetheus-coffee-acquires-roaster-maker-coffee",
+   "company": "coffee-crafters",
+   "date": "2025-12-15",
+   "headline": "Hermetheus Coffee Acquires Roaster Maker Coffee Crafters",
+   "summary": "Hermetheus Coffee founder Jason Scott took over ownership of Idaho-based fluid-bed roaster maker Coffee Crafters.",
+   "kind": "Acquisition",
+   "source": "Daily Coffee News by Roast Magazine",
+   "url": "https://dailycoffeenews.com/2025/12/15/hermetheus-coffee-acquires-roaster-maker-coffee-crafters/"
+  },
+  {
+   "id": "tierpoint-2025-12-09-argo-infrastructure-partners-increases-ownership-and",
+   "company": "tierpoint",
+   "date": "2025-12-09",
+   "headline": "Argo Infrastructure Partners Increases Ownership and Capital Commitment to TierPoint",
+   "summary": "Argo Infrastructure Partners increased its ownership stake and capital commitment in TierPoint.",
+   "kind": "Funding",
+   "source": "Business Wire",
+   "url": "https://www.businesswire.com/news/home/20251209662043/en/Argo-Infrastructure-Partners-Increases-Ownership-and-Capital-Commitment-to-TierPoint"
+  },
+  {
+   "id": "carbonquest-2025-12-04-new-hires-promotions-dec-4-2025",
+   "company": "carbonquest",
+   "date": "2025-12-04",
+   "headline": "New Hires & Promotions: Dec. 4, 2025",
+   "summary": "Spokane Valley-based CarbonQuest received a Manufacturing Excellence Award for Innovation.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17755-new-hires-and-promotions-dec-4-2025"
+  },
+  {
+   "id": "diedrich-roasters-2025-12-03-diedrich-unveils-dr280-its-upgraded-fourbag",
+   "company": "diedrich-roasters",
+   "date": "2025-12-03",
+   "headline": "Diedrich Unveils DR-280, its Upgraded Four-Bag Roaster",
+   "summary": "Diedrich Roasters introduced the DR-280, a substantially upgraded version of its four-bag industrial coffee roaster.",
+   "kind": "Launch",
+   "source": "Daily Coffee News by Roast Magazine",
+   "url": "https://dailycoffeenews.com/2025/12/03/diedrich-unveils-dr-280-its-upgraded-four-bag-roaster/"
+  },
+  {
+   "id": "tractor-beverage-co-2025-11-20-soil-soul-and-sprouts-tractor-beverage",
+   "company": "tractor-beverage-co",
+   "date": "2025-11-20",
+   "headline": "Soil, Soul And Sprouts: Tractor Beverage Company Drives Into Retail At Sprouts Farmers Market With Its New Craft Haymaker",
+   "summary": "Tractor Beverage Co. entered retail at Sprouts Farmers Market with its new craft Haymaker.",
+   "kind": "Expansion",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/andrewwatman/2025/11/20/soil-soul-and-sprouts-tractor-beverage-company-drives-into-retail-at-sprouts-farmers-market-with-its-new-craft-haymaker/"
+  },
+  {
+   "id": "itron-2025-11-20-itron-announces-second-acquisition-in-two",
+   "company": "itron",
+   "date": "2025-11-20",
+   "headline": "Itron announces second acquisition in two months",
+   "summary": "Itron agreed to acquire utility software company Locusview for $525 million, its second acquisition in two months.",
+   "kind": "Acquisition",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17741-itron-acquires-chicago-based-software-company-for-525-million"
+  },
+  {
+   "id": "intellitect-2025-11-20-launchpad-inw-kicks-off-initiative-inspired",
+   "company": "intellitect",
+   "date": "2025-11-20",
+   "headline": "LaunchPad INW kicks off initiative inspired by Momentum '87",
+   "summary": "IntelliTect agreed to be the first partner of InnovateINW, LaunchPad INW's initiative to grow the region's innovation economy.",
+   "kind": "Partnership",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17743-launchpad-inw-to-kick-off-initiative-inspired-by-momentum-87"
+  },
+  {
+   "id": "rocky-mountain-construction-2025-11-19-family-kingdom-reveals-new-rmc-coaster",
+   "company": "rocky-mountain-construction",
+   "date": "2025-11-19",
+   "headline": "Family Kingdom Reveals New RMC Coaster Coming to Myrtle Beach",
+   "summary": "Myrtle Beach's Family Kingdom announced a custom Rocky Mountain Construction single-rail roller coaster at the IAAPA Expo.",
+   "kind": "Other",
+   "source": "Coaster Nation",
+   "url": "https://coasternation.com/family-kingdom-reveals-new-rmc-coaster-coming-to-myrtle-beach/"
+  },
+  {
+   "id": "vaagen-timbers-2025-11-17-vaagen-bros-acquires-vaagen-timbers",
+   "company": "vaagen-timbers",
+   "date": "2025-11-17",
+   "headline": "VAAGEN BROS. ACQUIRES VAAGEN TIMBERS",
+   "summary": "Vaagen Brothers Lumber acquired Vaagen Timbers, bringing both Colville companies under the same ownership.",
+   "kind": "Acquisition",
+   "source": "Building Products Digest",
+   "url": "https://www.building-products.com/vaagen-bros-acquires-vaagen-timbers/"
+  },
+  {
+   "id": "infinetix-2025-11-06-new-hires-promotions-nov-6-2025",
+   "company": "infinetix",
+   "date": "2025-11-06",
+   "headline": "New Hires & Promotions: Nov. 6, 2025",
+   "summary": "Infinetix received ISO 9001:2015 quality management certification.",
+   "kind": "Award",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17676-new-hires-and-promotions-nov-6-2025"
+  },
+  {
+   "id": "schweitzer-engineering-laboratories-2025-10-27-schweitzer-engineering-announces-multimillion-dollar-expansion",
+   "company": "schweitzer-engineering-laboratories",
+   "date": "2025-10-27",
+   "headline": "Schweitzer Engineering announces multi-million dollar expansion in Moscow",
+   "summary": "Schweitzer Engineering Laboratories will build a $50 million, 150,000-square-foot electronics manufacturing facility on its Moscow, Idaho campus.",
+   "kind": "Expansion",
+   "source": "KXLY",
+   "url": "https://www.kxly.com/news/schweitzer-engineering-announces-multi-million-dollar-expansion-in-moscow/article_06077cad-6b61-485f-ae4c-f7e96d44bfa9.html"
+  },
+  {
+   "id": "buywander-2025-10-23-buywander-enters-utah-market-with-a",
+   "company": "buywander",
+   "date": "2025-10-23",
+   "headline": "BuyWander enters Utah market with a fourth warehouse store",
+   "summary": "BuyWander opened its fourth warehouse store, in West Valley City in the Salt Lake City area.",
+   "kind": "Expansion",
+   "source": "Spokane Journal of Business",
+   "url": "https://www.spokanejournal.com/articles/17644-buywander-expands-into-salt-lake-city-with-fourth-location"
+  }
+ ]
 }
