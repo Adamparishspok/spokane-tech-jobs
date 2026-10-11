@@ -1,5 +1,14 @@
-import { Button, Dialog, DialogContent, FieldRow, Input } from "@kit/ui";
-import { Check, RefreshCw, TriangleAlert } from "lucide-react";
+import { PageSwap } from "@kit/lib/motion";
+import {
+  Button,
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogTitle,
+  FieldRow,
+  Input,
+} from "@kit/ui";
+import { Check, Circle, RefreshCw, TriangleAlert } from "lucide-react";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { hasAuth, signInWithEmail, signUpWithEmail } from "../db/auth";
 import { explain } from "../db/client";
@@ -40,6 +49,11 @@ export function AuthDialog({
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  /* Set by the first submit that was not ready. From then on the field
+     messages follow every keystroke, so they clear the moment they are fixed;
+     before it, nobody is told off for a field they have not finished. */
+  const [tried, setTried] = useState(false);
+  const heading = useRef<HTMLHeadingElement>(null);
   const { companies, jobs, refresh } = useDirectory();
 
   /* The rules Better Auth enforces, shown as they are met rather than ticked
@@ -49,13 +63,44 @@ export function AuthDialog({
     { label: "A number", ok: /\d/.test(password) },
     { label: "A letter", ok: /[a-zA-Z]/.test(password) },
   ];
-  const ready =
-    email.includes("@") &&
-    (screen === "signin" ? password.length > 0 : rules.every((r) => r.ok));
+  const emailError = email.includes("@")
+    ? null
+    : email
+      ? "That email is missing an @."
+      : "Enter your email address.";
+  const passwordError =
+    screen === "signin"
+      ? password
+        ? null
+        : "Enter your password."
+      : rules.every((r) => r.ok)
+        ? null
+        : "The password does not meet the rules below yet.";
+  const ready = !emailError && !passwordError;
+  const showEmailError = tried && emailError;
+  const showPasswordError = tried && passwordError;
+
+  const switchTo = (next: "signin" | "signup") => {
+    setScreen(next);
+    setError(null);
+    setTried(false);
+    /* The link that was pressed leaves with the old screen: put focus on the
+       new heading once it has arrived, not on <body>. */
+    requestAnimationFrame(() =>
+      setTimeout(() => heading.current?.focus({ preventScroll: true }), 160),
+    );
+  };
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!ready || busy) return;
+    if (busy) return;
+    if (!ready) {
+      setTried(true);
+      document
+        .getElementById(emailError ? "auth-email" : "auth-password")
+        ?.focus();
+      return;
+    }
     setBusy(true);
     setError(null);
     try {
@@ -77,13 +122,14 @@ export function AuthDialog({
   if (!hasAuth) {
     return (
       <Dialog open={open} onOpenChange={onOpenChange}>
-        <DialogContent className="w-[24rem] p-6">
+        <DialogContent className="max-w-[24rem] p-6">
+          <DialogTitle className="sr-only">Sign in</DialogTitle>
           <Wordmark />
-          <p className="mt-4 text-sm leading-relaxed text-ink-2">
+          <DialogDescription className="mt-4 text-sm leading-relaxed text-ink-2">
             This build has no backend configured, so there is nothing to sign in
             to. The map still works.
-          </p>
-          <p className="mt-2 text-[0.8125rem] text-ink-3">
+          </DialogDescription>
+          <p className="mt-2 text-secondary text-ink-3">
             Set <code className="font-mono">VITE_NEON_DATABASE_URL</code> in{" "}
             <code className="font-mono">.env.local</code>.
           </p>
@@ -94,139 +140,179 @@ export function AuthDialog({
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="w-[24rem] p-6">
+      <DialogContent className="max-w-[24rem] p-6">
         <Wordmark />
-        <h2 className="mt-4 font-display text-[1.75rem] leading-tight text-ink">
-          {screen === "signin" ? "Welcome back" : "Get on the map"}
-        </h2>
-        <p className="mt-1 text-[0.8125rem] text-ink-3">
-          <span className="num">{companies.length}</span> companies and{" "}
-          <span className="num">{jobs.length}</span> open roles across the
-          Inland Northwest.
-        </p>
-
-        <form className="mt-5 grid gap-3" onSubmit={submit}>
-          <FieldRow label="Email" htmlFor="auth-email">
-            <Input
-              id="auth-email"
-              type="email"
-              autoComplete="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@company.com"
-            />
-          </FieldRow>
-
-          <FieldRow label="Password" htmlFor="auth-password">
-            <Input
-              id="auth-password"
-              type="password"
-              autoComplete={
-                screen === "signin" ? "current-password" : "new-password"
-              }
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-            />
-          </FieldRow>
-
-          {screen === "signup" && (
-            <ul className="grid gap-1">
-              {rules.map((rule) => (
-                <li
-                  key={rule.label}
-                  className={
-                    rule.ok
-                      ? "flex items-center gap-1.5 text-[0.75rem] text-ok-2"
-                      : "flex items-center gap-1.5 text-[0.75rem] text-ink-4"
-                  }
-                >
-                  <Check
-                    className={rule.ok ? "size-3.5" : "size-3.5 opacity-30"}
-                    aria-hidden
-                  />
-                  {rule.label}
-                </li>
-              ))}
-            </ul>
-          )}
-
-          {error && (
-            <p
-              role="alert"
-              className="rounded-card border border-danger/25 bg-danger-soft px-3 py-2 text-[0.8125rem] text-danger"
+        {/* Sign in and create account are two screens: the old one goes out
+            before the new one comes in. */}
+        <PageSwap swapKey={screen} className="grid gap-4">
+          <DialogTitle asChild>
+            <h2
+              ref={heading}
+              tabIndex={-1}
+              className="mt-4 font-display text-display text-ink outline-none"
             >
-              {error}
-            </p>
-          )}
+              {screen === "signin" ? "Welcome back" : "Get on the map"}
+            </h2>
+          </DialogTitle>
+          <DialogDescription className="mt-1 text-secondary text-ink-3">
+            <span className="num">{companies.length}</span> companies and{" "}
+            <span className="num">{jobs.length}</span> open roles across the
+            Inland Northwest.
+          </DialogDescription>
 
-          <Button
-            type="submit"
-            variant="accent"
-            size="lg"
-            block
-            disabled={!ready || busy}
-            className="mt-1"
-          >
-            {busy
-              ? "One moment…"
-              : screen === "signin"
-                ? "Sign in"
-                : "Create account"}
-          </Button>
-          {screen === "signup" && (
-            <p className="text-center text-[0.75rem] text-ink-4">
-              By creating an account you agree to the{" "}
-              <a
-                href="/terms/"
-                target="_blank"
-                className="underline underline-offset-2 hover:text-ink-2"
-              >
-                Terms of Use
-              </a>{" "}
-              and{" "}
-              <a
-                href="/privacy/"
-                target="_blank"
-                className="underline underline-offset-2 hover:text-ink-2"
-              >
-                Privacy Policy
-              </a>
-              .
-            </p>
-          )}
-        </form>
+          <form className="mt-5 grid gap-3" onSubmit={submit} noValidate>
+            <FieldRow label="Email" htmlFor="auth-email">
+              <Input
+                id="auth-email"
+                type="email"
+                autoComplete="email"
+                required
+                aria-invalid={showEmailError ? true : undefined}
+                aria-describedby={
+                  showEmailError ? "auth-email-error" : undefined
+                }
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="you@company.com"
+              />
+              {showEmailError && (
+                <p id="auth-email-error" className="text-secondary text-danger">
+                  {emailError}
+                </p>
+              )}
+            </FieldRow>
 
-        <p className="mt-4 text-center text-[0.8125rem] text-ink-3">
-          {screen === "signin" ? (
-            <>
-              No account yet?{" "}
-              <button
-                type="button"
-                onClick={() => {
-                  setScreen("signup");
-                  setError(null);
-                }}
-                className="font-medium text-brand-2 underline-offset-2 hover:underline"
+            <FieldRow label="Password" htmlFor="auth-password">
+              <Input
+                id="auth-password"
+                type="password"
+                autoComplete={
+                  screen === "signin" ? "current-password" : "new-password"
+                }
+                required
+                aria-invalid={showPasswordError ? true : undefined}
+                aria-describedby={
+                  [
+                    showPasswordError && "auth-password-error",
+                    screen === "signup" && "auth-password-rules",
+                  ]
+                    .filter(Boolean)
+                    .join(" ") || undefined
+                }
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+              />
+              {showPasswordError && (
+                <p
+                  id="auth-password-error"
+                  className="text-secondary text-danger"
+                >
+                  {passwordError}
+                </p>
+              )}
+            </FieldRow>
+
+            {screen === "signup" && (
+              /* Met or not met is said in words and by the mark's shape, not by
+               colour alone: a tick when met, an open circle when not. */
+              <ul id="auth-password-rules" className="grid gap-1">
+                {rules.map((rule) => (
+                  <li
+                    key={rule.label}
+                    className={
+                      rule.ok
+                        ? "flex items-center gap-1.5 text-meta text-ok-2"
+                        : "flex items-center gap-1.5 text-meta text-ink-3"
+                    }
+                  >
+                    {rule.ok ? (
+                      <Check className="size-3.5" aria-hidden />
+                    ) : (
+                      <Circle className="size-3.5" aria-hidden />
+                    )}
+                    {rule.label}
+                    <span className="sr-only">
+                      {rule.ok ? ", met" : ", not met yet"}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {error && (
+              <p
+                role="alert"
+                className="rounded-card border border-danger/25 bg-danger-soft px-3 py-2 text-secondary text-danger"
               >
-                Create one
-              </button>
-            </>
-          ) : (
-            <>
-              Already have one?{" "}
-              <button
-                type="button"
-                onClick={() => {
-                  setScreen("signin");
-                  setError(null);
-                }}
-                className="font-medium text-brand-2 underline-offset-2 hover:underline"
-              >
-                Sign in
-              </button>
-            </>
-          )}
-        </p>
+                {error}
+              </p>
+            )}
+
+            <Button
+              type="submit"
+              variant="accent"
+              size="lg"
+              block
+              /* Enabled even when a field is not ready: pressing it says which
+               one and why, where a dead button would say nothing. */
+              disabled={busy}
+              className="mt-1"
+            >
+              {busy
+                ? "One moment…"
+                : screen === "signin"
+                  ? "Sign in"
+                  : "Create account"}
+            </Button>
+            {screen === "signup" && (
+              <p className="text-center text-meta text-ink-4">
+                By creating an account you agree to the{" "}
+                <a
+                  href="/terms/"
+                  target="_blank"
+                  className="underline underline-offset-2 hover:text-ink-2"
+                >
+                  Terms of Use
+                </a>{" "}
+                and{" "}
+                <a
+                  href="/privacy/"
+                  target="_blank"
+                  className="underline underline-offset-2 hover:text-ink-2"
+                >
+                  Privacy Policy
+                </a>
+                .
+              </p>
+            )}
+          </form>
+
+          <p className="mt-4 text-center text-secondary text-ink-3">
+            {screen === "signin" ? (
+              <>
+                No account yet?{" "}
+                <button
+                  type="button"
+                  onClick={() => switchTo("signup")}
+                  className="font-medium text-brand-2 underline-offset-2 hover:underline"
+                >
+                  Create one
+                </button>
+              </>
+            ) : (
+              <>
+                Already have one?{" "}
+                <button
+                  type="button"
+                  onClick={() => switchTo("signin")}
+                  className="font-medium text-brand-2 underline-offset-2 hover:underline"
+                >
+                  Sign in
+                </button>
+              </>
+            )}
+          </p>
+        </PageSwap>
       </DialogContent>
     </Dialog>
   );
@@ -261,14 +347,14 @@ export function Unreachable({
         <div className="mt-5 grid size-10 place-items-center rounded-full bg-warn-soft text-warn">
           <TriangleAlert className="size-5" />
         </div>
-        <h1 className="mt-4 font-display text-[1.75rem] leading-tight text-ink">
+        <h1 className="mt-4 font-display text-display text-ink">
           Can't reach the directory
         </h1>
-        <p className="mt-1 text-[0.8125rem] leading-relaxed text-ink-3">
+        <p className="mt-1 text-secondary leading-relaxed text-ink-3">
           The map is drawn from coordinates and still works. The companies,
           roles and people come from a database, and it did not answer.
         </p>
-        <p className="mt-3 rounded-card border border-line-2 bg-surface-2 px-3 py-2 font-mono text-[0.75rem] break-words text-ink-3">
+        <p className="mt-3 rounded-card border border-line-2 bg-surface-2 px-3 py-2 font-mono text-meta break-words text-ink-3">
           {message}
         </p>
         <Button

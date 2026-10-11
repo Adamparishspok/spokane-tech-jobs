@@ -9,12 +9,18 @@ const badge = cva(
       variant: {
         /* The count that trails a tab name. Pill, hairline, tabular. */
         count:
-          "num min-w-[1.625rem] rounded-full border border-line bg-surface px-1.5 py-0.5 text-[0.75rem] text-ink-3",
+          "num min-w-[1.625rem] rounded-full border border-line bg-surface px-1.5 py-0.5 text-meta text-ink-3",
         /* A tag on a record — "Sales", "Contracts". */
-        label: "rounded-md px-1.5 py-0.5 text-[0.75rem]",
+        label: "rounded-md px-1.5 py-0.5 text-meta",
         /* Neutral state chip — "You", "Default". */
-        chip: "rounded-md border border-line bg-surface px-1.5 py-0.5 text-[0.75rem] text-ink-3",
-        ok: "rounded-md bg-ok-soft px-1.5 py-0.5 text-[0.75rem] text-ok-2",
+        chip: "rounded-md border border-line bg-surface px-1.5 py-0.5 text-meta text-ink-3",
+        ok: "rounded-md bg-ok-soft px-1.5 py-0.5 text-meta text-ok-2",
+        /* Tags on a record, by what they mean. `brand` is reserved for the
+           one fact a reader scans for (posted pay); `hiring` is open roles;
+           everything else (industry, size, stage) is `neutral`. */
+        neutral: "rounded-chip bg-surface-3 px-1.5 py-0.5 text-meta text-ink-3",
+        brand: "rounded-chip bg-brand-soft px-1.5 py-0.5 text-meta text-brand-deep",
+        hiring: "rounded-chip bg-hiring-soft px-1.5 py-0.5 text-meta text-hiring-2",
       },
     },
     defaultVariants: { variant: "chip" },

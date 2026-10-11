@@ -41,7 +41,7 @@ export function SheetContent({
       >
         {children}
         {showClose && (
-          <DialogPrimitive.Close className="absolute top-4 right-4 rounded-[0.25rem] text-ink-4 transition-colors outline-none hover:text-ink">
+          <DialogPrimitive.Close className="absolute top-2.5 right-2.5 grid size-8 place-items-center rounded-field text-ink-3 transition-colors hover:bg-surface-3 hover:text-ink">
             <X className="size-4" />
             <span className="sr-only">Close</span>
           </DialogPrimitive.Close>

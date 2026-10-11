@@ -1,8 +1,8 @@
-# Spokane Tech Jobs — the whole directory
+# Spokane Tech Jobs: the whole directory
 
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
-Generated: 2026-10-09
+Generated: 2026-10-11
 Companies: 174. Open roles: 126.
 
 Every field here is sourced from public records. A field that could not be
@@ -33,7 +33,7 @@ Page: https://spokanetechjobs.com/companies/14four.html
 
 ## 4 Degrees Real Estate
 
-Full-service real estate company — realty, property management and investment — started by brothers Jordan and Joel Tampien.
+Full-service real estate company (realty, property management and investment) started by brothers Jordan and Joel Tampien.
 
 Industry: Real estate
 District: University District
@@ -296,7 +296,7 @@ Page: https://spokanetechjobs.com/companies/biotracking.html
 
 ## Blaze Barrier
 
-Portable, flame-activated wildfire suppression modules — a fire line in a box — that deploy on contact with flames to stop a fire's advance.
+Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance.
 
 Industry: Advanced manufacturing
 District: Downtown
@@ -693,7 +693,7 @@ Page: https://spokanetechjobs.com/companies/enleaf.html
 
 ## Enverus
 
-Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software — distribution, substation and broadband tools on AutoCAD, Inventor and Revit — and is hiring for that team in Spokane.
+Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software (distribution, substation and broadband tools on AutoCAD, Inventor and Revit) and is hiring for that team in Spokane.
 
 Industry: Data & analytics
 District: Downtown

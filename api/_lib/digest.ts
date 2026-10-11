@@ -237,7 +237,7 @@ export function subjectOf(d: Digest) {
     d.companies.length &&
       plural(d.companies.length, "new company", "new companies"),
   ].filter(Boolean);
-  return `Spokane Tech Weekly — ${shortDate(d.week)}: ${bits.join(", ") || "the week in local tech"}`;
+  return `Spokane Tech Weekly, ${shortDate(d.week)}: ${bits.join(", ") || "the week in local tech"}`;
 }
 
 /** Light ground, 600px, tables and inline styles: what every client renders. */
@@ -312,7 +312,7 @@ export function renderDigest(
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>${esc(subjectOf(d))}</title></head>
 <body style="margin:0;padding:0;background:${C.ground}">
-<div style="display:none;max-height:0;overflow:hidden">${esc(subjectOf(d).replace(/^Spokane Tech Weekly — [^:]+: /, ""))}</div>
+<div style="display:none;max-height:0;overflow:hidden">${esc(subjectOf(d).replace(/^Spokane Tech Weekly, [^:]+: /, ""))}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.ground}"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:${C.panel};border:1px solid ${C.line};border-radius:12px">
   <tr><td style="padding:28px 32px 0">
@@ -359,14 +359,14 @@ export function renderDigest(
         ]
       : [];
   const text = [
-    "SPOKANE TECH JOBS — THE WEEK IN LOCAL TECH",
+    "SPOKANE TECH JOBS: THE WEEK IN LOCAL TECH",
     range,
     "",
     ...lines(
       "New jobs",
       d.jobs.map(
         (j) =>
-          `${j.title} — ${j.company}, ${payRange(j)}, ${j.workplace}\n  ${j.applyUrl ?? companyUrl(j.companyId)}`,
+          `${j.title} at ${j.company}, ${payRange(j)}, ${j.workplace}\n  ${j.applyUrl ?? companyUrl(j.companyId)}`,
       ),
       SHOW.jobs,
     ),
@@ -374,13 +374,13 @@ export function renderDigest(
       "Company news",
       d.news.map(
         (n) =>
-          `${n.headline} — ${n.company} (${n.source}, ${shortDate(n.date)})\n  ${n.url}`,
+          `${n.headline}: ${n.company} (${n.source}, ${shortDate(n.date)})\n  ${n.url}`,
       ),
       SHOW.news,
     ),
     ...lines(
       "New in the directory",
-      d.companies.map((c) => `${c.name} — ${c.tagline}\n  ${companyUrl(c.id)}`),
+      d.companies.map((c) => `${c.name}: ${c.tagline}\n  ${companyUrl(c.id)}`),
       SHOW.companies,
     ),
     "COMMUNITY",
@@ -388,7 +388,7 @@ export function renderDigest(
     `Meetups, coworking and people: ${site}/ (Community tab)`,
     `The Spokane Tech Discord: ${DISCORD_INVITE}`,
     "",
-    "—",
+    "-- ",
     "You're getting this because you signed up for the weekly email at spokanetechjobs.com.",
     `Unsubscribe: ${unsubscribeUrl}`,
     postalAddress,

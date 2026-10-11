@@ -287,12 +287,17 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
             d={path([...RIVER].reverse(), p)}
             fill="none"
           />
+          {/* Its own ink with a land-coloured halo: in the water colour the
+              label vanished into the river it names. */}
           <text
-            fill="var(--color-map-water)"
+            fill="var(--color-map-water-ink, var(--color-map-ink))"
+            stroke="var(--color-map)"
+            strokeWidth={2}
+            paintOrder="stroke"
+            strokeLinejoin="round"
             fontSize={10}
             fontWeight={600}
             letterSpacing="0.14em"
-            style={{ filter: "brightness(0.72)" }}
           >
             <textPath href="#river-label-path" startOffset="46%">
               SPOKANE RIVER

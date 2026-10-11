@@ -10,7 +10,7 @@ export function Switch({
     <SwitchPrimitive.Root
       data-slot="switch"
       className={cn(
-        "inline-flex h-[1.125rem] w-8 shrink-0 items-center rounded-full border border-transparent p-0.5 transition-colors outline-none data-[state=checked]:bg-accent data-[state=unchecked]:bg-line-3",
+        "inline-flex h-[1.125rem] w-8 shrink-0 items-center rounded-full border border-transparent p-0.5 transition-colors data-[state=checked]:bg-accent data-[state=unchecked]:bg-line-3",
         className,
       )}
       {...props}

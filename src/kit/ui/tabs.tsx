@@ -1,5 +1,5 @@
 import * as TabsPrimitive from "@radix-ui/react-tabs";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { createContext, useContext, useId, type ComponentProps } from "react";
 import { cn } from "../lib/cn";
 
@@ -51,13 +51,16 @@ export function TabsTrigger({
   const ctx = useContext(TabsCtx);
   const controlled = ctx?.value !== undefined;
   const active = ctx?.value === value;
+  /* MotionConfig at the app root covers this too; checked here as well so
+     the kit holds up in an app that never adds the root. */
+  const reduce = useReducedMotion();
 
   return (
     <TabsPrimitive.Trigger
       data-slot="tabs-trigger"
       value={value}
       className={cn(
-        "relative -mb-px inline-flex items-center gap-2 pb-2.5 text-[0.8125rem] font-medium text-ink-3 transition-colors hover:text-ink data-[state=active]:text-ink",
+        "relative -mb-px inline-flex items-center gap-2 rounded-[0.25rem] pb-2.5 text-secondary font-medium text-ink-3 transition-colors hover:text-ink data-[state=active]:text-ink",
         !controlled &&
           "border-b-2 border-transparent data-[state=active]:border-ink-2",
         className,
@@ -68,7 +71,11 @@ export function TabsTrigger({
       {controlled && active && (
         <motion.span
           layoutId={ctx.layoutId}
-          transition={{ type: "spring", stiffness: 520, damping: 44 }}
+          transition={
+            reduce
+              ? { duration: 0 }
+              : { type: "spring", stiffness: 520, damping: 44 }
+          }
           className="absolute inset-x-0 -bottom-px h-0.5 rounded-full bg-ink-2"
         />
       )}

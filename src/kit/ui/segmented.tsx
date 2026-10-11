@@ -1,5 +1,5 @@
 import * as ToggleGroupPrimitive from "@radix-ui/react-toggle-group";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { useId } from "react";
 import { cn } from "../lib/cn";
 
@@ -31,6 +31,7 @@ export function Segmented<T extends string>({
   "aria-label"?: string;
 }) {
   const layoutId = useId();
+  const reduce = useReducedMotion();
   return (
     <ToggleGroupPrimitive.Root
       type="single"
@@ -50,17 +51,21 @@ export function Segmented<T extends string>({
             value={item.value}
             aria-label={item.label ?? item.value}
             className={cn(
-              "relative inline-flex flex-1 items-center justify-center gap-1.5 rounded-[0.3125rem] font-medium whitespace-nowrap transition-colors outline-none",
+              "relative inline-flex flex-1 items-center justify-center gap-1.5 rounded-[0.3125rem] font-medium whitespace-nowrap transition-colors",
               size === "sm"
-                ? "h-6 px-2 text-[0.75rem] [&_svg]:size-3.5"
-                : "h-7 px-4 text-[0.8125rem] [&_svg]:size-4",
+                ? "h-6 px-2 text-meta [&_svg]:size-3.5"
+                : "h-7 px-4 text-secondary [&_svg]:size-4",
               on ? "text-ink" : "text-ink-3 hover:text-ink-2",
             )}
           >
             {on && (
               <motion.span
                 layoutId={layoutId}
-                transition={{ type: "spring", stiffness: 560, damping: 42 }}
+                transition={
+                  reduce
+                    ? { duration: 0 }
+                    : { type: "spring", stiffness: 560, damping: 42 }
+                }
                 className="absolute inset-0 rounded-[0.3125rem] border border-line-2 bg-solid shadow-[var(--shadow-card)]"
               />
             )}

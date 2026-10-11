@@ -30,7 +30,7 @@ export function MenuContent({
 }
 
 const ITEM =
-  "relative flex cursor-pointer items-center gap-2 rounded-[0.3125rem] px-2 py-1.5 text-[0.8125rem] text-ink-2 outline-none select-none data-[highlighted]:bg-surface-3 data-[highlighted]:text-ink data-[disabled]:pointer-events-none data-[disabled]:opacity-45 [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-ink-3";
+  "relative flex cursor-pointer items-center gap-2 rounded-[0.3125rem] px-2 py-1.5 text-secondary text-ink-2 outline-none select-none data-[highlighted]:bg-surface-3 data-[highlighted]:text-ink data-[disabled]:pointer-events-none data-[disabled]:opacity-45 [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-ink-3";
 
 export function MenuItem({
   className,
@@ -82,7 +82,7 @@ export function MenuLabel({
     <DropdownMenuPrimitive.Label
       data-slot="menu-label"
       className={cn(
-        "px-2 py-1.5 text-[0.75rem] font-medium text-ink-4",
+        "px-2 py-1.5 text-meta font-medium text-ink-4",
         className,
       )}
       {...props}

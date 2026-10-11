@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-09T14:15:37.267Z",
+  "generated": "2026-10-11T17:45:10.920Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "companies": [
     {
@@ -51,8 +51,8 @@
     {
       "id": "4-degrees-real-estate",
       "name": "4 Degrees Real Estate",
-      "tagline": "Full-service real estate company — realty, property management and investment — started by brothers Jordan and Joel Tampien",
-      "about": "Full-service real estate company — realty, property management and investment — started by brothers Jordan and Joel Tampien.",
+      "tagline": "Full-service real estate company (realty, property management and investment) started by brothers Jordan and Joel Tampien",
+      "about": "Full-service real estate company (realty, property management and investment) started by brothers Jordan and Joel Tampien.",
       "headcount": null,
       "founded": null,
       "stage": null,
@@ -471,8 +471,8 @@
     {
       "id": "blaze-barrier",
       "name": "Blaze Barrier",
-      "tagline": "Portable, flame-activated wildfire suppression modules — a fire line in a box — that deploy on contact with flames to stop a fire's advance",
-      "about": "Portable, flame-activated wildfire suppression modules — a fire line in a box — that deploy on contact with flames to stop a fire's advance.",
+      "tagline": "Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance",
+      "about": "Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance.",
       "headcount": null,
       "founded": null,
       "stage": "Seed",
@@ -1123,7 +1123,7 @@
       "id": "enverus",
       "name": "Enverus",
       "tagline": "Energy-dedicated SaaS and analytics company",
-      "about": "Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software — distribution, substation and broadband tools on AutoCAD, Inventor and Revit — and is hiring for that team in Spokane.",
+      "about": "Energy-dedicated SaaS and analytics company. Its SBS unit (Spatial Business Systems, acquired in 2026) builds CAD-integrated utility design software (distribution, substation and broadband tools on AutoCAD, Inventor and Revit) and is hiring for that team in Spokane.",
       "headcount": null,
       "founded": null,
       "stage": null,

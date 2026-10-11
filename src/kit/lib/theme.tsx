@@ -3,7 +3,9 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useLayoutEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from "react";
@@ -72,6 +74,31 @@ export function ThemeProvider({
 
   const resolved: Resolved =
     theme === "system" ? (systemDark ? "dark" : "light") : theme;
+
+  /* Flipping `data-theme` under dozens of `transition-colors` elements makes
+     the swap animate piecemeal, buttons first and rows a beat later. For the
+     commit that changes the theme, transitions are off: the class goes on in
+     the same frame as the new attribute (a layout effect runs before the
+     browser restyles) and comes off two frames later, after the new colours
+     have been painted. */
+  const lastResolved = useRef(resolved);
+  useLayoutEffect(() => {
+    if (lastResolved.current === resolved) return;
+    lastResolved.current = resolved;
+    const root = document.documentElement;
+    root.classList.add("no-transitions");
+    let inner = 0;
+    const outer = requestAnimationFrame(() => {
+      inner = requestAnimationFrame(() =>
+        root.classList.remove("no-transitions"),
+      );
+    });
+    return () => {
+      cancelAnimationFrame(outer);
+      cancelAnimationFrame(inner);
+      root.classList.remove("no-transitions");
+    };
+  }, [resolved]);
 
   const setTheme = useCallback(
     (next: Theme) => {

@@ -1,5 +1,7 @@
 import { cn } from "@kit/lib/cn";
+import { PageSwap, Stagger, StaggerItem } from "@kit/lib/motion";
 import {
+  Badge,
   Button,
   FieldRow,
   Input,
@@ -30,7 +32,7 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
 import {
   districtLabel,
   districtPlace,
@@ -69,7 +71,7 @@ import {
   type ClaimResult,
 } from "../db/mutations";
 import { Monogram, logoFor, orgLogoFor } from "../design/brand";
-import { Fact, Panel, Tag } from "./chrome";
+import { Fact, Panel } from "./chrome";
 import { ClaimListing } from "./forms";
 
 /**
@@ -86,6 +88,34 @@ import { ClaimListing } from "./forms";
  * their name, which are a company's facts. Each record type has its own block
  * here.
  */
+
+/* Set by the desktop detail column. Its title takes focus when it mounts, so
+   a keyboard or screen-reader user who opens a record lands on its name
+   rather than back on the list. The phone sheet moves focus itself. */
+const FocusTitle = createContext(false);
+
+function DetailTitle({ children }: { children: React.ReactNode }) {
+  const focusOnMount = useContext(FocusTitle);
+  const ref = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    if (!focusOnMount) return;
+    /* A frame later, so the app has already noted what opened the column
+       (it restores focus there on close) before focus moves in. */
+    const id = requestAnimationFrame(() =>
+      ref.current?.focus({ preventScroll: true }),
+    );
+    return () => cancelAnimationFrame(id);
+  }, [focusOnMount]);
+  return (
+    <h2
+      ref={ref}
+      tabIndex={-1}
+      className="text-title font-semibold tracking-tight text-balance text-ink outline-none"
+    >
+      {children}
+    </h2>
+  );
+}
 
 export function DetailPanel({
   children,
@@ -115,7 +145,9 @@ export function DetailPanel({
           <X />
         </Button>
       </div>
-      <div className="min-h-0 flex-1 overflow-y-auto">{children}</div>
+      <div className="min-h-0 flex-1 overflow-y-auto">
+        <FocusTitle.Provider value>{children}</FocusTitle.Provider>
+      </div>
     </Panel>
   );
 }
@@ -162,21 +194,26 @@ export function CompanyDetail({
             className="size-12 text-base"
           />
           <div className="min-w-0 flex-1">
-            <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+            <DetailTitle>
               {company.name}
-            </h2>
-            <p className="text-[0.8125rem] text-ink-3">{company.tagline}</p>
+            </DetailTitle>
+            <p className="text-secondary text-pretty text-ink-3">
+              {company.tagline}
+            </p>
           </div>
         </div>
 
         <div className="mt-3 flex flex-wrap gap-1">
-          <Tag tone="brand">{company.industry}</Tag>
-          {company.stage && <Tag>{company.stage}</Tag>}
-          {company.workplace && <Tag>{company.workplace}</Tag>}
+          {/* Neutral: green on a chip means posted pay, and only that. */}
+          <Badge variant="neutral">{company.industry}</Badge>
+          {company.stage && <Badge variant="neutral">{company.stage}</Badge>}
+          {company.workplace && (
+            <Badge variant="neutral">{company.workplace}</Badge>
+          )}
           {jobs.length > 0 && (
-            <Tag tone="hiring">
+            <Badge variant="hiring">
               {jobs.length} open {jobs.length === 1 ? "role" : "roles"}
-            </Tag>
+            </Badge>
           )}
         </div>
       </header>
@@ -203,223 +240,249 @@ export function CompanyDetail({
           </TabsList>
         </div>
 
-        <TabsContent value="about" className="px-5 py-4">
-          <p className="text-sm leading-relaxed text-ink-2">{company.about}</p>
+        {/* One tab body at a time, out then in. Each content is force-mounted
+            so the one leaving stays rendered while it fades. */}
+        <PageSwap swapKey={tab}>
+          {tab === "about" && (
+            <TabsContent value="about" forceMount className="px-5 py-4">
+              <p className="text-sm leading-relaxed text-ink-2">
+                {company.about}
+              </p>
 
-          <dl className="mt-5 grid gap-4">
-            {/* A fact nobody has sourced is left out rather than printed as
+              <dl className="mt-5 grid gap-4">
+                {/* A fact nobody has sourced is left out rather than printed as
                 an em dash: an absent row reads as "not known", and a row
                 reading "—" reads as "known to be nothing". */}
-            {company.headcount !== null && (
-              <Fact icon={<Users />} label="Team">
-                <span className="num">{company.headcount}</span> people ·{" "}
-                {sizeBand(company.headcount)}
-              </Fact>
-            )}
-            {company.founded !== null && (
-              <Fact icon={<CalendarDays />} label="Founded">
-                <span className="num">{company.founded}</span> ·{" "}
-                <span className="num">
-                  {new Date().getFullYear() - company.founded}
-                </span>{" "}
-                years
-              </Fact>
-            )}
-            <Fact icon={<MapPin />} label={districtLabel(company.district)}>
-              {company.address}
-              <br />
-              {districtPlace(company.district)}{" "}
-              <span className="num">{company.zip}</span>
-            </Fact>
-            <Fact icon={<Globe />} label="Website">
-              <a
-                href={`https://${company.website}`}
-                className="inline-flex items-center gap-0.5 font-medium text-brand-2 underline-offset-2 hover:underline"
-                target="_blank"
-                rel="noreferrer noopener"
-              >
-                {company.website}
-                <ArrowUpRight className="size-3.5" />
-              </a>
-            </Fact>
-            {company.email && (
-              <Fact icon={<Mail />} label="Email">
-                <a
-                  href={`mailto:${company.email}`}
-                  className="font-medium text-brand-2 underline-offset-2 hover:underline"
-                >
-                  {company.email}
-                </a>
-              </Fact>
-            )}
-            {company.phone && (
-              <Fact icon={<Phone />} label="Phone">
-                <span className="num">{company.phone}</span>
-              </Fact>
-            )}
-          </dl>
-
-          {/* Only when there is something to say: an empty "In the news"
-              would read as a company nobody writes about. */}
-          {stories.length > 0 && (
-            <section className="mt-6">
-              <SectionTitle>In the news</SectionTitle>
-              <ul className="mt-2 grid gap-3">
-                {stories.map((n) => (
-                  <li key={n.id}>
+                {company.headcount !== null && (
+                  <Fact icon={<Users />} label="Team">
+                    <span className="num">{company.headcount}</span> people ·{" "}
+                    {sizeBand(company.headcount)}
+                  </Fact>
+                )}
+                {company.founded !== null && (
+                  <Fact icon={<CalendarDays />} label="Founded">
+                    <span className="num">{company.founded}</span> ·{" "}
+                    <span className="num">
+                      {new Date().getFullYear() - company.founded}
+                    </span>{" "}
+                    years
+                  </Fact>
+                )}
+                <Fact icon={<MapPin />} label={districtLabel(company.district)}>
+                  {company.address}
+                  <br />
+                  {districtPlace(company.district)}{" "}
+                  <span className="num">{company.zip}</span>
+                </Fact>
+                <Fact icon={<Globe />} label="Website">
+                  <a
+                    href={`https://${company.website}`}
+                    className="inline-flex items-center gap-0.5 font-medium text-brand-2 underline-offset-2 hover:underline"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    {company.website}
+                    <ArrowUpRight className="size-3.5" />
+                  </a>
+                </Fact>
+                {company.email && (
+                  <Fact icon={<Mail />} label="Email">
                     <a
-                      href={n.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group inline text-sm leading-snug font-medium text-ink underline-offset-2 hover:underline"
+                      href={`mailto:${company.email}`}
+                      className="font-medium text-brand-2 underline-offset-2 hover:underline"
                     >
-                      {n.headline}
-                      <ArrowUpRight className="ml-0.5 inline size-3.5 text-ink-4 group-hover:text-ink-2" />
+                      {company.email}
                     </a>
-                    <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
-                      <span className="truncate">{n.source}</span>
-                      <span aria-hidden>·</span>
-                      <span className="num shrink-0">{newsDate(n.date)}</span>
-                      <span className="ml-auto shrink-0">
-                        <Tag>{n.kind}</Tag>
-                      </span>
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+                  </Fact>
+                )}
+                {company.phone && (
+                  <Fact icon={<Phone />} label="Phone">
+                    <span className="num">{company.phone}</span>
+                  </Fact>
+                )}
+              </dl>
 
-          <Separator className="my-5" />
+              {/* Only when there is something to say: an empty "In the news"
+              would read as a company nobody writes about. */}
+              {stories.length > 0 && (
+                <section className="mt-6">
+                  <SectionTitle>In the news</SectionTitle>
+                  <ul className="mt-2 grid gap-3">
+                    {stories.map((n) => (
+                      <li key={n.id}>
+                        <a
+                          href={n.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group inline text-sm leading-snug font-medium text-ink underline-offset-2 hover:underline"
+                        >
+                          {n.headline}
+                          <ArrowUpRight className="ml-0.5 inline size-3.5 text-ink-4 group-hover:text-ink-2" />
+                        </a>
+                        <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
+                          <span className="truncate">{n.source}</span>
+                          <span aria-hidden>·</span>
+                          <span className="num shrink-0">
+                            {newsDate(n.date)}
+                          </span>
+                          <span className="ml-auto shrink-0">
+                            <Badge variant="neutral">{n.kind}</Badge>
+                          </span>
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
 
-          {/* Claiming is the directory's one unsolved problem, so it says which
+              <Separator className="my-5" />
+
+              {/* Claiming is the directory's one unsolved problem, so it says which
               state a listing is in rather than showing the same button to
               everyone — which is what the comps did, under a listing that was
               already claimed. */}
-          {company.claimed ? (
-            <p className="flex items-center gap-2 text-[0.8125rem] text-ink-3">
-              <ShieldCheck className="size-4 text-ok" />
-              Claimed and kept current by someone who works here.
-            </p>
-          ) : requested ? (
-            /* Asked and waiting. Offering the button again here would invite
+              {company.claimed ? (
+                <p className="flex items-center gap-2 text-secondary text-ink-3">
+                  <ShieldCheck className="size-4 text-ok" />
+                  Claimed and kept current by someone who works here.
+                </p>
+              ) : requested ? (
+                /* Asked and waiting. Offering the button again here would invite
                the second ask a person makes when the first one left no trace,
                and the table refuses it anyway — one claim per person per
                company. */
-            <p className="flex items-center gap-2 text-[0.8125rem] text-ink-3">
-              <Check className="size-4 text-ok" />
-              You have asked to claim this. Someone checks it by hand.
-            </p>
-          ) : (
-            <div className="rounded-card border border-line-2 bg-surface-2 p-3">
-              <p className="text-[0.8125rem] text-ink-2">
-                Nobody from {company.name} has claimed this listing. The details
-                came from public sources and may be out of date.
-              </p>
-              <Button
-                size="sm"
-                className="mt-2.5"
-                onClick={() => (viewer ? setClaiming(true) : onSignIn())}
-              >
-                Claim this listing
-              </Button>
-            </div>
+                <p className="flex items-center gap-2 text-secondary text-ink-3">
+                  <Check className="size-4 text-ok" />
+                  You have asked to claim this. Someone checks it by hand.
+                </p>
+              ) : (
+                <div className="rounded-card border border-line-2 bg-surface-2 p-3">
+                  <p className="text-secondary text-ink-2">
+                    Nobody from {company.name} has claimed this listing. The
+                    details came from public sources and may be out of date.
+                  </p>
+                  <Button
+                    size="sm"
+                    className="mt-2.5"
+                    onClick={() => (viewer ? setClaiming(true) : onSignIn())}
+                  >
+                    Claim this listing
+                  </Button>
+                </div>
+              )}
+            </TabsContent>
           )}
-        </TabsContent>
 
-        {jobs.length > 0 && (
-          <TabsContent value="jobs" className="p-2">
-            <ul className="grid gap-1">
-              {jobs.map((job) => (
-                <li key={job.id}>
-                  <button
-                    type="button"
-                    onClick={() => onJob(job)}
-                    className="w-full rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
-                  >
-                    <h4 className="text-sm font-semibold text-ink">
-                      {job.title}
-                    </h4>
-                    <div className="mt-1.5 flex flex-wrap items-center gap-1">
-                      <Tag tone={job.payLow === null ? "neutral" : "brand"}>
-                        {payRange(job)}
-                      </Tag>
-                      <Tag>{job.workplace}</Tag>
-                      <span className="num ml-auto text-[0.75rem] text-ink-4">
-                        {postedLabel(job.posted)}
-                      </span>
-                    </div>
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </TabsContent>
-        )}
-
-        <TabsContent value="people" className="p-2">
-          {people.length === 0 ? (
-            <div className="px-3 py-2.5">
-              <p className="text-[0.8125rem] text-ink-3">
-                Nobody from {company.name} is in the directory yet.
-              </p>
-              <Button size="sm" className="mt-2.5" onClick={onAddSelf}>
-                Work here? Add yourself
-              </Button>
-            </div>
-          ) : (
-            <ul className="grid gap-1">
-              {figures.map((f) => (
-                <li key={f.id}>
-                  <button
-                    type="button"
-                    onClick={() => onFigure(f)}
-                    className="flex w-full items-center gap-3 rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
-                  >
-                    <Monogram
-                      name={f.name}
-                      hue={hueFor(f.name)}
-                      round
-                      className="size-9"
-                    />
-                    <div className="min-w-0 flex-1">
-                      <h4 className="truncate text-sm font-semibold text-ink">
-                        {f.name}
+          {tab === "jobs" && jobs.length > 0 && (
+            <TabsContent value="jobs" forceMount className="p-2">
+              <Stagger as="ul" className="grid gap-1">
+                {jobs.map((job, i) => (
+                  <StaggerItem as="li" key={job.id} index={i}>
+                    <button
+                      type="button"
+                      onClick={() => onJob(job)}
+                      className="w-full rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
+                    >
+                      <h4 className="text-sm font-semibold text-ink">
+                        {job.title}
                       </h4>
-                      <p className="truncate text-[0.8125rem] text-ink-3">
-                        {f.role}
-                      </p>
-                    </div>
-                  </button>
-                </li>
-              ))}
-              {members.map((person) => (
-                <li key={person.id}>
-                  <button
-                    type="button"
-                    onClick={() => onPerson(person)}
-                    className="flex w-full items-center gap-3 rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
-                  >
-                    <Monogram
-                      name={person.name}
-                      hue={person.hue}
-                      round
-                      className="size-9"
-                    />
-                    <div className="min-w-0 flex-1">
-                      <h4 className="truncate text-sm font-semibold text-ink">
-                        {person.name}
-                      </h4>
-                      <p className="truncate text-[0.8125rem] text-ink-3">
-                        {person.role}
-                      </p>
-                    </div>
-                    {person.openTo && <Tag tone="hiring">Open</Tag>}
-                  </button>
-                </li>
-              ))}
-            </ul>
+                      <div className="mt-1.5 flex flex-wrap items-center gap-1">
+                        <Badge
+                          variant={job.payLow === null ? "neutral" : "brand"}
+                        >
+                          {payRange(job)}
+                        </Badge>
+                        <Badge variant="neutral">{job.workplace}</Badge>
+                        <span className="num ml-auto text-meta text-ink-4">
+                          {postedLabel(job.posted)}
+                        </span>
+                      </div>
+                    </button>
+                  </StaggerItem>
+                ))}
+              </Stagger>
+            </TabsContent>
           )}
-        </TabsContent>
+
+          {tab === "people" && (
+            <TabsContent value="people" forceMount className="p-2">
+              {people.length === 0 ? (
+                <div className="flex items-start gap-3 px-3 py-2.5">
+                  <div
+                    className="grid size-9 shrink-0 place-items-center rounded-full border border-dashed border-line-3 text-ink-3"
+                    aria-hidden
+                  >
+                    <Users className="size-4" />
+                  </div>
+                  <div>
+                    <p className="text-secondary text-ink-3">
+                      Nobody from {company.name} is in the directory yet.
+                    </p>
+                    <Button size="sm" className="mt-2.5" onClick={onAddSelf}>
+                      Work here? Add yourself
+                    </Button>
+                  </div>
+                </div>
+              ) : (
+                <Stagger as="ul" className="grid gap-1">
+                  {figures.map((f, i) => (
+                    <StaggerItem as="li" key={f.id} index={i}>
+                      <button
+                        type="button"
+                        onClick={() => onFigure(f)}
+                        className="flex w-full items-center gap-3 rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
+                      >
+                        <Monogram
+                          name={f.name}
+                          hue={hueFor(f.name)}
+                          round
+                          className="size-9"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <h4 className="truncate text-sm font-semibold text-ink">
+                            {f.name}
+                          </h4>
+                          <p className="truncate text-secondary text-ink-3">
+                            {f.role}
+                          </p>
+                        </div>
+                      </button>
+                    </StaggerItem>
+                  ))}
+                  {members.map((person, i) => (
+                    <StaggerItem
+                      as="li"
+                      key={person.id}
+                      index={figures.length + i}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => onPerson(person)}
+                        className="flex w-full items-center gap-3 rounded-card px-3 py-2.5 text-left transition-colors hover:bg-surface-2"
+                      >
+                        <Monogram
+                          name={person.name}
+                          hue={person.hue}
+                          round
+                          className="size-9"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <h4 className="truncate text-sm font-semibold text-ink">
+                            {person.name}
+                          </h4>
+                          <p className="truncate text-secondary text-ink-3">
+                            {person.role}
+                          </p>
+                        </div>
+                        {person.openTo && <Badge variant="hiring">Open</Badge>}
+                      </button>
+                    </StaggerItem>
+                  ))}
+                </Stagger>
+              )}
+            </TabsContent>
+          )}
+        </PageSwap>
       </Tabs>
 
       {/* Outside the tabs: switching to Jobs mid-claim should not close the
@@ -452,9 +515,9 @@ export function JobDetail({
   return (
     <article className="px-5 py-4">
       <header>
-        <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+        <DetailTitle>
           {job.title}
-        </h2>
+        </DetailTitle>
         {/* The whole card opens the company, not just its name: the logo is
             what the eye lands on, and a target that small is a miss on a
             phone. */}
@@ -473,7 +536,7 @@ export function JobDetail({
             <span className="block truncate text-sm font-medium text-ink">
               {company.name}
             </span>
-            <span className="block truncate text-[0.8125rem] text-ink-3">
+            <span className="block truncate text-secondary text-ink-3">
               {districtLabel(company.district)}
               {company.headcount !== null &&
                 ` · ${sizeBand(company.headcount)}`}
@@ -495,9 +558,9 @@ export function JobDetail({
       </dl>
 
       <div className="mt-3 flex flex-wrap items-center gap-1">
-        <Tag>{job.discipline}</Tag>
-        <Tag>{job.level}</Tag>
-        <span className="num ml-auto text-[0.75rem] text-ink-4">
+        <Badge variant="neutral">{job.discipline}</Badge>
+        <Badge variant="neutral">{job.level}</Badge>
+        <span className="num ml-auto text-meta text-ink-4">
           Posted {postedLabel(job.posted).toLowerCase()}
         </span>
       </div>
@@ -530,7 +593,8 @@ export function JobDetail({
           variant={saved ? "subtle" : "outline"}
           size="icon"
           aria-pressed={saved}
-          aria-label={saved ? "Saved" : "Save this job"}
+          /* A constant name: aria-pressed already says whether it is saved. */
+          aria-label="Save job"
           disabled={savingJobId === job.id}
           /* Saving is the one thing here that needs an account, so the button
              asks for one rather than failing at the policy and reporting it. */
@@ -541,7 +605,7 @@ export function JobDetail({
       </div>
 
       {error && (
-        <p role="alert" className="mt-2 text-[0.8125rem] text-danger">
+        <p role="alert" className="mt-2 text-secondary text-danger">
           {error}
         </p>
       )}
@@ -558,7 +622,7 @@ export function JobDetail({
       <button
         type="button"
         onClick={() => onCompany(company)}
-        className="flex w-full items-center gap-2 rounded-card border border-line-2 bg-surface-2 px-3 py-2.5 text-left text-[0.8125rem] text-ink-2 transition-colors hover:bg-surface-3"
+        className="flex w-full items-center gap-2 rounded-card border border-line-2 bg-surface-2 px-3 py-2.5 text-left text-secondary text-ink-2 transition-colors hover:bg-surface-3"
       >
         <Building2 className="size-4 text-ink-4" />
         More about {company.name}
@@ -577,10 +641,8 @@ function KeyFact({
 }) {
   return (
     <div className="bg-surface px-3 py-2">
-      <dt className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
-        {label}
-      </dt>
-      <dd className="num mt-0.5 text-[0.8125rem] font-semibold text-ink">
+      <dt className="text-xs font-medium text-ink-3">{label}</dt>
+      <dd className="num mt-0.5 text-secondary font-semibold text-ink">
         {children}
       </dd>
     </div>
@@ -590,9 +652,7 @@ function KeyFact({
 function Section({ title, items }: { title: string; items: string[] }) {
   return (
     <section className="mt-5">
-      <h3 className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
-        {title}
-      </h3>
+      <h3 className="text-xs font-medium text-ink-3">{title}</h3>
       <ul className="mt-2 grid gap-2">
         {items.map((item) => (
           <li
@@ -637,12 +697,12 @@ export function PersonDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+          <DetailTitle>
             {person.name}
-          </h2>
-          <p className="text-[0.8125rem] text-ink-3">{person.role}</p>
+          </DetailTitle>
+          <p className="text-secondary text-ink-3">{person.role}</p>
         </div>
-        {person.openTo && <Tag tone="hiring">Open to work</Tag>}
+        {person.openTo && <Badge variant="hiring">Open to work</Badge>}
       </header>
 
       {person.bio && (
@@ -680,12 +740,12 @@ export function PersonDetail({
 
       {person.skills.length > 0 && (
         <section className="mt-5">
-          <h3 className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
-            Skills
-          </h3>
+          <h3 className="text-xs font-medium text-ink-3">Skills</h3>
           <div className="mt-2 flex flex-wrap gap-1">
             {person.skills.map((skill) => (
-              <Tag key={skill}>{skill}</Tag>
+              <Badge variant="neutral" key={skill}>
+                {skill}
+              </Badge>
             ))}
           </div>
         </section>
@@ -699,7 +759,7 @@ export function PersonDetail({
             <Mail />
             Get in touch
           </Button>
-          <p className="mt-2 text-center text-[0.75rem] text-ink-4">
+          <p className="mt-2 text-center text-meta text-ink-4">
             Introductions go through Spokane Tech Jobs.{" "}
             {person.name.split(" ")[0]} sees your message before you see their
             address.
@@ -749,10 +809,10 @@ export function FigureDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+          <DetailTitle>
             {figure.name}
-          </h2>
-          <p className="text-[0.8125rem] text-ink-3">{figure.role}</p>
+          </DetailTitle>
+          <p className="text-secondary text-ink-3">{figure.role}</p>
         </div>
       </header>
 
@@ -895,20 +955,18 @@ export function PastDetail({
           className="size-12 text-base grayscale"
         />
         <div className="min-w-0 flex-1">
-          <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+          <DetailTitle>
             {past.name}
-          </h2>
-          <p className="text-[0.8125rem] text-ink-3">{past.what}</p>
+          </DetailTitle>
+          <p className="text-secondary text-ink-3">{past.what}</p>
         </div>
       </header>
 
       <div className="mt-3 flex flex-wrap gap-1">
-        <Tag tone={past.kind === "exited" ? "brand" : "neutral"}>
-          {PAST_KIND_LABEL[past.kind]}
-        </Tag>
-        <Tag>
+        <Badge variant="neutral">{PAST_KIND_LABEL[past.kind]}</Badge>
+        <Badge variant="neutral">
           <span className="num">{lifespan(past)}</span>
-        </Tag>
+        </Badge>
       </div>
 
       <p className="mt-4 text-sm leading-relaxed text-ink-2">{past.outcome}</p>
@@ -933,7 +991,7 @@ export function PastDetail({
         <Fact icon={<MapPin />} label="Based in">
           {past.place}
           {!isExact(past) && (
-            <span className="block text-[0.75rem] text-ink-4">
+            <span className="block text-meta text-ink-4">
               No street address was sourced; the pin marks the area.
             </span>
           )}
@@ -1015,10 +1073,10 @@ export function OrgDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <h2 className="text-lg leading-tight font-semibold tracking-tight text-ink">
+          <DetailTitle>
             {org.name}
-          </h2>
-          <p className="text-[0.8125rem] text-ink-3">{org.kind}</p>
+          </DetailTitle>
+          <p className="text-secondary text-ink-3">{org.kind}</p>
         </div>
       </header>
 
@@ -1116,7 +1174,7 @@ export function OrgDetail({
                           {name}
                         </p>
                         {role && (
-                          <p className="truncate text-[0.8125rem] text-ink-3">
+                          <p className="truncate text-secondary text-ink-3">
                             {role}
                           </p>
                         )}
@@ -1141,11 +1199,7 @@ export function OrgDetail({
 }
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
-  return (
-    <h3 className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
-      {children}
-    </h3>
-  );
+  return <h3 className="text-xs font-medium text-ink-3">{children}</h3>;
 }
 
 function LinkedRecord({
@@ -1168,7 +1222,7 @@ function LinkedRecord({
       {mark}
       <div className="min-w-0 flex-1">
         <h4 className="truncate text-sm font-semibold text-ink">{title}</h4>
-        <p className="truncate text-[0.8125rem] text-ink-3">{detail}</p>
+        <p className="truncate text-secondary text-ink-3">{detail}</p>
       </div>
     </button>
   );
@@ -1183,7 +1237,7 @@ function Sources({ urls, note }: { urls: string[]; note?: string }) {
     <section className="mt-6 border-t border-line pt-4">
       <SectionTitle>Sources</SectionTitle>
       {note && (
-        <p className="mt-2 text-[0.75rem] leading-relaxed text-ink-4">{note}</p>
+        <p className="mt-2 text-meta leading-relaxed text-ink-4">{note}</p>
       )}
       <ul className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-1">
         {urls.map((url) => (
@@ -1192,7 +1246,7 @@ function Sources({ urls, note }: { urls: string[]; note?: string }) {
               href={url}
               target="_blank"
               rel="noreferrer noopener"
-              className="inline-flex items-center gap-1.5 text-[0.8125rem] text-ink-3 underline-offset-2 hover:text-ink hover:underline"
+              className="inline-flex items-center gap-1.5 text-secondary text-ink-3 underline-offset-2 hover:text-ink hover:underline"
             >
               <BookOpen className="size-3.5 shrink-0" />
               {sourceLabel(url)}
@@ -1234,7 +1288,7 @@ function Expiry({ job }: { job: Job }) {
     : null;
 
   return (
-    <div className="mt-3 flex items-center gap-3 rounded-card border border-line-2 px-3 py-2 text-[0.8125rem]">
+    <div className="mt-3 flex items-center gap-3 rounded-card border border-line-2 px-3 py-2 text-secondary">
       <span className="text-ink-3">
         Your listing ·{" "}
         <span className="num text-ink-2">
@@ -1316,7 +1370,7 @@ function ClaimProfile({
     return (
       <section className="mt-6 border-t border-line pt-4">
         <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
-        <p className="mt-1 text-[0.8125rem] text-ink-3">
+        <p className="mt-1 text-secondary text-ink-3">
           Sign in to claim this profile and keep it current yourself.
         </p>
         <Button variant="outline" size="sm" className="mt-3" onClick={onSignIn}>
@@ -1328,9 +1382,9 @@ function ClaimProfile({
 
   if (hasPersonClaimRequest(person.id))
     return (
-      <p className="mt-6 border-t border-line pt-4 text-[0.8125rem] text-ink-3">
-        You have asked to claim this profile. Someone checks it by hand —
-        usually within a day.
+      <p className="mt-6 border-t border-line pt-4 text-secondary text-ink-3">
+        You have asked to claim this profile. Someone checks it by hand, usually
+        within a day.
       </p>
     );
 
@@ -1396,7 +1450,7 @@ function ClaimProfile({
         <h3 className="text-sm font-semibold text-ink">
           Ask to claim {first}'s profile
         </h3>
-        <p className="mt-1 text-[0.8125rem] text-ink-3">
+        <p className="mt-1 text-secondary text-ink-3">
           We don't have an address on file that matches your account, so a
           person checks this by hand. Tell us how to confirm it's you.
         </p>
@@ -1449,7 +1503,7 @@ function ClaimProfile({
           </div>
         </form>
         {note && (
-          <p role="status" className="mt-2 text-[0.8125rem] text-ink-3">
+          <p role="status" className="mt-2 text-secondary text-ink-3">
             {note}
           </p>
         )}
@@ -1459,7 +1513,7 @@ function ClaimProfile({
   return (
     <section className="mt-6 border-t border-line pt-4">
       <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
-      <p className="mt-1 text-[0.8125rem] text-ink-3">
+      <p className="mt-1 text-secondary text-ink-3">
         Take it over to keep it current yourself. If your email matches the one
         on file it's instant; otherwise someone checks by hand.
       </p>
@@ -1484,6 +1538,9 @@ function ClaimProfile({
         >
           <Input
             aria-label="Verification code"
+            /* The note below says where the six digits went; the button
+               waits for all six. */
+            aria-describedby={note ? "person-claim-note" : undefined}
             inputMode="numeric"
             autoComplete="one-time-code"
             maxLength={6}
@@ -1501,7 +1558,11 @@ function ClaimProfile({
         </form>
       )}
       {note && (
-        <p role="status" className="mt-2 text-[0.8125rem] text-ink-3">
+        <p
+          id="person-claim-note"
+          role="status"
+          className="mt-2 text-secondary text-ink-3"
+        >
           {note}
         </p>
       )}

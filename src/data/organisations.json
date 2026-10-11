@@ -50,7 +50,7 @@
       "id": "ignite-northwest",
       "name": "Ignite Northwest",
       "kind": "Investor",
-      "what": "Spokane nonprofit that funds, mentors and accelerates fast-growing regional companies. It runs loan funds — $12M across 33 companies through 2025 — manages Kick-Start and the Spokane Angel Alliance, and publishes the annual 25+5 list.",
+      "what": "Spokane nonprofit that funds, mentors and accelerates fast-growing regional companies. It runs loan funds ($12M across 33 companies through 2025), manages Kick-Start and the Spokane Angel Alliance, and publishes the annual 25+5 list.",
       "website": "ignitenorthwest.com",
       "address": "518 W Riverside Ave",
       "city": "Spokane",
@@ -120,7 +120,7 @@
       "cadence": null,
       "focus": null,
       "people": [],
-      "lastActive": "Led XpenseOne's seed round, December 2017 — no later Spokane deal found",
+      "lastActive": "Led XpenseOne's seed round, December 2017; no later Spokane deal found",
       "sources": [
         "https://www.spokanejournal.com/articles/4485-expense-reporting-software-company-starts-its-first-test"
       ]
@@ -296,7 +296,7 @@
       "id": "burbity-workspaces",
       "name": "Burbity Workspaces",
       "kind": "Coworking",
-      "what": "Locally owned coworking with four locations — Liberty Lake, Sprague/University District, Sullivan Valley Commons and South Hill — offering desks, offices, meeting rooms and event space.",
+      "what": "Locally owned coworking with four locations (Liberty Lake, Sprague/University District, Sullivan Valley Commons and South Hill) offering desks, offices, meeting rooms and event space.",
       "website": "burbity.com",
       "address": "2818 N Sullivan Rd, Suite 100",
       "city": "Spokane Valley",
@@ -407,7 +407,7 @@
       "id": "spokane-tech-community",
       "name": "Spokane Tech Community",
       "kind": "Group",
-      "what": "Meetup for people in the Spokane area who work in tech, used to, or are training for it — project showcases, discussions and socials.",
+      "what": "Meetup for people in the Spokane area who work in tech, used to, or are training for it: project showcases, discussions and socials.",
       "website": "meetup.com/meetup-group-sdeepfce",
       "address": null,
       "city": "Spokane",

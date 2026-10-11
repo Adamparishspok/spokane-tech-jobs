@@ -25,7 +25,7 @@ const button = cva(
         "danger-ghost": "text-danger hover:bg-danger-soft",
       },
       size: {
-        sm: "h-7 px-2.5 text-[0.8125rem] [&_svg]:size-3.5",
+        sm: "h-7 px-2.5 text-secondary [&_svg]:size-3.5",
         md: "h-9 px-3.5 text-sm [&_svg]:size-4",
         lg: "h-10 px-5 text-sm [&_svg]:size-4",
         /* Obsidian's scale: a 48px control on an 8px radius. Added when the

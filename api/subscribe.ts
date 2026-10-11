@@ -59,7 +59,7 @@ export async function POST(request: Request) {
     to: email,
     subject: "Confirm your Spokane Tech Weekly email",
     text: [
-      "Someone — hopefully you — asked for the weekly Spokane Tech Jobs email at this address.",
+      "Someone (hopefully you) asked for the weekly Spokane Tech Jobs email at this address.",
       "",
       `Confirm: ${confirm}`,
       "",
@@ -69,7 +69,7 @@ export async function POST(request: Request) {
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
 <table role="presentation" width="520" cellpadding="0" cellspacing="0" style="width:100%;max-width:520px;background:#fff;border:1px solid #dedcd4;border-radius:12px"><tr><td style="padding:28px 32px">
 <div style="font:22px/1.2 Georgia,serif;color:#16191a">Confirm your weekly email</div>
-<p>Someone — hopefully you — asked for the Monday email from Spokane Tech Jobs: new jobs, company news and what's on in the community.</p>
+<p>Someone (hopefully you) asked for the Monday email from Spokane Tech Jobs: new jobs, company news and what's on in the community.</p>
 <p><a href="${confirm}" style="display:inline-block;background:#0b6440;color:#fff;font-weight:600;padding:12px 18px;border-radius:8px;text-decoration:none">Yes, send it to me</a></p>
 <p style="font-size:13px;color:#5f676a">If it wasn't you, ignore this and nothing more will be sent.</p>
 </td></tr></table></td></tr></table></body></html>`,

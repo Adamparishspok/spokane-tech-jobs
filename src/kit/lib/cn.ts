@@ -16,6 +16,12 @@ const merge = extendTailwindMerge({
   extend: {
     classGroups: {
       rounded: [{ rounded: ["chip", "field", "card", "panel"] }],
+      /* Same problem for the type roles in theme.css: unregistered, merge
+         reads `text-meta` as a colour and `cn("text-meta", "text-ink-3")`
+         silently drops the size. */
+      "font-size": [
+        { text: ["label", "meta", "secondary", "title", "display"] },
+      ],
     },
   },
 });

@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-09T14:15:37.267Z",
+  "generated": "2026-10-11T17:45:10.920Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "jobs": [
     {
@@ -18,6 +18,8 @@
       "hourly": false,
       "summary": "First point of contact for GoToTags customers: qualify inbound leads, answer technical questions about NFC and RFID products, and own accounts from inquiry to completed sale.",
       "posted_at": "2026-10-09T07:36:01.835Z",
+      "expires_at": "2027-01-07T07:36:01.835Z",
+      "apply_url": "https://gototags.com/careers",
       "company_id": "gototags",
       "company": "GoToTags"
     },
@@ -33,6 +35,8 @@
       "hourly": false,
       "summary": "Lead GoToTags' small marketing team and be the voice behind its NFC, RFID and robotics products: blog posts, help articles, store content and YouTube videos, produced through an AI-assisted pipeline.",
       "posted_at": "2026-10-09T07:36:01.811Z",
+      "expires_at": "2027-01-07T07:36:01.811Z",
+      "apply_url": "https://gototags.com/careers#evangelist",
       "company_id": "gototags",
       "company": "GoToTags"
     },
@@ -48,6 +52,8 @@
       "hourly": false,
       "summary": "A dedicated automation seat on SBS's Distribution Tools team: turn manual regression suites for CAD-based desktop utility design software into reliable automated tests, using T-Plan Robot and AI-assisted test authoring.",
       "posted_at": "2026-10-09T07:36:01.789Z",
+      "expires_at": "2027-01-07T07:36:01.789Z",
+      "apply_url": "https://jobs.jobvite.com/drillinginfo/job/osQKAfwm/apply",
       "company_id": "enverus",
       "company": "Enverus"
     },
@@ -63,6 +69,8 @@
       "hourly": false,
       "summary": "Develop and maintain OpenEye Web Services on a team working with cloud video and security technology.",
       "posted_at": "2026-10-09T07:36:01.200Z",
+      "expires_at": "2027-01-07T07:36:01.200Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8608680002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -78,6 +86,8 @@
       "hourly": false,
       "summary": "Develop and maintain OpenEye Web Services, the cloud side of its video surveillance platform, leading significant projects with little oversight.",
       "posted_at": "2026-10-09T07:36:01.175Z",
+      "expires_at": "2027-01-07T07:36:01.175Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8538619002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -93,6 +103,8 @@
       "hourly": false,
       "summary": "Run OpenEye's AWS environments for its cloud video platform: deployments, pipeline work and production health.",
       "posted_at": "2026-10-09T07:36:01.152Z",
+      "expires_at": "2027-01-07T07:36:01.152Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8858377002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -108,6 +120,8 @@
       "hourly": false,
       "summary": "Lead a team of up to ten marketing associates, approaching marketing through storytelling, positioning and customer acquisition. Remote, on-site or hybrid from Spokane, Salt Lake City or Austin.",
       "posted_at": "2026-10-09T07:36:01.108Z",
+      "expires_at": "2027-01-07T07:36:01.108Z",
+      "apply_url": "https://www.twobarrels.com/jobs/marketing/marketing-manager/",
       "company_id": "two-barrels",
       "company": "Two Barrels"
     },
@@ -123,6 +137,8 @@
       "hourly": false,
       "summary": "A broad Ruby on Rails engineering role: maintaining legacy code, building high-traffic applications and designing new systems from scratch. Remote, or from the Spokane, Austin or Salt Lake City offices.",
       "posted_at": "2026-10-09T07:36:01.087Z",
+      "expires_at": "2027-01-07T07:36:01.087Z",
+      "apply_url": "https://www.twobarrels.com/jobs/software/software-engineer/",
       "company_id": "two-barrels",
       "company": "Two Barrels"
     },
@@ -138,6 +154,8 @@
       "hourly": true,
       "summary": "Complete basic testing, services, or troubleshooting of SEL products and processes in accordance with defined procedures under the direction of more experienced staff. Provides status updates to SEL staff and customers. Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.134Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Support-Specialist_2026-24020",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -153,6 +171,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a creative & talented Associate User Experience Designer to help invent the future of electric power. We develop critical products that provide the main interface for protecting, controlling, monitoring & analyzing the power grid. Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.177Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/UX-Designer_2026-22998",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -168,6 +188,8 @@
       "hourly": false,
       "summary": "Analyze designs and develop basic analog and digital circuits under the direction of an experienced engineer. Conduct hardware design reviews to demonstrate product and circuit robustness. Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.225Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Hardware-Engineer_2025-17988",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -183,6 +205,8 @@
       "hourly": false,
       "summary": "Further develop and maintain a detailed understanding of electric power systems and how to protect, monitor, and control the power system. Assist in developing product specifications, develop and analyze functional tests. Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.248Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Power-Engineer_2026-23253",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -198,6 +222,8 @@
       "hourly": false,
       "summary": "We’re looking for colleagues who are passionate about developing hard real-time systems in critical applications. Employee Stock Ownership Program (ESOP) – Employees own 100% of the company . Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.199Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Firmware-Engineer---Protection-Systems-Platforms_2026-20221-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -213,6 +239,8 @@
       "hourly": true,
       "summary": "We’re looking for an intern who is able to work part-time in the school year and full-time during the summer. Both undergraduate and graduate interns are welcome. Based in Pullman, WA.",
       "posted_at": "2026-10-08T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.156Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Electrical-Engineering-Intern_2026-22955",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -228,6 +256,8 @@
       "hourly": false,
       "summary": "Pullman, WA – This position is located in Pullman, WA. Embrace the charm of small-town living with spacious surroundings, no traffic hassles, and easy access to outdoor adventures in nearby mountains, rivers, and forests. Based in Pullman, WA.",
       "posted_at": "2026-10-07T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.271Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Instructional-Designer_2026-22963",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -243,6 +273,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) Infrastructure Defense seeks a talented individual fo r a power-focused Research E ngineer position. The work we perform is some of the most fascinating, challenging, and rewarding that can be found in the power engineering community. Based in Pullman, WA.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.496Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Research-Engineer_2026-23108",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -258,6 +290,8 @@
       "hourly": false,
       "summary": "We are seeking an experienced Electrical Engineer to collaborate with R&D, Manufacturing, and Magnetics Engineering teams to develop new transformer designs, qualification methods, and advanced test solutions. Based in Lewiston, ID.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.392Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Lead-Electrical-Engineer---Magnetics_2026-19811",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -273,6 +307,8 @@
       "hourly": false,
       "summary": "Act as a technical lead for the following mechanical engineering functions: Direct the efforts of Engineers or Technicians; coordinate engineering activities with Purchasing and Manufacturing. Based in Pullman, WA.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.369Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Mechanical-Engineer_2026-22681",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -288,6 +324,8 @@
       "hourly": false,
       "summary": "As a Power Engineer, you will contribute to innovative research and development focused on wildfire mitigation and advanced protection solutions, including High Impedance Fault (HIF) detection. Based in Pullman, WA.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.345Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Power-Engineer_2026-21885-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -303,6 +341,8 @@
       "hourly": false,
       "summary": "This position focuses on component selection, cabinet layout, wiring design, and compliance with applicable standards. The ideal candidate enjoys iterative design, works comfortably with cross‑functional teams, and applies thorough knowledge of electrical safety and regulatory requirements to deliver reliable,… Based in Pullman, WA.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.296Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Power-Engineer_2025-16945",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -318,6 +358,8 @@
       "hourly": false,
       "summary": "Location: We would like to fill this position in Pullman, WA but are open to considering Boise, ID candidates. We welcome you to learn more about how we support employees. Based in Pullman, WA.",
       "posted_at": "2026-10-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.324Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Mechanical-Engineer_2026-19780",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -333,6 +375,8 @@
       "hourly": false,
       "summary": "Become familiar with Wagstaff aluminum casting equipment, associated design criteria, and philosophies Participate with project teams to define the electrical engineering and automation requirements, including planned hours, based upon the scope as provided by Sales Based in Spokane Valley, WA.",
       "posted_at": "2026-10-05T15:28:57.000Z",
+      "expires_at": "2026-10-30T07:36:03.954Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4546848",
       "company_id": "wagstaff",
       "company": "Wagstaff"
     },
@@ -348,6 +392,8 @@
       "hourly": false,
       "summary": "SEL is looking for a driven, people-oriented Engineering Project Manager to support our Mechanical and Automation Engineering teams in Pullman, WA; Lewiston, ID; Moscow, ID; Nampa, ID; and Post Falls, ID. Based in Pullman, WA.",
       "posted_at": "2026-10-05T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.590Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Manager-II_2026-22774",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -363,6 +409,8 @@
       "hourly": true,
       "summary": "This role partners with stakeholders to understand business needs and translate requirements into dashboards, reports, metrics, and visualizations using Power BI and related technologies. Based in Pullman, WA.",
       "posted_at": "2026-10-05T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.566Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Business-Intelligence-Analyst---Quality_2026-23371-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -378,6 +426,8 @@
       "hourly": false,
       "summary": "Working closely with designers, developers, content writers, business stakeholders, and other cross-functional teams, this role applies user-centered design principles, research, wireframing, prototyping, and visual design to create experiences that support customer needs while advancing the SEL brand and business… Based in Pullman, WA.",
       "posted_at": "2026-10-05T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.521Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-User-Experience-Designer_2026-23305",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -393,6 +443,8 @@
       "hourly": true,
       "summary": "As an Electrical Engineering Intern in Engineering Services, you’ll provide solutions and services that help our customers protect and control critical electrical infrastructure and power systems worldwide. Based in Pullman, WA.",
       "posted_at": "2026-10-05T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.543Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-23739",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -408,6 +460,8 @@
       "hourly": true,
       "summary": "Build and verify VHDL RTL logic for the FPGAs in SEL's communications products: security gateways, network clocks and Ethernet switches.",
       "posted_at": "2026-10-02T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.676Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Hardware-Engineering-Intern_2026-23159",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -423,6 +477,8 @@
       "hourly": false,
       "summary": "Design analog and digital circuit hardware at SEL's Pullman headquarters, lead projects and mentor engineers and technicians.",
       "posted_at": "2026-10-01T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.699Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Hardware-Design-Engineer_2025-17103",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -438,6 +494,8 @@
       "hourly": false,
       "summary": "An entry-level role building, testing and validating communication, protection and automation solutions for electric power systems.",
       "posted_at": "2026-10-01T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.607Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-20403-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -453,6 +511,8 @@
       "hourly": true,
       "summary": "Support go-to-market work and campaigns for Itron's Networked Solutions business, alongside product marketing, product management and sales.",
       "posted_at": "2026-10-01T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.356Z",
+      "apply_url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Product-Marketing---Sales-Enablement--Summer-2027-_JR102949-1",
       "company_id": "itron",
       "company": "Itron"
     },
@@ -468,6 +528,8 @@
       "hourly": false,
       "summary": "Represent customers in SEL's wildfire-mitigation work, turning their needs into product features, documentation and validated solutions; Pullman or Lynnwood.",
       "posted_at": "2026-10-01T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.720Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Product-Engineer_2026-23014",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -483,6 +545,8 @@
       "hourly": false,
       "summary": "Investigate, document and protect new power-system protection ideas at SEL in Pullman.",
       "posted_at": "2026-10-01T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.745Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Research-Engineer---Power-Systems_2026-21862",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -498,6 +562,8 @@
       "hourly": false,
       "summary": "Lead the union of customer needs, market opportunities, and technical innovation by identifying, developing, and advancing opportunities that invent the future in the industrial market. Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.634Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Industrial_2026-23690",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -513,6 +579,8 @@
       "hourly": false,
       "summary": "Design, build and test firmware and software alongside SEL's hardware engineers in Pullman.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.561Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer---Full-Stack--C-_2026-23556",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -528,6 +596,8 @@
       "hourly": false,
       "summary": "Shape SEL's cybersecurity products for substations and OT/ICS networks by connecting customer needs, market insight and new technology; Pullman or Boise.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.630Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Cybersecurity_2026-23043",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -543,6 +613,8 @@
       "hourly": false,
       "summary": "Shape SEL's networking and communications products for critical infrastructure; Pullman or Boise.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.653Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Network---Communications_2026-23044",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -558,6 +630,8 @@
       "hourly": false,
       "summary": "Lead the union of customer needs, market opportunities, and technical innovation by identifying, developing, and advancing opportunities that invent the future in the automation area. Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:40.511Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Automation_2026-23041-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -573,6 +647,8 @@
       "hourly": false,
       "summary": "Lead innovation in electrical power system protection by connecting customer needs, market opportunities, and technical innovation to identify, develop, and advance opportunities that invent the future. Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.703Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Protection_2026-23040",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -588,6 +664,8 @@
       "hourly": false,
       "summary": "Lead the union of customer needs, market opportunities, and technical innovation by identifying, developing, and advancing opportunities that invent the future of the data center market. Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.681Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Data-Center_2026-23686",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -603,6 +681,8 @@
       "hourly": false,
       "summary": "Lead the union of customer needs, market opportunities, and technical innovation by identifying, developing, and advancing opportunities that invent the future in the specialty of Special Protection Systems (SPS). Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.657Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Principal-Engineer---Special-Protection-Systems_2026-23687",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -618,6 +698,8 @@
       "hourly": false,
       "summary": "As an Associate Project Engineer, a typical day might include the following: Train and assist customers with the creation, design configuration, validation, installation, commissioning and operation of automation and/or protection systems. Based in Pullman, WA.",
       "posted_at": "2026-09-30T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.614Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Engineer-I---Automation_2025-19073",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -633,6 +715,8 @@
       "hourly": true,
       "summary": "A working lead who helps run OpenEye's daily returns operations, coordinating processing staff while handling credits, receiving and customer follow-up.",
       "posted_at": "2026-09-29T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.334Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8853400002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -648,6 +732,8 @@
       "hourly": true,
       "summary": "Summer 2027 internship with the Distributed Intelligence data science team, supporting grid optimization, asset management and distributed-energy integration work.",
       "posted_at": "2026-09-29T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.040Z",
+      "apply_url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Science--Distributed-Intelligence_JR102942",
       "company_id": "itron",
       "company": "Itron"
     },
@@ -663,6 +749,8 @@
       "hourly": true,
       "summary": "Internship with Itron's Information Security team applying AI, automation and security engineering practice — part-time in the academic year, full-time in summer 2027. Not remote; Liberty Lake preferred.",
       "posted_at": "2026-09-29T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.063Z",
+      "apply_url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Artificial-Intelligence_JR102924",
       "company_id": "itron",
       "company": "Itron"
     },
@@ -678,6 +766,8 @@
       "hourly": false,
       "summary": "If you are looking for a we lding engineering role support ing new manufacturing initiatives , working to military specifications , and lead ing cross-functional projects in pursuit of problem solving in world class manufacturing facilit ies , then this position could be for you! Based in Pullman, WA.",
       "posted_at": "2026-09-29T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.725Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Welding-Process-Engineer_2026-20544",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -693,6 +783,8 @@
       "hourly": true,
       "summary": "As an Engineering Support Specialist, you'll work alongside technicians to repair, and test customer devices in our Product Hospital team . As an Engineering Support Specialist, a typical day might include the following: Based in Pullman, WA.",
       "posted_at": "2026-09-28T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.747Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Support-Specialist--Multiple-Openings-_2026-22540-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -708,6 +800,8 @@
       "hourly": false,
       "summary": "Build React frontends and C# backends that tie SEL's MES/ERP platforms and factory equipment together to automate manufacturing; based in Pullman, Moscow, Post Falls, Nampa or West Lafayette.",
       "posted_at": "2026-09-28T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.584Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer--Multiple-Locations-_2026-23291",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -723,6 +817,8 @@
       "hourly": true,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing team as an Engineering Intern in Pullman, Washington. This opportunity is ideal for students who are available to work part-time during the academic semester and full-time during the summer. Based in Pullman, WA.",
       "posted_at": "2026-09-28T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:40.625Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-21663",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -738,6 +834,8 @@
       "hourly": false,
       "summary": "As a Process Engineer on the Inspection System team, you will help define and support the inspection technologies used across SEL’s manufacturing operations. Rather than supporting a single product or process area, you will specify, validate, and continuously improve SPI, AOI, and AXI systems deployed across… Based in Lewiston, ID.",
       "posted_at": "2026-09-25T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.812Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Process-Engineer--Inspection-Systems_2026-20290",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -753,6 +851,8 @@
       "hourly": false,
       "summary": "SEL's Manufacturing Test Infrastructure (MTI) group is seeking an experienced mechanical engineer to join our growing design team. As a Lead Mechanical Engineer, you will be part of a multidisciplinary team that develops automated test equipment used throughout SEL production facilities. Based in Pullman, WA.",
       "posted_at": "2026-09-25T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.792Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Mechanical-Engineer_2026-23309",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -768,6 +868,8 @@
       "hourly": false,
       "summary": "Guide the fault and event analysis tools in SEL's Synchrowave software as a seasoned power-system protection expert.",
       "posted_at": "2026-09-25T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.766Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Engineer---Fault-Analysis_2026-19856",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -783,6 +885,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a self-driven and forward-thinking leader to join our Manufacturing Quality Assurance team. This is a unique opportunity to build and shape quality systems from the ground up while leading a team of technical professionals at SEL's newest manufacturing facility. Based in Post Falls, ID.",
       "posted_at": "2026-09-25T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.833Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Post-Falls/Lead-Quality-Engineer_2026-23654",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -798,6 +902,8 @@
       "hourly": false,
       "summary": "In this position, you will be working with internal and external customers to solve plastic injection molding problems. This includes both consulting on part design and designing tooling that meets the needs of the production teams. Based in Lewiston, ID.",
       "posted_at": "2026-09-25T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.769Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-23077",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -813,6 +919,8 @@
       "hourly": true,
       "summary": "Schweitzer Engineering Laboratories (SEL) seeks an Engineering Support Specialist to join our Manufacturing Test Infrastructure team in Pullman, Washington. We design, build, maintain, and support the test stations, fixtures, and cable assemblies used throughout SEL manufacturing facilities to ensure every product… Based in Pullman, WA.",
       "posted_at": "2026-09-24T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:40.760Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Support-Specialist--Weekend-Shift-_2026-23441",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -828,6 +936,8 @@
       "hourly": true,
       "summary": "The ideal candidate for this position will be able to work full-time during the summer and/or part-time during the school year. If you are a current student at an accredited university in the Pullman, WA area looking for an opportunity to develop your electrical design knowledge, learn from industry leading… Based in Pullman, WA.",
       "posted_at": "2026-09-24T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.854Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Designer-Intern_2026-23217",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -843,6 +953,8 @@
       "hourly": false,
       "summary": "As an Application Engineer, you will work directly with these customers as a trusted technical advisor, helping them design, implement, and optimize SEL solutions. You will serve as a key technical resource supporting both pre- and post-sales activities, building strong customer relationships, supporting system… Based in Pullman, WA.",
       "posted_at": "2026-09-23T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.876Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/SCADA-Engineer_2026-20380",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -858,6 +970,8 @@
       "hourly": true,
       "summary": "Phone and email support for OpenEye's video security hardware, software and networking products, from the Liberty Lake headquarters.",
       "posted_at": "2026-09-23T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.290Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8792523002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -873,6 +987,8 @@
       "hourly": false,
       "summary": "As a Power System Protection Engineer, you will be responsible for providing expert technical support and solutions for power system protection schemes. Your role will involve teaching, advising, and supporting customers to ensure the reliability and safety of power grids. Based in Pullman, WA.",
       "posted_at": "2026-09-23T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.900Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Application-Engineer---Protection_2026-21121",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -888,6 +1004,8 @@
       "hourly": false,
       "summary": "As a mechanical engineer within Magnetics Engineering, you will help to specify materials and construction for PCB mounted magnetic components and design the fixtures and tools required to manufacture and test them. Based in Lewiston, ID.",
       "posted_at": "2026-09-22T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.021Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-21296",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -903,6 +1021,8 @@
       "hourly": false,
       "summary": "Find and qualify new prospects for F5 through outbound outreach from Spokane Valley, handing leads to the sales team.",
       "posted_at": "2026-09-22T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.491Z",
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Hybrid-Business-Development-Rep-II_RP1038459",
       "company_id": "f5",
       "company": "F5"
     },
@@ -918,6 +1038,8 @@
       "hourly": true,
       "summary": "SEL is looking for a people-oriented Mechanical/Robotics Engineering Technician to join our Product Support and Development - Mechanical team in our Manufacturing Division. Our team develops and integrates mechanical and robotic solutions for our manufacturing facilities that enable us to build our products in a… Based in Lewiston, ID.",
       "posted_at": "2026-09-22T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.925Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineering-Technician-I_2026-23070",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -933,6 +1055,8 @@
       "hourly": false,
       "summary": "SEL is looking for a people-oriented Mechanical/Robotics Engineer to join our Product Support and Development - Mechanical team in our Manufacturing Division. Our team develops and integrates mechanical and robotic solutions for our manufacturing facilities that enable us to build our products in a safer, more… Based in Lewiston, ID.",
       "posted_at": "2026-09-22T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.043Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineer_2026-23068",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -948,6 +1072,8 @@
       "hourly": false,
       "summary": "We are seeking a highly motivated and detail-oriented professional to manage technical projects from initiation to completion. The ideal candidate will bridge the gap between an organization’s objectives and technical solutions, ensuring that all agreed upon project goals are delivered on time and within budget. Based in Pullman, WA.",
       "posted_at": "2026-09-21T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.065Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Manager_2026-23030-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -963,6 +1089,8 @@
       "hourly": true,
       "summary": "As a Mechanical Prototype Technician, a typical day might include the following: Perform complex mechanical tests requiring a complete knowledge of mechanical hardware and a strong understanding of electromechanical systems, in accordance with defined engineering procedures or guidelines under the supervision of a… Based in Pullman, WA.",
       "posted_at": "2026-09-21T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.110Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Mechanical-Engineering-Technician_2026-23266",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -978,6 +1106,8 @@
       "hourly": false,
       "summary": "We're looking for a Mechanical Engineer who is as comfortable in a shop, lab, or manufacturing area as they are behind a computer. Our team develops the equipment, processes, and technologies that enable SEL's future manufacturing capabilities. Based in Pullman, WA.",
       "posted_at": "2026-09-21T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.133Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Process-Engineer---Vertical-Integration-Metals_2026-21070",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -993,6 +1123,8 @@
       "hourly": true,
       "summary": "This role focuses on deploying, configuring, testing, and documenting IT infrastructure and cloud solutions while ensuring successful project delivery and a positive client experience.",
       "posted_at": "2026-09-21T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.087Z",
+      "apply_url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Chandler/Deployment-Systems-Engineer-II--NUVO-_REQ4290",
       "company_id": "nuvodia",
       "company": "Nuvodia"
     },
@@ -1008,6 +1140,8 @@
       "hourly": false,
       "summary": "We are seeking an Associate Hardware Engineer to join the Government Services team at Schweitzer Engineering Laboratories (SEL) to support our efforts of integrating electric power systems for our Navy customers. Based in Pullman, WA.",
       "posted_at": "2026-09-21T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.087Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Hardware-Engineer_2026-22940",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1023,6 +1157,8 @@
       "hourly": false,
       "summary": "Kodiak Aircraft is seeking a highly capable Senior Tooling Designer to create practical, reliable tooling solutions that support stable, repeatable, and efficient aircraft production. Based in Sandpoint.",
       "posted_at": "2026-09-18T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:01.971Z",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/daher/Daher/job/Sandpoint/Senior-Tooling-Designer_R3240-2026-2",
       "company_id": "daher-aircraft-kodiak",
       "company": "Daher Aircraft (Kodiak)"
     },
@@ -1038,6 +1174,8 @@
       "hourly": false,
       "summary": "We’re looking for colleagues who are passionate about developing hard real-time systems in critical applications. Employee Stock Ownership Program (ESOP) – Employees own 100% of the company Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.270Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Development-Lead-Firmware-Engineer_2026-21137",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1053,6 +1191,8 @@
       "hourly": false,
       "summary": "We are seeking a passionate , seasoned leader to oversee the processes, tools, and systems that govern and manage the SEL Software Supply chain and automated security testing . This is a high-impact role , contribut ing to large corporate initiatives such as complying with the EU Cyber Resilience Act and improving… Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.293Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Engineering-Manager---Product-Security---Software-Supply-Chain_2026-23311",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1068,6 +1208,8 @@
       "hourly": false,
       "summary": "As a Lead Software Engineer joining a new productivity tools team, you'll improve existing tools, shape the roadmap for new ones, train users, and set the team's software development culture. Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.176Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Software-Engineer---Productivity-Tools_2026-21355",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1083,6 +1225,8 @@
       "hourly": false,
       "summary": "We’re looking for colleagues who are passionate about developing hard real-time systems in critical applications. Employee Stock Ownership Program (ESOP) – Employees own 100% of the company Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.200Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Firmware-Engineer_2026-21717",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1098,6 +1242,8 @@
       "hourly": false,
       "summary": "You may be a stronger fit for this position if you: Experience in distribution and reclosing. Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.248Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Development-Lead-Engineer---Power-Distribution---Reclosing_2026-19781",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1113,6 +1259,8 @@
       "hourly": false,
       "summary": "We are seeking to add a Manufacturing Engineer Final Assembly & Aircraft Systems to join the team closest to the aircraft, the mechanics, and the production challenges that matter. Based in Sandpoint.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.065Z",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/daher/Daher/job/Sandpoint/Manufacturing-Engineer---Electronical---Avionics-Focus-_R3885-2026-1",
       "company_id": "daher-aircraft-kodiak",
       "company": "Daher Aircraft (Kodiak)"
     },
@@ -1128,6 +1276,8 @@
       "hourly": false,
       "summary": "As a RTL Engineer, a typical day might include the following: Invents, analyzes and designs complex analog and digital circuits to meet specifications. Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.154Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/RTL-Engineer_2025-18064",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1143,6 +1293,8 @@
       "hourly": false,
       "summary": "Daher Kodiak Aircraft is seeking a highly capable Senior Manufacturing Engineer to help turn aircraft design intent into repeatable, efficient, and controlled manufacturing execution. Based in Sandpoint.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:01.859Z",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/daher/Daher/job/Sandpoint/Senior-Manufacturing-Engineer_R5242-2025",
       "company_id": "daher-aircraft-kodiak",
       "company": "Daher Aircraft (Kodiak)"
     },
@@ -1158,6 +1310,8 @@
       "hourly": false,
       "summary": "As a Lead Software Engineer in the Automation Department of R&D, you’ll work on innovative software systems for critical infrastructure that support everyday life, from critical, life-saving operations to everyday tasks, like flipping a light switch. Based in Pullman, WA.",
       "posted_at": "2026-09-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.225Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Software-Engineer---Full-Stack---Kubernetes_2026-21170",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1173,6 +1327,8 @@
       "hourly": true,
       "summary": "Provide support to the AT Quality team by troubleshooting common and unique issues that slow or prevent inspection activities from completing on time. Work collaboratively with various stakeholders to drive issue resolution in an efficient manner while collecting information for process improvement to prevent… Based in Spokane Valley, WA.",
       "posted_at": "2026-09-15T15:11:16.000Z",
+      "expires_at": "2026-10-30T07:36:03.976Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4481461",
       "company_id": "wagstaff",
       "company": "Wagstaff"
     },
@@ -1188,6 +1344,8 @@
       "hourly": false,
       "summary": "An early-career seat on F5's Spokane digital sales team: train, shadow senior reps and cover territories while account managers are away.",
       "posted_at": "2026-09-15T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.514Z",
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager---Flex_RP1036912",
       "company_id": "f5",
       "company": "F5"
     },
@@ -1203,6 +1361,8 @@
       "hourly": true,
       "summary": "We also have big plans for the future of data management at SEL – we’re looking for a Project Manager I/II/III to join us in the pursuit. In this role, you'll do more than the core Agile work that keeps our team running: you'll play a key part in engaging our stakeholders, making sure we're not just completing… Based in Pullman, WA.",
       "posted_at": "2026-09-15T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.316Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Manager_2026-23260",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1218,6 +1378,8 @@
       "hourly": false,
       "summary": "SEL Engineering Services is seeking a Project Engineer - Proposals to lead the technical evaluation and development of customer proposals for complex power system and automation projects. Based in Pullman, WA.",
       "posted_at": "2026-09-15T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.337Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Engineer---Protection_2026-22796",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1233,6 +1395,8 @@
       "hourly": false,
       "summary": "Own the full sales cycle for F5's security and application products in an assigned territory, from the Spokane office.",
       "posted_at": "2026-09-15T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.537Z",
+      "apply_url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager_RP1038798",
       "company_id": "f5",
       "company": "F5"
     },
@@ -1248,6 +1412,8 @@
       "hourly": false,
       "summary": "Possesses, understands and applies the fundamental concepts, practices and procedures of power system focus area* and related SEL products. Train and assist customers with the creation, design, configuration, validation, installation, commissioning and operation of automation and/or protection systems. Based in Pullman, WA.",
       "posted_at": "2026-09-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.360Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Engineer-I_2025-19206",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1263,6 +1429,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Engineering Services (ES) Special Protection Systems team as a Project Engineer in Pullman, WA. As a Project Engineer, you will be responsible for designing, developing, testing, and commissioning POWERMAX® power management and microgrid… Based in Pullman, WA.",
       "posted_at": "2026-09-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.379Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Automation-Engineer-PE-I_2026-22883",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1278,6 +1446,8 @@
       "hourly": false,
       "summary": "Kodiak Aircraft is seeking a capable Manufacturing Engineer to help turn aircraft design intent into repeatable, efficient, and controlled production methods. This role connects Design Engineering, Manufacturing Engineering, Production, Quality, Tooling, Supply Chain, ERP, and cost. Based in Sandpoint.",
       "posted_at": "2026-09-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:01.995Z",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/daher/Daher/job/Sandpoint/Manufacturing-Engineer--Mid-Level-_R3241-2026",
       "company_id": "daher-aircraft-kodiak",
       "company": "Daher Aircraft (Kodiak)"
     },
@@ -1293,6 +1463,8 @@
       "hourly": false,
       "summary": "We are seeking an experienced and highly motivated Lead Electrical Engineer - Test Emphasis to join our team at Schweitzer Engineering Laboratories (SEL). In this role, you will be responsible for developing, maintaining, and improving test systems to ensure the highest quality and reliability of our advanced power… Based in Lewiston, ID.",
       "posted_at": "2026-09-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.382Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Lead-Test-Engineer_2025-15837",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1308,6 +1480,8 @@
       "hourly": false,
       "summary": "As an Electronics Test Engineer, you sit at the intersection of product design and manufacturing, doing hands-on test development from concept through production. The work is broad, hands-on, and directly improves product quality, manufacturing capability, and SEL devices. Based in Pullman, WA.",
       "posted_at": "2026-09-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.423Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-21677",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1323,6 +1497,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing Operations team as a Process Engineer in one of three locations: Lewiston, ID; Pullman, WA; or West Lafayette, IN . Based in Pullman, WA.",
       "posted_at": "2026-09-11T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.448Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Engineer_2026-23103-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1338,6 +1514,8 @@
       "hourly": false,
       "summary": "Assisting in designing, prototyping, and documenting technologies for application in SEL products or solutions. Assist engineers in research and writing new ideas and functional specifications. Based in Pullman, WA.",
       "posted_at": "2026-09-11T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.487Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Research-Engineer_2026-23108",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1353,6 +1531,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a Test Engineering Manager to lead and grow our production test engineering organization in support of expanding manufacturing operations. Based in Lewiston, ID.",
       "posted_at": "2026-09-10T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.544Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Engineering-Manager-I_2026-22976-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1368,6 +1548,8 @@
       "hourly": true,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing team as a Process Engineering Technician I in Pullman, WA. As a Process Engineering Technician I, you’ll provide immediate technical support to manufacturing and clarify production process specification requirements to ensure… Based in Pullman, WA.",
       "posted_at": "2026-09-10T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.568Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Engineering-Technician-1--3rd-Shift-_2026-22988",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1383,6 +1565,8 @@
       "hourly": false,
       "summary": "SEL is hiring a Firmware Engineering Manager for our R&D Communications product group. In this role, you will develop and support our Satellite Synchronized Network Clocks and Precise Time product line. Based in Pullman, WA.",
       "posted_at": "2026-09-09T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.595Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Firmware-Engineering-Manager_2026-22168",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1398,6 +1582,8 @@
       "hourly": true,
       "summary": "First-line phone support for Nuvodia's radiology and clinical application clients, fully remote on a Friday-to-Monday schedule.",
       "posted_at": "2026-09-09T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.468Z",
+      "apply_url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Home/Help-Desk-Specialist-I---Clinical-Applications_REQ4184",
       "company_id": "nuvodia",
       "company": "Nuvodia"
     },
@@ -1413,6 +1599,8 @@
       "hourly": false,
       "summary": "Manage the Automated Systems Engineering and Design Group (ASG Engineering). Ensure timeliness and quality of Electrical Engineering, Design and Programming services, to both internal and external customers. Based in Spokane Valley, WA.",
       "posted_at": "2026-09-03T16:38:08.000Z",
+      "expires_at": "2026-10-30T07:36:04.086Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4476059",
       "company_id": "wagstaff",
       "company": "Wagstaff"
     },
@@ -1428,6 +1616,8 @@
       "hourly": true,
       "summary": "Deploy, configure, test and document network, system, cloud and security solutions in client environments. On-site Monday to Friday at the Spokane Valley office, with an on-call rotation.",
       "posted_at": "2026-09-02T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.130Z",
+      "apply_url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Sullivan-Valley-Commons/Deployment-Systems-Engineer-II--NUVO-_REQ4185",
       "company_id": "nuvodia",
       "company": "Nuvodia"
     },
@@ -1443,6 +1633,8 @@
       "hourly": false,
       "summary": "We are seeking an experienced Electrical Engineer to collaborate with R&D, Manufacturing, and Magnetics Engineering teams to develop new transformer designs, qualification methods, and advanced test solutions. Based in Lewiston, ID.",
       "posted_at": "2026-09-01T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.577Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Lead-Electrical-Engineer---Magnetics_2026-19811",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1458,6 +1650,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing Operations team as a Manufacturing Engineer in Pullman, WA. As a Manufacturing Engineer, you will help shape the future of manufacturing by bridging product design, production operations, and automation technologies. Based in Pullman, WA.",
       "posted_at": "2026-08-31T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.618Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Manufacturing-Engineering-Technician-I_2026-20789",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1473,6 +1667,8 @@
       "hourly": false,
       "summary": "We are seeking a Business Relationship Manager to serve as the key liaison between Sandpoint business teams and IT organizations. This role will support local priorities, projects, business applications, and continuous improvement initiatives across engineering, manufacturing, MRO, machine connectivity, and digital… Based in Sandpoint.",
       "posted_at": "2026-08-28T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:02.017Z",
+      "apply_url": "https://wd3.myworkdaysite.com/recruiting/daher/Daher/job/Sandpoint/IT-Business-Analyst_R3036-2026-2",
       "company_id": "daher-aircraft-kodiak",
       "company": "Daher Aircraft (Kodiak)"
     },
@@ -1488,6 +1684,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing team as a Lead Process Engineer in Pullman, WA. As a Lead Process Engineer , you’ll be responsible for leading engineers, associate engineers, and technicians in the expansion, development, deployment, and sustainment of PCBA… Based in Pullman, WA.",
       "posted_at": "2026-08-27T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.661Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Process-Engineer_2026-22586",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1503,6 +1701,8 @@
       "hourly": false,
       "summary": "We are seeking an experienced Hardware Engineer to join the Government Services team at Schweitzer Engineering Laboratories (SEL) to support our efforts of integrating electric power systems for our Navy customers. Based in Pullman, WA.",
       "posted_at": "2026-08-27T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.640Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Hardware-Engineer_2026-22660-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1518,6 +1718,8 @@
       "hourly": true,
       "summary": "As a Hardware Engineering Technician, a typical day might include the following: Perform basic electronic hardware tests in accordance with defined engineering procedures or guidelines under the direction of engineers or more experienced technicians. Based in Pullman, WA.",
       "posted_at": "2026-08-26T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.664Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Hardware-Engineering-Technician-I_2026-21671-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1533,6 +1735,8 @@
       "hourly": false,
       "summary": "Sponsorship is not available for this position at this time A successful candidate for this role should have core electrical and electronics engineering knowledge and be capable of working in both hardware and software-related roles. Based in Spokane Valley, WA.",
       "posted_at": "2026-08-25T20:28:26.000Z",
+      "expires_at": "2026-10-30T07:36:04.109Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4437482",
       "company_id": "wagstaff",
       "company": "Wagstaff"
     },
@@ -1548,6 +1752,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join as a vital member of SEL Property Construction team. We design, build, operate, and maintain 2.7m sq. Based in Pullman, WA.",
       "posted_at": "2026-08-20T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.682Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Electrical-Engineer---Buildings---Construction_2026-22674",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1563,6 +1769,8 @@
       "hourly": false,
       "summary": "As an Project Manager II , a typical day might include the following: Coordinate the activities of multiple divisions/departments as necessary to meet project objectives. Based in Pullman, WA.",
       "posted_at": "2026-08-19T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.727Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Manager-III_2026-21459",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1578,6 +1786,8 @@
       "hourly": false,
       "summary": "The company's first principal sales hire: a hunter seat with no inherited book, no inbound and no SDR, building new-logo services revenue for a 15-year custom software consultancy.",
       "posted_at": "2026-08-19T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:00.923Z",
+      "apply_url": "https://jobs.lever.co/commercearchitects/969a6423-bae0-4047-b00b-470a1c50aa9a",
       "company_id": "commerce-architects",
       "company": "Commerce Architects"
     },
@@ -1593,6 +1803,8 @@
       "hourly": false,
       "summary": "Moscow, ID – This position is located in SEL’s state of the art Printed Circuit Board factory in Moscow, ID. We welcome you to learn more about how we support employees. Based in Moscow, ID.",
       "posted_at": "2026-08-19T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.704Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Lead-Automation-Engineer_2026-21809",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1608,6 +1820,8 @@
       "hourly": false,
       "summary": "As a member of the team, you’ll collaborate closely with subject matter experts, instructors , and other team members to create engaging training materials that align with our company's goals and objectives . Based in Pullman, WA.",
       "posted_at": "2026-08-12T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.749Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Instructional-Designer_2026-22279",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1623,6 +1837,8 @@
       "hourly": false,
       "summary": "Run OpenEye's B2B demand generation, growing qualified leads through digital campaigns and getting the most from the budget.",
       "posted_at": "2026-08-10T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.311Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8659931002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -1638,6 +1854,8 @@
       "hourly": false,
       "summary": "If you are interested in seeing the variety of career opportunities that SEL has to offer, through a series of rotations and networking opportunities, this position may be for you! Based in Pullman, WA.",
       "posted_at": "2026-08-06T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.771Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Engineer---Engineering-Rotation-Program_2026-22452-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1653,6 +1871,8 @@
       "hourly": false,
       "summary": "Responsible for environmental, health and safety leadership, maintaining a safe workplace, safety awareness and training, accident investigations and reporting, and implementing safe and environmentally sound work practices. Based in Pullman, WA.",
       "posted_at": "2026-08-05T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.795Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Project-Engineer-III---Substation-Physical_2026-21116",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1668,6 +1888,8 @@
       "hourly": false,
       "summary": "As a Hardware Engineer in Research and Development, you'll specify, design, and test these devices and support them over the long lifetime of SEL products in the same place where those products are manufactured. Based in Pullman, WA.",
       "posted_at": "2026-08-04T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.793Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Hardware-Engineer_2026-19779",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1683,6 +1905,8 @@
       "hourly": false,
       "summary": "Moscow, ID – This position is located in SEL’s state of the art Printed Circuit Board factory in Moscow, ID. We welcome you to learn more about how we support employees. Based in Moscow, ID.",
       "posted_at": "2026-07-27T00:00:00.000Z",
+      "expires_at": "2026-10-30T04:59:41.926Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Lead-Process-Engineer_2026-22222",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1698,6 +1922,8 @@
       "hourly": false,
       "summary": "Our Equipment Automation Engineering (EAE) team seeks a professional and innovative individual to join our team in Pullman WA or Lewiston ID . SEL is a 100 percent employee-owned company that specializes in creating and manufacturing digital products and systems that protect and control power systems around the world. Based in Lewiston, ID.",
       "posted_at": "2026-07-24T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.816Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Senior-Automation-Engineer_2026-21646",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1713,6 +1939,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is looking for a Front-End Web Developer to work with a highly collaborative team to develop our public-facing website. As a developer, you will play an integral role in the specification, design, build, test, and support of our website for SEL. Based in Pullman, WA.",
       "posted_at": "2026-07-17T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.838Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Front-End-Web-Developer_2026-22260",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1728,6 +1956,8 @@
       "hourly": true,
       "summary": "Schweitzer Engineering Laboratories (SEL) seeks a Hardware Engineering Technician working in our research and development division. This technician will be testing proto units and boards with a chance to perform investigative troubleshooting to the component level. Based in Pullman, WA.",
       "posted_at": "2026-07-10T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.861Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Senior-Engineering-Technician_2026-20329-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1743,6 +1973,8 @@
       "hourly": true,
       "summary": "Test OpenEye's cloud video, AI analytics and hardware-integrated products as part of the Quality Engineering group.",
       "posted_at": "2026-06-29T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.244Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8611877002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -1758,6 +1990,8 @@
       "hourly": true,
       "summary": "Lead quality work across OpenEye's cloud video, AI analytics and hardware-connected products, and mentor the QA team.",
       "posted_at": "2026-06-29T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.220Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8611878002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -1773,6 +2007,8 @@
       "hourly": false,
       "summary": "Build and maintain OpenEye's Apex Server application on a flexible hybrid schedule from Liberty Lake.",
       "posted_at": "2026-06-25T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.266Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8608683002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -1788,6 +2024,8 @@
       "hourly": false,
       "summary": "The devices we make at SEL are embedded in the power grid. They make outages safer and shorter in duration; they add cybersecurity, automation, and communication. Based in Pullman, WA.",
       "posted_at": "2026-05-27T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.885Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Senior-Engineer---Power-System-Studies_2024-14804",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1803,6 +2041,8 @@
       "hourly": false,
       "summary": "We are seeking an experienced Power Systems Research Engineer to join the Government Services team at Schweitzer Engineering Laboratories (SEL) to support our efforts of integrating electric power systems for our Navy customers. Based in Pullman, WA.",
       "posted_at": "2026-05-27T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.907Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Research-Engineer---Power-Systems_2026-21417",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1818,6 +2058,8 @@
       "hourly": false,
       "summary": "Substantial and extended international and domestic travel is required. Oversee and/or perform pre-sales technical site evaluations, installations and start-ups of Wagstaff supplied equipment, and troubleshooting of Wagstaff supplied equipment Based in Spokane Valley, WA.",
       "posted_at": "2026-05-18T15:36:29.000Z",
+      "expires_at": "2026-10-30T07:36:04.131Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4157556",
       "company_id": "wagstaff",
       "company": "Wagstaff"
     },
@@ -1833,6 +2075,8 @@
       "hourly": false,
       "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a Data Engineer to join our growing team. Our data team supports a wide range of internal customers including Finance, Manufacturing, Purchasing, and Sales by delivering scalable, secure, and high-impact data solutions. Based in Pullman, WA.",
       "posted_at": "2026-05-14T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:03.930Z",
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Data-Engineer_2026-20940-1",
       "company_id": "schweitzer-engineering-laboratories",
       "company": "Schweitzer Engineering Laboratories"
     },
@@ -1848,6 +2092,8 @@
       "hourly": false,
       "summary": "Lead large functional areas of client projects, shape architecture and mentor engineers, hired at one of two senior levels depending on experience.",
       "posted_at": "2025-09-26T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:00.993Z",
+      "apply_url": "https://jobs.lever.co/commercearchitects/519984f5-40c0-47d6-bd10-241d88659ebf",
       "company_id": "commerce-architects",
       "company": "Commerce Architects"
     },
@@ -1863,6 +2109,8 @@
       "hourly": false,
       "summary": "OpenEye is expanding our product team and looking for a hard-working Technical Product Manager with experience building great software products. You will work closely with smart and motivated people across a broad spectrum of technologies to develop outstanding products that help businesses improve safety and… Based in Liberty Lake, WA.",
       "posted_at": "2025-08-22T20:18:40.000Z",
+      "expires_at": "2026-10-30T07:36:02.110Z",
+      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8116408002",
       "company_id": "openeye",
       "company": "OpenEye"
     },
@@ -1878,6 +2126,8 @@
       "hourly": false,
       "summary": "We're looking for driven individuals to join our team at Wipliance. As a leading provider of custom technology solutions, we specialize in smart lighting control, motorized shades, home theater installations, and total technology integration. Based in Spokane Valley, WA.",
       "posted_at": "2025-07-25T00:00:00.000Z",
+      "expires_at": "2026-10-30T07:36:04.154Z",
+      "apply_url": "https://wipliance.bamboohr.com/careers/29",
       "company_id": "wipliance",
       "company": "Wipliance"
     },
@@ -1893,6 +2143,8 @@
       "hourly": false,
       "summary": "Implement features and contribute to the design of cloud applications for enterprise clients, across several technology stacks.",
       "posted_at": "2025-03-04T00:00:00.000Z",
+      "expires_at": "2027-01-07T07:36:01.015Z",
+      "apply_url": "https://jobs.lever.co/commercearchitects/ec4bd3b5-3219-4524-805a-d9dff354c5ec",
       "company_id": "commerce-architects",
       "company": "Commerce Architects"
     }

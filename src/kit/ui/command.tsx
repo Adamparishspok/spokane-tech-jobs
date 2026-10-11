@@ -114,7 +114,7 @@ export function CommandEmpty({
   return (
     <CommandPrimitive.Empty
       className={cn(
-        "px-3 py-10 text-center text-[0.8125rem] text-ink-3",
+        "px-3 py-10 text-center text-secondary text-ink-3",
         className,
       )}
       {...props}
@@ -145,7 +145,7 @@ export function CommandItem({
 export function CommandMeta({ className, ...props }: ComponentProps<"span">) {
   return (
     <span
-      className={cn("ml-auto shrink-0 text-[0.75rem] text-ink-4", className)}
+      className={cn("ml-auto shrink-0 text-meta text-ink-4", className)}
       {...props}
     />
   );
@@ -174,7 +174,7 @@ export function Kbd({
   return (
     <kbd
       className={cn(
-        "inline-flex h-5 min-w-5 items-center justify-center gap-0.5 rounded-[0.3125rem] border border-line-2 bg-surface px-1.5 font-sans text-[0.6875rem] font-medium text-ink-3",
+        "inline-flex h-5 min-w-5 items-center justify-center gap-0.5 rounded-[0.3125rem] border border-line-2 bg-surface px-1.5 font-sans text-label font-medium text-ink-3",
         className,
       )}
     >

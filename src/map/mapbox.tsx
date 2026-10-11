@@ -1,5 +1,10 @@
 import { useEffect, useRef } from "react";
-import type { Camera, LngLat, Size } from "./projection";
+import {
+  reducedMotion,
+  type Camera,
+  type LngLat,
+  type Size,
+} from "./projection";
 import { ZOOM_LIMITS } from "./spokane";
 
 /**
@@ -32,7 +37,14 @@ export const hasMapbox = Boolean(MAPBOX_TOKEN);
  * Anything Mapbox draws that has no token equivalent is left alone — a
  * half-restyled map looks worse than an unstyled one.
  */
-const PAINT: { layer: string; prop: string; token: string }[] = [
+const PAINT: {
+  layer: string;
+  prop: string;
+  token: string;
+  /* Read when `token` is not defined yet, so a palette that has not grown the
+     token still lands on something legible rather than Mapbox's default. */
+  fallback?: string;
+}[] = [
   { layer: "land", prop: "background-color", token: "--color-map" },
   { layer: "water", prop: "fill-color", token: "--color-map-water" },
   { layer: "waterway", prop: "line-color", token: "--color-map-water" },
@@ -59,12 +71,29 @@ const PAINT: { layer: string; prop: string; token: string }[] = [
     token: "--color-map-ink",
   },
   { layer: "road-label", prop: "text-color", token: "--color-map-ink" },
+  /* Water labels get their own ink. In the water fill colour, "Spokane
+     River" was 1.0:1 on its own river; a darker blue with a land-coloured
+     halo reads on the water and on the bank alike. */
   {
     layer: "water-point-label",
     prop: "text-color",
-    token: "--color-map-water",
+    token: "--color-map-water-ink",
+    fallback: "--color-map-ink",
   },
-  { layer: "water-line-label", prop: "text-color", token: "--color-map-water" },
+  {
+    layer: "water-line-label",
+    prop: "text-color",
+    token: "--color-map-water-ink",
+    fallback: "--color-map-ink",
+  },
+  { layer: "water-point-label", prop: "text-halo-color", token: "--color-map" },
+  { layer: "water-line-label", prop: "text-halo-color", token: "--color-map" },
+];
+
+/* Paint values that are numbers, not tokens. */
+const PAINT_NUMBERS: { layer: string; prop: string; value: number }[] = [
+  { layer: "water-point-label", prop: "text-halo-width", value: 1 },
+  { layer: "water-line-label", prop: "text-halo-width", value: 1 },
 ];
 
 export type MapboxMap = {
@@ -80,10 +109,15 @@ export type MapboxMap = {
     zoom: number;
     duration: number;
   }) => void;
+  panBy: (offset: [number, number], opts?: { duration: number }) => void;
   resize: () => void;
   getStyle: () => { layers: { id: string }[] } | undefined;
   setStyle: (url: string) => void;
-  setPaintProperty: (layer: string, prop: string, value: string) => void;
+  setPaintProperty: (
+    layer: string,
+    prop: string,
+    value: string | number,
+  ) => void;
   project: (at: [number, number]) => { x: number; y: number };
   unproject: (at: [number, number]) => { lng: number; lat: number };
 };
@@ -154,9 +188,14 @@ export function MapboxBasemap({
       if (import.meta.env.DEV) (window as { __map?: unknown }).__map = instance;
 
       instance.on("style.load", () => retone(instance!));
+      /* The panes go solid while the map moves (theme.css `[data-moving]`),
+         so frosting is not recomputed under them on every frame. */
+      const root = host.current.closest("[data-proto]");
       instance.on("movestart", (e) => {
+        root?.setAttribute("data-moving", "");
         if (e?.originalEvent) handlers.current.onUserMove();
       });
+      instance.on("moveend", () => root?.removeAttribute("data-moving"));
       /* The camera prop is echoed back from here, and the push-down effect
          below compares against the live map before easing — so the echo of a
          settled move is a no-op rather than the map fighting the mouse. */
@@ -180,6 +219,7 @@ export function MapboxBasemap({
     return () => {
       cancelled = true;
       onReady(null);
+      host.current?.closest("[data-proto]")?.removeAttribute("data-moving");
       map.current?.remove();
       map.current = null;
     };
@@ -202,7 +242,8 @@ export function MapboxBasemap({
     m.easeTo({
       center: [camera.center.lng, camera.center.lat],
       zoom: camera.zoom,
-      duration: 420,
+      /* Reduced motion lands the camera rather than flying it. */
+      duration: reducedMotion() ? 0 : 420,
     });
   }, [camera]);
 
@@ -246,17 +287,25 @@ function retone(map: MapboxMap) {
   const styles = getComputedStyle(root);
   const present = new Set(map.getStyle()?.layers.map((l) => l.id) ?? []);
 
-  for (const { layer, prop, token } of PAINT) {
-    if (!present.has(layer)) continue;
-    const value = styles.getPropertyValue(token).trim();
-    if (!value) continue;
+  const paint = (layer: string, prop: string, value: string | number) => {
     try {
       map.setPaintProperty(layer, prop, value);
     } catch {
       /* Mapbox renames layers between style versions. A layer that has moved
          is not worth an exception — the rest of the palette still lands. */
     }
+  };
+
+  for (const { layer, prop, token, fallback } of PAINT) {
+    if (!present.has(layer)) continue;
+    const value =
+      styles.getPropertyValue(token).trim() ||
+      (fallback ? styles.getPropertyValue(fallback).trim() : "");
+    if (!value) continue;
+    paint(layer, prop, value);
   }
+  for (const { layer, prop, value } of PAINT_NUMBERS)
+    if (present.has(layer)) paint(layer, prop, value);
 }
 
 /** Mapbox's projector, in the shape the marker layer already expects. */

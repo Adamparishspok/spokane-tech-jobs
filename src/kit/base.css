@@ -64,6 +64,10 @@
      themes and a veil must not. */
   --color-veil: rgb(33 33 38 / 0.25);
 
+  /* The focus ring. Usually the brand; its own token so an app whose brand
+     fails 3:1 against its grounds can pick a ring colour that does not. */
+  --color-focus: #ff671a;
+
   /* Empty-state washes. Large, blurred and low-contrast, so they cannot be
      mixed from the ink ramp — they are their own small palette. */
   --color-calm-1: #cdd7eb;
@@ -145,6 +149,7 @@
     --color-danger-soft: #37201f;
 
     --color-veil: rgb(0 0 0 / 0.6);
+    --color-focus: #ff7a35;
 
     --color-calm-1: #2b3550;
     --color-calm-2: #3a3327;
@@ -175,6 +180,9 @@
     line-height: 1.5;
     font-weight: 400;
     font-style: normal;
+    /* Only the weights and styles actually loaded may render. A synthesised
+       bold or slant is a missing font file, and it should look like one. */
+    font-synthesis: none;
     letter-spacing: normal;
     text-transform: none;
     background: var(--color-ground);
@@ -282,7 +290,7 @@
   }
 
   [data-proto] :focus-visible {
-    outline: 2px solid var(--color-brand);
+    outline: 2px solid var(--color-focus);
     outline-offset: 2px;
     border-radius: 4px;
   }
@@ -296,6 +304,15 @@
       transition-duration: 0.001ms !important;
       scroll-behavior: auto !important;
     }
+  }
+
+  /* Set for two frames around a theme switch (see lib/theme.tsx) so the swap
+     lands at once rather than tweening every `transition-colors` element. */
+  .no-transitions,
+  .no-transitions *,
+  .no-transitions *::before,
+  .no-transitions *::after {
+    transition: none !important;
   }
 }
 
@@ -367,6 +384,55 @@
 @keyframes proto-fade-out {
   to {
     opacity: 0;
+  }
+}
+
+/* The kit's focus ring as a utility, for elements that drew their own
+   `outline-none` (a map host, a composite widget) and need the ring back, or
+   for a wrapper that should ring when something inside it is focused
+   (`focus-ring-within`). Same colour and weight as the base rule. */
+@utility focus-ring {
+  &:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+@utility focus-ring-inset {
+  &:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: -2px;
+  }
+}
+
+@utility focus-ring-within {
+  &:has(:focus-visible) {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* "Skip to results": off screen until it takes keyboard focus, then a solid
+   chip in the top-left corner above everything. */
+@utility skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-field);
+  background: var(--color-solid, #fff);
+  color: var(--color-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-pop);
+  transform: translateY(calc(-100% - 1rem));
+
+  &:focus-visible,
+  &:focus {
+    transform: none;
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
   }
 }
 

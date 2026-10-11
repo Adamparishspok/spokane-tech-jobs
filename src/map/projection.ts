@@ -166,3 +166,13 @@ export function fit(
     zoom: clamped,
   };
 }
+
+/**
+ * Whether the reader has asked for less motion. Read at the moment a camera
+ * move starts rather than once at load, so changing the OS setting takes
+ * effect on the next move without a reload. Camera moves that honour it land
+ * in one frame instead of flying.
+ */
+export const reducedMotion = () =>
+  typeof window !== "undefined" &&
+  window.matchMedia?.("(prefers-reduced-motion: reduce)").matches === true;

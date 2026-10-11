@@ -1,13 +1,25 @@
 import { cn } from "@kit/lib/cn";
-import { Minus, Plus, Crosshair, Layers } from "lucide-react";
 import {
+  CalendarDays,
+  Coffee,
+  Crosshair,
+  Landmark,
+  Laptop,
+  Layers,
+  Minus,
+  Plus,
+} from "lucide-react";
+import {
+  memo,
   useCallback,
   useEffect,
+  useId,
   useLayoutEffect,
   useMemo,
   useRef,
   useState,
 } from "react";
+import { placeKindLabel, type PlaceKind } from "../domain";
 import { Monogram } from "../design/brand";
 import { Basemap } from "./basemap";
 import {
@@ -19,10 +31,10 @@ import {
 import {
   pan as panCamera,
   projector,
+  reducedMotion,
   toWorld,
   fromWorld,
   worldSize,
-  viewportBounds,
   zoomAbout,
   type Camera,
   type LngLat,
@@ -84,7 +96,41 @@ export type Pin = {
   hiring: boolean;
   /** A company that is no longer trading — drawn desaturated, on History. */
   ghost?: boolean;
+  /**
+   * The singular noun for the mark itself, for a cluster's spoken name ("5
+   * organisations here"). Defaults to the count's unit when a mark carries no
+   * count (Community, History), and to "company" when it does.
+   */
+  kind?: string;
+  /**
+   * What kind of place this is, on Community. Drawn as an icon on the mark's
+   * corner, so the kind stays readable when the mark is the place's own logo.
+   */
+  place?: PlaceKind;
 };
+
+const kindOf = (pin: Pin) =>
+  pin.kind ?? (pin.count == null ? pin.unit : "company");
+
+/* The icon is the encoding, not the hue: four hues at marker size are not
+   reliably told apart by everyone, a cup and a laptop are. */
+const PLACE_ICON = {
+  coffee: Coffee,
+  coworking: Laptop,
+  meetup: CalendarDays,
+  organization: Landmark,
+} satisfies Record<PlaceKind, unknown>;
+
+/* A marker's position. The half-size offset is part of the button's own
+   transform, not an inner element's, so the button box (and with it the focus
+   ring) sits on the pin rather than below and to the right of it. */
+const markTransform = (x: number, y: number) =>
+  `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+
+/* How far the map may drift under a live Mapbox move before the marks are
+   re-clustered. Less than the 80px cull margin in `cluster`, so a pin coming
+   in from off screen is rendered before it reaches the edge. */
+const RECLUSTER_PX = 64;
 
 /** Room the panels take out of the map, so `fit` never centres under one. */
 export type Padding = {
@@ -99,6 +145,9 @@ type Cluster = {
   at: Point;
   pins: Pin[];
 };
+
+/** A rendered mark, as the live-move writer needs it. */
+type Placed = { key: string; pins: Pin[]; offset: Point };
 
 /* Two pins closer than this on screen are one mark. Less than a marker's own
    width, on purpose: neighbouring logos may overlap by a third and both still
@@ -270,9 +319,10 @@ export function MapView({
   /* Mapbox moves its canvas every frame of a pan, a zoom or an `easeTo`, and
      it does all of that outside React. The markers are DOM on top of that
      canvas, so they have to be re-projected on the same frames or they hang
-     behind the basemap and snap into place at the end of the move. Bumping a
-     counter on Mapbox's own events is what puts the two back on one clock —
-     and it re-renders this component alone, never the app above it. */
+     behind the basemap and snap into place at the end of the move. Within a
+     move they are re-projected by direct DOM writes (see the Mapbox effect
+     below); this counter is the re-cluster, bumped a few times per move at
+     most, and it re-renders this component alone, never the app above it. */
   const [frame, setFrame] = useState(0);
   const [dragging, setDragging] = useState(false);
   const [moved, setMoved] = useState(false);
@@ -310,6 +360,12 @@ export function MapView({
       stopTween();
       const from = liveRef.current;
       if (sameCamera(from, to)) return;
+      /* Reduced motion lands the camera in one frame instead of flying it. */
+      if (reducedMotion()) {
+        liveRef.current = to;
+        setLive(to);
+        return;
+      }
       const a = toWorld(from.center);
       const b = toWorld(to.center);
       const t0 = performance.now();
@@ -395,11 +451,60 @@ export function MapView({
      moment it is available, because its camera is authoritative once it has
      the wheel — matching it from the outside with our own Mercator would drift
      by a pixel or two at high zoom and the pins would sit slightly wrong. */
+  /* While Mapbox moves, the marks follow it by direct DOM writes rather than
+     by re-rendering: a React render per frame re-ran the clustering and
+     reconciled every marker at 60Hz. `frame` — the re-cluster — is bumped
+     only when the move ends, when the zoom crosses a whole level or moves a
+     quarter of one, or when the map has drifted far enough that pins at the
+     edge are due to appear. */
+  const markEls = useRef(new Map<string, HTMLElement>());
+  const placedRef = useRef<Placed[]>([]);
+  const sizeRef = useRef(size);
+  sizeRef.current = size;
+
   useEffect(() => {
     if (!mapbox) return;
-    const tick = () => setFrame((n) => n + 1);
-    for (const event of ["move", "zoom", "resize"]) mapbox.on(event, tick);
-    tick();
+    let anchor = mapbox.getCenter();
+    let zoomed = mapbox.getZoom();
+    const recluster = () => {
+      anchor = mapbox.getCenter();
+      zoomed = mapbox.getZoom();
+      setFrame((n) => n + 1);
+    };
+    const follow = () => {
+      const z = mapbox.getZoom();
+      const drift = mapbox.project([anchor.lng, anchor.lat]);
+      const box = sizeRef.current;
+      if (
+        Math.floor(z) !== Math.floor(zoomed) ||
+        Math.abs(z - zoomed) > 0.25 ||
+        Math.hypot(drift.x - box.width / 2, drift.y - box.height / 2) >
+          RECLUSTER_PX
+      ) {
+        recluster();
+        return;
+      }
+      for (const mark of placedRef.current) {
+        const el = markEls.current.get(mark.key);
+        if (!el) continue;
+        let x = 0;
+        let y = 0;
+        for (const pin of mark.pins) {
+          const at = mapbox.project([pin.at.lng, pin.at.lat]);
+          x += at.x;
+          y += at.y;
+        }
+        const n = mark.pins.length;
+        el.style.transform = markTransform(
+          x / n + mark.offset.x,
+          y / n + mark.offset.y,
+        );
+      }
+    };
+    mapbox.on("move", follow);
+    mapbox.on("moveend", recluster);
+    mapbox.on("resize", recluster);
+    recluster();
     /* Mapbox has no `off` in the surface this app types, and the map is torn
        down with the component, so the listeners go with it. */
   }, [mapbox]);
@@ -420,6 +525,40 @@ export function MapView({
         : [],
     [pins, project, size, live.zoom, mapbox],
   );
+
+  /* Each mark's display offset from the mean of its members (the fan ring),
+     so the live-move writes above can place it without re-clustering. */
+  useLayoutEffect(() => {
+    placedRef.current = clusters.map((c) => {
+      let x = 0;
+      let y = 0;
+      for (const pin of c.pins) {
+        const at = project.project(pin.at);
+        x += at.x;
+        y += at.y;
+      }
+      const n = c.pins.length;
+      return {
+        key: c.key,
+        pins: c.pins,
+        offset: { x: c.at.x - x / n, y: c.at.y - y / n },
+      };
+    });
+  }, [clusters, project]);
+
+  /* Stable handlers for the memoised marks. Hovering a row re-renders this
+     component, but only the one or two marks whose `hovered` flipped. */
+  const handlers = useRef({ onSelect, onHover });
+  handlers.current = { onSelect, onHover };
+  const select = useCallback((id: string) => handlers.current.onSelect(id), []);
+  const hover = useCallback(
+    (id: string | null) => handlers.current.onHover(id),
+    [],
+  );
+  const register = useCallback((key: string, el: HTMLElement | null) => {
+    if (el) markEls.current.set(key, el);
+    else markEls.current.delete(key);
+  }, []);
 
   /* ---- pointer ----------------------------------------------------------
      Deltas accumulate in a ref and land once per animation frame. Pointer
@@ -473,6 +612,15 @@ export function MapView({
       commit();
     }
   };
+
+  /* The panes go solid while the map is dragged (theme.css `[data-moving]`),
+     so frosting is not recomputed under them on every frame. */
+  useEffect(() => {
+    if (!dragging) return;
+    const root = host.current?.closest("[data-proto]");
+    root?.setAttribute("data-moving", "");
+    return () => root?.removeAttribute("data-moving");
+  }, [dragging]);
 
   useEffect(() => {
     const el = host.current;
@@ -569,10 +717,14 @@ export function MapView({
     };
     if (moves[e.key]) {
       e.preventDefault();
-      if (mapbox) return;
-      stopTween();
       const [dx, dy] = moves[e.key];
       setMoved(true);
+      if (mapbox) {
+        /* Mapbox commits through its own `moveend`, like any other move. */
+        mapbox.panBy([dx, dy], { duration: 0 });
+        return;
+      }
+      stopTween();
       setLiveCamera(panCamera(liveRef.current, -dx, -dy));
       commitSoon();
       return;
@@ -621,8 +773,78 @@ export function MapView({
   );
 
   const zoomNow = mapbox ? mapbox.getZoom() : live.zoom;
-  const bounds = size.width ? viewportBounds(live, size) : null;
   const scale = useMemo(() => scaleBar(project.metersPerPixel()), [project]);
+
+  /* A cluster zooms in on click. Read through a ref so the memoised cluster
+     marks keep one stable handler. */
+  const zoomInto = useRef((_c: Cluster) => {});
+  zoomInto.current = (c: Cluster) =>
+    flyTo(
+      zoomAbout(
+        mapbox
+          ? { center: mapbox.getCenter(), zoom: mapbox.getZoom() }
+          : liveRef.current,
+        1.4,
+        c.at,
+        size,
+        ZOOM_LIMITS,
+      ),
+    );
+  const zoomCluster = useCallback((c: Cluster) => zoomInto.current(c), []);
+
+  /* Roving tabindex: the marks are one Tab stop, and arrow keys move between
+     them. The stop is the last mark focused, else the selected one, else the
+     northernmost. Without this a keyboard user crossed every pin in turn. */
+  const [roving, setRoving] = useState<string | null>(null);
+  const tabKey =
+    (roving && clusters.some((c) => c.key === roving) ? roving : null) ??
+    clusters.find((c) => c.pins.some((pin) => pin.id === selectedId))?.key ??
+    clusters[0]?.key;
+
+  const onMarkKeys = (e: React.KeyboardEvent) => {
+    const dirs: Record<string, [number, number]> = {
+      ArrowLeft: [-1, 0],
+      ArrowRight: [1, 0],
+      ArrowUp: [0, -1],
+      ArrowDown: [0, 1],
+    };
+    const dir = dirs[e.key];
+    const from = (e.target as HTMLElement).closest<HTMLElement>("[data-mark]");
+    if (!dir || !from) return;
+    /* Arrows on a mark move between marks; they do not pan the map. */
+    e.preventDefault();
+    e.stopPropagation();
+    const centre = (el: HTMLElement) => {
+      const r = el.getBoundingClientRect();
+      return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+    };
+    const here = centre(from);
+    let best: HTMLElement | null = null;
+    let bestScore = Infinity;
+    for (const el of markEls.current.values()) {
+      if (el === from) continue;
+      const at = centre(el);
+      const dx = at.x - here.x;
+      const dy = at.y - here.y;
+      const along = dx * dir[0] + dy * dir[1];
+      if (along <= 0) continue;
+      /* Nearest in the arrow's direction, with sideways distance costing
+         double so Down picks the pin below rather than one off to the side. */
+      const score = along + 2 * Math.abs(dx * dir[1] - dy * dir[0]);
+      if (score < bestScore) {
+        bestScore = score;
+        best = el;
+      }
+    }
+    best?.focus();
+  };
+
+  /* What the marks on this tab encode, for the key. Only what is on screen
+     gets a line: "Not hiring" means nothing on People, where no mark claims
+     to be hiring. */
+  const legend = useMemo(() => legendOf(pins), [pins]);
+
+  const helpId = useId();
 
   return (
     <div
@@ -632,7 +854,10 @@ export function MapView({
            pin overlaps a northern one; without a stacking context here those
            indexes escape into the root and the pins paint over the browse
            panel, which is a later sibling at z-auto. */
-        "relative isolate overflow-hidden bg-map outline-none",
+        "relative isolate overflow-hidden bg-map outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-inset",
+        /* The fallback map runs its own drag; without this the browser's
+           touch pan cancels it. Mapbox sets its own touch-action. */
+        !mapbox && "touch-none",
         !mapbox && (dragging ? "cursor-grabbing" : "cursor-grab"),
         className,
       )}
@@ -641,6 +866,7 @@ export function MapView({
       aria-label={`Map of Spokane, ${pins.length} ${
         pins.length === 1 ? "result" : "results"
       }`}
+      aria-describedby={helpId}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={endDrag}
@@ -683,17 +909,24 @@ export function MapView({
 
       {/* Markers. Pointer events are on the buttons only, so a drag that
           starts on the empty map still pans. */}
-      <div className="pointer-events-none absolute inset-0">
+      <div
+        className="pointer-events-none absolute inset-0"
+        onKeyDown={onMarkKeys}
+      >
         {clusters.map((c) =>
           c.pins.length === 1 ? (
             <Marker
               key={c.key}
+              markKey={c.key}
               pin={c.pins[0]}
               at={c.at}
               selected={c.pins[0].id === selectedId}
               hovered={c.pins[0].id === hoveredId}
-              onSelect={onSelect}
-              onHover={onHover}
+              tabbable={c.key === tabKey}
+              onSelect={select}
+              onHover={hover}
+              onRove={setRoving}
+              register={register}
             />
           ) : (
             <ClusterMarker
@@ -702,19 +935,10 @@ export function MapView({
               active={c.pins.some(
                 (pin) => pin.id === selectedId || pin.id === hoveredId,
               )}
-              onZoom={() =>
-                flyTo(
-                  zoomAbout(
-                    mapbox
-                      ? { center: mapbox.getCenter(), zoom: mapbox.getZoom() }
-                      : liveRef.current,
-                    1.4,
-                    c.at,
-                    size,
-                    ZOOM_LIMITS,
-                  ),
-                )
-              }
+              tabbable={c.key === tabKey}
+              onZoom={zoomCluster}
+              onRove={setRoving}
+              register={register}
             />
           ),
         )}
@@ -740,7 +964,7 @@ export function MapView({
                 onSearchArea();
               }}
               style={{ top: 16 + topInset }}
-              className="glass pointer-events-auto absolute left-1/2 -translate-x-1/2 rounded-full border px-4 py-2 text-[0.8125rem] font-medium text-ink transition-colors hover:bg-surface-2"
+              className="glass pointer-events-auto absolute left-1/2 -translate-x-1/2 rounded-full border px-4 py-2 text-secondary font-medium text-ink transition-colors hover:bg-surface-2"
             >
               Search this area
             </button>
@@ -780,37 +1004,108 @@ export function MapView({
             </div>
           </div>
 
-          {/* Scale bar and provenance. A map that does not say what it is
-              measuring, or where it came from, is a picture. */}
+          {/* Scale bar, key and provenance, on one plate. A map that does
+              not say what it is measuring, what its marks mean, or where it
+              came from, is a picture. Mapbox credits itself in its own
+              control, so the line here is for the fallback basemap only. */}
           <div
             className={cn(
-              "absolute bottom-4 left-4 flex items-end gap-3",
+              "glass absolute bottom-4 left-4 flex flex-wrap items-end gap-x-3 gap-y-1.5 rounded-chip border px-2 py-1.5 text-label text-ink-2",
               compact && "hidden",
             )}
           >
-            <div className="text-[0.6875rem] text-map-ink">
+            <div>
               <div
-                className="mb-1 h-1.5 border-x border-b border-map-ink/70"
+                className="mb-1 h-1.5 border-x border-b border-ink-3"
                 style={{ width: scale.px }}
               />
               <span className="num">{scale.label}</span>
             </div>
-            <p className="flex items-center gap-1 text-[0.6875rem] text-map-ink">
-              <Layers className="size-3" />
-              {hasMapbox ? "Mapbox · OpenStreetMap" : "Spokane basemap"}
-            </p>
+            <MapKey legend={legend} />
+            {!hasMapbox && (
+              <p className="flex items-center gap-1">
+                <Layers className="size-3" aria-hidden="true" />
+                Spokane basemap
+              </p>
+            )}
           </div>
         </div>
       </div>
 
-      {/* The viewport, for the list that filters to it. Rendered for screen
-          readers rather than drawn — it is state, not decoration. */}
-      {bounds && (
-        <span className="sr-only" aria-live="polite">
-          {pins.length} of the directory is in view.
-        </span>
-      )}
+      <p id={helpId} className="sr-only">
+        Arrow keys pan the map, plus and minus zoom. Tab moves to the pins, and
+        arrow keys then move between them.
+      </p>
     </div>
+  );
+}
+
+export type MapLegend = ReturnType<typeof legendOf>;
+
+/** What the marks on the current map mean, derived from the pins on it. */
+export function legendOf(pins: Pin[]) {
+  const hiring = pins.some((p) => p.hiring);
+  return {
+    hiring,
+    hiringUnit: pins.find((p) => p.hiring && p.count)?.unit,
+    quiet: hiring && pins.some((p) => !p.hiring && !p.ghost),
+    ghost: pins.some((p) => p.ghost),
+    places: [
+      ...new Set(pins.flatMap((p) => (p.place ? [p.place] : []))),
+    ] as PlaceKind[],
+  };
+}
+
+/** The key list. The map plate shows it on desktop; on a phone the sheets own
+    the bottom of the screen, so the filter sheet carries it instead. */
+export function MapKey({
+  legend,
+  className,
+}: {
+  legend: MapLegend;
+  className?: string;
+}) {
+  if (!legend.hiring && !legend.ghost && legend.places.length === 0)
+    return null;
+  return (
+    <ul
+      aria-label="Map key"
+      className={cn("flex flex-wrap items-center gap-x-3 gap-y-1", className)}
+    >
+      {legend.hiring && (
+        <li className="flex items-center gap-1.5">
+          <span className="relative block size-3 rounded-full border-2 border-hiring bg-solid">
+            {legend.hiringUnit && (
+              <span className="absolute -top-1 -right-1 size-1.5 rounded-full bg-hiring" />
+            )}
+          </span>
+          {legend.hiringUnit
+            ? `Hiring (n ${plural(legend.hiringUnit, 2)})`
+            : "Hiring"}
+        </li>
+      )}
+      {legend.quiet && (
+        <li className="flex items-center gap-1.5">
+          <span className="block size-3 rounded-full border-2 border-solid border-line-2 bg-solid" />
+          Not hiring
+        </li>
+      )}
+      {legend.ghost && (
+        <li className="flex items-center gap-1.5">
+          <span className="block size-3 rounded-full border-2 border-dashed border-ink-3 bg-solid" />
+          Closed
+        </li>
+      )}
+      {legend.places.map((kind) => {
+        const Icon = PLACE_ICON[kind];
+        return (
+          <li key={kind} className="flex items-center gap-1">
+            <Icon className="size-3" aria-hidden="true" />
+            {placeKindLabel(kind)}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -824,7 +1119,7 @@ function MapButton({
       type="button"
       aria-label={label}
       title={label}
-      className="grid size-9 place-items-center text-ink-2 transition-colors hover:bg-surface-2 disabled:opacity-35 disabled:hover:bg-transparent [&_svg]:size-4"
+      className="grid size-9 place-items-center text-ink-2 transition-colors hover:bg-surface-2 disabled:text-ink-faint disabled:hover:bg-transparent [&_svg]:size-4"
       {...props}
     >
       {children}
@@ -850,35 +1145,52 @@ function MapButton({
  * frame of every pan. The hover scale lives on an inner element so its
  * transition never fights the positional transform above it.
  */
-function Marker({
+const Marker = memo(function Marker({
+  markKey,
   pin,
   at,
   selected,
   hovered,
+  tabbable,
   onSelect,
   onHover,
+  onRove,
+  register,
 }: {
+  markKey: string;
   pin: Pin;
   at: Point;
   selected: boolean;
   hovered: boolean;
+  tabbable: boolean;
   onSelect: (id: string) => void;
   onHover: (id: string | null) => void;
+  onRove: (key: string) => void;
+  register: (key: string, el: HTMLElement | null) => void;
 }) {
   const active = selected || hovered;
+  const Place = pin.place ? PLACE_ICON[pin.place] : null;
 
   return (
     <button
       type="button"
-      className="pointer-events-auto absolute top-0 left-0 will-change-transform"
+      ref={(el) => register(markKey, el)}
+      data-mark={markKey}
+      tabIndex={tabbable ? 0 : -1}
+      /* No `will-change`: a dense view held a hundred GPU layers for good.
+         The translate3d composites while it moves. */
+      className="pointer-events-auto absolute top-0 left-0 rounded-full"
       style={{
-        transform: `translate3d(${at.x}px, ${at.y}px, 0)`,
+        transform: markTransform(at.x, at.y),
         zIndex: active ? 20 : pin.hiring ? 10 : 5,
       }}
       onClick={() => onSelect(pin.id)}
       onMouseEnter={() => onHover(pin.id)}
       onMouseLeave={() => onHover(null)}
-      onFocus={() => onHover(pin.id)}
+      onFocus={() => {
+        onRove(markKey);
+        onHover(pin.id);
+      }}
       onBlur={() => onHover(null)}
       aria-label={
         pin.count
@@ -888,7 +1200,7 @@ function Marker({
     >
       <span
         className={cn(
-          "relative block -translate-x-1/2 -translate-y-1/2 rounded-full transition-transform duration-150",
+          "relative block rounded-full transition-transform duration-150",
           active && "scale-110",
         )}
       >
@@ -926,21 +1238,30 @@ function Marker({
         {pin.hiring && pin.count ? (
           <span
             className={cn(
-              "num absolute -top-1 -right-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full border-2 px-1 text-[0.6875rem] font-semibold tabular-nums",
+              "num absolute -top-1 -right-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full border-2 px-1 text-label font-semibold tabular-nums",
               selected
                 ? "border-solid bg-ink text-ground"
-                : "border-solid bg-hiring text-white",
+                : "border-solid bg-hiring text-hiring-ink",
             )}
           >
             {pin.count}
           </span>
         ) : null}
 
+        {/* What kind of place, on the opposite corner. Kept when the mark is
+            the place's own logo, which would otherwise hide the kind. */}
+        {Place ? (
+          <span className="absolute -bottom-1 -left-1 grid size-4.5 place-items-center rounded-full border border-line-2 bg-solid text-ink-2 shadow-[var(--shadow-marker)]">
+            <Place className="size-2.5" strokeWidth={2.25} aria-hidden="true" />
+          </span>
+        ) : null}
+
         {/* The name arrives on hover and on focus, not permanently: forty
-            labels at once is a map with no map left in it. */}
+            labels at once is a map with no map left in it. Solid, not
+            translucent, so road labels do not show through the name. */}
         <span
           className={cn(
-            "pointer-events-none absolute top-full left-1/2 mt-1.5 -translate-x-1/2 rounded-chip border border-line-2 bg-surface px-1.5 py-0.5 text-[0.75rem] font-medium whitespace-nowrap text-ink shadow-[var(--shadow-card)] transition-opacity duration-100",
+            "pointer-events-none absolute top-full left-1/2 mt-1.5 -translate-x-1/2 rounded-chip border border-line-2 bg-solid px-1.5 py-0.5 text-meta font-medium whitespace-nowrap text-ink shadow-[var(--shadow-pop)] transition-opacity duration-100",
             active ? "opacity-100" : "opacity-0",
           )}
         >
@@ -949,16 +1270,22 @@ function Marker({
       </span>
     </button>
   );
-}
+});
 
-function ClusterMarker({
+const ClusterMarker = memo(function ClusterMarker({
   cluster,
   active,
+  tabbable,
   onZoom,
+  onRove,
+  register,
 }: {
   cluster: Cluster;
   active: boolean;
-  onZoom: () => void;
+  tabbable: boolean;
+  onZoom: (cluster: Cluster) => void;
+  onRove: (key: string) => void;
+  register: (key: string, el: HTMLElement | null) => void;
 }) {
   const total = cluster.pins.reduce((n, p) => n + (p.count ?? 0), 0);
   /* Coloured by what the pins are, not by what they add up to. On the People
@@ -966,34 +1293,43 @@ function ClusterMarker({
      sum being non-zero there means people, not roles. */
   const hiring = cluster.pins.some((p) => p.hiring);
   const unit = cluster.pins[0]?.unit ?? "result";
+  /* What the members are, which is not always companies: on Community they
+     are organisations. */
+  const kind = cluster.pins[0] ? kindOf(cluster.pins[0]) : "result";
+  const n = cluster.pins.length;
   /* Hiring members first, so a stack leads with the companies that have
      something to offer. */
   const ranked = [...cluster.pins].sort(
     (a, b) => Number(b.hiring) - Number(a.hiring),
   );
   const shown = ranked.slice(0, 3);
-  const more = cluster.pins.length - shown.length;
+  const more = n - shown.length;
+  const label = `${n} ${plural(kind, n)} here${
+    total ? `, ${total} ${plural(unit, total)}` : ""
+  }. Zoom in.`;
 
   return (
     <button
       type="button"
-      className="pointer-events-auto absolute top-0 left-0 will-change-transform"
+      ref={(el) => register(cluster.key, el)}
+      data-mark={cluster.key}
+      tabIndex={tabbable ? 0 : -1}
+      className="pointer-events-auto absolute top-0 left-0 rounded-full"
       style={{
-        transform: `translate3d(${cluster.at.x}px, ${cluster.at.y}px, 0)`,
+        transform: markTransform(cluster.at.x, cluster.at.y),
         zIndex: 15,
       }}
-      onClick={onZoom}
-      aria-label={`${cluster.pins.length} companies here, ${total} ${plural(
-        unit,
-        total,
-      )}. Zoom in.`}
+      onClick={() => onZoom(cluster)}
+      onFocus={() => onRove(cluster.key)}
+      aria-label={label}
+      title={label}
     >
       {/* A stack of who is here rather than a bare number: the first three
           members' logos overlapping, then how many more. A number says how
           busy a spot is; faces say whose it is. */}
       <span
         className={cn(
-          "flex -translate-x-1/2 -translate-y-1/2 items-center transition-transform duration-150 hover:scale-105",
+          "flex items-center transition-transform duration-150 hover:scale-105",
           active && "scale-105",
         )}
       >
@@ -1020,8 +1356,8 @@ function ClusterMarker({
         {more > 0 && (
           <span
             className={cn(
-              "num -ml-2 grid h-6 min-w-6 place-items-center rounded-full border-2 border-surface px-1.5 text-[0.6875rem] font-semibold shadow-[var(--shadow-marker)]",
-              hiring ? "bg-hiring text-white" : "bg-ink text-ground",
+              "num -ml-2 grid h-6 min-w-6 place-items-center rounded-full border-2 border-surface px-1.5 text-label font-semibold shadow-[var(--shadow-marker)]",
+              hiring ? "bg-hiring text-hiring-ink" : "bg-ink text-ground",
             )}
           >
             +{more}
@@ -1030,23 +1366,38 @@ function ClusterMarker({
       </span>
     </button>
   );
-}
+});
 
 /**
- * A scale bar that lands on a round number.
+ * A scale bar that lands on a round number, in feet and miles.
  *
  * Fixing the pixel width and printing whatever distance it works out to gives
- * "1.37 km", which nobody can use. Fixing the distance to 1/2/5 × 10ⁿ and
- * letting the bar be whatever width that is gives a ruler.
+ * "0.87 mi", which nobody can use. Fixing the distance to 1/2/5 × 10ⁿ and
+ * letting the bar be whatever width that is gives a ruler. Imperial, because
+ * Spokane measures in miles and blocks: feet below a quarter mile, miles above.
  */
+const FEET_PER_METER = 3.28084;
+const FEET_PER_MILE = 5280;
+
 function scaleBar(metersPerPixel: number) {
   const target = 96; // px, roughly
-  const raw = metersPerPixel * target;
-  const pow = Math.pow(10, Math.floor(Math.log10(raw)));
-  const nice = [1, 2, 5, 10].find((m) => m * pow >= raw / 1.6) ?? 10;
-  const meters = nice * pow;
+  const feetPerPixel = metersPerPixel * FEET_PER_METER;
+  const raw = feetPerPixel * target;
+  const round = (value: number) => {
+    const pow = Math.pow(10, Math.floor(Math.log10(value)));
+    return ([1, 2, 5, 10].find((m) => m * pow >= value / 1.6) ?? 10) * pow;
+  };
+  if (raw < FEET_PER_MILE / 4) {
+    const feet = round(raw);
+    return {
+      px: Math.round(feet / feetPerPixel),
+      label: `${feet.toLocaleString("en-US")} ft`,
+    };
+  }
+  /* Rounded to strip float noise: 0.1 × 2 prints 0.2, not 0.20000000000000001. */
+  const miles = Number(round(raw / FEET_PER_MILE).toPrecision(3));
   return {
-    px: Math.round(meters / metersPerPixel),
-    label: meters >= 1000 ? `${meters / 1000} km` : `${meters} m`,
+    px: Math.round((miles * FEET_PER_MILE) / feetPerPixel),
+    label: `${miles.toLocaleString("en-US")} mi`,
   };
 }

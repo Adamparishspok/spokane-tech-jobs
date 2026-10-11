@@ -63,21 +63,28 @@
   --color-glass: rgb(255 255 255 / 0.68);
   --color-glass-2: rgb(255 255 255 / 0.45); /* a surface *on* glass */
   --color-glass-line: rgb(255 255 255 / 0.6);
-  --blur-glass: blur(20px) saturate(180%);
+  /* 12px and no `saturate`: every glass pane re-filters the live map canvas on
+     each frame of a pan, and Safari pays for every pixel of radius. 12px still
+     erases road labels under a panel; the saturate boost was the costly part. */
+  --blur-glass: blur(12px);
 
   /* Ink. Stone, not slate — a warm grey ramp under a green brand. */
   --color-ink: #16191a; /* titles, company names, values */
   --color-ink-2: #33393b; /* body */
   --color-ink-3: #5f676a; /* secondary and meta — the workhorse */
-  --color-ink-4: #8d9598; /* labels, inactive nav, placeholders */
+  /* 5.05:1 on white, about 4.3:1 on glass over the densest map blocks. The old
+     #8d9598 was 2.6:1 on glass and it carries 11 to 12px meta text. */
+  --color-ink-4: #687074; /* labels, inactive nav, placeholders */
   --color-ink-faint: #b3babc; /* disabled only, kept out of the ramp */
 
   /* Lines. Two, and they are not the same: `line` is the rule inside a
      surface — the divider between two list rows — and `line-2` is the edge of
      the surface itself. A panel of white rows on a white page reads as a list
      because of the difference. */
-  --color-line: #eceae4; /* rules inside a card or list */
-  --color-line-2: #dedcd4; /* the edge of a card, button, field, panel */
+  /* Ink tints, not opaque greys: everything sits on glass now, and an opaque
+     #eceae4 rule on 68% white glass was 1.08:1, so list rows ran together. */
+  --color-line: rgb(22 25 26 / 0.08); /* rules inside a card or list */
+  --color-line-2: rgb(22 25 26 / 0.13); /* the edge of a card, button, field, panel */
   --color-line-3: #cbc8be; /* the hovered edge */
 
   /* Brand: ponderosa green. Three depths doing three jobs — the filled button,
@@ -88,7 +95,11 @@
   --color-brand-deep: #07462e; /* text on brand-soft */
   --color-brand-ink: #ffffff;
   --color-brand-soft: #d7efe1; /* chip ground, map cluster halo */
-  --color-brand-faint: #eef8f2; /* selected list row, hovered marker */
+  --color-brand-faint: #eef8f2; /* hovered marker */
+  /* The selected list row. A mix rather than a hex, so it tints whatever glass
+     it lands on in both themes; brand-faint was 1.02:1 on glass. Pair it with a
+     3px `bg-brand` inline-start bar: the tint alone is not the signal. */
+  --color-selected: color-mix(in oklch, var(--color-brand) 14%, transparent);
 
   /* Accent: basalt. The kit keeps brand and accent apart because they answer
      different questions — brand is the hue the product is recognised by,
@@ -106,6 +117,9 @@
   --color-hiring: #c2521f;
   --color-hiring-2: #a5451a;
   --color-hiring-soft: #fbe8dd;
+  /* Text on a hiring fill. White in light; dark mode's ember is too pale to
+     carry white (2.88:1), so it flips to near-black, like brand-ink. */
+  --color-hiring-ink: #ffffff;
 
   /* The map. Every fill the fallback basemap draws is a token, so it inverts
      with everything else and a Mapbox style can be generated from the same
@@ -114,6 +128,9 @@
   --color-map-2: #cdc8b2; /* built-up blocks */
   --color-map-park: #d3ddc5;
   --color-map-water: #93b6c4;
+  /* Water labels. Drawn in the fill colour they were 1.0:1 on the river; this
+     is a deeper step of the same hue, used with a `--color-map` halo. */
+  --color-map-water-ink: #35606f;
   --color-map-road: #fbfaf6;
   --color-map-road-2: #c3beaa; /* the arterial casing */
   --color-map-ink: #6f7876; /* street and district labels */
@@ -121,6 +138,10 @@
   /* Overlay veil. A token rather than `bg-ink/25`, because ink inverts between
      themes and a veil must not. */
   --color-veil: rgb(22 25 26 / 0.45);
+
+  /* Focus. One token so every ring (the kit's :focus-visible rule, the
+     `focus-ring` utility, a map host's inset ring) is the same colour. */
+  --color-focus: #0f7a4f;
 
   /* Status. */
   --color-ok: #15803d;
@@ -135,6 +156,20 @@
   --radius-field: 0.5rem; /* 8px — buttons, inputs, filter pills */
   --radius-card: 0.75rem; /* 12px — list rows, cards */
   --radius-panel: 1rem; /* 16px — panels, sheets, the auth card */
+
+  /* Type roles. Five sizes, named for the job rather than the pixel count, so
+     a panel title and a detail title cannot drift a pixel apart again. Body
+     stays Tailwind's `text-sm`/`text-base`. */
+  --text-label: 0.6875rem; /* 11px: badges, counts on pins */
+  --text-label--line-height: 1rem;
+  --text-meta: 0.75rem; /* 12px: dates, districts, fact labels */
+  --text-meta--line-height: 1.125rem;
+  --text-secondary: 0.8125rem; /* 13px: row titles, pills, secondary copy */
+  --text-secondary--line-height: 1.25rem;
+  --text-title: 1.125rem; /* 18px: every panel and detail title */
+  --text-title--line-height: 1.5rem;
+  --text-display: 1.75rem; /* 28px: the signed-out headline */
+  --text-display--line-height: 2.125rem;
 
   /* A card here is a hairline plus one pixel of lift. The map supplies all the
      depth this screen needs; a drop shadow on every row would fight it. */
@@ -151,6 +186,8 @@
      at 24px against a busy ground. */
   --shadow-marker:
     0 1px 2px rgb(22 25 26 / 0.3), 0 4px 10px -2px rgb(22 25 26 / 0.35);
+  /* A phone sheet rising from the bottom edge casts upward. */
+  --shadow-sheet: 0 -8px 24px rgb(22 25 26 / 0.12);
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
@@ -206,7 +243,7 @@
     --color-ink: #eef1f0;
     --color-ink-2: #cdd3d2;
     --color-ink-3: #98a2a1;
-    --color-ink-4: #6e7877;
+    --color-ink-4: #808a89; /* 5.1:1 on dark glass; #6e7877 was 3.98 */
     --color-ink-faint: #58605f;
 
     --color-line: #232a2b;
@@ -219,6 +256,9 @@
     --color-brand-ink: #05231a;
     --color-brand-soft: #0d3a29;
     --color-brand-faint: #11231d;
+    /* Redeclared, not inherited: a custom property resolves its var() where it
+       is declared, so the :root copy would mix the light green. */
+    --color-selected: color-mix(in oklch, var(--color-brand) 16%, transparent);
 
     /* Inverted: the committed action lifts off a dark page rather than sinking
        into it. `accent-2` is still the lit stop, which on a pale slab means it
@@ -230,11 +270,13 @@
     --color-hiring: #e87a43;
     --color-hiring-2: #f19261;
     --color-hiring-soft: #3a2116;
+    --color-hiring-ink: #14191a; /* 6.16:1 on the dark ember */
 
     --color-map: #171c1c;
     --color-map-2: #212726;
     --color-map-park: #1d2620;
     --color-map-water: #2f4e5b;
+    --color-map-water-ink: #a3c8d6;
     --color-map-road: #333b3a;
     --color-map-road-2: #454e4d;
     --color-map-ink: #808b89;
@@ -248,6 +290,7 @@
     --color-warn-soft: #2c2410;
 
     --color-veil: rgb(0 0 0 / 0.6);
+    --color-focus: #2fb578;
 
     --shadow-card: 0 1px 1.5px rgb(0 0 0 / 0.45);
     --shadow-pop:
@@ -258,6 +301,7 @@
       0 1px 2px rgb(0 0 0 / 0.5), 0 12px 32px -12px rgb(0 0 0 / 0.75);
     --shadow-marker:
       0 1px 2px rgb(0 0 0 / 0.6), 0 4px 10px -2px rgb(0 0 0 / 0.6);
+    --shadow-sheet: 0 -8px 24px rgb(0 0 0 / 0.5);
 
     color-scheme: dark;
   }
@@ -292,6 +336,29 @@
     box-shadow:
       inset 0 1px 0 rgb(255 255 255 / 0.06),
       var(--shadow-panel);
+  }
+
+  /* A phone sheet: glass whose drop shadow points up. Keeps the inset lit
+     edge that a raw `shadow-[…]` override on `.glass` used to wipe out. */
+  .glass-sheet {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.5),
+      var(--shadow-sheet);
+  }
+
+  [data-theme="dark"] .glass-sheet {
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.06),
+      var(--shadow-sheet);
+  }
+
+  /* While the map pans, frosting re-runs on every frame under every pane. The
+     map host sets `data-moving` on the app root between movestart and moveend,
+     and the panes go solid for that half second. */
+  [data-moving] .glass {
+    background: var(--color-panel);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   /* A surface sitting on glass — a card inside a panel. No filter of its own;
@@ -337,9 +404,16 @@
   }
 
   /* The fade at the foot of a scrolling list, so a cut-off row reads as "there
-     is more" rather than as the end. Painted from the panel's own ground, so
-     it needs no second colour in dark. */
-  .list-fade {
-    background: linear-gradient(to bottom, transparent, var(--color-glass) 70%);
+     is more" rather than as the end. A mask on the scroller itself rather than
+     a painted overlay: an overlay filled with glass laid a second 68% white
+     over the panel and showed as a bright band. A mask fades to whatever the
+     ground is, in either theme. */
+  .list-mask {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      black calc(100% - 2rem),
+      transparent
+    );
+    mask-image: linear-gradient(to bottom, black calc(100% - 2rem), transparent);
   }
 }

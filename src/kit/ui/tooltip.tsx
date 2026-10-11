@@ -19,7 +19,7 @@ export function TooltipContent({
         data-slot="tooltip-content"
         sideOffset={sideOffset}
         className={cn(
-          "pop-anim z-50 rounded-field bg-accent px-2 py-1 text-[0.75rem] font-medium text-accent-ink shadow-[var(--shadow-pop)]",
+          "pop-anim z-50 rounded-field bg-accent px-2 py-1 text-meta font-medium text-accent-ink shadow-[var(--shadow-pop)]",
           className,
         )}
         {...props}

@@ -5,7 +5,7 @@
 > people building here, on one map. Every row is sourced from public records; a fact nobody published is
 > null rather than guessed.
 
-The data is open, CC BY 4.0. Use it, quote it, reuse it — attribution to
+The data is open, CC BY 4.0. Use it, quote it, reuse it; attribution to
 Spokane Tech Jobs is all that is asked.
 
 Employers: adding a company and posting jobs are both free, and listings run
@@ -15,7 +15,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 
 - [116 & West](https://spokanetechjobs.com/companies/116-and-west.html): Full-service creative and advertising agency with offices in Boise and Spokane
 - [14Four](https://spokanetechjobs.com/companies/14four.html): Digital studio building games, AR experiences, 3D animation, websites and campaign work for national brands
-- [4 Degrees Real Estate](https://spokanetechjobs.com/companies/4-degrees-real-estate.html): Full-service real estate company — realty, property management and investment — started by brothers Jordan and Joel Tampien
+- [4 Degrees Real Estate](https://spokanetechjobs.com/companies/4-degrees-real-estate.html): Full-service real estate company (realty, property management and investment) started by brothers Jordan and Joel Tampien
 - [ALK Source Materials](https://spokanetechjobs.com/companies/alk-source-materials.html): ALK-Abello's source-materials laboratory, supplying pollens, mites, insect venoms and other allergen materials used in allergy immunotherapy and diagnostics
 - [ATC Manufacturing](https://spokanetechjobs.com/companies/atc-manufacturing.html): Thermoplastic composite parts for aerospace and defense
 - [Absco Solutions](https://spokanetechjobs.com/companies/absco-solutions.html): Designs, installs and services fire, life-safety and security systems for facilities; this is its Spokane office
@@ -35,7 +35,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Bay Shore Systems](https://spokanetechjobs.com/companies/bay-shore-systems.html): U.S.-made foundation drilling rigs (LoDril excavator- and truck-mounted rigs) used for powerline tower and building foundations
 - [Berg Companies](https://spokanetechjobs.com/companies/berg-companies.html): Manufacturer of hard- and soft-wall shelter systems, fuel and water systems and power management, largely for military use
 - [BioTracking](https://spokanetechjobs.com/companies/biotracking.html): Developed and markets BioPRYN, an early blood-based pregnancy test for cattle and other ruminants, based on research at the University of Idaho
-- [Blaze Barrier](https://spokanetechjobs.com/companies/blaze-barrier.html): Portable, flame-activated wildfire suppression modules — a fire line in a box — that deploy on contact with flames to stop a fire's advance
+- [Blaze Barrier](https://spokanetechjobs.com/companies/blaze-barrier.html): Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance
 - [Buck Knives](https://spokanetechjobs.com/companies/buck-knives.html): Knife maker since 1902, headquartered and manufacturing in Post Falls since 2005; every knife carries its Forever Warranty
 - [BuyWander](https://spokanetechjobs.com/companies/buywander.html): Online auction marketplace reselling truckloads of retail returns through daily no-reserve local auctions, using AI-assisted scanning and sorting
 - [CDL PowerSuite](https://spokanetechjobs.com/companies/cdl-powersuite.html): FMCSA-compliance software for CDL schools, motor carriers, fleets and government agencies

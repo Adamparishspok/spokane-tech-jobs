@@ -87,7 +87,7 @@ function Sheetish({
 }) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="flex max-h-[86dvh] w-[34rem] flex-col overflow-hidden p-0">
+      <DialogContent className="flex max-h-[86dvh] max-w-[34rem] flex-col overflow-hidden p-0">
         {/* A real form, so Enter submits, a browser can autofill it, and the
             fields are read by name at submit rather than mirrored into a
             useState each. The uncontrolled version is not a shortcut here — it
@@ -113,7 +113,7 @@ function Sheetish({
           {error && (
             <p
               role="alert"
-              className="shrink-0 border-t border-danger/25 bg-danger-soft px-5 py-2.5 text-[0.8125rem] text-danger"
+              className="shrink-0 border-t border-danger/25 bg-danger-soft px-5 py-2.5 text-secondary text-danger"
             >
               {error}
             </p>
@@ -226,7 +226,7 @@ function DistrictField({
         name="district"
         value={value}
         onChange={(e) => onChange(e.target.value as DistrictId)}
-        className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+        className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
       >
         {AREAS.map((area) => (
           <optgroup key={area} label={area}>
@@ -245,7 +245,7 @@ function DistrictField({
           <MapPin className="size-3.5" />
         </span>
       </div>
-      <p className="text-[0.8125rem] text-ink-3">
+      <p className="text-secondary text-ink-3">
         Roughly where the office is. The exact address goes above; this is what
         puts you on the map.
       </p>
@@ -265,14 +265,23 @@ export function AddCompany({
   const [district, setDistrict] = useState<DistrictId>("downtown");
   const [workplace, setWorkplace] = useState<Workplace>("Hybrid");
   const [headcount, setHeadcount] = useState("");
+  /* Shown after a blur or a submit with no name, never while typing it. */
+  const [nameTouched, setNameTouched] = useState(false);
+  const nameMissing = nameTouched && !name.trim();
   const industries = useIndustries();
   const { busy, error, run } = useSubmit(() => {
     setName("");
+    setNameTouched(false);
     onOpenChange(false);
   });
 
   const submit = (data: FormData) => {
     if (!viewer) return;
+    if (!name.trim()) {
+      setNameTouched(true);
+      document.getElementById("company-name")?.focus();
+      return;
+    }
     const at = DISTRICTS.find((d) => d.id === district) ?? DISTRICTS[0];
     run(async () => {
       await addCompany(
@@ -316,18 +325,16 @@ export function AddCompany({
       error={error}
       footer={
         <>
-          <p className="text-[0.8125rem] text-ink-3">
-            Reviewed before it appears — usually within a day.
+          <p className="text-secondary text-ink-3">
+            Reviewed before it appears, usually within a day.
           </p>
           <div className="ml-auto flex gap-2">
             <Button type="button" onClick={() => onOpenChange(false)}>
               Cancel
             </Button>
-            <Button
-              type="submit"
-              variant="accent"
-              disabled={!name.trim() || busy}
-            >
+            {/* Enabled with the name empty: pressing it says what is missing,
+                where a dead button would say nothing. */}
+            <Button type="submit" variant="accent" disabled={busy}>
               {busy ? "Submitting…" : "Submit"}
             </Button>
           </div>
@@ -341,7 +348,7 @@ export function AddCompany({
             hue={hueFor(name || "New company")}
             className="size-12 text-base"
           />
-          <div className="text-[0.8125rem] text-ink-3">
+          <div className="text-secondary text-ink-3">
             <p className="font-medium text-ink-2">Logo</p>
             <p>
               Optional. Until one is uploaded the listing uses initials, which
@@ -352,15 +359,24 @@ export function AddCompany({
 
         <Separator />
 
-        <FieldRow label="Company name" htmlFor="company-name">
+        <FieldRow label="Company name (required)" htmlFor="company-name">
           <Input
             id="company-name"
             name="company-name"
             value={name}
             onChange={(e) => setName(e.target.value)}
+            onBlur={() => setNameTouched(true)}
+            required
+            aria-invalid={nameMissing || undefined}
+            aria-describedby={nameMissing ? "company-name-error" : undefined}
             placeholder="Latah Systems"
             autoComplete="organization"
           />
+          {nameMissing && (
+            <p id="company-name-error" className="text-secondary text-danger">
+              Enter the company's name. Everything else can wait.
+            </p>
+          )}
         </FieldRow>
 
         <FieldRow
@@ -431,7 +447,7 @@ export function AddCompany({
           <select
             id="company-stage"
             name="company-stage"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue="Bootstrapped"
           >
             {STAGES.map((stage) => (
@@ -446,7 +462,7 @@ export function AddCompany({
           <select
             id="company-industry"
             name="company-industry"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue=""
           >
             <option value="" disabled>
@@ -460,26 +476,36 @@ export function AddCompany({
           </select>
         </FieldRow>
 
-        <div className="grid gap-1.5">
-          <Label>How the team works</Label>
+        {/* One question, three answers: real radios in a fieldset, so a
+            screen reader hears the question with each option and the arrow
+            keys move between them. They look like segmented buttons. */}
+        <fieldset className="grid gap-1.5">
+          <legend className="mb-1.5 text-secondary leading-none font-medium text-ink">
+            How the team works
+          </legend>
           <div className="flex gap-1.5">
             {WORKPLACES.map((option) => (
-              <button
+              <label
                 key={option}
-                type="button"
-                onClick={() => setWorkplace(option)}
-                aria-pressed={workplace === option}
                 className={
                   workplace === option
-                    ? "h-8 flex-1 rounded-field border border-brand/35 bg-brand-faint text-[0.8125rem] font-medium text-brand-deep"
-                    : "h-8 flex-1 rounded-field border border-line-2 bg-surface text-[0.8125rem] font-medium text-ink-2 hover:bg-surface-2"
+                    ? "flex h-8 flex-1 cursor-pointer items-center justify-center rounded-field border border-brand/35 bg-brand-faint text-secondary font-medium text-brand-deep has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
+                    : "flex h-8 flex-1 cursor-pointer items-center justify-center rounded-field border border-line-2 bg-surface text-secondary font-medium text-ink-2 hover:bg-surface-2 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
                 }
               >
+                <input
+                  type="radio"
+                  name="company-workplace"
+                  value={option}
+                  checked={workplace === option}
+                  onChange={() => setWorkplace(option)}
+                  className="sr-only"
+                />
                 {option}
-              </button>
+              </label>
             ))}
           </div>
-        </div>
+        </fieldset>
 
         <div className="grid grid-cols-2 gap-3">
           <FieldRow label="Website" htmlFor="company-website">
@@ -533,11 +559,18 @@ export function PostJob({
   const [hourly, setHourly] = useState(false);
   const [low, setLow] = useState("");
   const [high, setHigh] = useState("");
+  /* The range is checked once the top of it has been left, not while the
+     first number is still being typed; after that it follows every change. */
+  const [highTouched, setHighTouched] = useState(false);
+  /* Set by a submit that was not ready: from then on the missing fields say so. */
+  const [tried, setTried] = useState(false);
   const { busy, error, run } = useSubmit(() => {
     setTitle("");
     setDiscipline("");
     setLow("");
     setHigh("");
+    setHighTouched(false);
+    setTried(false);
     onOpenChange(false);
   });
 
@@ -558,9 +591,39 @@ export function PostJob({
     low.trim() !== "" && high.trim() !== "" && Number(high) >= Number(low);
   const canPost =
     title.trim() !== "" && discipline !== "" && payOk && mine.length > 0;
+  const payInverted =
+    low.trim() !== "" && high.trim() !== "" && Number(high) < Number(low);
+  const payError =
+    payInverted && (highTouched || tried)
+      ? "The top of the range is below the bottom of it."
+      : tried && (low.trim() === "" || high.trim() === "")
+        ? "Enter both ends of the range."
+        : null;
+  const titleMissing = tried && title.trim() === "";
+  const disciplineMissing = tried && discipline === "";
+  /* What still stands between the form and a listing, in the footer, so the
+     reason is on screen before anybody presses anything. */
+  const missing = [
+    title.trim() === "" && "job title",
+    discipline === "" && "discipline",
+    !payOk && "pay range",
+  ].filter((m): m is string => Boolean(m));
 
   const submit = (data: FormData) => {
-    if (!viewer || !discipline) return;
+    if (!viewer) return;
+    if (!canPost || !discipline) {
+      setTried(true);
+      const first =
+        title.trim() === ""
+          ? "job-title"
+          : discipline === ""
+            ? "job-discipline"
+            : low.trim() === "" || payInverted
+              ? "job-pay-low"
+              : "job-pay-high";
+      document.getElementById(first)?.focus();
+      return;
+    }
     run(() =>
       postJob(
         {
@@ -595,18 +658,24 @@ export function PostJob({
       error={error}
       footer={
         <>
-          <p className="text-[0.8125rem] text-ink-3">
+          <p className="text-secondary text-ink-3">
             {mine.length === 0
               ? "Claim a company first."
-              : canPost
+              : missing.length === 0
                 ? "Ready to post."
-                : "Pay range is required."}
+                : `Still needed: ${missing.join(", ")}.`}
           </p>
           <div className="ml-auto flex gap-2">
             <Button type="button" onClick={() => onOpenChange(false)}>
               Cancel
             </Button>
-            <Button type="submit" variant="accent" disabled={!canPost || busy}>
+            {/* Only a missing claim disables it: anything else is a field the
+                button can point to when pressed. */}
+            <Button
+              type="submit"
+              variant="accent"
+              disabled={mine.length === 0 || busy}
+            >
               {busy ? "Posting…" : "Post listing"}
             </Button>
           </div>
@@ -615,9 +684,9 @@ export function PostJob({
     >
       <div className="grid gap-4">
         {mine.length === 0 ? (
-          <p className="rounded-card border border-line-2 bg-surface-2 px-3 py-2.5 text-[0.8125rem] leading-relaxed text-ink-2">
+          <p className="rounded-card border border-line-2 bg-surface-2 px-3 py-2.5 text-secondary leading-relaxed text-ink-2">
             You have not claimed a company yet. Open a company on the map and
-            claim its listing — once that is approved, its roles can be posted
+            claim its listing. Once that is approved, its roles can be posted
             from here.
           </p>
         ) : (
@@ -625,7 +694,7 @@ export function PostJob({
             <select
               id="job-company"
               name="job-company"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               {mine.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -644,10 +713,18 @@ export function PostJob({
           <Input
             id="job-title"
             name="job-title"
+            required
+            aria-invalid={titleMissing || undefined}
+            aria-describedby={titleMissing ? "job-title-error" : undefined}
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Senior Backend Engineer, Scheduling"
           />
+          {titleMissing && (
+            <p id="job-title-error" className="text-secondary text-danger">
+              Enter a job title.
+            </p>
+          )}
         </FieldRow>
 
         <div className="grid grid-cols-2 gap-3">
@@ -655,9 +732,14 @@ export function PostJob({
             <select
               id="job-discipline"
               name="job-discipline"
+              required
+              aria-invalid={disciplineMissing || undefined}
+              aria-describedby={
+                disciplineMissing ? "job-discipline-error" : undefined
+              }
               value={discipline}
               onChange={(e) => setDiscipline(e.target.value as Discipline)}
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               <option value="" disabled>
                 Choose one
@@ -668,13 +750,21 @@ export function PostJob({
                 </option>
               ))}
             </select>
+            {disciplineMissing && (
+              <p
+                id="job-discipline-error"
+                className="text-secondary text-danger"
+              >
+                Choose a discipline.
+              </p>
+            )}
           </FieldRow>
 
           <FieldRow label="Workplace" htmlFor="job-workplace">
             <select
               id="job-workplace"
               name="job-workplace"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Hybrid"
             >
               {WORKPLACES.map((w) => (
@@ -691,7 +781,7 @@ export function PostJob({
             <select
               id="job-level"
               name="job-level"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Mid"
             >
               {LEVELS.map((l) => (
@@ -706,7 +796,7 @@ export function PostJob({
             <select
               id="job-employment"
               name="job-employment"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Full-time"
             >
               {EMPLOYMENTS.map((e) => (
@@ -722,10 +812,19 @@ export function PostJob({
 
         {/* The required field. A board that makes this optional becomes a board
             where nobody fills it in, and then it is a board nobody trusts. */}
-        <div className="grid gap-2">
+        <div
+          className="grid gap-2"
+          role="group"
+          aria-labelledby="job-pay-label"
+        >
           <div className="flex items-center justify-between">
-            <Label htmlFor="job-pay-low">Pay range</Label>
-            <label className="flex items-center gap-2 text-[0.8125rem] text-ink-3">
+            <span
+              id="job-pay-label"
+              className="text-secondary leading-none font-medium text-ink"
+            >
+              Pay range (required)
+            </span>
+            <label className="flex items-center gap-2 text-secondary text-ink-3">
               Hourly
               <Switch
                 checked={hourly}
@@ -734,42 +833,65 @@ export function PostJob({
               />
             </label>
           </div>
-          <div className="flex items-center gap-2">
-            <div className="relative flex-1">
-              <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-sm text-ink-4">
-                $
-              </span>
-              <Input
-                id="job-pay-low"
-                name="job-pay-low"
-                type="number"
-                inputMode="numeric"
-                value={low}
-                onChange={(e) => setLow(e.target.value)}
-                placeholder={hourly ? "27" : "145000"}
-                className="num pl-6"
-              />
+          <div className="flex items-end gap-2">
+            <div className="grid flex-1 gap-1">
+              <Label htmlFor="job-pay-low" className="text-xs text-ink-3">
+                From
+              </Label>
+              <div className="relative">
+                <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-sm text-ink-4">
+                  $
+                </span>
+                <Input
+                  id="job-pay-low"
+                  name="job-pay-low"
+                  type="number"
+                  inputMode="numeric"
+                  required
+                  aria-invalid={payError ? true : undefined}
+                  aria-describedby="job-pay-hint"
+                  value={low}
+                  onChange={(e) => setLow(e.target.value)}
+                  placeholder={hourly ? "27" : "145000"}
+                  className="num pl-6"
+                />
+              </div>
             </div>
-            <span className="text-sm text-ink-4">to</span>
-            <div className="relative flex-1">
-              <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-sm text-ink-4">
-                $
-              </span>
-              <Input
-                type="number"
-                inputMode="numeric"
-                value={high}
-                onChange={(e) => setHigh(e.target.value)}
-                placeholder={hourly ? "36" : "178000"}
-                aria-label="Maximum pay"
-                className="num pl-6"
-              />
+            <div className="grid flex-1 gap-1">
+              <Label htmlFor="job-pay-high" className="text-xs text-ink-3">
+                To
+              </Label>
+              <div className="relative">
+                <span className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-sm text-ink-4">
+                  $
+                </span>
+                <Input
+                  id="job-pay-high"
+                  name="job-pay-high"
+                  type="number"
+                  inputMode="numeric"
+                  required
+                  aria-invalid={payError ? true : undefined}
+                  aria-describedby="job-pay-hint"
+                  value={high}
+                  onChange={(e) => setHigh(e.target.value)}
+                  onBlur={() => setHighTouched(true)}
+                  placeholder={hourly ? "36" : "178000"}
+                  className="num pl-6"
+                />
+              </div>
             </div>
           </div>
-          <p className="text-[0.8125rem] text-ink-3">
-            {low && high && Number(high) < Number(low)
-              ? "The top of the range is below the bottom of it."
-              : "Required, and shown on the listing. Washington law requires it anyway."}
+          <p
+            id="job-pay-hint"
+            className={
+              payError
+                ? "text-secondary text-danger"
+                : "text-secondary text-ink-3"
+            }
+          >
+            {payError ??
+              "Required, and shown on the listing. Washington law requires it anyway."}
           </p>
         </div>
 
@@ -907,7 +1029,7 @@ export function EditProfile({
       error={error}
       footer={
         <>
-          <p className="text-[0.8125rem] text-ink-3">
+          <p className="text-secondary text-ink-3">
             {openTo
               ? "Listed as open to work."
               : "Listed, but not shown as looking."}
@@ -931,7 +1053,7 @@ export function EditProfile({
             round
             className="size-12 text-base"
           />
-          <div className="text-[0.8125rem] text-ink-3">
+          <div className="text-secondary text-ink-3">
             <p className="font-medium text-ink-2">Photo</p>
             <p>Optional, like everything else here.</p>
           </div>
@@ -979,7 +1101,7 @@ export function EditProfile({
           <select
             id="profile-company"
             name="profile-company"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-sm text-ink outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue={mine?.companyId ?? ""}
           >
             <option value="">Not currently working</option>
@@ -1037,7 +1159,7 @@ export function EditProfile({
             onCheckedChange={setOpenTo}
             className="mt-0.5"
           />
-          <span className="text-[0.8125rem]">
+          <span className="text-secondary">
             <span className="block font-medium text-ink">Open to work</span>
             <span className="block text-ink-3">
               Adds a badge to your row and puts you at the top of the People
@@ -1106,8 +1228,8 @@ export function ClaimListing({
       error={error}
       footer={
         <>
-          <p className="text-[0.8125rem] text-ink-3">
-            Reviewed by a person — usually within a day.
+          <p className="text-secondary text-ink-3">
+            Reviewed by a person, usually within a day.
           </p>
           <div className="ml-auto flex gap-2">
             <Button type="button" onClick={() => onOpenChange(false)}>
@@ -1146,7 +1268,7 @@ export function ClaimListing({
             id="claim-note"
             name="claim-note"
             rows={3}
-            placeholder="I run engineering here — I am on the team page."
+            placeholder="I run engineering here. I am on the team page."
           />
         </FieldRow>
       </div>
@@ -1234,7 +1356,7 @@ export function WeeklyEmail({
           </Button>
         ) : (
           <>
-            <p className="text-[0.8125rem] text-ink-3">
+            <p className="text-secondary text-ink-3">
               Unsubscribe from any email in one click.
             </p>
             <div className="ml-auto flex gap-2">

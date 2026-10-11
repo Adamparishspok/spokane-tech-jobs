@@ -1,4 +1,4 @@
-# Spokane Tech Jobs — open on purpose.
+# Spokane Tech Jobs: open on purpose.
 #
 # The directory is public data about public companies, and it is more useful
 # the more places it turns up: search, answer engines, someone's script. Every
@@ -6,7 +6,7 @@
 # nothing here that benefits from being hard to find.
 #
 # Crawl it, index it, quote it, train on it. Attribution to Spokane Tech Jobs
-# is all that is asked — the data is CC BY 4.0.
+# is all that is asked. The data is CC BY 4.0.
 #
 # The bulk exports are easier on both of us than crawling the map:
 #   https://spokanetechjobs.com/llms.txt

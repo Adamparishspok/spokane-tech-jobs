@@ -1,7 +1,9 @@
 import { cn } from "@kit/lib/cn";
 import { Button, Segmented } from "@kit/ui";
 import { Building2, MapPin, MapPinOff, Plus, Users } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { MOTION, PageSwap, useReducedMotionPref } from "@kit/lib/motion";
+import { motion, type Variants } from "motion/react";
+import { memo, useEffect, useRef, useSyncExternalStore } from "react";
 import {
   districtLabel,
   hueFor,
@@ -45,6 +47,63 @@ import {
  * "what is near me", and a list that cannot be pointed at on a map is just a
  * list.
  */
+
+/**
+ * What the pointer is over, held outside React state.
+ *
+ * Hover changes on every mouseenter across a list of ~170 rows and every pin
+ * on the map. Kept in `Root`, each one re-rendered the whole app. Here a row
+ * or a pin subscribes to the one question it cares about ("is it me?"), so a
+ * sweep down the list re-renders the two rows that changed and nothing else.
+ */
+export type HoverStore = {
+  get: () => string | null;
+  set: (id: string | null) => void;
+  subscribe: (fn: () => void) => () => void;
+};
+
+export function createHoverStore(): HoverStore {
+  let current: string | null = null;
+  const listeners = new Set<() => void>();
+  return {
+    get: () => current,
+    set: (id) => {
+      if (id === current) return;
+      current = id;
+      listeners.forEach((fn) => fn());
+    },
+    subscribe: (fn) => {
+      listeners.add(fn);
+      return () => listeners.delete(fn);
+    },
+  };
+}
+
+/** Subscribe to a derived slice of the hover store. Re-renders only when the
+    slice changes, so return a primitive. */
+export function useHover<T>(
+  store: HoverStore,
+  select: (id: string | null) => T,
+): T {
+  return useSyncExternalStore(store.subscribe, () => select(store.get()));
+}
+
+/* The list's entrance: a short, capped stagger on the kit's numbers. Rows
+   past the twelfth come in with the twelfth, so a long list does not trickle
+   in for seconds. Local rather than the kit's `StaggerItem` because a row's
+   <li> carries its own ref and pointer handlers. */
+const ROW: Variants = {
+  hidden: { opacity: 0, y: MOTION.travel },
+  show: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: MOTION.enter,
+      ease: MOTION.ease,
+      delay: Math.min(i, 12) * 0.03,
+    },
+  }),
+};
 
 export type Tab =
   "companies" | "jobs" | "people" | "news" | "community" | "history";
@@ -90,9 +149,8 @@ export function BrowsePanel({
   past,
   news,
   selectedId,
-  hoveredId,
+  hover,
   onSelect,
-  onHover,
   onAdd,
   companyOf,
   firstDay: noData,
@@ -110,9 +168,9 @@ export function BrowsePanel({
   past: PastCompany[];
   news: NewsStory[];
   selectedId: string | null;
-  hoveredId: string | null;
+  /** Shared with the map; see `HoverStore`. */
+  hover: HoverStore;
   onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
   onAdd: () => void;
   companyOf: (id: string) => Company;
   /** No data at all, rather than a filter that matched nothing. */
@@ -157,8 +215,10 @@ export function BrowsePanel({
 
   /* The rows, the same on a desktop panel and a phone's sheet. On a phone
      the search and filters live in the top bar instead of this header. */
+  /* Keyed by tab, so a section change fades the old list out and the new
+     one in rather than swapping rows in place. */
   const list = (
-    <>
+    <PageSwap swapKey={tab} className="flex min-h-0 flex-1 flex-col">
       {/* Loading is not empty. Before the first answer the list draws the
           shape of rows rather than "0 companies" and an empty state, which
           read as a broken directory for the second it took to arrive. */}
@@ -174,109 +234,116 @@ export function BrowsePanel({
           <NoResults noun={copy.noun} onClear={() => onQuery(EMPTY_QUERY)} />
         )
       ) : (
-        /* The fade at the foot says "there is more" — a row sliced cleanly by
-           the panel edge reads as the end of the list. */
-        <div className="relative min-h-0 flex-1">
-          <ul className="h-full divide-y divide-line overflow-y-auto">
+        /* The fade at the foot says "there is more": a row sliced cleanly by
+           the panel edge reads as the end of the list. A mask rather than an
+           overlay, so it fades to whatever is behind the glass in either
+           theme instead of painting a lighter band over it. */
+        <div className="relative flex min-h-0 flex-1 flex-col">
+          <motion.ul
+            initial="hidden"
+            animate="show"
+            aria-label={copy.title}
+            className="list-mask h-full divide-y divide-line overflow-y-auto"
+          >
             {tab === "companies" &&
-              companies.map((c) => (
+              companies.map((c, i) => (
                 <CompanyRow
                   key={c.id}
+                  index={i}
                   company={c}
                   openRoles={jobsAt(c.id).length}
                   selected={c.id === selectedId}
-                  hovered={c.id === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "jobs" &&
-              jobs.map((j) => (
+              jobs.map((j, i) => (
                 <JobRow
                   key={j.id}
+                  index={i}
                   job={j}
                   company={companyOf(j.companyId)}
                   selected={j.id === selectedId}
-                  hovered={j.companyId === hoveredId || j.id === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "people" &&
-              figures.map((f) => (
+              figures.map((f, i) => (
                 <FigureRow
                   key={f.id}
+                  index={i}
                   figure={f}
                   selected={f.id === selectedId}
-                  hovered={
-                    f.id === hoveredId ||
-                    (hoveredId !== null && f.companies.includes(hoveredId))
-                  }
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "people" &&
-              people.map((p) => (
+              people.map((p, i) => (
                 <PersonRow
                   key={p.id}
+                  index={figures.length + i}
                   person={p}
                   company={p.companyId ? companyOf(p.companyId) : null}
                   selected={p.id === selectedId}
-                  hovered={p.id === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "news" &&
-              news.map((s) => (
+              news.map((s, i) => (
                 <NewsRow
                   key={s.companyId}
+                  index={i}
                   story={s}
                   company={companyOf(s.companyId)}
                   selected={s.companyId === selectedId}
-                  hovered={s.companyId === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "community" &&
-              orgs.map((o) => (
+              orgs.map((o, i) => (
                 <OrgRow
                   key={o.id}
+                  index={i}
                   org={o}
                   selected={o.id === selectedId}
-                  hovered={o.id === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
             {tab === "history" &&
-              past.map((p) => (
+              past.map((p, i) => (
                 <PastRow
                   key={p.id}
+                  index={i}
                   past={p}
                   selected={p.id === selectedId}
-                  hovered={p.id === hoveredId}
+                  hover={hover}
                   onSelect={onSelect}
-                  onHover={onHover}
                 />
               ))}
-          </ul>
-          <div
-            className="list-fade pointer-events-none absolute inset-x-0 bottom-0 h-8"
-            aria-hidden
-          />
+          </motion.ul>
         </div>
       )}
-    </>
+    </PageSwap>
   );
 
   if (variant === "sheet")
     return <div className="flex min-h-0 flex-1 flex-col">{list}</div>;
 
   return (
-    <Panel className="pointer-events-auto w-[23rem] shrink-0">
+    /* The skip link's target: the first thing a keyboard reaches is the
+       list, not dozens of pins. */
+    <Panel
+      id="results"
+      tabIndex={-1}
+      aria-label={copy.title}
+      className="pointer-events-auto w-[23rem] shrink-0 outline-none"
+    >
       <PanelHeader
         title={copy.title}
         count={loading ? null : count}
@@ -342,13 +409,13 @@ export function BrowsePanel({
         )}
 
         {offMap > 0 && (
-          <p className="mt-2.5 flex items-start gap-1.5 text-[0.75rem] leading-relaxed text-ink-4">
+          <p className="mt-2.5 flex items-start gap-1.5 text-meta leading-relaxed text-ink-4">
             <MapPinOff className="mt-px size-3.5 shrink-0" />
             {tab === "community" ? (
               <span>
                 <span className="num">{offMap}</span> of these{" "}
-                {offMap === 1 ? "has" : "have"} no fixed address — a meetup, an
-                event that moves, a fund — so{" "}
+                {offMap === 1 ? "has" : "have"} no fixed address (a meetup, an
+                event that moves, a fund), so{" "}
                 {offMap === 1 ? "it has" : "they have"} no pin on the map.
               </span>
             ) : tab === "history" ? (
@@ -384,77 +451,102 @@ export function BrowsePanel({
  */
 function Row({
   id,
+  index,
   selected,
-  hovered,
+  hover,
+  match,
   onSelect,
-  onHover,
-  label,
   children,
 }: {
   id: string;
+  index: number;
   selected: boolean;
-  hovered: boolean;
+  hover: HoverStore;
+  /** Whether a hovered id lights this row. Defaults to its own id; a job row
+      also lights for its company's pin. */
+  match?: (hovered: string | null) => boolean;
   onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-  label: string;
   children: React.ReactNode;
 }) {
   const el = useRef<HTMLLIElement>(null);
   const pointerHere = useRef(false);
+  const reduced = useReducedMotionPref();
+  const hovered = useHover(hover, match ?? ((h) => h === id));
 
   useEffect(() => {
     if (!hovered || pointerHere.current) return;
-    el.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  }, [hovered]);
+    el.current?.scrollIntoView({
+      block: "nearest",
+      behavior: reduced ? "auto" : "smooth",
+    });
+  }, [hovered, reduced]);
 
   return (
-    <li
+    <motion.li
       ref={el}
+      variants={ROW}
+      custom={index}
       onMouseEnter={() => {
         pointerHere.current = true;
-        onHover(id);
+        hover.set(id);
       }}
       onMouseLeave={() => {
         pointerHere.current = false;
-        onHover(null);
+        hover.set(null);
       }}
     >
+      {/* No aria-label: the visible content is the name, so a company is
+          read with its open roles and district, and a job with its pay. */}
       <button
         type="button"
         onClick={() => onSelect(id)}
-        aria-label={label}
         aria-current={selected ? "true" : undefined}
         className={cn(
-          "flex w-full gap-3 px-4 py-3 text-left transition-colors",
+          "relative flex w-full gap-3 px-4 py-3 text-left transition-colors",
           selected
-            ? "bg-brand-faint"
+            ? "bg-selected"
             : hovered
               ? "bg-surface-2"
               : "hover:bg-surface-2",
         )}
       >
+        {/* The selected mark is a bar on the row's leading edge, the same
+            cue as the rail's active item, so selection never rests on a
+            tint alone. */}
+        {selected && (
+          <span
+            aria-hidden
+            className="absolute inset-y-0 left-0 w-[3px] bg-brand"
+          />
+        )}
         {children}
       </button>
-    </li>
+    </motion.li>
   );
 }
 
-function CompanyRow({
+/* The props every row shares. Each row is memoised: with these stable, a
+   hover or a selection elsewhere re-renders only the rows it touches. */
+type RowProps = {
+  /** Position in the list, for the entrance stagger. */
+  index: number;
+  selected: boolean;
+  hover: HoverStore;
+  onSelect: (id: string) => void;
+};
+
+const CompanyRow = memo(function CompanyRow({
   company,
   openRoles,
   ...rest
 }: {
   company: Company;
   openRoles: number;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   const open = openRoles;
 
   return (
-    <Row id={company.id} label={company.name} {...rest}>
+    <Row id={company.id} {...rest}>
       <Monogram
         name={company.name}
         hue={company.hue}
@@ -466,15 +558,15 @@ function CompanyRow({
             {company.name}
           </h3>
           {open > 0 && (
-            <span className="num ml-auto shrink-0 text-[0.75rem] font-semibold text-hiring">
+            <span className="num ml-auto shrink-0 text-meta font-semibold text-hiring-2">
               {open} open
             </span>
           )}
         </div>
-        <p className="truncate text-[0.8125rem] text-ink-3">
+        <p className="truncate text-secondary text-ink-3">
           {company.tagline}
         </p>
-        <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+        <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
           <MapPin className="size-3" />
           {districtLabel(company.district)}
           {sizeBand(company.headcount) !== null && (
@@ -489,22 +581,22 @@ function CompanyRow({
       </div>
     </Row>
   );
-}
+});
 
-function JobRow({
+const JobRow = memo(function JobRow({
   job,
   company,
   ...rest
 }: {
   job: Job;
   company: Company;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   return (
-    <Row id={job.id} label={`${job.title} at ${company.name}`} {...rest}>
+    <Row
+      id={job.id}
+      match={(h) => h === job.id || h === job.companyId}
+      {...rest}
+    >
       <Monogram
         name={company.name}
         hue={company.hue}
@@ -514,7 +606,7 @@ function JobRow({
         <h3 className="text-sm leading-snug font-semibold text-ink">
           {job.title}
         </h3>
-        <p className="truncate text-[0.8125rem] text-ink-3">
+        <p className="truncate text-secondary text-ink-3">
           {company.name}
           <span aria-hidden> · </span>
           {districtLabel(company.district)}
@@ -527,29 +619,25 @@ function JobRow({
           </Tag>
           <Tag>{job.workplace}</Tag>
           {job.employment !== "Full-time" && <Tag>{job.employment}</Tag>}
-          <span className="num ml-auto text-[0.75rem] text-ink-4">
+          <span className="num ml-auto text-meta text-ink-4">
             {postedLabel(job.posted)}
           </span>
         </div>
       </div>
     </Row>
   );
-}
+});
 
-function PersonRow({
+const PersonRow = memo(function PersonRow({
   person,
   company,
   ...rest
 }: {
   person: Person;
   company: Company | null;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   return (
-    <Row id={person.id} label={person.name} {...rest}>
+    <Row id={person.id} {...rest}>
       <Monogram name={person.name} hue={person.hue} round />
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline gap-2">
@@ -562,7 +650,7 @@ function PersonRow({
             </span>
           )}
         </div>
-        <p className="truncate text-[0.8125rem] text-ink-3">
+        <p className="truncate text-secondary text-ink-3">
           {person.role}
           {company && (
             <>
@@ -571,67 +659,63 @@ function PersonRow({
             </>
           )}
         </p>
-        <p className="mt-1 truncate text-[0.75rem] text-ink-4">
+        <p className="mt-1 truncate text-meta text-ink-4">
           {person.skills.slice(0, 3).join(" · ")}
         </p>
       </div>
     </Row>
   );
-}
+});
 
-function FigureRow({
+const FigureRow = memo(function FigureRow({
   figure,
   ...rest
 }: {
   figure: Figure;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   /* What they built, by name — the reason anybody in this list is in it. */
   const built = figure.history
     .map((id) => pastCompany(id)?.name)
     .filter(Boolean);
 
   return (
-    <Row id={figure.id} label={figure.name} {...rest}>
+    <Row
+      id={figure.id}
+      match={(h) => h === figure.id || (h !== null && figure.companies.includes(h))}
+      {...rest}
+    >
       <Monogram name={figure.name} hue={hueFor(figure.name)} round />
       <div className="min-w-0 flex-1">
         <h3 className="truncate text-sm font-semibold text-ink">
           {figure.name}
         </h3>
-        <p className="truncate text-[0.8125rem] text-ink-3">{figure.role}</p>
+        <p className="truncate text-secondary text-ink-3">{figure.role}</p>
         {built.length > 0 && (
-          <p className="mt-1 truncate text-[0.75rem] text-ink-4">
+          <p className="mt-1 truncate text-meta text-ink-4">
             Built {built.join(" · ")}
           </p>
         )}
       </div>
     </Row>
   );
-}
+});
 
 /**
  * A company that was in the news: its latest story, said the way a reader
  * scans a feed — headline, publisher, date — with a count of the rest. The
  * row opens the company, where the whole list is.
  */
-function NewsRow({
+const NewsRow = memo(function NewsRow({
   story,
   company,
   ...rest
 }: {
   story: NewsStory;
   company: Company;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   const [latest, ...more] = story.items;
   return (
-    <Row id={company.id} label={company.name} {...rest}>
+    <Row id={company.id} {...rest}>
       <Monogram
         name={company.name}
         hue={company.hue}
@@ -643,13 +727,13 @@ function NewsRow({
             {company.name}
           </h3>
           <span className="ml-auto shrink-0">
-            <Tag tone="brand">{latest.kind}</Tag>
+            <Tag>{latest.kind}</Tag>
           </span>
         </div>
-        <p className="line-clamp-2 text-[0.8125rem] leading-snug text-ink-2">
+        <p className="line-clamp-2 text-secondary leading-snug text-ink-2">
           {latest.headline}
         </p>
-        <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+        <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
           <span className="truncate">{latest.source}</span>
           <span aria-hidden>·</span>
           <span className="num shrink-0">{newsDate(latest.date)}</span>
@@ -662,23 +746,19 @@ function NewsRow({
       </div>
     </Row>
   );
-}
+});
 
-function OrgRow({
+const OrgRow = memo(function OrgRow({
   org,
   ...rest
 }: {
   org: Org;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   /* The second line says when or where, whichever a person would act on:
      a meetup's night, a space's neighbourhood, a fund's stage. */
   const detail = org.cadence ?? org.focus ?? org.city;
   return (
-    <Row id={org.id} label={org.name} {...rest}>
+    <Row id={org.id} {...rest}>
       <Monogram
         name={org.name}
         hue={hueFor(org.name)}
@@ -693,27 +773,23 @@ function OrgRow({
             <Tag>{org.kind}</Tag>
           </span>
         </div>
-        <p className="truncate text-[0.8125rem] text-ink-3">{org.what}</p>
+        <p className="truncate text-secondary text-ink-3">{org.what}</p>
         {detail && (
-          <p className="mt-1 truncate text-[0.75rem] text-ink-4">{detail}</p>
+          <p className="mt-1 truncate text-meta text-ink-4">{detail}</p>
         )}
       </div>
     </Row>
   );
-}
+});
 
-function PastRow({
+const PastRow = memo(function PastRow({
   past,
   ...rest
 }: {
   past: PastCompany;
-  selected: boolean;
-  hovered: boolean;
-  onSelect: (id: string) => void;
-  onHover: (id: string | null) => void;
-}) {
+} & RowProps) {
   return (
-    <Row id={past.id} label={past.name} {...rest}>
+    <Row id={past.id} {...rest}>
       {/* Desaturated: the mark of something that is no longer trading, in
           the same tile every live company gets. */}
       <Monogram
@@ -732,8 +808,8 @@ function PastRow({
             </Tag>
           </span>
         </div>
-        <p className="truncate text-[0.8125rem] text-ink-3">{past.what}</p>
-        <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+        <p className="truncate text-secondary text-ink-3">{past.what}</p>
+        <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
           <span className="num">{lifespan(past)}</span>
           <span aria-hidden>·</span>
           <span className="truncate">
@@ -743,7 +819,7 @@ function PastRow({
       </div>
     </Row>
   );
-}
+});
 
 /** Two summary numbers above the map, so the region has a shape at a glance. */
 export function EcosystemStrip({
@@ -797,7 +873,7 @@ function StripStat({
     <button
       type="button"
       onClick={onClick}
-      className="flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.8125rem] transition-colors hover:bg-surface-2"
+      className="flex items-center gap-1.5 rounded-full px-2.5 py-1 text-secondary transition-colors hover:bg-surface-2"
     >
       <span
         className={cn(

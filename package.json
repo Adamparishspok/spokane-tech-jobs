@@ -20,6 +20,7 @@
     "db:community": "bun --env-file=.env.local run db/load-community.ts",
     "db:people": "bun --env-file=.env.local run db/load-people.ts",
     "db:logos": "bun --env-file=.env.local run db/fetch-logos.ts",
+    "db:optimize-logos": "bun run db/optimize-logos.ts",
     "db:person-claims": "bun --env-file=.env.local run db/person-claims.ts",
     "digest:preview": "bun --env-file=.env.local run db/digest-preview.ts",
     "digest:check": "bun run db/digest-check.ts"

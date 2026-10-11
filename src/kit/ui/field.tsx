@@ -3,9 +3,15 @@ import type { ComponentProps } from "react";
 import { cn } from "../lib/cn";
 
 /* Fields sit one notch shorter than buttons in the comps — 34px against 36 —
-   and carry a hairline rather than the button's shadow. */
+   and carry a hairline rather than the button's shadow.
+
+   16px below `md`: iOS Safari zooms the page into any field under 16px on
+   focus, and an iPad at 768px and up is the first width that keeps 14px
+   without the zoom being the common case. The focus state is the kit's focus
+   colour, a border plus a soft ring, so it reads as the same family as the
+   outline every other control gets. */
 const FIELD =
-  "w-full rounded-field border border-line-2 bg-surface px-3 text-sm text-ink transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-ink-4 focus-visible:ring-[3px] focus-visible:ring-ink/8 disabled:opacity-50";
+  "w-full rounded-field border border-line-2 bg-surface px-3 text-base text-ink transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-focus focus-visible:ring-[3px] focus-visible:ring-focus/20 disabled:opacity-50 md:text-sm";
 
 export function Input({ className, ...props }: ComponentProps<"input">) {
   return (
@@ -39,7 +45,7 @@ export function Label({
     <LabelPrimitive.Root
       data-slot="label"
       className={cn(
-        "text-[0.8125rem] leading-none font-medium text-ink select-none",
+        "text-secondary leading-none font-medium text-ink select-none",
         className,
       )}
       {...props}
@@ -65,7 +71,7 @@ export function FieldRow({
     <div className={cn("grid gap-1.5", className)}>
       <Label htmlFor={htmlFor}>{label}</Label>
       {children}
-      {hint && <p className="text-[0.8125rem] text-ink-3">{hint}</p>}
+      {hint && <p className="text-secondary text-ink-3">{hint}</p>}
     </div>
   );
 }

@@ -1,5 +1,7 @@
-/* Shared by the static pages (terms, privacy, 404). Same tokens as the app
-   and the employers page, so they read as one site in both themes. */
+/* Shared by the static pages (terms, privacy, 404 and the generated company
+   pages). The values are copied from src/design/theme.css (light: @theme,
+   dark: the [data-theme="dark"] block); change them there first, then here,
+   so the static pages and the app read as one site in both themes. */
 :root {
   --ground: #f6f6f3; --panel: #ffffff; --ink: #16191a; --ink-2: #33393b;
   --ink-3: #5f676a; --line-2: #dedcd4; --brand: #0f7a4f; --brand-2: #0b6440;
@@ -8,9 +10,9 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --ground: #0e1112; --panel: #161a1b; --ink: #eef1f0; --ink-2: #cfd5d4;
-    --ink-3: #98a19f; --line-2: #2e3435; --brand: #3fb07a; --brand-2: #7fd6a8;
-    --brand-soft: #123626; --brand-deep: #bfeed4; --on-brand: #06140d;
+    --ground: #0e1112; --panel: #15191a; --ink: #eef1f0; --ink-2: #cdd3d2;
+    --ink-3: #98a2a1; --line-2: #313939; --brand: #2fb578; --brand-2: #4fca90;
+    --brand-soft: #0d3a29; --brand-deep: #b3ecd0; --on-brand: #05231a;
   }
 }
 * { box-sizing: border-box; }

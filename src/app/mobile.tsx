@@ -28,9 +28,16 @@ import {
   motion,
   useDragControls,
   useMotionValue,
+  useReducedMotion,
   useTransform,
 } from "motion/react";
-import { useEffect, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+  type RefObject,
+} from "react";
 import type { Viewer } from "../db/auth";
 import { DISCIPLINES, INDUSTRIES, SIZE_BANDS, WORKPLACES } from "../domain";
 import { ORG_KINDS } from "../ecosystem";
@@ -39,6 +46,7 @@ import { DISCORD_INVITE, plural } from "./chrome";
 import { EMPTY_QUERY, isFiltered, type Query } from "./filters";
 import { WEEKLY_EMAIL, WeeklyEmail } from "./forms";
 import type { Tab } from "./browse";
+import { MapKey, type MapLegend } from "../map/map-view";
 
 /**
  * The phone layout, in the shape people already know from Airbnb: the map is
@@ -67,7 +75,7 @@ export function useIsMobile() {
 }
 
 /** The top bar's height: search row plus section chips, and the notch. */
-export const MOBILE_TOP = 116;
+export const MOBILE_TOP = 124;
 
 /* ---- top bar -------------------------------------------------------------- */
 
@@ -93,6 +101,7 @@ export function MobileTopBar({
   menu: ReactNode;
 }) {
   const active = activeFilters(query);
+  const searchRef = useRef<HTMLInputElement>(null);
   return (
     <div
       className="pointer-events-none absolute inset-x-0 top-0 z-30"
@@ -100,9 +109,10 @@ export function MobileTopBar({
     >
       <div className="pointer-events-auto flex items-center gap-2 px-3 pt-3">
         {/* 16px text: anything smaller and iOS zooms the page on focus. */}
-        <label className="glass flex h-12 min-w-0 flex-1 items-center gap-2 rounded-full border px-4 shadow-[var(--shadow-card)]">
+        <label className="glass flex h-12 min-w-0 flex-1 items-center gap-2 rounded-full border px-4 shadow-[var(--shadow-card)] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand">
           <Search className="size-4 shrink-0 text-ink-3" />
           <input
+            ref={searchRef}
             type="search"
             value={query.text}
             onChange={(e) => onQuery({ ...query, text: e.target.value })}
@@ -114,8 +124,12 @@ export function MobileTopBar({
             <button
               type="button"
               aria-label="Clear search"
-              onClick={() => onQuery({ ...query, text: "" })}
-              className="-mr-2 grid size-8 place-items-center rounded-full text-ink-4"
+              onClick={() => {
+                onQuery({ ...query, text: "" });
+                /* The button unmounts with the text; keep focus in the field. */
+                searchRef.current?.focus();
+              }}
+              className="-mr-3 grid size-11 shrink-0 place-items-center rounded-full text-ink-3"
             >
               <X className="size-4" />
             </button>
@@ -130,7 +144,7 @@ export function MobileTopBar({
           >
             <SlidersHorizontal className="size-[1.125rem]" />
             {active > 0 && (
-              <span className="num absolute -top-0.5 -right-0.5 grid size-5 place-items-center rounded-full bg-ink text-[0.6875rem] font-semibold text-ground">
+              <span className="num absolute -top-0.5 -right-0.5 grid size-5 place-items-center rounded-full bg-ink text-label font-semibold text-ground">
                 {active}
               </span>
             )}
@@ -152,7 +166,7 @@ export function MobileTopBar({
             onClick={() => onTab(s.id as Tab)}
             aria-current={s.id === tab ? "page" : undefined}
             className={cn(
-              "flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3.5 text-sm font-medium shadow-[var(--shadow-card)] transition-colors [&_svg]:size-4",
+              "flex h-11 shrink-0 items-center gap-1.5 rounded-full border px-3.5 text-sm font-medium shadow-[var(--shadow-card)] transition-colors [&_svg]:size-4",
               s.id === tab
                 ? "border-ink bg-ink text-ground"
                 : "glass text-ink-2",
@@ -221,17 +235,21 @@ export function ListSheet({
   const y = useMotionValue(stops[snap]);
   const height = useTransform(y, (v) => vh - v);
   const drag = useDragControls();
+  /* `animate()` is imperative, so MotionConfig does not reach it: with
+     reduced motion the sheet jumps to its stop instead of springing. */
+  const reduce = useReducedMotion();
+  const spring = reduce ? INSTANT : SPRING;
 
   useEffect(() => {
-    const ctl = animate(y, stops[snap], SPRING);
+    const ctl = animate(y, stops[snap], spring);
     return () => ctl.stop();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [snap, vh]);
+  }, [snap, vh, reduce]);
 
   return (
     <motion.section
       aria-label="Results"
-      className="glass fixed inset-x-0 top-0 z-20 flex flex-col rounded-t-[1.25rem] border-t shadow-[0_-8px_24px_rgb(0_0_0/0.12)]"
+      className="glass fixed inset-x-0 top-0 z-20 flex flex-col glass-sheet overflow-hidden rounded-t-panel border-t"
       style={{ y, height }}
       drag="y"
       dragListener={false}
@@ -249,7 +267,7 @@ export function ListSheet({
             ? s
             : best,
         );
-        if (next === snap) animate(y, stops[next], SPRING);
+        if (next === snap) animate(y, stops[next], spring);
         else onSnap(next);
       }}
     >
@@ -264,12 +282,16 @@ export function ListSheet({
         <button
           type="button"
           onClick={() => onSnap(snap === "peek" ? "half" : "peek")}
-          className="mt-2 block w-full text-center text-sm font-semibold text-ink"
+          aria-expanded={snap !== "peek"}
+          className="mt-1 block min-h-11 w-full text-center text-sm font-semibold text-ink"
         >
           {title}
         </button>
       </div>
-      <div className="flex min-h-0 flex-1 flex-col">{children}</div>
+      {/* Peeking, the rows sit below the screen's edge: keep Tab out of them. */}
+      <div className="flex min-h-0 flex-1 flex-col" inert={snap === "peek"}>
+        {children}
+      </div>
     </motion.section>
   );
 }
@@ -277,6 +299,9 @@ export function ListSheet({
 /** How much of the sheet shows when it is peeking: the handle and the count. */
 const PEEK = 92;
 const SPRING = { type: "spring", stiffness: 420, damping: 42 } as const;
+const INSTANT = { duration: 0 } as const;
+/** Reduced motion: sheets fade in place rather than travel. */
+const FADE = { duration: 0.15, ease: "easeOut" } as const;
 
 /** The floating switch between the map and the list. */
 export function MapListToggle({
@@ -291,7 +316,7 @@ export function MapListToggle({
     <button
       type="button"
       onClick={() => onSnap(showingList ? "peek" : "full")}
-      className="fixed left-1/2 z-30 flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-ink px-5 text-sm font-semibold text-ground shadow-[0_6px_20px_rgb(0_0_0/0.25)] transition-transform active:scale-95"
+      className="fixed left-1/2 z-30 flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-ink px-5 text-sm font-semibold text-ground shadow-[var(--shadow-pop)] transition-transform active:scale-95"
       style={{
         bottom: showingList
           ? "calc(20px + env(safe-area-inset-bottom))"
@@ -311,6 +336,78 @@ export function MapListToggle({
   );
 }
 
+/* ---- modal sheets -------------------------------------------------------- */
+
+const FOCUSABLE =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+const OPEN_SHEETS: HTMLElement[] = [];
+
+/**
+ * What makes a sheet a dialog rather than a panel that says it is one: focus
+ * moves in when it opens, Tab stays inside it, Escape closes it, and focus goes
+ * back to whatever opened it when it closes. The sheets animate with motion,
+ * so this is done here rather than through Radix Dialog's own mount timing.
+ */
+function useSheetFocus(
+  ref: RefObject<HTMLElement | null>,
+  onClose: () => void,
+) {
+  const close = useRef(onClose);
+  close.current = onClose;
+
+  useEffect(() => {
+    const sheet = ref.current;
+    if (!sheet) return;
+    const opener =
+      document.activeElement instanceof HTMLElement
+        ? document.activeElement
+        : null;
+    sheet.focus({ preventScroll: true });
+    OPEN_SHEETS.push(sheet);
+
+    const onKey = (e: KeyboardEvent) => {
+      /* Filters can open over a detail sheet: only the top one answers. */
+      if (OPEN_SHEETS[OPEN_SHEETS.length - 1] !== sheet) return;
+      if (e.key === "Escape") {
+        /* Marked handled, so the app's own Escape does not act on it too. */
+        e.preventDefault();
+        e.stopPropagation();
+        close.current();
+        return;
+      }
+      if (e.key !== "Tab") return;
+      const items = Array.from(
+        sheet.querySelectorAll<HTMLElement>(FOCUSABLE),
+      ).filter((el) => !el.closest("[inert]") && el.offsetParent !== null);
+      if (items.length === 0) {
+        e.preventDefault();
+        sheet.focus();
+        return;
+      }
+      const first = items[0];
+      const last = items[items.length - 1];
+      const at = document.activeElement;
+      if (e.shiftKey && (at === first || at === sheet)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && at === last) {
+        e.preventDefault();
+        first.focus();
+      } else if (!sheet.contains(at)) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey, true);
+    return () => {
+      document.removeEventListener("keydown", onKey, true);
+      OPEN_SHEETS.splice(OPEN_SHEETS.indexOf(sheet), 1);
+      if (opener?.isConnected) opener.focus({ preventScroll: true });
+    };
+  }, [ref]);
+}
+
 /* ---- detail sheet --------------------------------------------------------- */
 
 /**
@@ -327,15 +424,21 @@ export function DetailSheet({
   onClose: () => void;
   onBack?: () => void;
 }) {
+  const ref = useRef<HTMLElement>(null);
+  const reduce = useReducedMotion();
+  useSheetFocus(ref, onClose);
   return (
     <motion.section
+      ref={ref}
       role="dialog"
+      aria-modal="true"
       aria-label="Details"
-      className="glass fixed inset-x-0 bottom-0 z-40 flex h-[68dvh] flex-col rounded-t-[1.25rem] border-t shadow-[0_-8px_24px_rgb(0_0_0/0.18)]"
-      initial={{ y: "100%" }}
-      animate={{ y: 0 }}
-      exit={{ y: "100%" }}
-      transition={SPRING}
+      tabIndex={-1}
+      className="glass fixed inset-x-0 bottom-0 z-40 flex h-[68dvh] flex-col glass-sheet rounded-t-panel border-t outline-none"
+      initial={reduce ? { opacity: 0 } : { y: "100%" }}
+      animate={reduce ? { opacity: 1 } : { y: 0 }}
+      exit={reduce ? { opacity: 0 } : { y: "100%" }}
+      transition={reduce ? FADE : SPRING}
       drag="y"
       dragConstraints={{ top: 0, bottom: 0 }}
       dragElastic={{ top: 0, bottom: 0.6 }}
@@ -350,7 +453,7 @@ export function DetailSheet({
         />
         <div className="flex items-center gap-1 px-2 py-1">
           {onBack && (
-            <Button variant="ghost" size="sm" onClick={onBack}>
+            <Button variant="ghost" className="h-11 px-3" onClick={onBack}>
               <ChevronLeft />
               Back
             </Button>
@@ -359,6 +462,7 @@ export function DetailSheet({
           <Button
             variant="ghost"
             size="icon"
+            className="size-11"
             onClick={onClose}
             aria-label="Close"
           >
@@ -394,6 +498,7 @@ export function FilterSheet({
   onQuery,
   count,
   noun,
+  legend,
 }: {
   open: boolean;
   onClose: () => void;
@@ -402,146 +507,190 @@ export function FilterSheet({
   onQuery: (q: Query) => void;
   count: number;
   noun: string;
+  /** The map's key. The map hides its own on a phone, so it lives here. */
+  legend: MapLegend;
 }) {
-  const set = <K extends keyof Query>(key: K, value: Query[K]) =>
-    onQuery({ ...query, [key]: value });
-
   return (
     <AnimatePresence>
       {open && (
-        <motion.div
-          role="dialog"
-          aria-modal="true"
-          aria-label="Filters"
-          className="fixed inset-0 z-50 flex flex-col bg-ground"
-          initial={{ y: "100%" }}
-          animate={{ y: 0 }}
-          exit={{ y: "100%" }}
-          transition={SPRING}
-          style={{ paddingTop: "env(safe-area-inset-top)" }}
-        >
-          <header className="flex shrink-0 items-center border-b border-line px-2 py-2">
-            <Button
-              variant="ghost"
-              size="icon"
-              onClick={onClose}
-              aria-label="Close filters"
-            >
-              <X />
-            </Button>
-            <h2 className="flex-1 text-center text-base font-semibold text-ink">
-              Filters
-            </h2>
-            <div className="size-10" />
-          </header>
-
-          <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-6">
-            {tab === "community" && (
-              <Chips
-                title="Type"
-                options={ORG_KINDS}
-                value={query.orgKinds}
-                onChange={(v) => set("orgKinds", v)}
-              />
-            )}
-            {tab === "history" && (
-              <section className="border-b border-line py-5">
-                <h3 className="mb-3 text-base font-semibold text-ink">Show</h3>
-                <Segmented
-                  className="w-full"
-                  aria-label="Exits or closures"
-                  value={query.pastKind}
-                  onChange={(v) => set("pastKind", v)}
-                  items={[
-                    { value: "all", label: "All" },
-                    { value: "exited", label: "Exits" },
-                    { value: "closed", label: "Graveyard" },
-                  ]}
-                />
-              </section>
-            )}
-            {(tab === "companies" || tab === "jobs" || tab === "people") && (
-              <>
-                {tab === "companies" && (
-                  <Toggle
-                    title="Hiring now"
-                    detail="Only companies with an open role"
-                    on={query.hiringOnly}
-                    onChange={(v) => set("hiringOnly", v)}
-                  />
-                )}
-                {tab === "people" && (
-                  <Toggle
-                    title="Open to work"
-                    detail="Only people who said they're looking"
-                    on={query.openToOnly}
-                    onChange={(v) => set("openToOnly", v)}
-                  />
-                )}
-                {tab === "jobs" && (
-                  <Chips
-                    title="Discipline"
-                    options={DISCIPLINES}
-                    value={query.disciplines}
-                    onChange={(v) => set("disciplines", v)}
-                  />
-                )}
-                <Chips
-                  title="Industry"
-                  options={INDUSTRIES}
-                  value={query.industries}
-                  onChange={(v) => set("industries", v)}
-                />
-                <Chips
-                  title="Company size"
-                  options={SIZE_BANDS}
-                  value={query.sizes}
-                  onChange={(v) => set("sizes", v)}
-                />
-                <Chips
-                  title="Workplace"
-                  options={WORKPLACES}
-                  value={query.workplaces}
-                  onChange={(v) => set("workplaces", v)}
-                />
-              </>
-            )}
-            {query.area && (
-              <Toggle
-                title="This map area only"
-                detail="Set by “Search this area”"
-                on
-                onChange={() => set("area", null)}
-              />
-            )}
-          </div>
-
-          <footer
-            className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-4 pt-3"
-            style={{
-              paddingBottom: "calc(12px + env(safe-area-inset-bottom))",
-            }}
-          >
-            <button
-              type="button"
-              onClick={() => onQuery({ ...EMPTY_QUERY, text: query.text })}
-              disabled={!isFiltered({ ...query, text: "" })}
-              className="h-12 px-1 text-base font-semibold text-ink underline underline-offset-4 disabled:text-ink-faint disabled:no-underline"
-            >
-              Clear all
-            </button>
-            <Button
-              size="lg"
-              variant="accent"
-              onClick={onClose}
-              className="h-12 px-6 text-base"
-            >
-              Show <span className="num">{count}</span> {plural(noun, count)}
-            </Button>
-          </footer>
-        </motion.div>
+        <FilterSheetBody
+          onClose={onClose}
+          tab={tab}
+          query={query}
+          onQuery={onQuery}
+          count={count}
+          noun={noun}
+          legend={legend}
+        />
       )}
     </AnimatePresence>
+  );
+}
+
+/** The open sheet: its own component, so focus moves in on mount and back out
+    on unmount, in step with AnimatePresence. */
+function FilterSheetBody({
+  onClose,
+  tab,
+  query,
+  onQuery,
+  count,
+  noun,
+  legend,
+}: Omit<Parameters<typeof FilterSheet>[0], "open">) {
+  const set = <K extends keyof Query>(key: K, value: Query[K]) =>
+    onQuery({ ...query, [key]: value });
+  const ref = useRef<HTMLDivElement>(null);
+  const reduce = useReducedMotion();
+  useSheetFocus(ref, onClose);
+
+  return (
+    <motion.div
+      ref={ref}
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="filter-sheet-title"
+      tabIndex={-1}
+      className="fixed inset-0 z-50 flex flex-col bg-ground outline-none"
+      initial={reduce ? { opacity: 0 } : { y: "100%" }}
+      animate={reduce ? { opacity: 1 } : { y: 0 }}
+      exit={reduce ? { opacity: 0 } : { y: "100%" }}
+      transition={reduce ? FADE : SPRING}
+      style={{ paddingTop: "env(safe-area-inset-top)" }}
+    >
+      <header className="flex shrink-0 items-center border-b border-line px-2 py-2">
+        <Button
+          variant="ghost"
+          size="icon"
+          className="size-11"
+          onClick={onClose}
+          aria-label="Close filters"
+        >
+          <X />
+        </Button>
+        <h2
+          id="filter-sheet-title"
+          className="flex-1 text-center text-base font-semibold text-ink"
+        >
+          Filters
+        </h2>
+        <div className="size-11" />
+      </header>
+
+      <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-6">
+        {tab === "community" && (
+          <Chips
+            title="Type"
+            options={ORG_KINDS}
+            value={query.orgKinds}
+            onChange={(v) => set("orgKinds", v)}
+          />
+        )}
+        {tab === "history" && (
+          <section className="border-b border-line py-5">
+            <h3 className="mb-3 text-base font-semibold text-ink">Show</h3>
+            <Segmented
+              className="w-full"
+              aria-label="Exits or closures"
+              value={query.pastKind}
+              onChange={(v) => set("pastKind", v)}
+              items={[
+                { value: "all", label: "All" },
+                { value: "exited", label: "Exits" },
+                { value: "closed", label: "Graveyard" },
+              ]}
+            />
+          </section>
+        )}
+        {(tab === "companies" || tab === "jobs" || tab === "people") && (
+          <>
+            {tab === "companies" && (
+              <Toggle
+                title="Hiring now"
+                detail="Only companies with an open role"
+                on={query.hiringOnly}
+                onChange={(v) => set("hiringOnly", v)}
+              />
+            )}
+            {tab === "people" && (
+              <Toggle
+                title="Open to work"
+                detail="Only people who said they're looking"
+                on={query.openToOnly}
+                onChange={(v) => set("openToOnly", v)}
+              />
+            )}
+            {tab === "jobs" && (
+              <Chips
+                title="Discipline"
+                options={DISCIPLINES}
+                value={query.disciplines}
+                onChange={(v) => set("disciplines", v)}
+              />
+            )}
+            <Chips
+              title="Industry"
+              options={INDUSTRIES}
+              value={query.industries}
+              onChange={(v) => set("industries", v)}
+            />
+            <Chips
+              title="Company size"
+              options={SIZE_BANDS}
+              value={query.sizes}
+              onChange={(v) => set("sizes", v)}
+            />
+            <Chips
+              title="Workplace"
+              options={WORKPLACES}
+              value={query.workplaces}
+              onChange={(v) => set("workplaces", v)}
+            />
+          </>
+        )}
+        {query.area && (
+          <Toggle
+            title="This map area only"
+            detail="Set by “Search this area”"
+            on
+            onChange={() => set("area", null)}
+          />
+        )}
+        {(legend.hiring || legend.ghost || legend.places.length > 0) && (
+          <section className="py-5">
+            <h3 className="mb-3 text-base font-semibold text-ink">Map key</h3>
+            <MapKey
+              legend={legend}
+              className="flex-col items-start gap-y-2.5 text-secondary text-ink-2"
+            />
+          </section>
+        )}
+      </div>
+
+      <footer
+        className="flex shrink-0 items-center justify-between gap-3 border-t border-line px-4 pt-3"
+        style={{
+          paddingBottom: "calc(12px + env(safe-area-inset-bottom))",
+        }}
+      >
+        <button
+          type="button"
+          onClick={() => onQuery({ ...EMPTY_QUERY, text: query.text })}
+          disabled={!isFiltered({ ...query, text: "" })}
+          className="h-12 px-1 text-base font-semibold text-ink underline underline-offset-4 disabled:text-ink-faint disabled:no-underline"
+        >
+          Clear all
+        </button>
+        <Button
+          size="lg"
+          variant="accent"
+          onClick={onClose}
+          className="h-12 px-6 text-base"
+        >
+          Show <span className="num">{count}</span> {plural(noun, count)}
+        </Button>
+      </footer>
+    </motion.div>
   );
 }
 
@@ -610,7 +759,8 @@ function Toggle({
         aria-label={title}
         onClick={() => onChange(!on)}
         className={cn(
-          "relative h-8 w-13 shrink-0 rounded-full transition-colors",
+          /* 32px tall to look like a switch; the ::before makes it 44px to a thumb. */
+          "relative h-8 w-13 shrink-0 rounded-full transition-colors before:absolute before:-inset-y-1.5 before:-inset-x-0 before:content-['']",
           on ? "bg-ink" : "bg-line-3",
         )}
       >

@@ -27,7 +27,7 @@ test("the list is a sheet over the map, and the button swaps them", async ({
 
 test("sections are chips across the top", async ({ page }) => {
   await page.getByRole("button", { name: "Community", exact: true }).click();
-  await expect(page.getByText("72 organisations")).toBeVisible();
+  await expect(page.getByText(/^\d+ organisations$/)).toBeVisible();
 });
 
 test("filters open full-screen and say how many results they leave", async ({

@@ -1,8 +1,11 @@
 import { useTheme, type Theme } from "@kit/lib/theme";
+import { PageSwap } from "@kit/lib/motion";
 import {
   Badge,
   Button,
   Checkbox,
+  FilterPill,
+  Pill,
   Segmented,
   Separator,
   Switch,
@@ -17,7 +20,7 @@ import { payRange, postedLabel } from "../domain";
 import { useDirectory } from "../db/directory";
 import { Basemap } from "../map/basemap";
 import { HOME } from "../map/spokane";
-import { Fact, Tag } from "../app/chrome";
+import { Fact } from "../app/chrome";
 import { MultiFilter, SearchField, TogglePill } from "../app/filters";
 import { Monogram, Pine, Wordmark } from "./brand";
 import { MapPin } from "lucide-react";
@@ -43,6 +46,8 @@ export function Specimen() {
   const [search, setSearch] = useState("");
   const [picked, setPicked] = useState<string[]>(["Health tech"]);
   const [hiring, setHiring] = useState(true);
+  const [sort, setSort] = useState("recent");
+  const [remote, setRemote] = useState(false);
 
   const THEMES: { value: Theme; label: string; icon: React.ReactNode }[] = [
     { value: "light", label: "Light", icon: <Sun /> },
@@ -97,7 +102,7 @@ export function Specimen() {
               ["ink-4", "text-ink-4"],
             ].map(([name, cls]) => (
               <p key={name} className={`text-sm ${cls}`}>
-                <span className="num mr-3 text-[0.75rem] opacity-60">
+                <span className="num mr-3 text-meta opacity-60">
                   {name}
                 </span>
                 {/* Derived, even here. A specimen that prints a number the
@@ -117,16 +122,16 @@ export function Specimen() {
               ["brand", "bg-brand"],
               ["brand-2", "bg-brand-2"],
               ["brand-soft", "bg-brand-soft"],
-              ["brand-faint", "bg-brand-faint"],
+              ["selected", "bg-selected"],
               ["accent", "bg-accent"],
               ["hiring", "bg-hiring"],
             ].map(([name, cls]) => (
               <Swatch key={name} name={name} className={cls} />
             ))}
           </div>
-          <p className="mt-3 max-w-prose text-[0.8125rem] leading-relaxed text-ink-3">
+          <p className="mt-3 max-w-prose text-secondary leading-relaxed text-ink-3">
             Brand and accent are separate on purpose: green is the product's own
-            voice — nav, links, map marks — and basalt is the surface a
+            voice (nav, links, map marks), and basalt is the surface a
             committed action sits on. Ember is neither. It has one job, which is
             a company with an open role, and it never means "good".
           </p>
@@ -135,7 +140,7 @@ export function Specimen() {
         <Section title="The basemap">
           <div className="relative h-64 overflow-hidden rounded-panel border border-line-2">
             <Basemap camera={HOME} size={{ width: 1040, height: 256 }} />
-            <span className="num absolute top-1/2 left-1/2 flex h-6 min-w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-surface bg-hiring px-1.5 text-[0.75rem] font-semibold text-white shadow-[var(--shadow-marker)]">
+            <span className="num absolute top-1/2 left-1/2 flex h-6 min-w-6 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-surface bg-hiring px-1.5 text-label font-semibold text-hiring-ink shadow-[var(--shadow-marker)]">
               3
             </span>
           </div>
@@ -151,31 +156,40 @@ export function Specimen() {
               <Swatch key={name} name={name} className={cls} />
             ))}
           </div>
+          <p className="mt-2 text-secondary font-medium text-map-water-ink">
+            Spokane River (map-water-ink, the label colour over water)
+          </p>
         </Section>
 
         <Section title="Type">
           <div className="grid gap-3">
-            <p className="font-display text-[2rem] leading-tight text-ink">
+            {/* Each line is labelled with the role token that sets it, so
+                the specimen cannot quote a size the scale no longer has. */}
+            <p className="font-display text-display text-ink">
               Get on the map
             </p>
-            <p className="text-[1.0625rem] font-semibold tracking-tight text-ink">
-              Panel title — 17px semibold
+            <p className="-mt-2 text-meta text-ink-3">
+              Display (text-display, 28px), the serif headline
+            </p>
+            <p className="text-title font-semibold tracking-tight text-balance text-ink">
+              Panel and detail title (text-title, 18px semibold)
             </p>
             <p className="text-sm font-semibold text-ink">
-              Row title — 14px semibold
+              Row title (text-sm, 14px semibold)
             </p>
             <p className="text-sm text-ink-2">
-              Body — 14px regular. The workhorse, and what every paragraph in
-              the detail column is set in.
+              Body (text-sm, 14px regular). The workhorse, and what every
+              paragraph in the detail column is set in.
             </p>
-            <p className="text-[0.8125rem] text-ink-3">
-              Secondary — 13px. Taglines, hints, everything under a name.
+            <p className="text-secondary text-ink-3">
+              Secondary (text-secondary, 13px). Taglines, hints, everything
+              under a name.
             </p>
-            <p className="text-[0.75rem] text-ink-4">
-              Meta — 12px. Districts, dates, skills.
+            <p className="text-meta text-ink-4">
+              Meta (text-meta, 12px). Districts, dates, skills.
             </p>
-            <p className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
-              Label — 11px uppercase
+            <p className="text-label font-medium text-ink-3">
+              Label (text-label, 11px). Counts on pins and badges.
             </p>
             <p className="num text-sm text-ink-2">
               Tabular: 124 · 2014 · $145k–$178k · (509) 555-0142
@@ -206,9 +220,28 @@ export function Specimen() {
               Open to work
             </label>
             <Badge variant="count">34</Badge>
-            <Tag>Hybrid</Tag>
-            <Tag tone="brand">Health tech</Tag>
-            <Tag tone="hiring">3 open roles</Tag>
+            <Badge variant="neutral">Health tech</Badge>
+            <Badge variant="brand">$145k–$178k</Badge>
+            <Badge variant="hiring">3 open roles</Badge>
+          </div>
+          <div className="mt-3 flex flex-wrap items-center gap-1.5">
+            <Pill variant="brand" pressed={remote} onClick={() => setRemote(!remote)}>
+              Remote
+            </Pill>
+            <Pill variant="hiring" pressed={hiring} onClick={() => setHiring(!hiring)}>
+              Hiring
+            </Pill>
+            <FilterPill
+              aria-label="Sort"
+              value={sort}
+              neutral="recent"
+              onChange={setSort}
+              options={[
+                { value: "recent", label: "Most recent" },
+                { value: "pay", label: "Highest pay" },
+                { value: "name", label: "Name" },
+              ]}
+            />
           </div>
           <div className="mt-4 max-w-sm">
             <SearchField
@@ -240,33 +273,46 @@ export function Specimen() {
             <TabsList>
               <TabsTrigger value="about">About</TabsTrigger>
               <TabsTrigger value="jobs">
-                Jobs <span className="num text-ink-4">3</span>
+                Jobs <span className="num text-ink-3">3</span>
               </TabsTrigger>
               <TabsTrigger value="people">
-                People <span className="num text-ink-4">1</span>
+                People <span className="num text-ink-3">1</span>
               </TabsTrigger>
             </TabsList>
           </Tabs>
+          {/* The kit's out-then-in swap, at the timing every view change
+              uses: 120ms out, 240ms in, 6px of travel. */}
+          <PageSwap swapKey={tab} className="pt-3 text-sm text-ink-2">
+            {tab === "about" && "About: who they are and where they sit."}
+            {tab === "jobs" && "Jobs: three open roles, newest first."}
+            {tab === "people" && "People: one person open to work."}
+          </PageSwap>
         </Section>
 
         <Section title="Records">
           <div className="grid grid-cols-2 gap-4">
             <div className="overflow-hidden rounded-panel border border-line-2 bg-panel">
-              <div className="flex gap-3 px-4 py-3">
+              {/* The selected row: a tint plus a 3px bar. The tint alone is
+                  too faint on glass to be the only signal. */}
+              <div className="relative flex gap-3 bg-selected px-4 py-3">
+                <span
+                  aria-hidden
+                  className="absolute inset-y-2 left-0 w-[3px] rounded-r-full bg-brand"
+                />
                 <Monogram name={company.name} hue={company.hue} />
                 <div className="min-w-0 flex-1">
                   <div className="flex items-baseline gap-2">
                     <h3 className="truncate text-sm font-semibold text-ink">
                       {company.name}
                     </h3>
-                    <span className="num ml-auto text-[0.75rem] font-semibold text-hiring">
+                    <span className="num ml-auto text-meta font-semibold text-hiring-2">
                       3 open
                     </span>
                   </div>
-                  <p className="truncate text-[0.8125rem] text-ink-3">
+                  <p className="truncate text-secondary text-ink-3">
                     {company.tagline}
                   </p>
-                  <p className="mt-1 flex items-center gap-1.5 text-[0.75rem] text-ink-4">
+                  <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
                     <MapPin className="size-3" />
                     Downtown · 51–200 · Health tech
                   </p>
@@ -281,10 +327,10 @@ export function Specimen() {
                       Daniel Reyes
                     </h3>
                     <span className="ml-auto">
-                      <Tag tone="hiring">Open</Tag>
+                      <Badge variant="hiring">Open</Badge>
                     </span>
                   </div>
-                  <p className="truncate text-[0.8125rem] text-ink-3">
+                  <p className="truncate text-secondary text-ink-3">
                     Product Designer
                   </p>
                 </div>
@@ -295,13 +341,13 @@ export function Specimen() {
               <h3 className="text-sm leading-snug font-semibold text-ink">
                 {job.title}
               </h3>
-              <p className="text-[0.8125rem] text-ink-3">
+              <p className="text-secondary text-ink-3">
                 {company.name} · Downtown
               </p>
               <div className="mt-2 flex flex-wrap items-center gap-1">
-                <Tag tone="brand">{payRange(job)}</Tag>
-                <Tag>{job.workplace}</Tag>
-                <span className="num ml-auto text-[0.75rem] text-ink-4">
+                <Badge variant="brand">{payRange(job)}</Badge>
+                <Badge variant="neutral">{job.workplace}</Badge>
+                <span className="num ml-auto text-meta text-ink-4">
                   {postedLabel(job.posted)}
                 </span>
               </div>
@@ -337,7 +383,7 @@ function Section({
 }) {
   return (
     <section className="mt-10">
-      <h2 className="mb-3 text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
+      <h2 className="mb-3 text-meta font-medium text-ink-3">
         {title}
       </h2>
       {children}
@@ -352,7 +398,7 @@ function Swatch({ name, className }: { name: string; className: string }) {
         className={`h-12 rounded-card border border-line-2 ${className}`}
         aria-hidden
       />
-      <p className="mt-1 text-[0.6875rem] text-ink-4">{name}</p>
+      <p className="mt-1 text-label text-ink-4">{name}</p>
     </div>
   );
 }
@@ -395,3 +441,7 @@ const FALLBACK_JOB = {
   responsibilities: [],
   requirements: [],
 } as const satisfies import("../domain").Job;
+
+/* Default export so the app can `lazy(() => import("../design/specimen"))`
+   and keep this page, and the kit pieces only it uses, out of the main chunk. */
+export default Specimen;

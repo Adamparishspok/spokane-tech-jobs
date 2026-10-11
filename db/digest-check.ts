@@ -66,7 +66,7 @@ const r = renderDigest(digest, {
   postalAddress: "123 Main St, Spokane, WA 99201",
 });
 assert.equal(r.subject, subjectOf(digest));
-assert.match(r.subject, /^Spokane Tech Weekly — Oct 12: 1 new job$/);
+assert.match(r.subject, /^Spokane Tech Weekly, Oct 12: 1 new job$/);
 assert.ok(r.html.includes("token=abc") && r.text.includes("token=abc"));
 assert.ok(r.html.includes("123 Main St") && r.text.includes("123 Main St"));
 assert.ok(r.html.includes("Senior Engineer &lt;Platform&gt;"), "escapes HTML");

@@ -1,7 +1,13 @@
 import { cn } from "@kit/lib/cn";
-import { Popover, PopoverContent, PopoverTrigger, Separator } from "@kit/ui";
+import {
+  Pill,
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+  Separator,
+} from "@kit/ui";
 import { Check, ChevronDown, Search, X } from "lucide-react";
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import {
   DISCIPLINES,
   INDUSTRIES,
@@ -268,23 +274,31 @@ export function SearchField({
   onChange: (value: string) => void;
   placeholder: string;
 }) {
+  const input = useRef<HTMLInputElement>(null);
   return (
     <div className="relative">
       <Search className="pointer-events-none absolute top-1/2 left-2.5 size-4 -translate-y-1/2 text-ink-4" />
       <input
+        ref={input}
         type="search"
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         aria-label={placeholder}
-        className="h-9 w-full rounded-field border border-line-2 bg-field pr-8 pl-8 text-sm text-ink transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
+        className="h-9 w-full rounded-field border border-line-2 bg-field pr-8 pl-8 text-base text-ink pointer-fine:text-sm transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
       />
       {value && (
         <button
           type="button"
-          onClick={() => onChange("")}
+          /* The button unmounts the moment the value empties, so focus goes
+             back to the field rather than falling to the page. */
+          onClick={() => {
+            onChange("");
+            input.current?.focus();
+          }}
           aria-label="Clear search"
-          className="absolute top-1/2 right-2 grid size-5 -translate-y-1/2 place-items-center rounded-full text-ink-4 hover:bg-surface-3 hover:text-ink-2"
+          /* 20px to look at, 28px to hit. */
+          className="absolute top-1/2 right-2 grid size-5 -translate-y-1/2 place-items-center rounded-full text-ink-4 before:absolute before:-inset-1 before:content-[''] hover:bg-surface-3 hover:text-ink-2"
         >
           <X className="size-3.5" />
         </button>
@@ -330,18 +344,12 @@ export function MultiFilter<T extends string>({
   return (
     <Popover>
       <PopoverTrigger asChild>
-        <button
-          type="button"
-          className={cn(
-            "inline-flex h-7 shrink-0 items-center gap-1 rounded-full border px-2.5 text-[0.8125rem] font-medium transition-colors",
-            value.length
-              ? "border-brand/35 bg-brand-faint text-brand-deep"
-              : "border-line-2 bg-surface text-ink-2 hover:bg-surface-2",
-          )}
-        >
+        {/* `active`, not `pressed`: the trigger's aria-expanded is its state,
+            and a toggle announcement here would be a lie. */}
+        <Pill type="button" variant="brand" active={value.length > 0}>
           {summary}
-          <ChevronDown className="size-3.5 opacity-60" />
-        </button>
+          <ChevronDown className="opacity-60" />
+        </Pill>
       </PopoverTrigger>
       <PopoverContent align="start" className="w-56 p-1">
         <div className="max-h-72 overflow-y-auto">
@@ -380,7 +388,7 @@ export function MultiFilter<T extends string>({
             <button
               type="button"
               onClick={() => onChange([])}
-              className="w-full rounded-[6px] px-2 py-1.5 text-left text-[0.8125rem] text-ink-3 hover:bg-surface-2"
+              className="w-full rounded-[6px] px-2 py-1.5 text-left text-secondary text-ink-3 hover:bg-surface-2"
             >
               Clear {label.toLowerCase()}
             </button>
@@ -404,24 +412,15 @@ export function TogglePill({
   tone?: "brand" | "hiring";
 }) {
   return (
-    <button
+    <Pill
       type="button"
-      aria-pressed={active}
+      variant={tone}
+      pressed={active}
       onClick={() => onChange(!active)}
-      className={cn(
-        "inline-flex h-7 shrink-0 items-center gap-1 rounded-full border px-2.5 text-[0.8125rem] font-medium transition-colors",
-        !active && "border-line-2 bg-surface text-ink-2 hover:bg-surface-2",
-        active &&
-          tone === "hiring" &&
-          "border-hiring/40 bg-hiring-soft text-hiring-2",
-        active &&
-          tone === "brand" &&
-          "border-brand/35 bg-brand-faint text-brand-deep",
-      )}
     >
-      {active && <Check className="size-3.5" />}
+      {active && <Check />}
       {label}
-    </button>
+    </Pill>
   );
 }
 
@@ -508,7 +507,7 @@ export function FilterBar({
         <button
           type="button"
           onClick={() => onQuery({ ...EMPTY_QUERY, text: query.text })}
-          className="ml-auto shrink-0 text-[0.8125rem] font-medium text-ink-3 underline-offset-2 hover:text-ink hover:underline"
+          className="ml-auto shrink-0 text-secondary font-medium text-ink-3 underline-offset-2 hover:text-ink hover:underline"
         >
           Reset
         </button>

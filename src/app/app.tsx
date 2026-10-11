@@ -10,8 +10,26 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { hueFor, type Company, type Job, type Person } from "../domain";
+import { MOTION, PageSwap } from "@kit/lib/motion";
+import { motion } from "motion/react";
+import {
+  lazy,
+  Suspense,
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ComponentProps,
+} from "react";
+import {
+  hueFor,
+  type Company,
+  type Job,
+  type Person,
+  type PlaceKind,
+} from "../domain";
 import {
   FIGURES,
   ORGS,
@@ -23,13 +41,13 @@ import {
   placeOf,
   type Figure,
   type Org,
+  type OrgKind,
   type PastCompany,
 } from "../ecosystem";
 import { newsStories } from "../news";
 import { signOut, useViewer } from "../db/auth";
 import { useDirectory, type Directory } from "../db/directory";
-import { Specimen } from "../design/specimen";
-import { MapView, type Padding, type Pin } from "../map/map-view";
+import { legendOf, MapView, type Padding, type Pin } from "../map/map-view";
 import {
   fit,
   viewportBounds,
@@ -38,7 +56,14 @@ import {
 } from "../map/projection";
 import { HOME } from "../map/spokane";
 import { AuthDialog, Unreachable } from "./auth";
-import { BrowsePanel, EcosystemStrip, isEditorial, type Tab } from "./browse";
+import {
+  BrowsePanel,
+  createHoverStore,
+  EcosystemStrip,
+  isEditorial,
+  type HoverStore,
+  type Tab,
+} from "./browse";
 import {
   AnimatePresence,
   DetailSheet,
@@ -134,6 +159,24 @@ function mobilePad(detail: boolean, snap: Snap): Padding {
   return { top: MOBILE_TOP, left: 16, right: 16, bottom };
 }
 
+/* The kind of place a Community pin is, for the icon the map draws on the
+   mark's corner. Seven organisation kinds fold into the map's four icons. */
+const PLACE_OF_ORG: Record<OrgKind, PlaceKind> = {
+  Investor: "organization",
+  Accelerator: "organization",
+  Space: "organization",
+  Coworking: "coworking",
+  "Coffee shop": "coffee",
+  Group: "meetup",
+  Event: "meetup",
+};
+
+/* The design specimen is a dev route. Loaded on demand, so the whole kit
+   barrel it pulls in does not ship to every visitor. */
+const Specimen = lazy(() =>
+  import("../design/specimen").then((m) => ({ default: m.Specimen })),
+);
+
 /** What the detail column is showing. */
 type Selection =
   | { kind: "company"; id: string }
@@ -179,7 +222,9 @@ function Root() {
   const [tab, setTab] = useState<Tab>("companies");
   const [query, setQuery] = useState<Query>(EMPTY_QUERY);
   const [selection, setSelection] = useState<Selection>(null);
-  const [hovered, setHovered] = useState<string | null>(null);
+  /* Hover lives outside React state; see `HoverStore`. Root never re-renders
+     for it. */
+  const [hover] = useState(createHoverStore);
   const [camera, setCamera] = useState<Camera>(HOME);
   /* The phone layout's own state: where the list sheet rests, and whether
      the filters sheet is open. Everything else is shared with the desktop. */
@@ -349,6 +394,7 @@ function Root() {
                 label: o.name,
                 logo: orgLogoFor(o.id),
                 hue: hueFor(o.name),
+                place: PLACE_OF_ORG[o.kind],
                 unit: "organisation",
                 hiring: false,
               },
@@ -409,6 +455,7 @@ function Root() {
     companyOf,
     findCompany,
   ]);
+  const legend = useMemo(() => legendOf(pins), [pins]);
 
   /**
    * What the map and the list agree is highlighted.
@@ -431,40 +478,47 @@ function Root() {
               ? selection.id
               : null;
 
-  const hoveredCompanyId = useMemo(() => {
-    if (!hovered) return null;
-    if (findCompany(hovered)) return hovered;
-    if (pastCompany(hovered) || findOrg(hovered)) return hovered;
-    const fig = findFigure(hovered);
-    if (fig) return fig.companies[0] ?? null;
-    const job = jobs.find((j) => j.id === hovered);
-    if (job) return job.companyId;
-    const person = people.find((p) => p.id === hovered);
-    return person?.companyId ?? null;
-  }, [hovered, findCompany, directory, jobs, people]);
+  const pinOf = useCallback(
+    (hovered: string | null) => {
+      if (!hovered) return null;
+      if (findCompany(hovered)) return hovered;
+      if (pastCompany(hovered) || findOrg(hovered)) return hovered;
+      const fig = findFigure(hovered);
+      if (fig) return fig.companies[0] ?? null;
+      const job = jobs.find((j) => j.id === hovered);
+      if (job) return job.companyId;
+      const person = people.find((p) => p.id === hovered);
+      return person?.companyId ?? null;
+    },
+    [findCompany, jobs, people],
+  );
 
   /* ---- selection ------------------------------------------------------- */
 
-  const select = (id: string) => {
-    if (tab === "history" && pastCompany(id))
-      return setSelection({ kind: "past", id });
-    if (tab === "community" && findOrg(id))
-      return setSelection({ kind: "org", id });
-    if (tab === "jobs") {
-      const job = jobs.find((j) => j.id === id);
-      if (job) return setSelection({ kind: "job", id });
-      /* A click came from the map, where a Jobs-tab pin is still a company.
-         Open the company; its Jobs tab is what somebody wanted. */
-      return setSelection({ kind: "company", id });
-    }
-    if (tab === "people") {
-      if (findFigure(id)) return setSelection({ kind: "figure", id });
-      const person = people.find((p) => p.id === id);
-      if (person) return setSelection({ kind: "person", id });
-      return setSelection({ kind: "company", id });
-    }
-    setSelection({ kind: "company", id });
-  };
+  /* Stable, so the memoised rows do not all re-render when it is passed. */
+  const select = useCallback(
+    (id: string) => {
+      if (tab === "history" && pastCompany(id))
+        return setSelection({ kind: "past", id });
+      if (tab === "community" && findOrg(id))
+        return setSelection({ kind: "org", id });
+      if (tab === "jobs") {
+        const job = jobs.find((j) => j.id === id);
+        if (job) return setSelection({ kind: "job", id });
+        /* A click came from the map, where a Jobs-tab pin is still a company.
+           Open the company; its Jobs tab is what somebody wanted. */
+        return setSelection({ kind: "company", id });
+      }
+      if (tab === "people") {
+        if (findFigure(id)) return setSelection({ kind: "figure", id });
+        const person = people.find((p) => p.id === id);
+        if (person) return setSelection({ kind: "person", id });
+        return setSelection({ kind: "company", id });
+      }
+      setSelection({ kind: "company", id });
+    },
+    [tab, jobs, people],
+  );
 
   /**
    * Opening the detail column moves the map rather than covering it.
@@ -510,7 +564,7 @@ function Root() {
   const changeTab = (next: Tab) => {
     setTab(next);
     setSelection(null);
-    setHovered(null);
+    hover.set(null);
   };
 
   /* The viewport filter narrows the database tabs. The editorial tabs are a
@@ -519,19 +573,60 @@ function Root() {
     setQuery((q) => ({ ...q, area: viewportBounds(camera, mapSize.current) }));
 
   /* Escape closes the detail column, which is the only thing on this screen
-     that can be closed without hitting a target. */
+     that can be closed without hitting a target. Only when nothing above it
+     took the key: a menu, a popover or a dialog closes itself first, and the
+     same Escape must not also close the column behind it. */
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && selection) setSelection(null);
+      if (e.key !== "Escape" || !selection || e.defaultPrevented) return;
+      const active = document.activeElement;
+      if (
+        active?.closest(
+          "[data-radix-popper-content-wrapper], [role=menu], [role=dialog][data-state]",
+        )
+      )
+        return;
+      setSelection(null);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [selection]);
 
+  /* Focus follows the detail column. Whatever opened it (a row, a pin) is
+     remembered, and when the column closes with focus inside it, or with
+     focus already dropped to the page, focus goes back there rather than
+     to <body>. A close caused by moving elsewhere (a rail tab) leaves focus
+     where the person put it. */
+  const opener = useRef<HTMLElement | null>(null);
+  const detailRef = useRef<HTMLDivElement>(null);
+  const detailOpen = selection !== null;
+  useEffect(() => {
+    if (detailOpen) {
+      const active = document.activeElement;
+      if (
+        !opener.current &&
+        active instanceof HTMLElement &&
+        active !== document.body
+      )
+        opener.current = active;
+      return;
+    }
+    const back = opener.current;
+    opener.current = null;
+    const active = document.activeElement;
+    const stranded =
+      !active ||
+      active === document.body ||
+      Boolean(detailRef.current?.contains(active));
+    if (back?.isConnected && stranded) back.focus();
+  }, [detailOpen]);
+
   if (route === "specimen") {
     return (
       <div data-proto="spokane" data-theme={resolved} className="min-h-dvh">
-        <Specimen />
+        <Suspense fallback={null}>
+          <Specimen />
+        </Suspense>
       </div>
     );
   }
@@ -550,9 +645,10 @@ function Root() {
   const selected = resolve(selection, directory);
 
   /* The detail column's contents, the same on a desktop panel and a phone's
-     sheet. */
-  const detailBody = selected && (
-    <>
+     sheet. Keyed by what is selected, so moving from a company to one of its
+     jobs (or Back) crossfades instead of swapping in one frame. */
+  const detailBody = selected && selection && (
+    <PageSwap swapKey={`${selection.kind}:${selection.id}`}>
       {selected.kind === "company" && (
         <CompanyDetail
           company={selected.company}
@@ -611,7 +707,7 @@ function Root() {
           onSignIn={() => setAuthOpen(true)}
         />
       )}
-    </>
+    </PageSwap>
   );
   const detailBack =
     (selected?.kind === "job" || selected?.kind === "person") &&
@@ -638,9 +734,8 @@ function Root() {
       selectedId={
         selection?.kind === "company" ? selection.id : (selection?.id ?? null)
       }
-      hoveredId={hovered ?? hoveredCompanyId}
+      hover={hover}
       onSelect={select}
-      onHover={setHovered}
       onAdd={() =>
         openForm(
           /* Posting a job needs a company to hang it on, so on the
@@ -686,6 +781,17 @@ function Root() {
     <div data-proto="spokane" data-theme={resolved}>
       <TooltipProvider delayDuration={250}>
         <PortalHost>
+          {/* Bypass blocks: hidden until focused, the first stop on the page.
+              Focus moves by hand so the URL hash, which carries the deep
+              links, is left alone. */}
+          {!mobile && (
+            <a href="#results" className="skip-link" onClick={skipTo}>
+              Skip to results
+            </a>
+          )}
+          <a href="#map" className="skip-link" onClick={skipTo}>
+            Skip to map
+          </a>
           <Shell>
             {!mobile && (
               <Rail
@@ -701,42 +807,13 @@ function Root() {
 
             {/* The map is the page. The panels sit on it in a padded grid
                 rather than beside it, which is what keeps the city visible
-                between them — the comps' panel was flush to the window edge
-                and the map started underneath it. */}
-            <div className="relative min-w-0 flex-1">
-              <MapView
-                className="absolute inset-0"
-                pins={pins}
-                camera={camera}
-                onCamera={(next) => {
-                  setCamera(next);
-                  /* Once the map has moved by hand, a viewport filter that is
-                     still armed is describing somewhere else. */
-                  if (query.area) setQuery((q) => ({ ...q, area: null }));
-                }}
-                selectedId={selectedCompanyId}
-                hoveredId={hoveredCompanyId}
-                onSelect={select}
-                onHover={setHovered}
-                padding={
-                  mobile
-                    ? mobilePad(Boolean(selection), snap)
-                    : selection
-                      ? PANEL_PAD_DETAIL
-                      : PANEL_PAD
-                }
-                compact={mobile}
-                theme={resolved}
-                onSearchArea={
-                  isEditorial(tab) || tab === "news" ? undefined : searchArea
-                }
-                areaSearched={query.area !== null}
-                /* The strip sits in the same top-centre slot; 44px of pill
-                   plus a 12px gap puts "Search this area" under it. */
-                topInset={mobile ? MOBILE_TOP - 8 : empty ? 0 : 56}
-                onSize={(size) => (mapSize.current = size)}
-              />
+                between them; the comps' panel was flush to the window edge
+                and the map started underneath it.
 
+                The panels come first in the DOM and the map last. The layout
+                is absolute, so nothing moves on screen, but the tab order now
+                reaches search and the list before it crosses every pin. */}
+            <main id="main" className="relative min-w-0 flex-1">
               {mobile ? (
                 <>
                   <MobileTopBar
@@ -790,10 +867,11 @@ function Root() {
                     onQuery={setQuery}
                     count={shownCount}
                     noun={noun}
+                    legend={legend}
                   />
                 </>
               ) : (
-                <div className="pointer-events-none absolute inset-0 flex gap-4 p-4">
+                <div className="pointer-events-none absolute inset-0 z-10 flex gap-4 p-4">
                   {browse("panel")}
 
                   <div className="flex flex-1 flex-col items-center">
@@ -806,17 +884,83 @@ function Root() {
                     )}
                   </div>
 
-                  {selected && (
-                    <DetailPanel
-                      onClose={() => setSelection(null)}
-                      onBack={detailBack}
-                    >
-                      {detailBody}
-                    </DetailPanel>
-                  )}
+                  {/* The column slides a few pixels in from its own edge and
+                      leaves faster than it came, the same rhythm as the
+                      phone's sheet. */}
+                  <AnimatePresence>
+                    {selected && (
+                      <motion.div
+                        key="detail"
+                        ref={detailRef}
+                        className="flex shrink-0"
+                        initial={{ opacity: 0, x: MOTION.travel }}
+                        animate={{
+                          opacity: 1,
+                          x: 0,
+                          transition: {
+                            duration: MOTION.enter,
+                            ease: MOTION.ease,
+                          },
+                        }}
+                        exit={{
+                          opacity: 0,
+                          x: MOTION.travel,
+                          transition: { duration: MOTION.exit, ease: "easeIn" },
+                        }}
+                      >
+                        <DetailPanel
+                          onClose={() => setSelection(null)}
+                          onBack={detailBack}
+                        >
+                          {detailBody}
+                        </DetailPanel>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
                 </div>
               )}
-            </div>
+
+              {/* The skip link's second target. Focus lands here, and the next
+                  Tab enters the map itself. */}
+              <div
+                id="map"
+                tabIndex={-1}
+                className="absolute inset-0 outline-none"
+              >
+                <HoverMap
+                  className="absolute inset-0"
+                  hover={hover}
+                  pinOf={pinOf}
+                  pins={pins}
+                  camera={camera}
+                  onCamera={(next) => {
+                    setCamera(next);
+                    /* Once the map has moved by hand, a viewport filter that is
+                       still armed is describing somewhere else. */
+                    if (query.area) setQuery((q) => ({ ...q, area: null }));
+                  }}
+                  selectedId={selectedCompanyId}
+                  onSelect={select}
+                  padding={
+                    mobile
+                      ? mobilePad(Boolean(selection), snap)
+                      : selection
+                        ? PANEL_PAD_DETAIL
+                        : PANEL_PAD
+                  }
+                  compact={mobile}
+                  theme={resolved}
+                  onSearchArea={
+                    isEditorial(tab) || tab === "news" ? undefined : searchArea
+                  }
+                  areaSearched={query.area !== null}
+                  /* The strip sits in the same top-centre slot; 44px of pill
+                     plus a 12px gap puts "Search this area" under it. */
+                  topInset={mobile ? MOBILE_TOP - 8 : empty ? 0 : 56}
+                  onSize={(size) => (mapSize.current = size)}
+                />
+              </div>
+            </main>
           </Shell>
 
           <AddCompany
@@ -836,6 +980,36 @@ function Root() {
       </TooltipProvider>
     </div>
   );
+}
+
+/** Move focus to a skip link's target without touching the URL. */
+function skipTo(e: React.MouseEvent<HTMLAnchorElement>) {
+  const id = e.currentTarget.hash.slice(1);
+  const target = document.getElementById(id);
+  if (!target) return;
+  e.preventDefault();
+  target.focus();
+}
+
+/**
+ * The map, subscribed to the hover store on its own.
+ *
+ * Root does not hold hover, so a row's mouseenter re-renders this wrapper
+ * and the map rather than the whole app. `pinOf` resolves a hovered row
+ * (a job, a person) to the pin it belongs to.
+ */
+function HoverMap({
+  hover,
+  pinOf,
+  ...props
+}: Omit<ComponentProps<typeof MapView>, "hoveredId" | "onHover"> & {
+  hover: HoverStore;
+  pinOf: (id: string | null) => string | null;
+}) {
+  const hoveredId = useSyncExternalStore(hover.subscribe, () =>
+    pinOf(hover.get()),
+  );
+  return <MapView {...props} hoveredId={hoveredId} onHover={hover.set} />;
 }
 
 /**

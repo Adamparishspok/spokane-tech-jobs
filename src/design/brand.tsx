@@ -154,7 +154,7 @@ export function Monogram({
       className={cn(
         "monogram grid shrink-0 place-items-center font-semibold select-none",
         round ? "rounded-full" : "rounded-card",
-        "size-10 text-[0.8125rem]",
+        "size-10 text-secondary",
         className,
       )}
       style={{ ["--mono-h" as string]: hue }}
@@ -173,12 +173,15 @@ const PLACE_ICON = {
 } satisfies Record<PlaceKind, unknown>;
 
 /* Hues for the monogram ramp, one per kind, so a coffee shop and a meetup are
-   told apart at a glance on the map before anyone reads a label. */
+   told apart at a glance on the map before anyone reads a label. Spaced about
+   90 degrees apart: the old 200 and 280 (teal and violet) sat close enough at
+   the monogram's lightness to fail a colour-vision check, and 150 was the
+   brand green, which already means "selected". */
 const PLACE_HUE: Record<PlaceKind, number> = {
   coffee: 28,
   coworking: 200,
-  meetup: 280,
-  organization: 150,
+  meetup: 300,
+  organization: 95,
 };
 
 /**

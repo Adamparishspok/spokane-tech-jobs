@@ -1,18 +1,10 @@
 export { Button, buttonVariants, type ButtonProps } from "./button";
-export {
-  Command,
-  CommandDialog,
-  CommandInput,
-  CommandScroll,
-  CommandEmpty,
-  CommandGroup,
-  CommandItem,
-  CommandMeta,
-  CommandSeparator,
-  Kbd,
-} from "./command";
+/* `Command*` (cmdk) is deliberately not re-exported: no app screen uses it,
+   and through this barrel it landed in every visitor's main chunk. Import it
+   by path, `@kit/ui/command`, where it is needed. */
 export { Card, RowCard } from "./card";
 export { Badge } from "./badge";
+export { Pill, pillVariants, type PillProps } from "./pill";
 export { Avatar, AvatarImage, AvatarFallback, AvatarStack } from "./avatar";
 export { Input, Textarea, Label, FieldRow, fieldClass } from "./field";
 export { StepProgress } from "./progress";
@@ -28,7 +20,7 @@ export {
   MenuRadioGroup,
   MenuRadioItem,
 } from "./menu";
-export { FilterPill } from "./filter-pill";
+export { FilterPill, type FilterOption } from "./filter-pill";
 export { Segmented, type SegmentedItem } from "./segmented";
 export { Switch } from "./switch";
 export { Checkbox } from "./checkbox";

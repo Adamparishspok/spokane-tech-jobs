@@ -1,6 +1,7 @@
 import { cn } from "@kit/lib/cn";
 import { useTheme } from "@kit/lib/theme";
 import {
+  Badge,
   Button,
   Menu,
   MenuContent,
@@ -12,8 +13,20 @@ import {
   TooltipTrigger,
   MenuTrigger,
 } from "@kit/ui";
-import { Info, LogIn, Monitor, Moon, Sun } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import {
+  Briefcase,
+  Building2,
+  Info,
+  LogIn,
+  MapPin,
+  Monitor,
+  Moon,
+  SearchX,
+  Sun,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { Viewer } from "../db/auth";
 import { Monogram, Pine } from "../design/brand";
 import { WEEKLY_EMAIL, WeeklyEmail } from "./forms";
@@ -72,7 +85,7 @@ export function Rail({
         type="button"
         onClick={() => onNavigate(items[0].id)}
         className="mb-2 grid size-10 place-items-center rounded-field text-brand transition-colors hover:bg-brand-faint"
-        aria-label="Spokane Tech Jobs — home"
+        aria-label="Spokane Tech Jobs home"
       >
         <Pine className="size-[1.375rem]" />
       </button>
@@ -123,14 +136,14 @@ export function Rail({
           <MenuTrigger asChild>
             <button
               type="button"
-              className="mt-1 rounded-full outline-none"
-              aria-label={`Account — ${viewer.name}`}
+              className="focus-ring mt-1 rounded-full"
+              aria-label={`Account: ${viewer.name}`}
             >
               <Monogram
                 name={viewer.name}
                 hue={viewer.hue}
                 round
-                className="size-9 text-[0.75rem]"
+                className="size-9 text-meta"
               />
             </button>
           </MenuTrigger>
@@ -292,21 +305,43 @@ export function PanelHeader({
   return (
     <header className="shrink-0 border-b border-line px-4 pt-4 pb-3">
       <div className="flex items-center gap-3">
-        <h1 className="text-[1.0625rem] font-semibold tracking-tight text-ink">
+        <h1 className="text-title font-semibold tracking-tight text-ink">
           {title}
         </h1>
         {/* The count is derived, every time. The comps printed "11 Results"
             over eight identical rows. */}
         {count !== null && (
-          <span className="num text-[0.8125rem] text-ink-3">
+          <span className="num text-secondary text-ink-3" aria-hidden>
             {count} {plural(noun, count)}
           </span>
         )}
+        <CountStatus count={count} noun={noun} />
         <div className="flex-1" />
         {actions}
       </div>
       {children}
     </header>
+  );
+}
+
+/**
+ * The result count, said to a screen reader once typing stops.
+ *
+ * The visible count updates on every keystroke, which is right for eyes and
+ * wrong for ears: a live region that fires per character talks over the
+ * person typing. This one waits half a second for the number to settle.
+ */
+function CountStatus({ count, noun }: { count: number | null; noun: string }) {
+  const next = count === null ? "" : `${count} ${plural(noun, count)}`;
+  const [said, setSaid] = useState(next);
+  useEffect(() => {
+    const t = window.setTimeout(() => setSaid(next), 500);
+    return () => window.clearTimeout(t);
+  }, [next]);
+  return (
+    <span role="status" className="sr-only">
+      {said}
+    </span>
   );
 }
 
@@ -324,7 +359,7 @@ export function Fact({
     <div className="flex gap-2.5">
       <span className="mt-0.5 text-ink-4 [&_svg]:size-4">{icon}</span>
       <div className="min-w-0">
-        <dt className="text-[0.6875rem] font-medium tracking-wide text-ink-4 uppercase">
+        <dt className="text-meta font-medium text-ink-3">
           {label}
         </dt>
         <dd className="text-sm text-ink-2">{children}</dd>
@@ -333,6 +368,8 @@ export function Fact({
   );
 }
 
+/** A tag on a record. The kit's Badge, under the name the app's call sites
+    already use. `brand` is for posted pay alone; see Badge. */
 export function Tag({
   children,
   tone = "neutral",
@@ -340,18 +377,7 @@ export function Tag({
   children: ReactNode;
   tone?: "neutral" | "hiring" | "brand";
 }) {
-  return (
-    <span
-      className={cn(
-        "inline-flex items-center rounded-chip px-1.5 py-0.5 text-[0.75rem] font-medium whitespace-nowrap",
-        tone === "hiring" && "bg-hiring-soft text-hiring-2",
-        tone === "brand" && "bg-brand-soft text-brand-deep",
-        tone === "neutral" && "bg-surface-3 text-ink-3",
-      )}
-    >
-      {children}
-    </span>
-  );
+  return <Badge variant={tone}>{children}</Badge>;
 }
 
 /**
@@ -371,6 +397,7 @@ export function NoResults({
 }) {
   return (
     <Blank
+      icon={SearchX}
       title={`No ${plural(noun, 0)} match these filters`}
       body="This is not a large market. Widening one filter usually finds something."
       action={
@@ -402,7 +429,7 @@ export function FirstDay({
   const copy = {
     companies: {
       title: "Nothing on the map yet",
-      body: "The directory starts empty and fills up by hand. Add the first company — yours, or one you know of.",
+      body: "The directory starts empty and fills up by hand. Add the first company, yours or one you know of.",
       action: "Add a company",
     },
     jobs: {
@@ -418,12 +445,19 @@ export function FirstDay({
     community: {
       title: "No places yet",
       body: "Coffee shops, coworking spaces and meetups appear here as they are researched and sourced.",
-      action: "Set up your profile",
+      action: "Suggest a place",
     },
+  }[tab];
+  const icon = {
+    companies: Building2,
+    jobs: Briefcase,
+    people: Users,
+    community: MapPin,
   }[tab];
 
   return (
     <Blank
+      icon={icon}
       title={copy.title}
       body={copy.body}
       action={
@@ -436,18 +470,28 @@ export function FirstDay({
 }
 
 function Blank({
+  icon: Icon,
   title,
   body,
   action,
 }: {
+  icon: LucideIcon;
   title: string;
   body: string;
   action: React.ReactNode;
 }) {
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-3 px-8 py-16 text-center">
+      {/* The same dashed mark as an empty list inside a record: a shape
+          where the things would be, not a decoration. */}
+      <div
+        className="grid size-10 place-items-center rounded-full border border-dashed border-line-3 text-ink-3"
+        aria-hidden
+      >
+        <Icon className="size-4" />
+      </div>
       <p className="text-sm font-medium text-ink">{title}</p>
-      <p className="max-w-60 text-[0.8125rem] leading-relaxed text-ink-3">
+      <p className="max-w-60 text-secondary leading-relaxed text-ink-3">
         {body}
       </p>
       {action}
