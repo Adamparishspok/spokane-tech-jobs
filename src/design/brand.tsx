@@ -67,7 +67,7 @@ export function Wordmark({ className }: { className?: string }) {
   return (
     <span className={cn("flex items-center gap-2.5 text-ink", className)}>
       <Pine className="size-7 shrink-0 text-brand" />
-      <span className="font-display text-[1.25rem] leading-[1.05] tracking-tight">
+      <span className="font-display text-wordmark tracking-tight">
         Spokane
         <br />
         Tech Jobs
@@ -226,6 +226,7 @@ export function PlaceMark({
         className,
       )}
       style={{ ["--mono-h" as string]: PLACE_HUE[kind] }}
+      data-place={kind}
       aria-hidden="true"
     >
       <Icon className="size-[45%]" strokeWidth={2} />

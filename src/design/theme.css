@@ -170,6 +170,15 @@
   --text-title--line-height: 1.5rem;
   --text-display: 1.75rem; /* 28px: the signed-out headline */
   --text-display--line-height: 2.125rem;
+  /* Three single-use roles, tokens all the same so no size in the code is a
+     bare number: the smallest avatar's initials, the large button's label and
+     the wordmark. */
+  --text-micro: 0.625rem; /* 10px: initials in a 20px avatar */
+  --text-micro--line-height: 0.75rem;
+  --text-action: 0.9375rem; /* 15px: the xl button label */
+  --text-action--line-height: 1.25rem;
+  --text-wordmark: 1.25rem; /* 20px: "Spokane Tech Jobs", on two lines */
+  --text-wordmark--line-height: 1.05;
 
   /* A card here is a hairline plus one pixel of lift. The map supplies all the
      depth this screen needs; a drop shadow on every row would fight it. */
@@ -396,6 +405,16 @@
   .monogram {
     background: oklch(0.93 0.045 var(--mono-h));
     color: oklch(0.42 0.11 var(--mono-h));
+  }
+
+  /* A place's mark is its kind's icon, not initials, so it is a graphic held
+     to 3:1 (WCAG 1.4.11) rather than text held to 4.5:1. It takes the step
+     the place palette was validated at, L 0.55 C 0.12: 3.65 to 4.09:1 on the
+     tile across the four kind hues. Company initials stay at 0.42 above,
+     where L 0.55 would drop them to about 4:1 and fail AA for text. Dark mode
+     is the rule below, which wins on order. */
+  .monogram[data-place] {
+    color: oklch(0.55 0.12 var(--mono-h));
   }
 
   [data-theme="dark"] .monogram {

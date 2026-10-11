@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-11T17:45:10.920Z",
+  "generated": "2026-10-11T23:17:08.235Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "jobs": [
     {
@@ -747,7 +747,7 @@
       "pay_low": "17.13",
       "pay_high": "44.23",
       "hourly": true,
-      "summary": "Internship with Itron's Information Security team applying AI, automation and security engineering practice — part-time in the academic year, full-time in summer 2027. Not remote; Liberty Lake preferred.",
+      "summary": "Internship with Itron's Information Security team applying AI, automation and security engineering practice, part-time in the academic year, full-time in summer 2027. Not remote; Liberty Lake preferred.",
       "posted_at": "2026-09-29T00:00:00.000Z",
       "expires_at": "2027-01-07T07:36:01.063Z",
       "apply_url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Artificial-Intelligence_JR102924",
@@ -1198,7 +1198,7 @@
     },
     {
       "id": "37b9ef5d-ff21-4de6-8c89-8313837b9ef5",
-      "title": "Lead Software Engineer — R&D Productivity Tools",
+      "title": "Lead Software Engineer: R&D Productivity Tools",
       "discipline": "Engineering",
       "level": "Lead",
       "employment": "Full-time",

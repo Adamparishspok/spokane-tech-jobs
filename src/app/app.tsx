@@ -11,7 +11,7 @@ import {
   Users,
 } from "lucide-react";
 import { MOTION, PageSwap } from "@kit/lib/motion";
-import { motion } from "motion/react";
+import { m } from "motion/react";
 import {
   lazy,
   Suspense,
@@ -889,7 +889,7 @@ function Root() {
                       phone's sheet. */}
                   <AnimatePresence>
                     {selected && (
-                      <motion.div
+                      <m.div
                         key="detail"
                         ref={detailRef}
                         className="flex shrink-0"
@@ -914,7 +914,7 @@ function Root() {
                         >
                           {detailBody}
                         </DetailPanel>
-                      </motion.div>
+                      </m.div>
                     )}
                   </AnimatePresence>
                 </div>

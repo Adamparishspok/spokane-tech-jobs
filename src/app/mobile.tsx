@@ -25,7 +25,7 @@ import {
 import {
   animate,
   AnimatePresence,
-  motion,
+  m,
   useDragControls,
   useMotionValue,
   useReducedMotion,
@@ -247,7 +247,7 @@ export function ListSheet({
   }, [snap, vh, reduce]);
 
   return (
-    <motion.section
+    <m.section
       aria-label="Results"
       className="glass fixed inset-x-0 top-0 z-20 flex flex-col glass-sheet overflow-hidden rounded-t-panel border-t"
       style={{ y, height }}
@@ -292,7 +292,7 @@ export function ListSheet({
       <div className="flex min-h-0 flex-1 flex-col" inert={snap === "peek"}>
         {children}
       </div>
-    </motion.section>
+    </m.section>
   );
 }
 
@@ -344,9 +344,36 @@ const FOCUSABLE =
 const OPEN_SHEETS: HTMLElement[] = [];
 
 /**
+ * Make everything outside `sheet` inert: each sibling of the sheet and of
+ * every ancestor up to <body>. A trap on Tab alone leaves the page behind
+ * reachable by a screen reader's virtual cursor and by a tap that lands
+ * beside the sheet; `inert` takes it out of all three. Returns the undo,
+ * which touches only the elements this call changed, so a filter sheet
+ * opened over a detail sheet hands the page back to that sheet on close.
+ */
+function inertOutside(sheet: HTMLElement): () => void {
+  const changed: HTMLElement[] = [];
+  for (
+    let el: HTMLElement | null = sheet;
+    el && el !== document.body;
+    el = el.parentElement
+  ) {
+    for (const sib of Array.from(el.parentElement?.children ?? [])) {
+      if (sib === el || !(sib instanceof HTMLElement) || sib.inert) continue;
+      if (sib.tagName === "SCRIPT" || sib.tagName === "STYLE") continue;
+      sib.inert = true;
+      changed.push(sib);
+    }
+  }
+  return () => {
+    for (const el of changed) el.inert = false;
+  };
+}
+
+/**
  * What makes a sheet a dialog rather than a panel that says it is one: focus
- * moves in when it opens, Tab stays inside it, Escape closes it, and focus goes
- * back to whatever opened it when it closes. The sheets animate with motion,
+ * moves in when it opens, the page behind goes inert, Tab stays inside it,
+ * Escape closes it, and focus goes back to whatever opened it when it closes. The sheets animate with motion,
  * so this is done here rather than through Radix Dialog's own mount timing.
  */
 function useSheetFocus(
@@ -363,6 +390,7 @@ function useSheetFocus(
       document.activeElement instanceof HTMLElement
         ? document.activeElement
         : null;
+    const release = inertOutside(sheet);
     sheet.focus({ preventScroll: true });
     OPEN_SHEETS.push(sheet);
 
@@ -403,6 +431,9 @@ function useSheetFocus(
     return () => {
       document.removeEventListener("keydown", onKey, true);
       OPEN_SHEETS.splice(OPEN_SHEETS.indexOf(sheet), 1);
+      /* Before the focus move: the opener is behind the sheet, so it is
+         inert until this runs. */
+      release();
       if (opener?.isConnected) opener.focus({ preventScroll: true });
     };
   }, [ref]);
@@ -428,7 +459,7 @@ export function DetailSheet({
   const reduce = useReducedMotion();
   useSheetFocus(ref, onClose);
   return (
-    <motion.section
+    <m.section
       ref={ref}
       role="dialog"
       aria-modal="true"
@@ -477,7 +508,7 @@ export function DetailSheet({
       >
         {children}
       </div>
-    </motion.section>
+    </m.section>
   );
 }
 
@@ -545,7 +576,7 @@ function FilterSheetBody({
   useSheetFocus(ref, onClose);
 
   return (
-    <motion.div
+    <m.div
       ref={ref}
       role="dialog"
       aria-modal="true"
@@ -690,7 +721,7 @@ function FilterSheetBody({
           Show <span className="num">{count}</span> {plural(noun, count)}
         </Button>
       </footer>
-    </motion.div>
+    </m.div>
   );
 }
 

@@ -1,7 +1,8 @@
 import {
   AnimatePresence,
+  LazyMotion,
   MotionConfig,
-  motion,
+  m,
   useReducedMotion,
   type Variants,
 } from "motion/react";
@@ -21,14 +22,28 @@ export const MOTION = {
   travel: 6,
 } as const;
 
+/* The animation features, fetched as their own chunk after first paint.
+   `domMax` rather than `domAnimation`: the tab underline and the segmented
+   thumb are shared layout animations, and the phone sheets drag. */
+const loadFeatures = () => import("./motion-features").then((r) => r.default);
+
 /**
  * Wrap the app once. The CSS override in base.css only reaches CSS
  * transitions and keyframes; every motion/react spring and layout animation
  * (sheets, the tab underline, the segmented thumb, PageSwap) reads this
  * instead and drops transforms when the OS asks for reduced motion.
+ *
+ * It is also the LazyMotion boundary. Everything animates through the slim
+ * `m.*` components, which carry no features of their own, so the main chunk
+ * does not ship the full `motion` component. `strict` makes a stray
+ * `motion.div` throw in development instead of quietly undoing that.
  */
 export function MotionRoot({ children }: { children: ReactNode }) {
-  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
+  return (
+    <LazyMotion features={loadFeatures} strict>
+      <MotionConfig reducedMotion="user">{children}</MotionConfig>
+    </LazyMotion>
+  );
 }
 
 /** True when the visitor asked for reduced motion. For the animations motion
@@ -60,9 +75,9 @@ const swapReduced: Variants = {
 };
 
 const tags = {
-  div: motion.div,
-  section: motion.section,
-  main: motion.main,
+  div: m.div,
+  section: m.section,
+  main: m.main,
 } as const;
 
 /**
@@ -110,8 +125,8 @@ export function PageSwap({
 const STAGGER_STEP = 0.03;
 const STAGGER_CAP = 12;
 
-const listTags = { div: motion.div, ul: motion.ul, ol: motion.ol } as const;
-const itemTags = { div: motion.div, li: motion.li } as const;
+const listTags = { div: m.div, ul: m.ul, ol: m.ol } as const;
+const itemTags = { div: m.div, li: m.li } as const;
 
 const item: Variants = {
   initial: { opacity: 0, y: MOTION.travel },

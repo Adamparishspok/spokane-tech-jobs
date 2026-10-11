@@ -1,5 +1,5 @@
 import * as TabsPrimitive from "@radix-ui/react-tabs";
-import { motion, useReducedMotion } from "motion/react";
+import { m, useReducedMotion } from "motion/react";
 import { createContext, useContext, useId, type ComponentProps } from "react";
 import { cn } from "../lib/cn";
 
@@ -69,7 +69,7 @@ export function TabsTrigger({
     >
       {children}
       {controlled && active && (
-        <motion.span
+        <m.span
           layoutId={ctx.layoutId}
           transition={
             reduce

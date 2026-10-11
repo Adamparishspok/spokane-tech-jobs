@@ -32,7 +32,7 @@ const button = cva(
            second app landed rather than overridden per call site — a size is
            the kit's job, and every app that wants a taller button wants the
            same icon and label sizes with it. */
-        xl: "h-12 px-5 text-[0.9375rem] [&_svg]:size-[1.125rem]",
+        xl: "h-12 px-5 text-action [&_svg]:size-[1.125rem]",
         "icon-xl": "size-12 [&_svg]:size-[1.125rem]",
         icon: "size-9 [&_svg]:size-4",
         "icon-sm": "size-7 [&_svg]:size-3.5",

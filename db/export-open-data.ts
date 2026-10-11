@@ -20,6 +20,7 @@
  */
 import { mkdirSync, writeFileSync, rmSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
+import { dashless } from "../api/_lib/text";
 
 const url = process.env.DATABASE_URL;
 if (!url) {
@@ -64,13 +65,16 @@ const jobs = (await sql`
 `) as Row[];
 
 /* The owner's house rule is no em dashes in anything a reader sees, and the
-   sourced descriptions in the database still carry some. Prose from the rows
-   goes through this on its way into a page; the facts are untouched, only
-   the punctuation between clauses changes. */
-const plain = (v: unknown) =>
-  String(v ?? "")
-    .replace(/\s*—\s*/g, ", ")
-    .replace(/, ([.,;:])/g, "$1");
+   sourced rows still carry some. Prose from the rows goes through this on its
+   way into a page; the facts are untouched, only the punctuation between
+   clauses changes. Titles are fixed once, below, so every output (the pages,
+   their JSON-LD, jobs.json and llms.txt) shows the same one. */
+const plain = (v: unknown) => dashless(String(v ?? ""), ", ");
+
+for (const j of jobs) {
+  j.title = dashless(String(j.title));
+  if (j.summary !== null) j.summary = plain(j.summary);
+}
 
 const esc = (v: unknown) =>
   plain(v)
@@ -113,9 +117,9 @@ const page = (
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="${OG_IMAGE}" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif&display=swap" />
+    <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
     <!-- The same stylesheet as terms, privacy and 404, so the colours are the
          app's tokens in both themes rather than a third copy in raw hex. Only
          what those pages do not already style is added here. -->

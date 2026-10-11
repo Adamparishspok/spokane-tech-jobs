@@ -1,8 +1,8 @@
 import { cn } from "@kit/lib/cn";
-import { Button, Segmented } from "@kit/ui";
+import { Badge, Button, Segmented } from "@kit/ui";
 import { Building2, MapPin, MapPinOff, Plus, Users } from "lucide-react";
 import { MOTION, PageSwap, useReducedMotionPref } from "@kit/lib/motion";
-import { motion, type Variants } from "motion/react";
+import { m, type Variants } from "motion/react";
 import { memo, useEffect, useRef, useSyncExternalStore } from "react";
 import {
   districtLabel,
@@ -28,7 +28,7 @@ import {
 } from "../ecosystem";
 import { Monogram, logoFor, orgLogoFor } from "../design/brand";
 import { newsDate, type NewsStory } from "../news";
-import { FirstDay, NoResults, Panel, PanelHeader, Tag } from "./chrome";
+import { FirstDay, NoResults, Panel, PanelHeader } from "./chrome";
 import {
   EMPTY_QUERY,
   FilterBar,
@@ -239,7 +239,7 @@ export function BrowsePanel({
            overlay, so it fades to whatever is behind the glass in either
            theme instead of painting a lighter band over it. */
         <div className="relative flex min-h-0 flex-1 flex-col">
-          <motion.ul
+          <m.ul
             initial="hidden"
             animate="show"
             aria-label={copy.title}
@@ -326,7 +326,7 @@ export function BrowsePanel({
                   onSelect={onSelect}
                 />
               ))}
-          </motion.ul>
+          </m.ul>
         </div>
       )}
     </PageSwap>
@@ -482,7 +482,7 @@ function Row({
   }, [hovered, reduced]);
 
   return (
-    <motion.li
+    <m.li
       ref={el}
       variants={ROW}
       custom={index}
@@ -521,7 +521,7 @@ function Row({
         )}
         {children}
       </button>
-    </motion.li>
+    </m.li>
   );
 }
 
@@ -614,11 +614,11 @@ const JobRow = memo(function JobRow({
         <div className="mt-1.5 flex flex-wrap items-center gap-1">
           {/* Pay is on the row, not behind a click. A job board that makes you
               open a listing to find out is wasting everybody's afternoon. */}
-          <Tag tone={job.payLow === null ? "neutral" : "brand"}>
+          <Badge variant={job.payLow === null ? "neutral" : "brand"}>
             {payRange(job)}
-          </Tag>
-          <Tag>{job.workplace}</Tag>
-          {job.employment !== "Full-time" && <Tag>{job.employment}</Tag>}
+          </Badge>
+          <Badge variant="neutral">{job.workplace}</Badge>
+          {job.employment !== "Full-time" && <Badge variant="neutral">{job.employment}</Badge>}
           <span className="num ml-auto text-meta text-ink-4">
             {postedLabel(job.posted)}
           </span>
@@ -646,7 +646,7 @@ const PersonRow = memo(function PersonRow({
           </h3>
           {person.openTo && (
             <span className="ml-auto shrink-0">
-              <Tag tone="hiring">Open</Tag>
+              <Badge variant="hiring">Open</Badge>
             </span>
           )}
         </div>
@@ -727,7 +727,7 @@ const NewsRow = memo(function NewsRow({
             {company.name}
           </h3>
           <span className="ml-auto shrink-0">
-            <Tag>{latest.kind}</Tag>
+            <Badge variant="neutral">{latest.kind}</Badge>
           </span>
         </div>
         <p className="line-clamp-2 text-secondary leading-snug text-ink-2">
@@ -770,7 +770,7 @@ const OrgRow = memo(function OrgRow({
             {org.name}
           </h3>
           <span className="ml-auto shrink-0">
-            <Tag>{org.kind}</Tag>
+            <Badge variant="neutral">{org.kind}</Badge>
           </span>
         </div>
         <p className="truncate text-secondary text-ink-3">{org.what}</p>
@@ -803,9 +803,9 @@ const PastRow = memo(function PastRow({
             {past.name}
           </h3>
           <span className="ml-auto shrink-0">
-            <Tag tone={past.kind === "exited" ? "brand" : "neutral"}>
+            <Badge variant="neutral">
               {PAST_KIND_LABEL[past.kind]}
-            </Tag>
+            </Badge>
           </span>
         </div>
         <p className="truncate text-secondary text-ink-3">{past.what}</p>

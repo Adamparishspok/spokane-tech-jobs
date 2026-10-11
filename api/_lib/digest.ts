@@ -13,6 +13,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { NeonQueryFunction } from "@neondatabase/serverless";
+import { dashless } from "./text.js";
 
 /**
  * Same invite as DISCORD_INVITE in src/app/chrome.tsx. Duplicated because the
@@ -202,7 +203,7 @@ export async function loadDigest(
     from,
     to,
     jobs: jobs.map((j) => ({
-      title: String(j.title),
+      title: dashless(String(j.title)),
       company: String(j.company),
       companyId: String(j.company_id),
       payLow: j.pay_low === null ? null : Number(j.pay_low),
@@ -212,7 +213,10 @@ export async function loadDigest(
       applyUrl: (j.apply_url as string | null) ?? null,
     })),
     news,
-    companies,
+    companies: companies.map((c) => ({
+      ...c,
+      tagline: dashless(c.tagline, ", "),
+    })),
   };
 }
 

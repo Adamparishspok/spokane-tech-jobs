@@ -1,5 +1,5 @@
 import * as ToggleGroupPrimitive from "@radix-ui/react-toggle-group";
-import { motion, useReducedMotion } from "motion/react";
+import { m, useReducedMotion } from "motion/react";
 import { useId } from "react";
 import { cn } from "../lib/cn";
 
@@ -59,7 +59,7 @@ export function Segmented<T extends string>({
             )}
           >
             {on && (
-              <motion.span
+              <m.span
                 layoutId={layoutId}
                 transition={
                   reduce

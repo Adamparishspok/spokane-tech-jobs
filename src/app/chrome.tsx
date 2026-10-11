@@ -1,7 +1,6 @@
 import { cn } from "@kit/lib/cn";
 import { useTheme } from "@kit/lib/theme";
 import {
-  Badge,
   Button,
   Menu,
   MenuContent,
@@ -368,18 +367,6 @@ export function Fact({
   );
 }
 
-/** A tag on a record. The kit's Badge, under the name the app's call sites
-    already use. `brand` is for posted pay alone; see Badge. */
-export function Tag({
-  children,
-  tone = "neutral",
-}: {
-  children: ReactNode;
-  tone?: "neutral" | "hiring" | "brand";
-}) {
-  return <Badge variant={tone}>{children}</Badge>;
-}
-
 /**
  * What a filtered list shows when it matches nothing.
  *
@@ -481,14 +468,39 @@ function Blank({
   action: React.ReactNode;
 }) {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center gap-3 px-8 py-16 text-center">
-      {/* The same dashed mark as an empty list inside a record: a shape
-          where the things would be, not a decoration. */}
-      <div
-        className="grid size-10 place-items-center rounded-full border border-dashed border-line-3 text-ink-3"
-        aria-hidden
-      >
-        <Icon className="size-4" />
+    /* About three list rows tall rather than the whole panel, so the block
+       is the size of what it stands in for and clearing a filter does not
+       jump the layout. */
+    <div className="flex min-h-64 flex-col items-center justify-center gap-3 px-8 py-8 text-center">
+      {/* A dashed pin over a contour line: a place where the things would
+          be on the map, drawn in the map's own ink. The tab's icon sits in
+          the pin's head so the mark still says which list is empty. */}
+      <div className="relative h-14 w-16" aria-hidden>
+        <svg
+          viewBox="0 0 64 56"
+          className="absolute inset-0 size-full"
+          fill="none"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path
+            d="M2 49c9-5 15 4 25 0s14-6 22-2 9 3 13 1"
+            className="stroke-map-ink"
+            strokeWidth="1.25"
+          />
+          <path
+            d="M8 54c8-3 13 2 21-1s13-4 20-1"
+            className="stroke-map-ink opacity-50"
+            strokeWidth="1"
+          />
+          <path
+            d="M32 46c-6-8-14-14-14-24a14 14 0 0 1 28 0c0 10-8 16-14 24Z"
+            className="fill-panel stroke-line-3"
+            strokeWidth="1.25"
+            strokeDasharray="3 2.5"
+          />
+        </svg>
+        <Icon className="absolute left-1/2 top-[22px] size-4 -translate-x-1/2 -translate-y-1/2 text-ink-3" />
       </div>
       <p className="text-sm font-medium text-ink">{title}</p>
       <p className="max-w-60 text-secondary leading-relaxed text-ink-3">

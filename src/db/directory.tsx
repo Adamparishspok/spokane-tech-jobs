@@ -21,6 +21,7 @@ import {
   type Stage,
   type Workplace,
 } from "../domain";
+import { dashless } from "../../api/_lib/text";
 import type { DistrictId } from "../map/spokane";
 import { db, explain, hasBackend } from "./client";
 
@@ -117,8 +118,8 @@ const toCompany = (row: CompanyRow): Company => ({
   id: row.id,
   name: row.name,
   hue: row.hue,
-  tagline: row.tagline,
-  about: row.about,
+  tagline: dashless(row.tagline, ", "),
+  about: dashless(row.about, ", "),
   /* The join is the display name; the foreign key is the slug. If the embed
      came back empty the row is still usable, so it falls back rather than
      dropping a company off the map over a label. */
@@ -143,7 +144,9 @@ const toCompany = (row: CompanyRow): Company => ({
 const toJob = (row: JobRow): Job => ({
   id: row.id,
   companyId: row.company_id,
-  title: row.title,
+  /* Sourced text keeps its own words; dashless only swaps the em dashes the
+     house style leaves out of anything a reader sees. */
+  title: dashless(row.title),
   discipline: row.discipline,
   level: row.level,
   employment: row.employment,
@@ -159,9 +162,9 @@ const toJob = (row: JobRow): Job => ({
   postedAt: row.posted_at,
   expiresAt: row.expires_at,
   postedBy: row.posted_by,
-  summary: row.summary,
-  responsibilities: row.responsibilities,
-  requirements: row.requirements,
+  summary: dashless(row.summary, ", "),
+  responsibilities: row.responsibilities.map((r) => dashless(r, ", ")),
+  requirements: row.requirements.map((r) => dashless(r, ", ")),
   applyUrl: row.apply_url,
 });
 
