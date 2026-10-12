@@ -131,3 +131,10 @@ for (const statement of all) {
 }
 
 console.log(`ok — ${done} statements applied`);
+
+/* The Data API caches the schema. A column added here is invisible to it until
+   it reloads, and an insert naming that column fails in the browser with
+   "column … does not exist" while every check from a server connection says
+   the column is there. */
+await sql`notify pgrst, 'reload schema'`;
+console.log("schema cache reload sent");
