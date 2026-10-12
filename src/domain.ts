@@ -158,6 +158,8 @@ export type Person = {
   id: string;
   /** Set once a real account claims this row. Null for a seeded person. */
   userId?: string | null;
+  /** The community figure this account is, once a claim on one is approved. */
+  figureId?: string | null;
   name: string;
   hue: number;
   role: string;

@@ -23,15 +23,16 @@ if (id) {
   console.log(row.result);
 } else {
   const rows = await sql`
-    select c.id, p.name, c.email, u.email as account, c.note, c.created_at
+    select c.id, coalesce(p.name, c.name) as name, c.figure_id, c.email,
+      u.email as account, c.note, c.created_at
     from person_claims c
-    join people p on p.id = c.person_id
+    left join people p on p.id = c.person_id
     left join neon_auth."user" u on u.id::text = c.user_id
     where c.status = 'pending'
     order by c.created_at`;
   if (rows.length === 0) console.log("No pending profile claims.");
   for (const r of rows)
     console.log(
-      `${r.id}  ${r.name}\n  contact ${r.email} · account ${r.account ?? "?"}\n  ${r.note || "(no note)"}\n`,
+      `${r.id}  ${r.name}${r.figure_id ? ` (figure ${r.figure_id})` : ""}\n  contact ${r.email} · account ${r.account ?? "?"}\n  ${r.note || "(no note)"}\n`,
     );
 }

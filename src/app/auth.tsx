@@ -8,14 +8,16 @@ import {
   FieldRow,
   Input,
 } from "@kit/ui";
-import { Check, Circle, RefreshCw, TriangleAlert } from "lucide-react";
+import { Check, Circle, RefreshCw, ShieldCheck, TriangleAlert } from "lucide-react";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { hasAuth, signInWithEmail, signUpWithEmail } from "../db/auth";
 import { explain } from "../db/client";
 import { useDirectory } from "../db/directory";
-import { Wordmark } from "../design/brand";
+import { Monogram, Wordmark } from "../design/brand";
+import { hueFor } from "../domain";
 import { Basemap } from "../map/basemap";
 import { HOME } from "../map/spokane";
+import { profileMatches, type ProfileMatch } from "./matches";
 
 /**
  * Signing in, and the one screen that means the product is broken.
@@ -40,11 +42,18 @@ import { HOME } from "../map/spokane";
 export function AuthDialog({
   open,
   onOpenChange,
+  onClaim,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  /** Opens a matched profile or figure, where its claim lives. */
+  onClaim: (match: ProfileMatch) => void;
 }) {
-  const [screen, setScreen] = useState<"signin" | "signup">("signin");
+  const [screen, setScreen] = useState<"signin" | "signup" | "match">(
+    "signin",
+  );
+  const [name, setName] = useState("");
+  const [matches, setMatches] = useState<ProfileMatch[]>([]);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
@@ -54,7 +63,7 @@ export function AuthDialog({
      before it, nobody is told off for a field they have not finished. */
   const [tried, setTried] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
-  const { companies, jobs, refresh } = useDirectory();
+  const { companies, jobs, people, profileOfFigure, refresh } = useDirectory();
 
   /* The rules Better Auth enforces, shown as they are met rather than ticked
      green over an empty field — which is what the prototype's comps drew. */
@@ -63,6 +72,8 @@ export function AuthDialog({
     { label: "A number", ok: /\d/.test(password) },
     { label: "A letter", ok: /[a-zA-Z]/.test(password) },
   ];
+  const nameError =
+    screen === "signup" && !name.trim() ? "Enter your name." : null;
   const emailError = email.includes("@")
     ? null
     : email
@@ -76,11 +87,12 @@ export function AuthDialog({
       : rules.every((r) => r.ok)
         ? null
         : "The password does not meet the rules below yet.";
-  const ready = !emailError && !passwordError;
+  const ready = !nameError && !emailError && !passwordError;
+  const showNameError = tried && nameError;
   const showEmailError = tried && emailError;
   const showPasswordError = tried && passwordError;
 
-  const switchTo = (next: "signin" | "signup") => {
+  const switchTo = (next: "signin" | "signup" | "match") => {
     setScreen(next);
     setError(null);
     setTried(false);
@@ -97,7 +109,9 @@ export function AuthDialog({
     if (!ready) {
       setTried(true);
       document
-        .getElementById(emailError ? "auth-email" : "auth-password")
+        .getElementById(
+          nameError ? "auth-name" : emailError ? "auth-email" : "auth-password",
+        )
         ?.focus();
       return;
     }
@@ -105,15 +119,33 @@ export function AuthDialog({
     setError(null);
     try {
       if (screen === "signin") await signInWithEmail({ email, password });
-      else await signUpWithEmail({ email, password });
+      else await signUpWithEmail({ email, password, name: name.trim() });
       setPassword("");
       /* The session changed, so what the directory is allowed to return
          changed with it — a signed-in reader can see their own pending
          submissions. */
       refresh();
+      /* A new account whose name is already in the directory is usually the
+         person that entry describes. Ask before they make a second one. */
+      const found =
+        screen === "signup"
+          ? profileMatches(name, people, profileOfFigure)
+          : [];
+      if (found.length > 0) {
+        setMatches(found);
+        switchTo("match");
+        return;
+      }
       onOpenChange(false);
     } catch (err) {
-      setError(explain(err));
+      /* An address that already has an account is the person signing up
+         twice, not an error to read out: point them at the other screen. */
+      const code = (err as { code?: string } | null)?.code ?? "";
+      setError(
+        screen === "signup" && /ALREADY_EXISTS/.test(code)
+          ? "There's already an account with that email. Sign in instead."
+          : explain(err),
+      );
     } finally {
       setBusy(false);
     }
@@ -138,6 +170,36 @@ export function AuthDialog({
     );
   }
 
+  if (screen === "match")
+    return (
+      <Dialog
+        open={open}
+        onOpenChange={(next) => {
+          if (!next) setScreen("signin");
+          onOpenChange(next);
+        }}
+      >
+        <DialogContent className="max-w-[24rem] p-6">
+          <Wordmark />
+          <PageSwap swapKey={screen} className="grid gap-4">
+            <MatchScreen
+              heading={heading}
+              matches={matches}
+              onClaim={(match) => {
+                setScreen("signin");
+                onOpenChange(false);
+                onClaim(match);
+              }}
+              onSkip={() => {
+                setScreen("signin");
+                onOpenChange(false);
+              }}
+            />
+          </PageSwap>
+        </DialogContent>
+      </Dialog>
+    );
+
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-[24rem] p-6">
@@ -161,6 +223,32 @@ export function AuthDialog({
           </DialogDescription>
 
           <form className="mt-5 grid gap-3" onSubmit={submit} noValidate>
+            {/* Only a name, an email and a password. A business is its own
+                form, for whoever came to add one. */}
+            {screen === "signup" && (
+              <FieldRow label="Your name" htmlFor="auth-name">
+                <Input
+                  id="auth-name"
+                  autoComplete="name"
+                  required
+                  aria-invalid={showNameError ? true : undefined}
+                  aria-describedby={
+                    showNameError ? "auth-name-error" : undefined
+                  }
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="First and last"
+                />
+                {showNameError && (
+                  <p
+                    id="auth-name-error"
+                    className="text-secondary text-danger"
+                  >
+                    {nameError}
+                  </p>
+                )}
+              </FieldRow>
+            )}
             <FieldRow label="Email" htmlFor="auth-email">
               <Input
                 id="auth-email"
@@ -315,6 +403,80 @@ export function AuthDialog({
         </PageSwap>
       </DialogContent>
     </Dialog>
+  );
+}
+
+/**
+ * After sign-up, when the name is already in the directory.
+ *
+ * An entry nobody holds gets "Yes, this is me", which opens it where its claim
+ * lives: an address match takes it over on the spot, anything else goes to a
+ * person to check. An entry somebody already holds is said to be held, so the
+ * person can tell a namesake from a second account of their own.
+ */
+function MatchScreen({
+  heading,
+  matches,
+  onClaim,
+  onSkip,
+}: {
+  heading: React.RefObject<HTMLHeadingElement | null>;
+  matches: ProfileMatch[];
+  onClaim: (match: ProfileMatch) => void;
+  onSkip: () => void;
+}) {
+  const open = matches.filter((m) => !m.claimed);
+  return (
+    <>
+      <DialogTitle asChild>
+        <h2
+          ref={heading}
+          tabIndex={-1}
+          className="mt-4 font-display text-display text-ink outline-none"
+        >
+          {open.length > 0 ? "We think this might be you" : "That name is taken"}
+        </h2>
+      </DialogTitle>
+      <DialogDescription className="mt-1 text-secondary text-ink-3">
+        {open.length > 0
+          ? "Your account is ready. The directory already has an entry under your name. Claim it rather than starting a second one."
+          : "Your account is ready. Somebody has already claimed the entry under this name. If that was you on another account, sign in with that one instead."}
+      </DialogDescription>
+      <ul className="mt-4 grid gap-2">
+        {matches.map((m) => {
+          const name = m.kind === "figure" ? m.name : m.person.name;
+          const role = m.kind === "figure" ? m.role : m.person.role;
+          return (
+            <li
+              key={m.kind === "figure" ? `f-${m.id}` : m.person.id}
+              className="flex items-center gap-3 rounded-card border border-line-2 px-3 py-2.5"
+            >
+              <Monogram
+                name={name}
+                hue={m.kind === "figure" ? hueFor(name) : m.person.hue}
+                round
+                className="size-9"
+              />
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-sm font-semibold text-ink">{name}</p>
+                <p className="truncate text-secondary text-ink-3">
+                  {m.claimed ? "Already claimed" : role}
+                </p>
+              </div>
+              {!m.claimed && (
+                <Button size="sm" variant="accent" onClick={() => onClaim(m)}>
+                  <ShieldCheck />
+                  This is me
+                </Button>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+      <Button block className="mt-2" onClick={onSkip}>
+        {open.length > 0 ? "No, that's somebody else" : "Continue"}
+      </Button>
+    </>
   );
 }
 

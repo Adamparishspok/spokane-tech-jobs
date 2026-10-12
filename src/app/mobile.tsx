@@ -107,6 +107,13 @@ export function MobileTopBar({
       className="pointer-events-none absolute inset-x-0 top-0 z-30"
       style={{ paddingTop: "env(safe-area-inset-top)" }}
     >
+      {/* A wash of the ground colour behind the controls, so pins and street
+          labels do not show through the gaps between them. A gradient, so
+          the map still reads as running under the bar. */}
+      <div
+        className="absolute inset-x-0 top-0 -z-10 h-[calc(100%+1.5rem)] bg-gradient-to-b from-ground/85 via-ground/50 to-transparent"
+        aria-hidden
+      />
       <div className="pointer-events-auto flex items-center gap-2 px-3 pt-3">
         {/* 16px text: anything smaller and iOS zooms the page on focus. */}
         <label className="glass flex h-12 min-w-0 flex-1 items-center gap-2 rounded-full border px-4 shadow-[var(--shadow-card)] has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand">
@@ -213,11 +220,14 @@ export function ListSheet({
   snap,
   onSnap,
   title,
+  action,
   children,
 }: {
   snap: Snap;
   onSnap: (snap: Snap) => void;
   title: ReactNode;
+  /** The section's Add, the same one the desktop panel's header has. */
+  action?: ReactNode;
   children: ReactNode;
 }) {
   const [vh, setVh] = useState(() => window.innerHeight);
@@ -279,14 +289,20 @@ export function ListSheet({
           className="mx-auto h-1.5 w-10 rounded-full bg-line-3"
           aria-hidden
         />
-        <button
-          type="button"
-          onClick={() => onSnap(snap === "peek" ? "half" : "peek")}
-          aria-expanded={snap !== "peek"}
-          className="mt-1 block min-h-11 w-full text-center text-sm font-semibold text-ink"
-        >
-          {title}
-        </button>
+        <div className="mt-1.5 flex items-center gap-2 pl-1">
+          {/* The count is also the toggle: tapping it raises or lowers the
+              sheet, the same as the handle. */}
+          <button
+            type="button"
+            onClick={() => onSnap(snap === "peek" ? "half" : "peek")}
+            aria-expanded={snap !== "peek"}
+            className="min-h-11 min-w-0 flex-1 truncate text-left text-base font-semibold text-ink"
+          >
+            {title}
+          </button>
+          {/* Not a drag start: a press on the button is a press. */}
+          <div onPointerDown={(e) => e.stopPropagation()}>{action}</div>
+        </div>
       </div>
       {/* Peeking, the rows sit below the screen's edge: keep Tab out of them. */}
       <div className="flex min-h-0 flex-1 flex-col" inert={snap === "peek"}>
@@ -297,7 +313,7 @@ export function ListSheet({
 }
 
 /** How much of the sheet shows when it is peeking: the handle and the count. */
-const PEEK = 92;
+const PEEK = 88;
 const SPRING = { type: "spring", stiffness: 420, damping: 42 } as const;
 const INSTANT = { duration: 0 } as const;
 /** Reduced motion: sheets fade in place rather than travel. */
@@ -312,6 +328,9 @@ export function MapListToggle({
   onSnap: (snap: Snap) => void;
 }) {
   const showingList = snap === "full";
+  /* Half way, the map and the list are both on screen already, and the
+     pill would sit on top of the rows. */
+  if (snap === "half") return null;
   return (
     <button
       type="button"
@@ -477,12 +496,15 @@ export function DetailSheet({
         if (info.offset.y > 120 || info.velocity.y > 600) onClose();
       }}
     >
-      <div className="shrink-0 touch-none pt-2.5">
+      {/* The handle sits in the same row as Back and Close rather than above
+          it, so the title starts right under the controls instead of two
+          rows down. */}
+      <div className="relative shrink-0 touch-none">
         <div
-          className="mx-auto h-1.5 w-10 rounded-full bg-line-3"
+          className="absolute top-2 left-1/2 h-1.5 w-10 -translate-x-1/2 rounded-full bg-line-3"
           aria-hidden
         />
-        <div className="flex items-center gap-1 px-2 py-1">
+        <div className="flex items-center gap-1 px-2 pt-2">
           {onBack && (
             <Button variant="ghost" className="h-11 px-3" onClick={onBack}>
               <ChevronLeft />
@@ -813,11 +835,13 @@ export function MobileMenu({
   viewer,
   onSignIn,
   onAccount,
+  onAdmin,
   onSignOut,
 }: {
   viewer: Viewer | null;
   onSignIn: () => void;
   onAccount: () => void;
+  onAdmin?: () => void;
   onSignOut: () => void;
 }) {
   const { setTheme } = useTheme();
@@ -839,6 +863,9 @@ export function MobileMenu({
             <>
               <MenuLabel>{viewer.email}</MenuLabel>
               <MenuItem onSelect={onAccount}>Your profile</MenuItem>
+              {onAdmin && (
+                <MenuItem onSelect={onAdmin}>Review queue</MenuItem>
+              )}
               <MenuItem onSelect={onSignOut}>Sign out</MenuItem>
             </>
           ) : (

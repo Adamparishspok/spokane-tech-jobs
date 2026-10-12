@@ -13,7 +13,7 @@ import {
   Switch,
 } from "@kit/ui";
 import { MapPin } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   DISCIPLINES,
   EMPLOYMENTS,
@@ -36,10 +36,14 @@ import {
   postJob,
   requestClaim,
   saveProfile,
+  suggest,
+  type SuggestionKind,
 } from "../db/mutations";
 import { Basemap } from "../map/basemap";
 import { AREAS, DISTRICTS, type DistrictId } from "../map/spokane";
 import { Monogram } from "../design/brand";
+import type { Tab } from "./browse";
+import { profileMatches, type ProfileMatch } from "./matches";
 
 /**
  * The two forms that put something into the directory, and the profile.
@@ -960,12 +964,15 @@ export function PostJob({
 export function EditProfile({
   open,
   onOpenChange,
+  onClaim,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  /** Opens a matched entry, where its claim lives. */
+  onClaim: (match: ProfileMatch) => void;
 }) {
   const viewer = useViewer();
-  const { companies, people } = useDirectory();
+  const { companies, people, profileOfFigure } = useDirectory();
   /* The row this account already owns, if it has one. Editing a profile and
      creating one are the same form — the difference is whether the fields
      arrive filled in. */
@@ -978,6 +985,13 @@ export function EditProfile({
     mine?.district ?? "downtown",
   );
   const { busy, error, run } = useSubmit(() => onOpenChange(false));
+  /* A new profile under a name the directory already has. Asked once, before
+     the save: claiming the entry beats a second one under the same name. */
+  const [dupes, setDupes] = useState<ProfileMatch[]>([]);
+  const held = useRef<FormData | null>(null);
+  useEffect(() => {
+    if (!open) setDupes([]);
+  }, [open]);
 
   /* The form is uncontrolled, so it reads its defaults once at mount. Keying
      the two switches to the loaded row is how they end up showing what is
@@ -989,11 +1003,24 @@ export function EditProfile({
     setDistrict(mine.district ?? "downtown");
   }, [mine]);
 
-  const submit = (data: FormData) => {
+  const submit = (data: FormData, separate = false) => {
     if (!viewer) return;
     const name = [str(data, "profile-first"), str(data, "profile-last")]
       .filter(Boolean)
       .join(" ");
+    if (!mine && !separate) {
+      const found = profileMatches(
+        name || viewer.name,
+        people,
+        profileOfFigure,
+        viewer.id,
+      ).filter((m) => !m.claimed);
+      if (found.length > 0) {
+        held.current = data;
+        setDupes(found);
+        return;
+      }
+    }
     run(() =>
       saveProfile(
         {
@@ -1046,6 +1073,53 @@ export function EditProfile({
       }
     >
       <div className="grid gap-4">
+        {dupes.length > 0 && (
+          <div
+            role="alert"
+            className="grid gap-2 rounded-card border border-brand/25 bg-brand-soft/40 p-3"
+          >
+            <p className="text-sm font-medium text-ink">
+              We think this might be you
+            </p>
+            <p className="text-secondary text-ink-3">
+              The directory already has an entry under this name. Claim it
+              rather than making a second one.
+            </p>
+            {dupes.map((m) => (
+              <div
+                key={m.kind === "figure" ? `f-${m.id}` : m.person.id}
+                className="flex items-center gap-2"
+              >
+                <span className="min-w-0 flex-1 truncate text-secondary text-ink-2">
+                  {m.kind === "figure" ? m.name : m.person.name}
+                  <span className="text-ink-3">
+                    {" "}
+                    · {m.kind === "figure" ? m.role : m.person.role}
+                  </span>
+                </span>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="accent"
+                  onClick={() => onClaim(m)}
+                >
+                  This is me
+                </Button>
+              </div>
+            ))}
+            <Button
+              type="button"
+              size="sm"
+              className="justify-self-start"
+              onClick={() => {
+                setDupes([]);
+                if (held.current) submit(held.current, true);
+              }}
+            >
+              That's somebody else, save mine
+            </Button>
+          </div>
+        )}
         <div className="flex items-center gap-3">
           <Monogram
             name={mine?.name ?? viewer.name}
@@ -1167,6 +1241,141 @@ export function EditProfile({
             </span>
           </span>
         </label>
+      </div>
+    </Sheetish>
+  );
+}
+
+const SUGGEST_KINDS: { value: SuggestionKind; label: string }[] = [
+  { value: "news", label: "A news story we don't have" },
+  { value: "feed", label: "A news feed we could read" },
+  { value: "community", label: "A group, event, space or investor" },
+  { value: "history", label: "An exit or a closure" },
+  { value: "other", label: "Something else" },
+];
+
+const SUGGEST_DEFAULT: Partial<Record<Tab, SuggestionKind>> = {
+  news: "news",
+  community: "community",
+  history: "history",
+};
+
+/**
+ * A tip for the tabs that are researched rather than submitted.
+ *
+ * News, Community and History are sourced by hand, so nothing here publishes.
+ * It leaves a row in `suggestions` for whoever does the research, which is
+ * the honest version of "Add" on a list nobody can add to directly.
+ */
+export function Suggest({
+  open,
+  onOpenChange,
+  tab,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  tab: Tab;
+}) {
+  const viewer = useViewer();
+  const [sent, setSent] = useState(false);
+  const { busy, error, run } = useSubmit(() => setSent(true));
+  useEffect(() => {
+    if (open) setSent(false);
+  }, [open]);
+
+  if (!viewer) return null;
+
+  const submit = (data: FormData) =>
+    run(() =>
+      suggest(
+        {
+          kind: (str(data, "suggest-kind") || "other") as SuggestionKind,
+          title: str(data, "suggest-title"),
+          url: str(data, "suggest-url"),
+          note: str(data, "suggest-note"),
+        },
+        viewer.id,
+      ),
+    );
+
+  return (
+    <Sheetish
+      open={open}
+      onOpenChange={onOpenChange}
+      title="Suggest something"
+      description="A story, a feed, a place or a piece of history we're missing. Someone reads every one and adds what checks out, with its source."
+      onSubmit={submit}
+      busy={busy}
+      error={error}
+      footer={
+        sent ? (
+          <>
+            <p role="status" className="text-secondary text-ok-2">
+              Thanks. It's in the queue.
+            </p>
+            <Button
+              type="button"
+              className="ml-auto"
+              onClick={() => onOpenChange(false)}
+            >
+              Done
+            </Button>
+          </>
+        ) : (
+          <div className="ml-auto flex gap-2">
+            <Button type="button" onClick={() => onOpenChange(false)}>
+              Cancel
+            </Button>
+            <Button type="submit" variant="accent" disabled={busy}>
+              {busy ? "Sending…" : "Send"}
+            </Button>
+          </div>
+        )
+      }
+    >
+      <div className="grid gap-4">
+        <FieldRow label="What is it?" htmlFor="suggest-kind">
+          <select
+            id="suggest-kind"
+            name="suggest-kind"
+            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            defaultValue={SUGGEST_DEFAULT[tab] ?? "other"}
+          >
+            {SUGGEST_KINDS.map((k) => (
+              <option key={k.value} value={k.value}>
+                {k.label}
+              </option>
+            ))}
+          </select>
+        </FieldRow>
+        <FieldRow label="Name or headline" htmlFor="suggest-title">
+          <Input
+            id="suggest-title"
+            name="suggest-title"
+            required
+            placeholder="Spokane Tech Meetup, or the story's headline"
+          />
+        </FieldRow>
+        <FieldRow
+          label="Link"
+          htmlFor="suggest-url"
+          hint="The story, the feed's URL, or the group's own page. A source is what gets it added."
+        >
+          <Input
+            id="suggest-url"
+            name="suggest-url"
+            type="url"
+            inputMode="url"
+            placeholder="https://"
+          />
+        </FieldRow>
+        <FieldRow
+          label="Anything else"
+          htmlFor="suggest-note"
+          hint="Optional."
+        >
+          <Textarea id="suggest-note" name="suggest-note" rows={3} />
+        </FieldRow>
       </div>
     </Sheetish>
   );

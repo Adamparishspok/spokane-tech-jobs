@@ -346,9 +346,72 @@ create policy person_claims_insert_own on person_claims
 
 grant select, insert on person_claims to authenticated;
 
--- Approval, for whoever reviews the queue. Not granted to the API roles. It
--- refuses an account that already holds a profile and a profile somebody else
--- took in the meantime, rather than overwriting either.
+-- Approval, for whoever reviews the queue: approve_person_claim(), defined
+-- with the figure links below.
+
+-- ------------------------------------------------------ figure links
+-- The community figures on the People tab are editorial (src/data), not rows,
+-- so a figure who signs up used to get a second, separate entry under the same
+-- name. `figure_id` says "this account is that figure": the People tab then
+-- shows the one entry, and the figure page carries the profile's own words.
+--
+-- Nobody sets it on themselves. A figure has no address on file to match, so
+-- linking one is always a request somebody checks by hand (person_claims with
+-- figure_id below), and people_guard keeps the column out of the client's
+-- reach on insert and update alike.
+
+alter table people add column if not exists figure_id text unique;
+
+create or replace function people_guard() returns trigger as $$
+begin
+  if current_user = 'authenticated' then
+    if tg_op = 'INSERT' then
+      new.figure_id := null;
+    else
+      new.figure_id := old.figure_id;
+    end if;
+  end if;
+  return new;
+end;
+$$ language plpgsql;
+
+drop trigger if exists people_guard on people;
+create trigger people_guard before insert or update on people
+  for each row execute function people_guard();
+
+-- A claim is for a listed profile or for a figure, never both.
+alter table person_claims alter column person_id drop not null;
+alter table person_claims add column if not exists figure_id text;
+-- The name the figure goes by, so an approval can make the profile row when
+-- the account has none yet. The figure itself lives in the app, not here.
+alter table person_claims add column if not exists name text not null default '';
+alter table person_claims drop constraint if exists person_claims_target;
+alter table person_claims add constraint person_claims_target
+  check ((person_id is null) <> (figure_id is null));
+create unique index if not exists person_claims_figure_user
+  on person_claims (figure_id, user_id) where figure_id is not null;
+
+drop policy if exists person_claims_insert_own on person_claims;
+create policy person_claims_insert_own on person_claims
+  for insert to authenticated
+  with check (
+    user_id = auth.user_id()
+    and status = 'pending'
+    and (
+      (person_id is not null and exists (
+        select 1 from people p
+        where p.id = person_claims.person_id and p.user_id is null
+      ))
+      or
+      (figure_id is not null and not exists (
+        select 1 from people p where p.figure_id = person_claims.figure_id
+      ))
+    )
+  );
+
+-- Approval, for a profile or a figure. A figure claim links the account's
+-- profile to the figure, making the profile first from the claimed name if
+-- the account has none.
 create or replace function approve_person_claim(claim uuid) returns text
 language plpgsql as $$
 declare
@@ -356,18 +419,162 @@ declare
 begin
   select * into c from person_claims where id = claim and status = 'pending';
   if not found then return 'no-pending-claim'; end if;
-  if exists (select 1 from people where user_id = c.user_id) then
-    return 'has-profile';
+
+  if c.figure_id is not null then
+    if exists (select 1 from people where figure_id = c.figure_id) then
+      return 'taken';
+    end if;
+    update people set figure_id = c.figure_id where user_id = c.user_id;
+    if not found then
+      insert into people (id, user_id, name, figure_id)
+        values ('u-' || c.user_id, c.user_id, c.name, c.figure_id);
+    end if;
+  else
+    if exists (select 1 from people where user_id = c.user_id) then
+      return 'has-profile';
+    end if;
+    update people set user_id = c.user_id
+      where id = c.person_id and user_id is null;
+    if not found then return 'taken'; end if;
   end if;
-  update people set user_id = c.user_id
-    where id = c.person_id and user_id is null;
-  if not found then return 'taken'; end if;
+
   update person_claims set status = 'published' where id = claim;
   return 'claimed';
 end;
 $$;
 
 revoke all on function approve_person_claim(uuid) from public;
+
+-- ------------------------------------------------------ suggestions
+-- The tabs that are researched rather than submitted (News, Community,
+-- History) still take tips: a story or a feed we should be reading, a place,
+-- a group, an exit. A tip is a row somebody reads, never a publish, so it
+-- needs nothing but an insert of your own.
+
+create table if not exists suggestions (
+  id         uuid primary key default gen_random_uuid(),
+  kind       text not null check (kind in ('news', 'feed', 'community', 'history', 'other')),
+  title      text not null default '',
+  url        text not null default '',
+  note       text not null default '',
+  user_id    text not null,
+  status     review_status not null default 'pending',
+  created_at timestamptz not null default now()
+);
+alter table suggestions enable row level security;
+
+drop policy if exists suggestions_insert_own on suggestions;
+create policy suggestions_insert_own on suggestions
+  for insert to authenticated
+  with check (user_id = auth.user_id() and status = 'pending');
+
+drop policy if exists suggestions_read_own on suggestions;
+create policy suggestions_read_own on suggestions
+  for select to authenticated
+  using (user_id = auth.user_id());
+
+grant select, insert on suggestions to authenticated;
+
+-- ------------------------------------------------------------ admins
+-- Who reviews the queues from inside the app. The table has RLS on, no
+-- policies and no grants: it is read only by the security-definer functions
+-- below, and rows are added by hand from a server connection.
+
+create table if not exists admins (
+  user_id  text primary key
+);
+alter table admins enable row level security;
+revoke all on admins from anonymous, authenticated;
+
+create or replace function am_admin() returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from admins where user_id = auth.user_id());
+$$;
+revoke all on function am_admin() from public;
+grant execute on function am_admin() to authenticated;
+
+-- Everything waiting on a person, as one JSON document: profile and figure
+-- claims, company claims and tips. Null for anybody who is not an admin.
+create or replace function admin_queue() returns json
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not am_admin() then return null; end if;
+  return json_build_object(
+    'person_claims', coalesce((
+      select json_agg(json_build_object(
+        'id', c.id, 'person_id', c.person_id, 'figure_id', c.figure_id,
+        'name', coalesce(p.name, c.name), 'email', c.email,
+        'account', u.email, 'account_name', u.name,
+        'has_profile', exists (select 1 from people x where x.user_id = c.user_id),
+        'note', c.note, 'created_at', c.created_at
+      ) order by c.created_at)
+      from person_claims c
+      left join people p on p.id = c.person_id
+      left join neon_auth."user" u on u.id::text = c.user_id
+      where c.status = 'pending'), '[]'),
+    'company_claims', coalesce((
+      select json_agg(json_build_object(
+        'id', c.id, 'company_id', c.company_id, 'name', co.name,
+        'email', c.work_email, 'account', u.email,
+        'note', c.note, 'created_at', c.created_at
+      ) order by c.created_at)
+      from claims c
+      join companies co on co.id = c.company_id
+      left join neon_auth."user" u on u.id::text = c.user_id
+      where c.status = 'pending'), '[]'),
+    'suggestions', coalesce((
+      select json_agg(json_build_object(
+        'id', s.id, 'kind', s.kind, 'title', s.title, 'url', s.url,
+        'note', s.note, 'account', u.email, 'created_at', s.created_at
+      ) order by s.created_at)
+      from suggestions s
+      left join neon_auth."user" u on u.id::text = s.user_id
+      where s.status = 'pending'), '[]')
+  );
+end;
+$$;
+revoke all on function admin_queue() from public;
+grant execute on function admin_queue() to authenticated;
+
+-- Approve or reject one item from the queue. Approving a profile claim goes
+-- through approve_person_claim(), so the same refusals apply in the app as
+-- from the command line; approving a company claim hands the listing over.
+create or replace function admin_decide(item_kind text, item uuid, approve boolean)
+returns text
+language plpgsql security definer set search_path = public as $$
+declare
+  c claims%rowtype;
+begin
+  if not am_admin() then return 'not-admin'; end if;
+
+  if item_kind = 'person_claim' then
+    if approve then return approve_person_claim(item); end if;
+    update person_claims set status = 'rejected' where id = item and status = 'pending';
+  elsif item_kind = 'company_claim' then
+    if approve then
+      select * into c from claims where id = item and status = 'pending';
+      if not found then return 'no-pending-claim'; end if;
+      update companies set claimed_by = c.user_id, claimed_at = now()
+        where id = c.company_id and claimed_by is null;
+      if not found then return 'taken'; end if;
+      update claims set status = 'published' where id = item;
+      return 'claimed';
+    end if;
+    update claims set status = 'rejected' where id = item and status = 'pending';
+  elsif item_kind = 'suggestion' then
+    update suggestions
+      set status = case when approve then 'published' else 'rejected' end::review_status
+      where id = item and status = 'pending';
+  else
+    return 'unknown-kind';
+  end if;
+
+  if not found then return 'no-pending-item'; end if;
+  return case when approve then 'done' else 'rejected' end;
+end;
+$$;
+revoke all on function admin_decide(text, uuid, boolean) from public;
+grant execute on function admin_decide(text, uuid, boolean) to authenticated;
 
 -- Hourly ranges in Washington are posted to the cent ("$31.57 - $50.76"), and
 -- a board that rounds them is quoting a number the employer never published.

@@ -1,7 +1,8 @@
 import { logoFor, orgLogoFor } from "../design/brand";
 import { PortalHost } from "@kit/lib/portal-host";
 import { ThemeProvider, useTheme } from "@kit/lib/theme";
-import { TooltipProvider } from "@kit/ui";
+import { Button, TooltipProvider } from "@kit/ui";
+import { Plus } from "lucide-react";
 import {
   Briefcase,
   Building2,
@@ -60,6 +61,7 @@ import {
   BrowsePanel,
   createHoverStore,
   EcosystemStrip,
+  addLabel,
   isEditorial,
   type HoverStore,
   type Tab,
@@ -86,7 +88,9 @@ import {
   PastDetail,
   PersonDetail,
 } from "./detail";
-import { AddCompany, EditProfile, PostJob } from "./forms";
+import { AddCompany, EditProfile, PostJob, Suggest } from "./forms";
+import { AdminDialog, useIsAdmin } from "./admin";
+import type { ProfileMatch } from "./matches";
 import {
   EMPTY_QUERY,
   filterCompanies,
@@ -98,6 +102,8 @@ import {
   filterPeople,
   type Query,
 } from "./filters";
+
+type FormKind = "company" | "job" | "profile" | "suggest";
 
 /**
  * Spokane Tech Jobs.
@@ -220,7 +226,26 @@ function Root() {
   const [authOpen, setAuthOpen] = useState(false);
 
   const [tab, setTab] = useState<Tab>("companies");
-  const [query, setQuery] = useState<Query>(EMPTY_QUERY);
+  /* One query per section. A search typed on Companies is about companies:
+     carried over to People it would hide everybody for no reason the People
+     tab shows. Each tab keeps its own, and comes back to it. */
+  const [queries, setQueries] = useState<Record<Tab, Query>>(() => ({
+    companies: EMPTY_QUERY,
+    jobs: EMPTY_QUERY,
+    people: EMPTY_QUERY,
+    news: EMPTY_QUERY,
+    community: EMPTY_QUERY,
+    history: EMPTY_QUERY,
+  }));
+  const query = queries[tab];
+  const setQuery = useCallback(
+    (next: Query | ((q: Query) => Query)) =>
+      setQueries((all) => ({
+        ...all,
+        [tab]: typeof next === "function" ? next(all[tab]) : next,
+      })),
+    [tab],
+  );
   const [selection, setSelection] = useState<Selection>(null);
   /* Hover lives outside React state; see `HoverStore`. Root never re-renders
      for it. */
@@ -247,13 +272,15 @@ function Root() {
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selection, mobile]);
-  const [form, setForm] = useState<"company" | "job" | "profile" | null>(null);
+  const [form, setForm] = useState<FormKind | null>(null);
+  const [adminOpen, setAdminOpen] = useState(false);
+  const isAdmin = useIsAdmin(viewer?.id ?? null);
 
   /* Every write in this product needs a session, so the gate lives in one
      place: asking for a form while signed out opens sign-in instead, and the
      form is not rendered at all. Guarding inside each form would have meant
      three chances to forget. */
-  const openForm = (which: "company" | "job" | "profile") => {
+  const openForm = (which: FormKind) => {
     if (!viewer) {
       setAuthOpen(true);
       return;
@@ -299,27 +326,41 @@ function Root() {
 
   /* ---- the query, resolved --------------------------------------------- */
 
+  /* Each list reads its own tab's query. */
   const shownCompanies = useMemo(
-    () => filterCompanies(companies, query, isHiring),
-    [companies, query, isHiring],
+    () => filterCompanies(companies, queries.companies, isHiring),
+    [companies, queries.companies, isHiring],
   );
   const shownJobs = useMemo(
-    () => filterJobs(jobs, query, companyOf),
-    [jobs, query, companyOf],
+    () => filterJobs(jobs, queries.jobs, companyOf),
+    [jobs, queries.jobs, companyOf],
   );
+  /* A figure's own profile is shown as the figure, so it is not listed
+     twice. */
   const shownPeople = useMemo(
-    () => filterPeople(people, query, (id) => companyOf(id) ?? null),
-    [people, query, companyOf],
+    () =>
+      filterPeople(
+        people.filter((p) => !p.figureId),
+        queries.people,
+        (id) => companyOf(id) ?? null,
+      ),
+    [people, queries.people, companyOf],
   );
   const shownFigures = useMemo(
-    () => filterFigures(FIGURES, query, (id) => findCompany(id)),
-    [query, findCompany],
+    () => filterFigures(FIGURES, queries.people, (id) => findCompany(id)),
+    [queries.people, findCompany],
   );
-  const shownPast = useMemo(() => filterPast(PAST, query), [query]);
-  const shownOrgs = useMemo(() => filterOrgs(ORGS, query), [query]);
+  const shownPast = useMemo(
+    () => filterPast(PAST, queries.history),
+    [queries.history],
+  );
+  const shownOrgs = useMemo(
+    () => filterOrgs(ORGS, queries.community),
+    [queries.community],
+  );
   const shownNews = useMemo(
-    () => filterNews(newsStories(), query, (id) => findCompany(id)),
-    [query, findCompany],
+    () => filterNews(newsStories(), queries.news, (id) => findCompany(id)),
+    [queries.news, findCompany],
   );
 
   /**
@@ -559,8 +600,8 @@ function Root() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedCompanyId]);
 
-  /* Changing tab keeps the query but drops a selection that no longer has a
-     row to sit next to. */
+  /* Changing tab brings back that tab's own query and drops a selection that
+     no longer has a row to sit next to. */
   const changeTab = (next: Tab) => {
     setTab(next);
     setSelection(null);
@@ -674,6 +715,8 @@ function Root() {
       {selected.kind === "figure" && (
         <FigureDetail
           figure={selected.figure}
+          onSignIn={() => setAuthOpen(true)}
+          onEditProfile={() => openForm("profile")}
           onCompany={(c: Company) =>
             setSelection({ kind: "company", id: c.id })
           }
@@ -719,6 +762,22 @@ function Root() {
           })
       : undefined;
 
+  /* The section's one action, on the desktop panel and the phone's sheet.
+     Posting a job needs a company to hang it on, so on the first day the
+     Jobs tab's action is still Add company — same button, same destination
+     as its empty state. The researched tabs take a tip instead of a
+     listing. */
+  const add = () =>
+    openForm(
+      tab === "jobs" && !empty
+        ? "job"
+        : tab === "people"
+          ? "profile"
+          : tab === "companies" || tab === "jobs"
+            ? "company"
+            : "suggest",
+    );
+
   const browse = (variant: "panel" | "sheet") => (
     <BrowsePanel
       tab={tab}
@@ -736,24 +795,23 @@ function Root() {
       }
       hover={hover}
       onSelect={select}
-      onAdd={() =>
-        openForm(
-          /* Posting a job needs a company to hang it on, so on the
-             first day the Jobs tab's action is still Add company —
-             same button, same destination as its empty state. */
-          tab === "jobs" && !empty
-            ? "job"
-            : tab === "people"
-              ? "profile"
-              : "company",
-        )
-      }
+      onAdd={add}
       companyOf={companyOf}
       firstDay={empty}
       loading={loading}
       variant={variant}
     />
   );
+
+  /* "This is me" on a match: open the entry, where its claim lives. */
+  const claimMatch = (match: ProfileMatch) => {
+    setForm(null);
+    setSelection(
+      match.kind === "figure"
+        ? { kind: "figure", id: match.id }
+        : { kind: "person", id: match.person.id },
+    );
+  };
 
   const signOutAndRefresh = async () => {
     await signOut();
@@ -799,6 +857,7 @@ function Root() {
                 active={tab}
                 onNavigate={(id) => changeTab(id as Tab)}
                 onAccount={() => setForm("profile")}
+                onAdmin={isAdmin ? () => setAdminOpen(true) : undefined}
                 viewer={viewer}
                 onSignIn={() => setAuthOpen(true)}
                 onSignOut={signOutAndRefresh}
@@ -832,6 +891,7 @@ function Root() {
                         viewer={viewer}
                         onSignIn={() => setAuthOpen(true)}
                         onAccount={() => setForm("profile")}
+                        onAdmin={isAdmin ? () => setAdminOpen(true) : undefined}
                         onSignOut={signOutAndRefresh}
                       />
                     }
@@ -843,6 +903,12 @@ function Root() {
                       loading
                         ? "Loading…"
                         : `${shownCount} ${plural(noun, shownCount)}`
+                    }
+                    action={
+                      <Button size="sm" variant="accent" onClick={add}>
+                        <Plus />
+                        {addLabel(tab, empty && !isEditorial(tab))}
+                      </Button>
                     }
                   >
                     {browse("sheet")}
@@ -974,8 +1040,21 @@ function Root() {
           <EditProfile
             open={form === "profile"}
             onOpenChange={(open) => setForm(open ? "profile" : null)}
+            onClaim={claimMatch}
           />
-          <AuthDialog open={authOpen} onOpenChange={setAuthOpen} />
+          <Suggest
+            open={form === "suggest"}
+            onOpenChange={(open) => setForm(open ? "suggest" : null)}
+            tab={tab}
+          />
+          <AuthDialog
+            open={authOpen}
+            onOpenChange={setAuthOpen}
+            onClaim={claimMatch}
+          />
+          {isAdmin && (
+            <AdminDialog open={adminOpen} onOpenChange={setAdminOpen} />
+          )}
         </PortalHost>
       </TooltipProvider>
     </div>

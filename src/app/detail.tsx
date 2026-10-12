@@ -47,6 +47,7 @@ import {
 } from "../domain";
 import { newsDate, newsFor } from "../news";
 import { sendVerificationCode, useViewer, verifyEmailCode } from "../db/auth";
+import { explain } from "../db/client";
 import { useDirectory } from "../db/directory";
 import {
   figure as findFigure,
@@ -66,7 +67,9 @@ import {
 import { useMine } from "../db/mine";
 import {
   claimPerson,
+  figureClaimKey,
   refreshJob,
+  requestFigureClaim,
   requestPersonClaim,
   type ClaimResult,
 } from "../db/mutations";
@@ -269,8 +272,12 @@ export function CompanyDetail({
                   </Fact>
                 )}
                 <Fact icon={<MapPin />} label={districtLabel(company.district)}>
-                  {company.address}
-                  <br />
+                  {company.address && (
+                    <>
+                      {company.address}
+                      <br />
+                    </>
+                  )}
                   {districtPlace(company.district)}{" "}
                   <span className="num">{company.zip}</span>
                 </Fact>
@@ -775,23 +782,31 @@ export function PersonDetail({
 /**
  * A community figure: what they have built and where it is now.
  *
- * Not a profile. Nobody here signed up, so there is no "open to work", no
- * years-of-experience count and no "get in touch" — every one of those would
- * be a claim about a person the person never made.
+ * Not a profile until the person claims it. Unclaimed, there is no "open to
+ * work", no skills and no bio — every one of those would be a claim about a
+ * person the person never made. Once a claim is approved the figure's own
+ * profile row supplies them, in their words, under the researched record.
  */
 export function FigureDetail({
   figure,
   onCompany,
   onPast,
   onOrg,
+  onSignIn,
+  onEditProfile,
 }: {
   figure: Figure;
   onCompany: (company: Company) => void;
   onPast: (past: PastCompany) => void;
   onOrg: (org: Org) => void;
+  onSignIn: () => void;
+  onEditProfile: () => void;
 }) {
   const orgs = orgsOf(figure);
-  const { company } = useDirectory();
+  const { company, profileOfFigure } = useDirectory();
+  const viewer = useViewer();
+  const profile = profileOfFigure(figure.id);
+  const own = !!profile && !!viewer && profile.userId === viewer.id;
   const companies = figure.companies
     .map((id) => company(id))
     .filter((c): c is Company => c !== null);
@@ -813,12 +828,49 @@ export function FigureDetail({
             {figure.name}
           </DetailTitle>
           <p className="text-secondary text-ink-3">{figure.role}</p>
+          {profile && (
+            <p className="mt-1 flex items-center gap-1 text-meta text-ok-2">
+              <ShieldCheck className="size-3.5" aria-hidden />
+              Claimed by {figure.name.split(" ")[0]}
+            </p>
+          )}
         </div>
       </header>
 
       <p className="mt-4 text-sm leading-relaxed text-ink-2">
         {figure.summary}
       </p>
+
+      {profile && (profile.openTo || profile.bio || profile.skills.length > 0) && (
+        <section className="mt-5">
+          <SectionTitle>In {figure.name.split(" ")[0]}'s words</SectionTitle>
+          {profile.openTo && (
+            <Badge variant="hiring" className="mt-2">
+              Open to work
+            </Badge>
+          )}
+          {profile.bio && (
+            <p className="mt-2 text-sm leading-relaxed text-ink-2">
+              {profile.bio}
+            </p>
+          )}
+          {profile.skills.length > 0 && (
+            <div className="mt-2 flex flex-wrap gap-1">
+              {profile.skills.map((skill) => (
+                <Badge variant="neutral" key={skill}>
+                  {skill}
+                </Badge>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
+
+      {own && (
+        <Button size="sm" className="mt-4" onClick={onEditProfile}>
+          Edit your profile
+        </Button>
+      )}
 
       <section className="mt-5">
         <SectionTitle>Roles</SectionTitle>
@@ -923,7 +975,144 @@ export function FigureDetail({
       )}
 
       <Sources urls={figure.sources} note={figure.note} />
+
+      {!profile && <ClaimFigure figure={figure} onSignIn={onSignIn} />}
     </article>
+  );
+}
+
+/**
+ * "Is this you?" on a community figure.
+ *
+ * A figure is researched, not submitted, so there is no address on file to
+ * match against. Claiming one is always a request a person checks by hand;
+ * approval links the account's profile to the figure, and from then on the
+ * People tab shows one entry rather than two.
+ */
+function ClaimFigure({
+  figure,
+  onSignIn,
+}: {
+  figure: Figure;
+  onSignIn: () => void;
+}) {
+  const viewer = useViewer();
+  const { hasPersonClaimRequest, notePersonClaimRequest } = useMine();
+  const [asking, setAsking] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<string | null>(null);
+  const first = figure.name.split(" ")[0];
+  const key = figureClaimKey(figure.id);
+
+  if (!viewer)
+    return (
+      <section className="mt-6 border-t border-line pt-4">
+        <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
+        <p className="mt-1 text-secondary text-ink-3">
+          Sign in to claim this page and add your own words to it.
+        </p>
+        <Button variant="outline" size="sm" className="mt-3" onClick={onSignIn}>
+          <ShieldCheck />
+          Sign in to claim
+        </Button>
+      </section>
+    );
+
+  if (hasPersonClaimRequest(key))
+    return (
+      <p className="mt-6 border-t border-line pt-4 text-secondary text-ink-3">
+        You have asked to claim this page. Someone checks it by hand, usually
+        within a day.
+      </p>
+    );
+
+  if (!asking)
+    return (
+      <section className="mt-6 border-t border-line pt-4">
+        <h3 className="text-sm font-semibold text-ink">Is this you?</h3>
+        <p className="mt-1 text-secondary text-ink-3">
+          Claim it to link it to your account. Your profile then shows here
+          instead of as a second entry, and you keep it current yourself.
+        </p>
+        <Button
+          variant="outline"
+          size="sm"
+          className="mt-3"
+          onClick={() => setAsking(true)}
+        >
+          <ShieldCheck />
+          Claim {first}'s page
+        </Button>
+      </section>
+    );
+
+  return (
+    <section className="mt-6 border-t border-line pt-4">
+      <h3 className="text-sm font-semibold text-ink">
+        Ask to claim {first}'s page
+      </h3>
+      <p className="mt-1 text-secondary text-ink-3">
+        A person checks this by hand. Tell us how to confirm it's you.
+      </p>
+      <form
+        className="mt-3 grid gap-3"
+        onSubmit={async (e) => {
+          e.preventDefault();
+          const data = new FormData(e.currentTarget);
+          setBusy(true);
+          setNote(null);
+          try {
+            await requestFigureClaim(
+              figure.id,
+              figure.name,
+              String(data.get("figure-claim-email") ?? "").trim(),
+              String(data.get("figure-claim-note") ?? "").trim(),
+              viewer.id,
+            );
+            notePersonClaimRequest(key);
+          } catch (err) {
+            setNote(explain(err));
+          } finally {
+            setBusy(false);
+          }
+        }}
+      >
+        <FieldRow
+          label="Email to reach you"
+          htmlFor="figure-claim-email"
+          hint="An address on your own site or at your company makes this quick."
+        >
+          <Input
+            id="figure-claim-email"
+            name="figure-claim-email"
+            type="email"
+            required
+            defaultValue={viewer.email}
+            autoComplete="email"
+          />
+        </FieldRow>
+        <FieldRow
+          label="Anything that helps"
+          htmlFor="figure-claim-note"
+          hint="Optional. A LinkedIn, GitHub or team page that shows it's you."
+        >
+          <Textarea id="figure-claim-note" name="figure-claim-note" rows={3} />
+        </FieldRow>
+        <div className="flex gap-2">
+          <Button type="button" size="sm" onClick={() => setAsking(false)}>
+            Cancel
+          </Button>
+          <Button type="submit" variant="accent" size="sm" disabled={busy}>
+            {busy ? "Sending…" : "Request claim"}
+          </Button>
+        </div>
+      </form>
+      {note && (
+        <p role="alert" className="mt-2 text-secondary text-danger">
+          {note}
+        </p>
+      )}
+    </section>
   );
 }
 

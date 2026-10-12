@@ -103,6 +103,7 @@ type JobRow = {
 type PersonRow = {
   id: string;
   user_id: string | null;
+  figure_id: string | null;
   name: string;
   hue: number;
   role: string;
@@ -171,6 +172,7 @@ const toJob = (row: JobRow): Job => ({
 const toPerson = (row: PersonRow): Person => ({
   id: row.id,
   userId: row.user_id,
+  figureId: row.figure_id,
   name: row.name,
   hue: row.hue,
   role: row.role,
@@ -231,6 +233,8 @@ export type Directory = {
   company: (id: string) => Company | null;
   jobsAt: (companyId: string) => Job[];
   peopleAt: (companyId: string) => Person[];
+  /** The profile linked to a community figure, once its claim is approved. */
+  profileOfFigure: (figureId: string) => Person | null;
   place: (id: string) => Place | null;
   /** The listed people linked to a place, with what they do there. */
   peopleAtPlace: (placeId: string) => { person: Person; role: string }[];
@@ -327,8 +331,12 @@ export function DirectoryProvider({ children }: { children: ReactNode }) {
       else jobsIndex.set(job.companyId, [job]);
     }
     const peopleIndex = new Map<string, Person[]>();
+    const figureIndex = new Map<string, Person>();
     for (const person of people) {
-      if (!person.companyId) continue;
+      if (person.figureId) figureIndex.set(person.figureId, person);
+      /* A figure's own profile is shown as the figure, which the company
+         page already lists, so it is not listed a second time here. */
+      if (!person.companyId || person.figureId) continue;
       const list = peopleIndex.get(person.companyId);
       if (list) list.push(person);
       else peopleIndex.set(person.companyId, [person]);
@@ -358,6 +366,7 @@ export function DirectoryProvider({ children }: { children: ReactNode }) {
     return {
       jobsIndex,
       peopleIndex,
+      figureIndex,
       companyIndex,
       placeIndex,
       atPlace,
@@ -380,6 +389,7 @@ export function DirectoryProvider({ children }: { children: ReactNode }) {
       company: (id) => byCompany.companyIndex.get(id) ?? null,
       jobsAt: (id) => byCompany.jobsIndex.get(id) ?? EMPTY_JOBS,
       peopleAt: (id) => byCompany.peopleIndex.get(id) ?? EMPTY_PEOPLE,
+      profileOfFigure: (id) => byCompany.figureIndex.get(id) ?? null,
       isHiring: (id) => (byCompany.jobsIndex.get(id)?.length ?? 0) > 0,
     }),
     [companies, jobs, people, places, loading, error, refresh, byCompany],

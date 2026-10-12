@@ -109,6 +109,20 @@ export type Tab =
   "companies" | "jobs" | "people" | "news" | "community" | "history";
 
 /** The two tabs read from the editorial records rather than the database. */
+/** The header action's label. Every section has one; the researched tabs
+    take a tip rather than a listing. On the first day there is nothing to post
+    a job against, so Jobs offers the same Add as its empty state. */
+export const addLabel = (tab: Tab, firstDay: boolean) =>
+  tab === "jobs"
+    ? firstDay
+      ? "Add"
+      : "Post a job"
+    : tab === "people"
+      ? "Profile"
+      : tab === "companies"
+        ? "Add"
+        : "Suggest";
+
 export const isEditorial = (tab: Tab) =>
   tab === "community" || tab === "history";
 
@@ -243,7 +257,13 @@ export function BrowsePanel({
             initial="hidden"
             animate="show"
             aria-label={copy.title}
-            className="list-mask h-full divide-y divide-line overflow-y-auto"
+            className={cn(
+              "list-mask h-full divide-y divide-line overflow-y-auto",
+              /* On a phone the Map pill floats over the foot of the list:
+                 the last row scrolls clear of it. */
+              variant === "sheet" &&
+                "pb-[calc(5rem+env(safe-area-inset-bottom))]",
+            )}
           >
             {tab === "companies" &&
               companies.map((c, i) => (
@@ -348,23 +368,14 @@ export function BrowsePanel({
         title={copy.title}
         count={loading ? null : count}
         noun={copy.noun}
+        /* Every section has the action, so every header is the same height
+           and the search sits in the same place on each. The researched tabs
+           take a tip: a story, a feed, a place, an exit. */
         actions={
-          !editorial &&
-          tab !== "news" && (
-            <Button size="sm" variant="accent" onClick={onAdd}>
-              <Plus />
-              {/* On the first day there is nothing to post a job against, so
-                the header offers the same thing the empty state does rather
-                than contradicting it. */}
-              {firstDay && tab === "jobs"
-                ? "Add"
-                : tab === "jobs"
-                  ? "Post a job"
-                  : tab === "companies"
-                    ? "Add"
-                    : "Profile"}
-            </Button>
-          )
+          <Button size="sm" variant="accent" onClick={onAdd}>
+            <Plus />
+            {addLabel(tab, firstDay)}
+          </Button>
         }
       >
         <div className="mt-3">

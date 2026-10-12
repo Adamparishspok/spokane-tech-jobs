@@ -166,13 +166,117 @@ export async function requestPersonClaim(
   if (error) throw error;
 }
 
+/**
+ * Ask to be linked to a community figure. Figures have no address on file, so
+ * this is always the by-hand path; see the figure links in schema.sql.
+ */
+export async function requestFigureClaim(
+  figureId: string,
+  name: string,
+  email: string,
+  note: string,
+  viewerId: string,
+) {
+  const { error } = await db().from("person_claims").insert({
+    figure_id: figureId,
+    name,
+    user_id: viewerId,
+    email,
+    note,
+  });
+  if (error) throw error;
+}
+
+/** The key a figure claim is remembered under, beside profile ids. */
+export const figureClaimKey = (figureId: string) => `figure:${figureId}`;
+
 export async function listMyPersonClaims(viewerId: string): Promise<string[]> {
   const { data, error } = await db()
     .from("person_claims")
-    .select("person_id")
+    .select("person_id, figure_id")
     .eq("user_id", viewerId);
   if (error) throw error;
-  return (data ?? []).map((r: { person_id: string }) => r.person_id);
+  return (data ?? []).map(
+    (r: { person_id: string | null; figure_id: string | null }) =>
+      r.person_id ?? figureClaimKey(r.figure_id ?? ""),
+  );
+}
+
+export type SuggestionKind = "news" | "feed" | "community" | "history" | "other";
+
+/** A tip for a researched tab. A row somebody reads; nothing publishes. */
+export async function suggest(
+  input: { kind: SuggestionKind; title: string; url: string; note: string },
+  viewerId: string,
+) {
+  const { error } = await db()
+    .from("suggestions")
+    .insert({ ...input, user_id: viewerId });
+  if (error) throw error;
+}
+
+/* ---- the review queue ---------------------------------------------------
+ * Every call below goes through a security-definer function that checks the
+ * admins table itself, so a non-admin calling them gets null or "not-admin"
+ * rather than the queue. */
+
+export async function amAdmin(): Promise<boolean> {
+  const { data, error } = await db().rpc("am_admin");
+  if (error) return false;
+  return data === true;
+}
+
+export type AdminQueue = {
+  person_claims: {
+    id: string;
+    person_id: string | null;
+    figure_id: string | null;
+    name: string;
+    email: string;
+    account: string | null;
+    account_name: string | null;
+    has_profile: boolean;
+    note: string;
+    created_at: string;
+  }[];
+  company_claims: {
+    id: string;
+    company_id: string;
+    name: string;
+    email: string;
+    account: string | null;
+    note: string;
+    created_at: string;
+  }[];
+  suggestions: {
+    id: string;
+    kind: SuggestionKind;
+    title: string;
+    url: string;
+    note: string;
+    account: string | null;
+    created_at: string;
+  }[];
+};
+
+export async function adminQueue(): Promise<AdminQueue | null> {
+  const { data, error } = await db().rpc("admin_queue");
+  if (error) throw error;
+  return (data as AdminQueue | null) ?? null;
+}
+
+export async function adminDecide(
+  kind: "person_claim" | "company_claim" | "suggestion",
+  id: string,
+  approve: boolean,
+): Promise<string> {
+  const { data, error } = await db().rpc("admin_decide", {
+    item_kind: kind,
+    item: id,
+    approve,
+  });
+  if (error) throw error;
+  return data as string;
 }
 
 export type ProfileInput = {

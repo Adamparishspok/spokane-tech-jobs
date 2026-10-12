@@ -62,6 +62,7 @@ export function Rail({
   active,
   onNavigate,
   onAccount,
+  onAdmin,
   viewer,
   onSignIn,
   onSignOut,
@@ -70,6 +71,8 @@ export function Rail({
   active: string;
   onNavigate: (id: string) => void;
   onAccount: () => void;
+  /** Only for an account in the admins table. */
+  onAdmin?: () => void;
   /** Null when signed out, which is a normal way to use this product. */
   viewer: Viewer | null;
   onSignIn: () => void;
@@ -150,6 +153,7 @@ export function Rail({
             <MenuLabel>{viewer.email}</MenuLabel>
             <MenuSeparator />
             <MenuItem onSelect={onAccount}>Your profile</MenuItem>
+            {onAdmin && <MenuItem onSelect={onAdmin}>Review queue</MenuItem>}
             <MenuSeparator />
             <MenuItem onSelect={onSignOut}>Sign out</MenuItem>
           </MenuContent>
