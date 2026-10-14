@@ -1,0 +1,294 @@
+{
+  "_about": "Who has led each company, history entry or organisation, in order, researched from public sources 2026-10-14. Keyed by the record's id. `person` is a community.json id where the leader has an entry there, else null. `from` and `to` are years; `to` is \"present\" only where a dated source shows the person still in the role, and null where nobody published the end. Every term carries its sources; a term known only from the directory owner, who worked there, says so in `note` instead.",
+  "leaders": {
+    "itron": [
+      {
+        "name": "LeRoy Nosbaum",
+        "person": null,
+        "title": "CEO",
+        "from": null,
+        "to": 2012,
+        "sources": [
+          "https://na.itron.com/w/itron-appoints-philip-mezey-president-and-chief-executive-officer"
+        ]
+      },
+      {
+        "name": "Philip Mezey",
+        "person": "philip-mezey",
+        "title": "President and CEO",
+        "from": 2013,
+        "to": 2019,
+        "sources": [
+          "https://www.spokanejournal.com/articles/7503-mezey-to-become-itron-s-president-ceo",
+          "https://www.spokanejournal.com/local-news/itron-tabs-new-ceo-from-within/"
+        ]
+      },
+      {
+        "name": "Tom Deitrich",
+        "person": "tom-deitrich",
+        "title": "President and CEO",
+        "from": 2019,
+        "to": "present",
+        "sources": [
+          "https://na.itron.com/w/itron-names-tom-deitrich-president-and-chief-executive-officer",
+          "https://www.sec.gov/Archives/edgar/data/0000780571/000117184326004912/exh_991.htm"
+        ]
+      }
+    ],
+    "key-tronic": [
+      {
+        "name": "Craig D. Gates",
+        "person": "craig-gates",
+        "title": "President and CEO",
+        "from": 2009,
+        "to": 2024,
+        "sources": [
+          "https://circuitsassembly.com/ca/editorial/menu-news/17007-key-tronic-names-gates-president-ceo.html",
+          "https://www.keytronic.com/?p=4042"
+        ]
+      },
+      {
+        "name": "Brett Larsen",
+        "person": "brett-larsen",
+        "title": "President and CEO",
+        "from": 2024,
+        "to": "present",
+        "sources": [
+          "https://www.keytronic.com/about-us/our-team/"
+        ]
+      }
+    ],
+    "avista": [
+      {
+        "name": "Scott Morris",
+        "person": "scott-morris",
+        "title": "Chairman and CEO",
+        "from": 2008,
+        "to": 2019,
+        "sources": [
+          "https://spokanejournal.com/local-news/avista-ceo-scott-morris-to-retire",
+          "https://www.sec.gov/Archives/edgar/data/104918/000010491819000092/retirementannouncementpres.htm"
+        ]
+      },
+      {
+        "name": "Dennis Vermillion",
+        "person": null,
+        "title": "CEO",
+        "from": 2019,
+        "to": null,
+        "sources": [
+          "https://spokanejournal.com/local-news/avista-ceo-scott-morris-to-retire"
+        ]
+      }
+    ],
+    "ignite-northwest": [
+      {
+        "name": "Bill Savitz",
+        "person": "bill-savitz",
+        "title": "CEO",
+        "from": 2014,
+        "to": 2018,
+        "sources": [
+          "https://advantagespokane.com/news/regional-voices-bill-savitz-ignite-northwest/",
+          "https://www.spokanejournal.com/articles/2923-ignite-northwest-consolidates-leadership"
+        ]
+      },
+      {
+        "name": "Jeff White",
+        "person": null,
+        "title": "CEO",
+        "from": 2018,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/articles/2923-ignite-northwest-consolidates-leadership"
+        ]
+      },
+      {
+        "name": "Tom Simpson",
+        "person": "tom-simpson",
+        "title": "CEO",
+        "from": null,
+        "to": "present",
+        "sources": [
+          "https://ignitenorthwest.com/leadership",
+          "https://www.spokanejournal.com/articles/15658-tom-simpson-ceo-ignite-and-president-of-the-spokane-angel-alliance-and-managing-member-kick-start-seed-fund"
+        ]
+      }
+    ],
+    "urbanova": [
+      {
+        "name": "Kim Zentz",
+        "person": "kim-zentz",
+        "title": "Co-founder and CEO",
+        "from": 2016,
+        "to": 2021,
+        "sources": [
+          "https://www.spokanejournal.com/articles/962-parting-thoughts-with-urbanova-s-kim-zentz"
+        ]
+      },
+      {
+        "name": "Mason Burley",
+        "person": "mason-burley",
+        "title": "CEO",
+        "from": 2022,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/articles/17243-urbanova-intent-merge-to-form-energy-cluster"
+        ]
+      }
+    ],
+    "lakeside-companies": [
+      {
+        "name": "John Hemmingson",
+        "person": "john-hemmingson",
+        "title": "Founder",
+        "from": 1997,
+        "to": 2025,
+        "sources": [
+          "https://thinklakeside.com/about"
+        ]
+      },
+      {
+        "name": "David Weeks",
+        "person": null,
+        "title": "CEO",
+        "from": 2025,
+        "to": null,
+        "sources": [
+          "https://thinklakeside.com/about",
+          "https://www.spokanejournal.com/articles/17025-lakeside-cos-names-new-ceo"
+        ]
+      }
+    ],
+    "imprezzio": [
+      {
+        "name": "Russell Page",
+        "person": null,
+        "title": "CEO",
+        "from": null,
+        "to": null,
+        "sources": [],
+        "note": "Named CEO in a 2016 Spokane Journal editorial; confirmed by the directory owner, who worked at Imprezzio."
+      },
+      {
+        "name": "Mike Werner",
+        "person": "mike-werner",
+        "title": "CEO",
+        "from": null,
+        "to": null,
+        "sources": [],
+        "note": "From the directory owner, who worked at Imprezzio; CEO in 2018."
+      }
+    ],
+    "next-it": [
+      {
+        "name": "Fred Brown",
+        "person": "fred-brown",
+        "title": "Founder and CEO",
+        "from": 2002,
+        "to": 2017,
+        "sources": [
+          "https://www.spokanejournal.com/articles/3483-new-york-tech-company-acquires-next-it"
+        ]
+      }
+    ],
+    "stay-alfred": [
+      {
+        "name": "Jordan Allen",
+        "person": "jordan-allen",
+        "title": "Founder and CEO",
+        "from": 2010,
+        "to": 2020,
+        "sources": [
+          "https://spokanejournal.com/local-news/stay-alfred-closes-its-doors-permanently"
+        ]
+      }
+    ],
+    "vega-cloud": [
+      {
+        "name": "Kris Bliesner",
+        "person": "kris-bliesner",
+        "title": "Co-founder and CEO",
+        "from": 2020,
+        "to": 2026,
+        "sources": [
+          "https://www.spokanejournal.com/articles/16696-2025-people-of-influence-vega-cloud-ceo-kris-bliesner"
+        ]
+      }
+    ],
+    "demand-energy": [
+      {
+        "name": "Gregg Patterson",
+        "person": "gregg-patterson",
+        "title": "President and CEO",
+        "from": null,
+        "to": 2017,
+        "sources": [
+          "https://www.spokanejournal.com/articles/4214-liberty-lake-based-demand-energy-acquired"
+        ]
+      }
+    ],
+    "genprime": [
+      {
+        "name": "Buck Somes",
+        "person": "buck-somes",
+        "title": "CEO",
+        "from": null,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/"
+        ]
+      }
+    ],
+    "mivation": [
+      {
+        "name": "Jeff Brown",
+        "person": "jeff-brown",
+        "title": "CEO",
+        "from": null,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+        ],
+        "note": "CEO as of November 2022."
+      }
+    ],
+    "qualterra": [
+      {
+        "name": "Mike Werner",
+        "person": "mike-werner",
+        "title": "CEO",
+        "from": null,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/articles/16892-qualterra-grows-production-workforce-product-lines"
+        ],
+        "note": "CEO as of March 2025."
+      }
+    ],
+    "firegang": [
+      {
+        "name": "Adam Zilko",
+        "person": "adam-zilko",
+        "title": "Founder and CEO",
+        "from": 2010,
+        "to": "present",
+        "sources": [
+          "https://www.dentaltown.com/blog/post/25332/firegang-dental-marketing-announces-the-release-of-new-book-practice-growth-secrets"
+        ]
+      }
+    ],
+    "safeguard-equipment": [
+      {
+        "name": "Tim Ledford",
+        "person": "tim-ledford",
+        "title": "Co-founder and CEO",
+        "from": 2016,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/articles/15489-whats-happening-with-safeguard-equipment-inc"
+        ]
+      }
+    ]
+  }
+}

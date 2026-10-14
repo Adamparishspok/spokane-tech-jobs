@@ -13,6 +13,7 @@
 
 import community from "./data/community.json";
 import history from "./data/history.json";
+import leaders from "./data/leaders.json";
 import organisations from "./data/organisations.json";
 import type { LngLat } from "./map/projection";
 import { DISTRICTS, type DistrictId } from "./map/spokane";
@@ -142,6 +143,38 @@ const figureByName = new Map(FIGURES.map((f) => [f.name, f]));
 export const figure = (id: string) => figureIndex.get(id) ?? null;
 export const pastCompany = (id: string) => pastIndex.get(id) ?? null;
 export const org = (id: string) => orgIndex.get(id) ?? null;
+
+/**
+ * One term at the top of a company, past company or organisation. `to` is
+ * "present" only where a dated source shows the person still in the role;
+ * null is an end nobody published, which is not the same as still there.
+ */
+export type Leader = {
+  name: string;
+  /** Their People-tab entry, where they have one. */
+  person: string | null;
+  title: string;
+  from: number | null;
+  to: number | "present" | null;
+  sources: string[];
+  /** Where the term rests on something other than a link, said out loud. */
+  note?: string;
+};
+
+const LEADERS = leaders.leaders as Record<string, Leader[]>;
+
+/**
+ * Who has led a record, earliest first, so it reads as a line of succession.
+ * The file is written in order, and an undated term keeps the place it was
+ * given there rather than being guessed into one.
+ */
+export const leadersOf = (id: string): Leader[] => LEADERS[id] ?? [];
+
+/** "2013–2019", "2019–present", "2016–?", "–2012"; null when undated. */
+export const tenure = (l: Leader) =>
+  l.from === null && l.to === null
+    ? null
+    : `${l.from ?? ""}–${l.to ?? "?"}`;
 
 /** The People-tab entry for a name on an organisation, where there is one. */
 export const figureNamed = (name: string) => figureByName.get(name) ?? null;

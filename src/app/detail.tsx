@@ -53,12 +53,14 @@ import {
   figure as findFigure,
   figureNamed,
   isExact,
+  leadersOf,
   lifespan,
   pastCompany,
   PAST_KIND_LABEL,
   orgsOf,
   sourceLabel,
   splitPerson,
+  tenure,
   FIGURES,
   type Figure,
   type Org,
@@ -341,6 +343,8 @@ export function CompanyDetail({
                   </ul>
                 </section>
               )}
+
+              <Leadership id={company.id} onFigure={onFigure} />
 
               <Separator className="my-5" />
 
@@ -1193,6 +1197,8 @@ export function PastDetail({
         </Fact>
       </dl>
 
+      <Leadership id={past.id} onFigure={onFigure} />
+
       {(successor || people.length > 0) && (
         <section className="mt-5">
           <SectionTitle>Connected</SectionTitle>
@@ -1314,6 +1320,8 @@ export function OrgDetail({
         )}
       </dl>
 
+      <Leadership id={org.id} onFigure={onFigure} />
+
       {org.people.length > 0 && (
         <section className="mt-5">
           <SectionTitle>People</SectionTitle>
@@ -1390,6 +1398,91 @@ export function OrgDetail({
         }
       />
     </article>
+  );
+}
+
+/**
+ * Who has run it, earliest first: the line of succession. A leader with a
+ * People-tab entry links there; one without is still named, because a gap in
+ * the line would read as nobody. Its sources sit under it rather than in the
+ * page's own list, since a company page has none.
+ */
+function Leadership({
+  id,
+  onFigure,
+}: {
+  id: string;
+  onFigure: (figure: Figure) => void;
+}) {
+  const terms = leadersOf(id);
+  if (terms.length === 0) return null;
+  const urls = [...new Set(terms.flatMap((l) => l.sources))];
+  return (
+    <section className="mt-5">
+      <SectionTitle>Leadership</SectionTitle>
+      <ol className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-1">
+        {terms.map((l) => {
+          const f = l.person ? findFigure(l.person) : null;
+          const years = tenure(l);
+          const detail = years ? `${l.title} · ${years}` : l.title;
+          const mark = (
+            <Monogram
+              name={l.name}
+              hue={hueFor(l.name)}
+              round
+              className="size-8"
+            />
+          );
+          return (
+            <li key={`${l.name}-${l.from}`}>
+              {f ? (
+                <LinkedRecord
+                  onClick={() => onFigure(f)}
+                  mark={mark}
+                  title={l.name}
+                  detail={detail}
+                />
+              ) : (
+                <div className="flex items-center gap-3 px-2 py-2">
+                  {mark}
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-semibold text-ink">
+                      {l.name}
+                    </p>
+                    <p className="truncate text-secondary text-ink-3">
+                      {detail}
+                    </p>
+                  </div>
+                </div>
+              )}
+              {l.note && (
+                <p className="px-2 pb-1 pl-13 text-meta leading-relaxed text-ink-4">
+                  {l.note}
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+      {urls.length > 0 && (
+        <p className="mt-1 px-2 text-meta text-ink-4">
+          Sources:{" "}
+          {urls.map((url, i) => (
+            <span key={url}>
+              {i > 0 && ", "}
+              <a
+                href={url}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="underline-offset-2 hover:text-ink hover:underline"
+              >
+                {sourceLabel(url)}
+              </a>
+            </span>
+          ))}
+        </p>
+      )}
+    </section>
   );
 }
 
