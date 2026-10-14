@@ -43,6 +43,8 @@ type Researched = {
   lng: number;
   lat: number;
   phone: string | null;
+  /** A general inbox the company publishes (info@), never a person's. */
+  email?: string | null;
   founded: number | null;
   headcount: number | null;
   /** Only where a funding round is reported; the row's note cites it. */
@@ -233,7 +235,7 @@ for (const c of file.companies) {
       ${slug(c.name)}, ${c.name}, ${taglineOf(c.what)}, ${c.what},
       ${hueOf(c.name)}, ${industryId(industry)}, ${c.headcount}, ${c.founded},
       ${c.stage ?? null}::funding_stage, null, ${c.district}, ${c.address ?? ""}, ${c.zip ?? ""},
-      ${c.lng}, ${c.lat}, ${c.website}, null, ${c.phone}, 'published'
+      ${c.lng}, ${c.lat}, ${c.website}, ${c.email ?? null}, ${c.phone}, 'published'
     )
     on conflict (id) do update set
       name = excluded.name,
@@ -249,6 +251,7 @@ for (const c of file.companies) {
       lng = excluded.lng,
       lat = excluded.lat,
       website = excluded.website,
+      email = excluded.email,
       phone = excluded.phone,
       status = 'published'
   `;

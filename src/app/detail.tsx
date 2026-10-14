@@ -1168,9 +1168,15 @@ export function PastDetail({
         )}
         <Fact
           icon={<Flag />}
-          label={past.kind === "exited" ? "Acquired" : "Closed"}
+          label={
+            past.kind === "exited"
+              ? "Acquired"
+              : past.kind === "closed"
+                ? "Closed"
+                : "Status"
+          }
         >
-          {past.year !== null ? (
+          {past.kind !== "unknown" && past.year !== null ? (
             <span className="num">{past.year}</span>
           ) : (
             "Not on record"

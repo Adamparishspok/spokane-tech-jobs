@@ -651,6 +651,7 @@ function FilterSheetBody({
                 { value: "all", label: "All" },
                 { value: "exited", label: "Exits" },
                 { value: "closed", label: "Graveyard" },
+                { value: "unknown", label: "Unknown" },
               ]}
             />
           </section>

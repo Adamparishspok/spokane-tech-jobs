@@ -166,10 +166,11 @@ function mobilePad(detail: boolean, snap: Snap): Padding {
 }
 
 /* The kind of place a Community pin is, for the icon the map draws on the
-   mark's corner. Seven organisation kinds fold into the map's four icons. */
+   mark's corner. Eight organisation kinds fold into the map's four icons. */
 const PLACE_OF_ORG: Record<OrgKind, PlaceKind> = {
   Investor: "organization",
   Accelerator: "organization",
+  School: "organization",
   Space: "organization",
   Coworking: "coworking",
   "Coffee shop": "coffee",

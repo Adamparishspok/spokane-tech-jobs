@@ -147,6 +147,105 @@
         "https://haiwave.ai/company.html",
         "Directory owner, 2026-10-08: Sam Fleming is working on HAIWAVE"
       ]
+    },
+    {
+      "name": "Electronic Transfer",
+      "website": "electronictransfer.com",
+      "address": "3107 E Mission Ave",
+      "city": "Spokane",
+      "state": "WA",
+      "zip": "99202",
+      "district": "east-central",
+      "lng": -117.364971,
+      "lat": 47.672174,
+      "phone": "(800) 757-5453",
+      "email": "sales@electronictransfer.com",
+      "founded": 1989,
+      "headcount": null,
+      "what": "Merchant services provider offering credit card processing, mobile and online payments, point of sale software and ACH to retailers, firearms dealers, nonprofits and membership businesses.",
+      "sources": [
+        "https://www.electronictransfer.com"
+      ]
+    },
+    {
+      "name": "Firegang",
+      "website": "firegang.com",
+      "address": "159 S Lincoln St, Suite 301C",
+      "city": "Spokane",
+      "state": "WA",
+      "zip": "99201",
+      "district": "downtown",
+      "lng": -117.424786,
+      "lat": 47.655201,
+      "phone": "(800) 398-0979",
+      "email": "marketing@firegang.com",
+      "founded": null,
+      "headcount": null,
+      "what": "Dental marketing agency whose Practice 360 Program bundles custom websites, SEO, PPC, Facebook ads, review management and call coaching for dental practices.",
+      "sources": [
+        "https://www.firegang.com",
+        "https://www.firegang.com/practice-of-excellence-drc/"
+      ]
+    },
+    {
+      "name": "TorchLight",
+      "website": "torchlight.io",
+      "address": "23505 E Appleway Ave, Suite 200 #100",
+      "city": "Liberty Lake",
+      "state": "WA",
+      "zip": "99019",
+      "district": "liberty-lake",
+      "lng": -117.089181,
+      "lat": 47.677849,
+      "phone": "(509) 465-1234",
+      "email": "info@torchlight.io",
+      "founded": null,
+      "headcount": null,
+      "what": "Managed IT, managed security, penetration testing, compliance and fractional vCISO firm serving regulated organizations such as banks, credit unions, healthcare and government; formerly Intrinium, which rebranded its cybersecurity operations as TorchLight in 2021 under founder Nolan Garrett.",
+      "sources": [
+        "https://torchlight.io/",
+        "https://www.spokanejournal.com/articles/924-intrinium-rebrands-its-cybersecurity-operations"
+      ]
+    },
+    {
+      "name": "S2Media",
+      "website": "s2cm.com",
+      "address": "2205 N Woodruff Rd, Suite 9",
+      "city": "Spokane Valley",
+      "state": "WA",
+      "zip": "99036",
+      "district": "valley",
+      "lng": -117.272767,
+      "lat": 47.677381,
+      "phone": "(509) 919-3714",
+      "email": "info@s2cm.com",
+      "founded": null,
+      "headcount": null,
+      "what": "Maker of prepared microbiology culture media, buffers, diluents and reagents in an FDA-registered, cGMP facility, including Chameleon COLOREX chromogenic media made with CHROMagar powders.",
+      "sources": [
+        "https://s2cm.com"
+      ]
+    },
+    {
+      "name": "MotoTrax",
+      "website": "moto-trax.com",
+      "address": "3517 E Trent Ave",
+      "city": "Spokane",
+      "state": "WA",
+      "zip": "99202",
+      "district": "east-central",
+      "lng": -117.358479,
+      "lat": 47.670049,
+      "phone": "(509) 850-0889",
+      "email": "info@moto-trax.com",
+      "founded": 2015,
+      "headcount": null,
+      "what": "Maker of snow bike conversion kits that turn dirt bikes into snow bikes, with fit kits for KTM, Yamaha, Kawasaki, Honda, GASGAS, Husqvarna, Suzuki and Beta; moved from Moscow, Idaho to Spokane in 2017.",
+      "sources": [
+        "https://moto-trax.com",
+        "https://moto-trax.com/policies/terms-of-service",
+        "https://www.spokanejournal.com/local-news/investors-enticed-by-snow-cycling-manufacturer-mototrax/"
+      ]
     }
   ]
 }

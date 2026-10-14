@@ -26,11 +26,11 @@ export const SPOKANE: LngLat = { lng: -117.424, lat: 47.6555 };
 export const HOME = { center: SPOKANE, zoom: 11.6 };
 
 /**
- * Out far enough to see the whole region the directory covers, from Yakima to
+ * Out far enough to see the whole region the directory covers, from Seattle to
  * Bonners Ferry. Spokane is drawn street by street; everywhere else is a
  * labelled point until Mapbox tiles come up underneath.
  */
-export const ZOOM_LIMITS: [number, number] = [7.2, 16];
+export const ZOOM_LIMITS: [number, number] = [6.2, 16];
 
 /** The city's own label, for zooms where its neighbourhoods would be noise. */
 export const HUB = { name: "Spokane", at: SPOKANE, maxZoom: 10.2 };
@@ -294,6 +294,7 @@ export const AREAS = [
   "Spokane area",
   "Eastern Washington",
   "North Idaho",
+  "Western Washington",
 ] as const;
 export type Area = (typeof AREAS)[number];
 export type DistrictId =
@@ -333,7 +334,9 @@ export type DistrictId =
   | "sandpoint"
   | "bonners-ferry"
   | "moscow"
-  | "lewiston";
+  | "lewiston"
+  | "seattle"
+  | "bellingham";
 
 export const DISTRICTS: {
   id: DistrictId;
@@ -681,6 +684,24 @@ export const DISTRICTS: {
     city: "Lewiston",
     state: "ID",
     area: "North Idaho",
+  },
+  {
+    id: "seattle",
+    name: "Seattle",
+    at: { lng: -122.3321, lat: 47.6062 },
+    minZoom: 6.5,
+    city: "Seattle",
+    state: "WA",
+    area: "Western Washington",
+  },
+  {
+    id: "bellingham",
+    name: "Bellingham",
+    at: { lng: -122.4787, lat: 48.7519 },
+    minZoom: 6.5,
+    city: "Bellingham",
+    state: "WA",
+    area: "Western Washington",
   },
 ];
 

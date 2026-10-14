@@ -1317,7 +1317,8 @@
    ],
    "companies": [],
    "history": [
-    "vega-cloud"
+    "vega-cloud",
+    "2nd-watch"
    ],
    "links": [
     {
@@ -3248,6 +3249,333 @@
     "https://www.linkedin.com/in/blake-gibson1/"
    ],
    "note": "Added at the site owner's request. The Spokane Journal (October 2024) names him as a Cowles Ventures associate on the FUEL project; the FUEL manager title is from his LinkedIn. FUEL is on the Community tab, not the company list."
+  },
+  {
+   "id": "bill-savitz",
+   "name": "Bill Savitz",
+   "role": "Former CEO, Ignite Northwest; former CEO, Garco Building Systems",
+   "summary": "Spokane business leader who was CEO and a partner at Garco Building Systems until it was sold, then oversaw business development and government affairs for Garco Construction. He joined Ignite Northwest, the nonprofit accelerator for emerging tech companies, in 2014 and served as its CEO. On October 1, 2018, Jeff White took over as CEO and Savitz stayed on the board as a member at large.",
+   "roles": [
+    "CEO, Ignite Northwest (2014-2018)",
+    "Board member at large, Ignite Northwest (from 2018)",
+    "CEO and partner, Garco Building Systems"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://advantagespokane.com/news/regional-voices-bill-savitz-ignite-northwest/",
+    "https://www.spokanejournal.com/articles/2923-ignite-northwest-consolidates-leadership"
+   ],
+   "note": "Current role not confirmed; board seat is as of the October 2018 Spokane Journal item."
+  },
+  {
+   "id": "scott-morris",
+   "name": "Scott Morris",
+   "role": "Former Chairman and CEO, Avista",
+   "summary": "Joined Avista in 1981 in its utility marketing division and was chairman and CEO from 2008. He handed the CEO role to Dennis Vermillion on October 1, 2019, stayed on as executive chairman, and retired effective March 1, 2020, with the board planning for him to serve as non-executive chairman afterward. He led Avista's 2014 acquisition of Alaska Electric Light & Power.",
+   "roles": [
+    "Chairman and CEO, Avista (2008-2019)",
+    "Executive chairman, Avista (2019-2020)"
+   ],
+   "companies": [
+    "avista"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://spokanejournal.com/local-news/avista-ceo-scott-morris-to-retire",
+    "https://www.spokanepublicradio.org/regional-news/2019-05-13/scott-morris-to-retire-as-avista-ceo",
+    "https://www.sec.gov/Archives/edgar/data/104918/000010491819000092/retirementannouncementpres.htm"
+   ],
+   "note": "Whether he still chairs Avista's board is not confirmed; the sources only state the 2019 plan."
+  },
+  {
+   "id": "craig-gates",
+   "name": "Craig D. Gates",
+   "role": "Technical advisor and director, Key Tronic; former President and CEO",
+   "summary": "Joined Key Tronic in 1994 and was named president and CEO in April 2009, leading the Spokane Valley contract manufacturer for about fifteen years. Brett Larsen succeeded him as CEO on June 30, 2024; Gates moved to a technical advisor role and expected to remain on the board.",
+   "roles": [
+    "President and CEO, Key Tronic (2009-2024)",
+    "Technical advisor and board member, Key Tronic (2024-)"
+   ],
+   "companies": [
+    "key-tronic"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.keytronic.com/?p=4042",
+    "https://circuitsassembly.com/ca/current/40806-key-tronic-corporation-announces-consulting-arrangement-with-craig-d-gates.html",
+    "https://circuitsassembly.com/ca/editorial/menu-news/17007-key-tronic-names-gates-president-ceo.html"
+   ],
+   "note": "Board status is as of the June 2024 announcements."
+  },
+  {
+   "id": "tim-ledford",
+   "name": "Tim Ledford",
+   "role": "Co-founder and CEO, SafeGuard Equipment",
+   "summary": "Co-founded Post Falls-based SafeGuard Equipment in 2016 with fellow University of Idaho alumni Brandon Bledsoe and John Thompson. Its Compass is a clip-on hard-hat device that warns utility workers of nearby electrical charge. Early backers included the Avista Foundation, Spokane Angel Alliance and Cowles Ventures. Named a Spokane Journal Rising Star.",
+   "roles": [
+    "Co-founder and CEO, SafeGuard Equipment (2016-)"
+   ],
+   "companies": [
+    "safeguard-equipment"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "SafeGuard Equipment",
+     "url": "https://safeguardequipment.com"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/378-rising-star-tim-ledford-powering-up-a-thriving-tech-startup",
+    "https://www.spokanejournal.com/articles/15489-whats-happening-with-safeguard-equipment-inc",
+    "https://safeguardequipment.com"
+   ],
+   "note": "Co-founder first names confirmed: Brandon Bledsoe and John Thompson (one article misspells Brandon as 'Barndon'). Role is as of the 2022-2023 profiles."
+  },
+  {
+   "id": "mark-felchlin",
+   "name": "Mark Felchlin",
+   "role": "Co-founder, BIAS Software",
+   "summary": "Co-founded BIAS, a Spokane accounting software company for local governments, with Wes Hein. Springbrook Software acquired BIAS in January 2020, brought on the whole BIAS team and kept the Spokane office.",
+   "roles": [
+    "Co-founder, BIAS Software"
+   ],
+   "companies": [],
+   "history": [
+    "bias-software"
+   ],
+   "links": [],
+   "sources": [
+    "https://springbrooksoftware.com/?p=2056"
+   ],
+   "note": "Only one source; BIAS founding year is not stated."
+  },
+  {
+   "id": "philip-mezey",
+   "name": "Philip Mezey",
+   "role": "Former President and CEO, Itron",
+   "summary": "Joined Itron in 2003 when it acquired Silicon Energy, rose to president and COO of the global energy segment, and was named president and CEO of the Liberty Lake utility-technology company in November 2012, succeeding LeRoy Nosbaum effective January 1, 2013. Tom Deitrich succeeded him as CEO on August 6, 2019, with Mezey staying on to help with the transition.",
+   "roles": [
+    "President and CEO, Itron (2013-2019)",
+    "President and COO, Itron global energy segment (2011-2012)"
+   ],
+   "companies": [
+    "itron"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://na.itron.com/w/itron-appoints-philip-mezey-president-and-chief-executive-officer",
+    "https://www.spokanejournal.com/articles/7503-mezey-to-become-itron-s-president-ceo",
+    "https://www.spokanejournal.com/local-news/itron-tabs-new-ceo-from-within/"
+   ],
+   "note": "Itron is headquartered in Liberty Lake; sources do not say where he personally is based."
+  },
+  {
+   "id": "nolan-garrett",
+   "name": "Nolan Garrett",
+   "role": "Founder and president, Intrinium; leader of TorchLight",
+   "summary": "Founder, owner and president of Spokane Valley IT and cybersecurity firm Intrinium, founded nearly 15 years before 2021. In 2021 Intrinium moved its cybersecurity consulting, hardware and software offerings under a new brand, TorchLight, aimed at midsize and large companies nationwide, with a plan to make it a separate business. TorchLight now lists a Liberty Lake headquarters and serves the Spokane-Coeur d'Alene area.",
+   "roles": [
+    "Founder and president, Intrinium",
+    "Leader, TorchLight"
+   ],
+   "companies": [
+    "torchlight"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "TorchLight",
+     "url": "https://torchlight.io/"
+    }
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/924-intrinium-rebrands-its-cybersecurity-operations",
+    "https://torchlight.io/"
+   ],
+   "note": "TorchLight CEO title appears only on a third-party org-chart listing, so it is not used."
+  },
+  {
+   "id": "adam-zilko",
+   "name": "Adam Zilko",
+   "role": "Founder and CEO, Firegang Dental Marketing",
+   "summary": "Founder and CEO of Spokane-based Firegang Dental Marketing, founded in 2010, which sells website, search, ads, reviews and video marketing programs to dental practices nationwide. In April 2026 Firegang released his book Practice Growth Secrets: The 7-Digit Dentist's Playbook for Building a Million-Dollar Dental Practice.",
+   "roles": [
+    "Founder and CEO, Firegang Dental Marketing (2010-)"
+   ],
+   "companies": [
+    "firegang"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.firegang.com",
+    "https://www.dentaltown.com/blog/post/25332/firegang-dental-marketing-announces-the-release-of-new-book-practice-growth-secrets"
+   ],
+   "note": "Book release is from a company press release (self-published)."
+  },
+  {
+   "id": "gregg-patterson",
+   "name": "Gregg Patterson",
+   "role": "Former President and CEO, Demand Energy",
+   "summary": "President and CEO of Liberty Lake energy-storage company Demand Energy Networks when Enel Green Power North America acquired it, announced in January 2017.",
+   "roles": [
+    "President and CEO, Demand Energy (to 2017)"
+   ],
+   "companies": [],
+   "history": [
+    "demand-energy"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/4214-liberty-lake-based-demand-energy-acquired"
+   ],
+   "note": "Single-source profile. Later career not researched."
+  },
+  {
+   "id": "dave-talarico",
+   "name": "Dave Talarico",
+   "role": "Co-founder, Imprezzio; principal, Dark Capital",
+   "summary": "Co-founded Spokane software company Imprezzio in 2004 with Kelly Birr. He is a principal in Spokane holding company Dark Capital, which Imprezzio was the flagship subsidiary of and which now focuses on growing Mivation. Imprezzio now resells intellectual property.",
+   "roles": [
+    "Co-founder, Imprezzio (2004-)",
+    "Principal, Dark Capital"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+   ],
+   "note": "Imprezzio and Dark Capital are not in the company list, so no ids are set. Single source."
+  },
+  {
+   "id": "kelly-birr",
+   "name": "Kelly Birr",
+   "role": "Co-founder, Imprezzio",
+   "summary": "Co-founded Spokane software company Imprezzio in 2004 with Dave Talarico.",
+   "roles": [
+    "Co-founder, Imprezzio (2004-)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+   ],
+   "note": "Single source; the article does not describe his current role."
+  },
+  {
+   "id": "paul-berger",
+   "name": "Paul Berger",
+   "role": "Co-founder, NightHawk Radiology",
+   "summary": "Dr. Paul Berger co-founded the teleradiology company NightHawk Radiology in Coeur d'Alene in 2001 with Jon Berger and Chris Huber. Virtual Radiologic acquired NightHawk in 2010 for about $170 million.",
+   "roles": [
+    "Co-founder, NightHawk Radiology (2001-2010)"
+   ],
+   "companies": [],
+   "history": [
+    "nighthawk-radiology"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokesman.com/stories/2010/dec/23/teleradiology-firm-bought/"
+   ],
+   "note": "Single source. Article names Jon Berger as a third co-founder; no row for him."
+  },
+  {
+   "id": "chris-huber",
+   "name": "Chris Huber",
+   "role": "Co-founder, NightHawk Radiology",
+   "summary": "Co-founded the teleradiology company NightHawk Radiology in Coeur d'Alene in 2001 with Paul Berger and Jon Berger. Virtual Radiologic acquired NightHawk in 2010.",
+   "roles": [
+    "Co-founder, NightHawk Radiology (2001-2010)"
+   ],
+   "companies": [],
+   "history": [
+    "nighthawk-radiology"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokesman.com/stories/2010/dec/23/teleradiology-firm-bought/"
+   ],
+   "note": "Single source."
+  },
+  {
+   "id": "amit-dhingra",
+   "name": "Amit Dhingra",
+   "role": "Founder, Phytelligence; leader, NuPhy (Pullman)",
+   "summary": "Washington State University horticulture professor who founded Phytelligence to commercialize tree-fruit propagation tools. In November 2020, after Cowles Co. of Spokane acquired Phytelligence's assets and its WSU technology licenses, he began leading the new Pullman-based company NuPhy.",
+   "roles": [
+    "Founder, Phytelligence",
+    "Leader, NuPhy (2020-)"
+   ],
+   "companies": [],
+   "history": [
+    "phytelligence"
+   ],
+   "links": [],
+   "sources": [
+    "https://goodfruit.com/nuphy-gives-new-life-to-phytelligence-tissue-culture-technology-from-wsu"
+   ],
+   "note": "Facts are as of the November 2020 Good Fruit Grower article; current role not checked."
+  },
+  {
+   "id": "dan-beach",
+   "name": "Dan Beach",
+   "role": "Founder and CEO, SBLive Sports",
+   "summary": "Spokane native and former Gonzaga baseball player who worked at Walt Disney Co. and ESPN before founding the high school sports media company now called SBLive Sports in 2014 (originally VarCity Sports, then Scorebook Live). He moved back to Spokane in 2015 and opened an office downtown; in 2023 it had 40 full-time employees and raised nearly $14M.",
+   "roles": [
+    "Founder and CEO, SBLive Sports (2014-)"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/sblive-sports-secures-14-million-in-funding"
+   ],
+   "note": "As of July 2023. SBLive is not in the company list, so no company id is set."
+  },
+  {
+   "id": "randy-gentry",
+   "name": "Randy Gentry",
+   "role": "Founder, MotoTrax",
+   "summary": "Founder and owner of MotoTrax, which makes conversion kits that turn dirt bikes into snow bikes. MotoTrax began in Moscow, Idaho, then moved to Spokane, where Gentry is based. A typical kit costs about $5,000, and the company sold 350 kits in the year before the Spokane Journal profile.",
+   "roles": [
+    "Founder and owner, MotoTrax (2015-)"
+   ],
+   "companies": [
+    "mototrax"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/3749-investors-enticed-by-snow-cycling-manufacturer-mototrax"
+   ],
+   "note": "Based on the 2017 Spokane Journal profile; MotoTrax's own site shows it operating in Spokane in 2026."
+  },
+  {
+   "id": "wes-hein",
+   "name": "Wes Hein",
+   "role": "Co-founder, BIAS Software",
+   "summary": "Co-founded BIAS, a Spokane accounting software company for local governments, with Mark Felchlin. Springbrook Software acquired BIAS in January 2020 and kept its Spokane office.",
+   "roles": [
+    "Co-founder, BIAS Software"
+   ],
+   "companies": [],
+   "history": [
+    "bias-software"
+   ],
+   "links": [],
+   "sources": [
+    "https://springbrooksoftware.com/?p=2056"
+   ],
+   "note": "Single source; no other coverage found."
   }
  ]
 }

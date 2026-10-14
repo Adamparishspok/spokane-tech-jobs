@@ -1,6 +1,6 @@
 {
  "_about": "Spokane-area tech companies that were acquired (exits) or shut down (the graveyard), researched from public sources 2026-10-02. Every entry carries its sources. A founding year nobody published is null, and so is an end year nobody published. lng/lat are present only where a street address was sourced. district is the area the company was in, from its sourced city or neighbourhood; an entry without lng/lat is drawn at that area's centre and labelled as approximate.",
- "_excluded": "2nd Watch (Liberty Lake; now part of Ollion) — current structure only sourced from aggregators. Pacinian — Coeur d'Alene, outside the map. Triumph Composite Systems — wind-down year not sourced.",
+ "_excluded": "Pacinian — Coeur d'Alene, outside the map. Triumph Composite Systems — wind-down year not sourced.",
  "companies": [
   {
    "id": "stay-alfred",
@@ -250,14 +250,15 @@
    "place": "Spokane Valley",
    "district": "valley",
    "what": "Carrier Ethernet equipment maker that shipped more than 70,000 units to over 100 customers in 25 countries.",
-   "outcome": "Acquired by Ciena in March 2008 for roughly $290–305M in cash and stock; about 180 employees joined Ciena.",
+   "outcome": "Acquired by Ciena in March 2008 for roughly $290–305M in cash and stock; about 180 employees joined Ciena. Ciena closed the Spokane Valley office at 12730 Mirabeau Parkway at the end of October 2018.",
    "acquirer": "Ciena",
    "people": [
     "bernard-daines"
    ],
    "sources": [
     "https://www.lightwaveonline.com/home/article/16662564/ciena-to-acquire-world-wide-packets",
-    "https://spokesman.com/stories/2008/jan/23/world-wide-packets-to-be-sold"
+    "https://spokesman.com/stories/2008/jan/23/world-wide-packets-to-be-sold",
+    "https://www.spokanejournal.com/local-news/ciena-corp-to-close-its-spokane-valley-office-this-fall/"
    ]
   },
   {
@@ -442,6 +443,188 @@
    "sources": [
     "https://www.building-products.com/vaagen-bros-acquires-vaagen-timbers/",
     "https://vaagentimbers.com/"
+   ]
+  },
+  {
+   "id": "2nd-watch",
+   "name": "2nd Watch",
+   "kind": "exited",
+   "founded": 2010,
+   "year": 2023,
+   "place": "Liberty Lake",
+   "district": "liberty-lake",
+   "what": "Cloud services company headquartered in Liberty Lake, co-founded in 2010 by Kris Bliesner and Jeff Aden, and a provider of Amazon Web Services; about 80 people worked at the Liberty Lake headquarters in 2017.",
+   "outcome": "Became part of Ollion in 2023, a new brand formed by four managed public cloud providers.",
+   "people": [
+    "kris-bliesner"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/6317-liberty-lake-based-cloud-computing-company-s-growth-skyrockets",
+    "https://www.spokanejournal.com/articles/4119-2nd-watch-expects-to-add-100-jobs-this-year",
+    "https://structureresearch.net/?p=88635",
+    "https://www.spokanejournal.com/articles/1699-former-2nd-watch-colleagues-start-vega"
+   ]
+  },
+  {
+   "id": "bias-software",
+   "name": "BIAS Software",
+   "kind": "exited",
+   "founded": null,
+   "year": 2020,
+   "place": "Spokane",
+   "district": "downtown",
+   "what": "Accounting software for local governments and special districts, co-founded by Mark Felchlin and Wes Hein, with more than 250 customers, most in Washington.",
+   "outcome": "Acquired by Springbrook Software, announced January 15, 2020; the whole BIAS team joined Springbrook, which said it would keep the BIAS Spokane office.",
+   "acquirer": "Springbrook Software",
+   "people": [
+    "mark-felchlin",
+    "wes-hein"
+   ],
+   "sources": [
+    "https://springbrooksoftware.com/?p=2056",
+    "https://www.spokanejournal.com/articles/8572-small-business-watch"
+   ]
+  },
+  {
+   "id": "demand-energy",
+   "name": "Demand Energy",
+   "kind": "exited",
+   "founded": null,
+   "year": 2017,
+   "place": "Liberty Lake",
+   "district": "liberty-lake",
+   "what": "Energy storage company whose DEN.OS (Distributed Energy Network Optimization System) software controls platform manages storage and distributed resources in real time; it had completed 24 projects, mostly in New York City.",
+   "outcome": "Acquired by Enel Green Power North America, announced in January 2017.",
+   "acquirer": "Enel Green Power North America",
+   "people": [
+    "gregg-patterson"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/4214-liberty-lake-based-demand-energy-acquired",
+    "https://www.renewableenergyworld.com/energy-storage/enel-buys-energy-storage-services-firm-demand-energy/",
+    "https://pv-magazine-usa.com/2017/01/16/enel-acquires-u-s-storage-company-demand-energy/"
+   ]
+  },
+  {
+   "id": "incyte-diagnostics",
+   "name": "Incyte Diagnostics",
+   "kind": "exited",
+   "founded": null,
+   "year": 2025,
+   "place": "Spokane Valley",
+   "district": "valley",
+   "what": "Clinical and anatomic pathology laboratory based at 13103 E Mansfield Ave in Spokane Valley, with labs in Tukwila, Richland and Missoula and patient service centers across the Inland Northwest.",
+   "outcome": "Labcorp agreed in May 2025 to buy its clinical pathology business and select anatomic pathology technical assets; the acquisition took effect December 8, 2025. Incyte's pathologists continue to provide professional pathology interpretation.",
+   "acquirer": "Labcorp",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17096-global-company-to-acquire-select-assets-of-incyte-diagnostics",
+    "https://incytediagnostics.com/",
+    "https://www.labcorp.com/labcorp-acquire-select-assets-incyte-diagnostics-clinical-and-anatomic-pathology-testing-businesses"
+   ]
+  },
+  {
+   "id": "katerra-spokane",
+   "name": "Katerra (Spokane Valley plant)",
+   "kind": "closed",
+   "founded": null,
+   "year": 2021,
+   "place": "Spokane Valley",
+   "district": "valley",
+   "what": "Cross-laminated timber factory of about 270,000 sq ft at 19202 E Garland Ave in Spokane Valley.",
+   "outcome": "The plant closed in early June 2021 when Katerra shut down. Mercer International, through subsidiary Blue Varsity LLC, bought the site in August 2021 for $50 million.",
+   "people": [],
+   "sources": [
+    "https://www.spokesman.com/stories/2021/jun/02/construction-startup-katerra-inc-reportedly-shutti/",
+    "https://www.spokanejournal.com/local-news/mercer-international-buys-closed-katerra-plant-in-spokane-valley/"
+   ]
+  },
+  {
+   "id": "nighthawk-radiology",
+   "name": "NightHawk Radiology",
+   "kind": "exited",
+   "founded": 2001,
+   "year": 2010,
+   "place": "Coeur d'Alene",
+   "district": "coeur-dalene",
+   "what": "Teleradiology company started in Coeur d'Alene in 2001 by Dr. Paul Berger, Jon Berger and Chris Huber, reading imaging studies remotely for hospitals.",
+   "outcome": "Acquired by Virtual Radiologic (vRad) on December 22, 2010 for about $170 million ($6.50 a share). The main office had moved to Scottsdale earlier in 2010, and about 70 employees remained in Coeur d'Alene at the time of the sale.",
+   "acquirer": "Virtual Radiologic (vRad)",
+   "people": [
+    "paul-berger",
+    "chris-huber"
+   ],
+   "sources": [
+    "https://www.spokesman.com/stories/2010/dec/23/teleradiology-firm-bought/"
+   ]
+  },
+  {
+   "id": "paml",
+   "name": "PAML (Pathology Associates Medical Laboratories)",
+   "kind": "exited",
+   "founded": null,
+   "year": 2017,
+   "place": "Spokane (University District)",
+   "district": "university",
+   "what": "Spokane-headquartered reference laboratory owned by Providence and CHI, testing samples from eight states with about $300 million a year in revenue; more than 1,600 employees, about 500 in the Spokane area.",
+   "outcome": "Sale to LabCorp announced February 23, 2017; LabCorp completed the acquisition in 2017.",
+   "acquirer": "LabCorp",
+   "people": [],
+   "sources": [
+    "https://spokesman.com/stories/2017/feb/23/labcorp-buying-spokane-based-paml",
+    "https://www.labcorp.com/labcorp-acquire-pathology-associates-medical-laboratories-providence-health-services-and-catholic",
+    "https://www.sec.gov/Archives/edgar/data/920148/000092014817000057/exhibit991pr5417pm.htm"
+   ]
+  },
+  {
+   "id": "phytelligence",
+   "name": "Phytelligence",
+   "kind": "closed",
+   "founded": null,
+   "year": 2020,
+   "place": "Pullman",
+   "district": "pullman",
+   "what": "Plant biotech startup spun out of Washington State University by horticulture professor Amit Dhingra and five members of his research team; ran a Pullman R&D lab and closed the first $6.95 million of a Series B round in 2017.",
+   "outcome": "After bankruptcy, Cowles Co. of Spokane acquired its assets and WSU technology licenses in 2020, and the successor company NuPhy, led by Dhingra, was formed in Pullman to focus on tree-fruit propagation and genetic testing.",
+   "people": [
+    "amit-dhingra"
+   ],
+   "sources": [
+    "https://goodfruit.com/nuphy-gives-new-life-to-phytelligence-tissue-culture-technology-from-wsu",
+    "https://news.cahnrs.wsu.edu/?p=25281",
+    "https://fruitgrowersnews.com/news/phytelligence-secures-6-95-million-new-funding/"
+   ]
+  },
+  {
+   "id": "relion",
+   "name": "ReliOn",
+   "kind": "exited",
+   "founded": null,
+   "year": 2014,
+   "place": "Spokane Valley",
+   "district": "valley",
+   "what": "Fuel cell stack and system developer, spun off from Avista in 2003, with 53 employees per a December 2013 report.",
+   "outcome": "Plug Power acquired ReliOn's assets in April 2014 for about $4 million, adding 34 fuel-cell patents, and kept ReliOn as its stationary-power product brand with sales handled from the Spokane office.",
+   "acquirer": "Plug Power",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/6318-new-york-company-acquires-spokane-valley-fuel-cell-maker-relion",
+    "https://www.ir.plugpower.com/press-releases/news-details/2014/Plug-Power-Structures-ReliOn-as-Stationary-Power-Product-Brand-2014-11-11/default.aspx"
+   ]
+  },
+  {
+   "id": "scryptmail",
+   "name": "SCRYPTmail",
+   "kind": "closed",
+   "founded": null,
+   "year": 2026,
+   "place": "Spokane",
+   "district": "downtown",
+   "what": "Encrypted email service built by Spokane data-protection consultant Sergei Krutov.",
+   "outcome": "The email service ended January 31, 2026, with databases deleted March 31, 2026.",
+   "people": [],
+   "sources": [
+    "https://proprivacy.com/email/review/scryptmail"
    ]
   }
  ]

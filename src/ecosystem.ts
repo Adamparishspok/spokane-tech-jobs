@@ -35,8 +35,12 @@ export type Figure = {
   note?: string;
 };
 
-/** Acquired, or shut down. The two halves of the History tab. */
-export type PastKind = "exited" | "closed";
+/**
+ * Acquired, shut down, or simply gone quiet: no longer here, but nobody
+ * published how it ended. Calling that a shutdown would claim a fact no
+ * source states.
+ */
+export type PastKind = "exited" | "closed" | "unknown";
 
 export type PastCompany = {
   id: string;
@@ -65,6 +69,7 @@ export type PastCompany = {
 export type OrgKind =
   | "Investor"
   | "Accelerator"
+  | "School"
   | "Coworking"
   | "Coffee shop"
   | "Group"
@@ -74,6 +79,7 @@ export type OrgKind =
 export const ORG_KINDS: OrgKind[] = [
   "Investor",
   "Accelerator",
+  "School",
   "Coworking",
   "Coffee shop",
   "Group",
@@ -175,6 +181,7 @@ export const placeOf = (p: PastCompany): LngLat =>
 export const PAST_KIND_LABEL: Record<PastKind, string> = {
   exited: "Acquired",
   closed: "Shut down",
+  unknown: "Status unknown",
 };
 
 /**

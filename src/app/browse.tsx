@@ -408,6 +408,7 @@ export function BrowsePanel({
                 { value: "all", label: "All" },
                 { value: "exited", label: "Exits" },
                 { value: "closed", label: "Graveyard" },
+                { value: "unknown", label: "Unknown" },
               ]}
             />
           </div>
