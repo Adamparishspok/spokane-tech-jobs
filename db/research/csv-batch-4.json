@@ -53,13 +53,15 @@
       "lng": null,
       "lat": null,
       "phone": null,
+      "email": "support@omnisciahealth.com",
       "founded": 2020,
       "headcount": null,
       "what": "Builds AI agents that act as digital representatives for regulated organizations in healthcare, finance, sports and education.",
       "note": "Legal name Omniscia Health Inc. Headquartered in Colbert per the Journal (March 2026); no street address published. omniscia.ai is a parked domain; the live site is omnisciahealth.com.",
       "sources": [
         "https://www.spokanejournal.com/articles/18099-2026-small-business-of-the-year-finalist-omniscia-ai",
-        "https://www.omnisciahealth.com/"
+        "https://www.omnisciahealth.com/",
+        "https://www.omnisciahealth.com/about-us"
       ]
     },
     {

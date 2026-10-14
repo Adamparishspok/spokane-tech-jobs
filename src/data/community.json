@@ -111,20 +111,23 @@
   {
    "id": "fred-brown",
    "name": "Fred Brown",
-   "role": "Founder & CEO, Omniscia AI",
-   "summary": "Spokane AI entrepreneur who founded conversational AI pioneer Next IT in 2002 and sold it to Verint in 2017. Has since launched Omniscia AI, building AI representatives for businesses in regulated industries.",
+   "role": "Founder, President and CTO, Omniscia AI",
+   "summary": "Spokane AI entrepreneur who founded conversational AI pioneer Next IT in 2002 and sold it to Verint in 2017, and previously led LineSoft. He founded Omniscia AI, which builds AI representatives for businesses in regulated industries, and is its president and chief technology officer; Brandon Tanner became CEO at the start of 2025.",
    "roles": [
-    "Founder and CEO, Omniscia AI",
+    "Founder, President and CTO, Omniscia AI",
     "Founder and CEO, Next IT (2002–2017)"
    ],
-   "companies": [],
+   "companies": [
+    "omniscia-ai"
+   ],
    "history": [
     "next-it"
    ],
    "links": [],
    "sources": [
     "https://www.spokanejournal.com/articles/16670-omniscia-ai",
-    "https://www.spokanejournal.com/articles/3483-new-york-tech-company-acquires-next-it"
+    "https://www.spokanejournal.com/articles/3483-new-york-tech-company-acquires-next-it",
+    "https://www.omnisciahealth.com/about-us"
    ]
   },
   {
@@ -1055,7 +1058,7 @@
    "id": "brandon-tanner",
    "name": "Brandon Tanner",
    "role": "CEO, Omniscia AI",
-   "summary": "Brandon Tanner is CEO of Omniscia AI, a Spokane conversational-AI health company. He has more than 20 years of experience driving growth and strategy in technology, SaaS cloud and business development, including at Vega Cloud, Reynolds and Reynolds and Next IT. Omniscia says he has led organizations through successful acquisitions in several industries.",
+   "summary": "Brandon Tanner became CEO of Omniscia AI at the start of 2025; a Spokane conversational-AI health company. He has more than 20 years of experience driving growth and strategy in technology, SaaS cloud and business development, including at Vega Cloud, Reynolds and Reynolds and Next IT. Omniscia says he has led organizations through successful acquisitions in several industries.",
    "roles": [
     "Chief Executive Officer, Omniscia AI",
     "Vega Cloud",
@@ -1068,7 +1071,8 @@
    "history": [],
    "links": [],
    "sources": [
-    "https://www.omnisciahealth.com/about-us"
+    "https://www.omnisciahealth.com/about-us",
+    "https://www.spokanejournal.com/articles/16670-omniscia-ai"
    ]
   },
   {

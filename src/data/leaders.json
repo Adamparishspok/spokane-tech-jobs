@@ -289,6 +289,30 @@
           "https://www.spokanejournal.com/articles/15489-whats-happening-with-safeguard-equipment-inc"
         ]
       }
+    ],
+    "omniscia-ai": [
+      {
+        "name": "Fred Brown",
+        "person": "fred-brown",
+        "title": "Founder; President and CTO",
+        "from": null,
+        "to": "present",
+        "sources": [
+          "https://www.spokanejournal.com/articles/16670-omniscia-ai",
+          "https://www.omnisciahealth.com/about-us"
+        ]
+      },
+      {
+        "name": "Brandon Tanner",
+        "person": "brandon-tanner",
+        "title": "CEO",
+        "from": 2025,
+        "to": "present",
+        "sources": [
+          "https://www.spokanejournal.com/articles/16670-omniscia-ai",
+          "https://www.omnisciahealth.com/about-us"
+        ]
+      }
     ]
   }
 }
