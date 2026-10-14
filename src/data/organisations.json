@@ -1394,6 +1394,188 @@
       "sources": [
         "https://www.facebook.com/InlandNorthwestTechnologists"
       ]
+    },
+    {
+      "id": "lakeside-companies",
+      "name": "Lakeside Companies",
+      "kind": "Investor",
+      "what": "Private-equity and holding company, formerly Lakeside Capital Group, that owns and manages established businesses and land rather than backing startups. Founded in 1997 by John Hemmingson; its portfolio includes ATC Manufacturing, Architerra Homes, Century Farms, Kootenai County Land Co., Hemmingson Senior Living and Rainier Seeds. With Gonzaga University it leads the consortium that won $48M in federal funding for the American Aerospace Materials Manufacturing Center in a former Triumph Composite Systems plant on Spokane's West Plains.",
+      "website": "thinklakeside.com",
+      "address": "1221 W Emma Ave, Suite 300",
+      "city": "Coeur d'Alene",
+      "lng": -116.80179,
+      "lat": 47.69331,
+      "cadence": null,
+      "focus": "Established regional businesses and land; not a startup fund",
+      "people": [
+        "John Hemmingson (founder)"
+      ],
+      "lastActive": "David Weeks named CEO, with Hemmingson becoming chairman, April 2025",
+      "sources": [
+        "https://thinklakeside.com/about",
+        "https://www.spokanejournal.com/articles/17025-lakeside-cos-names-new-ceo"
+      ]
+    },
+    {
+      "id": "gonzaga-university",
+      "name": "Gonzaga University",
+      "kind": "School",
+      "what": "Private Jesuit university in Spokane whose School of Engineering & Applied Science (SEAS) announced a partnership with McKinstry in December 2025 for scholarships, senior design projects, the McKinstry Fellows Research Program and a paid career pipeline into McKinstry.",
+      "website": "gonzaga.edu",
+      "address": "502 E Boone Ave",
+      "city": "Spokane",
+      "lng": -117.402392,
+      "lat": 47.668092,
+      "cadence": null,
+      "focus": "Engineering and applied science",
+      "people": [],
+      "lastActive": "Partnership with McKinstry to strengthen the regional engineering workforce, announced 4 December 2025",
+      "sources": [
+        "https://www.spokanejournal.com/articles/17816-gonzaga-and-mckinstry-co-launch-new-partnership",
+        "https://news.google.com/rss/search?q=Gonzaga+engineering+McKinstry+partnership+workforce",
+        "https://www.encyclopedia.com/education/news-and-education-magazines/gonzaga-university-narrative-description-0",
+        "https://en.wikipedia.org/wiki/Gonzaga_University"
+      ]
+    },
+    {
+      "id": "eastern-washington-university",
+      "name": "Eastern Washington University",
+      "kind": "School",
+      "what": "Public university in Cheney with a presence at the Catalyst Building in Spokane's University District, host of the 2023 Sparks Weekend with McKinstry. Its cybersecurity team won the regional NCAE Cyber Games for the fifth consecutive year in 2026 and advanced to nationals.",
+      "website": "ewu.edu",
+      "address": "326 6th St",
+      "city": "Cheney",
+      "lng": -117.580658,
+      "lat": 47.489233,
+      "cadence": null,
+      "focus": "Cybersecurity, engineering, entrepreneurship",
+      "people": [],
+      "lastActive": "Cybersecurity team headed to nationals after fifth straight regional win, 3 April 2026; first-ever STEM Expo announced for homecoming weekend, 7 October 2026",
+      "sources": [
+        "https://www.ewu.edu/news/tag/cstem/",
+        "https://www.spokanejournal.com/articles/15528-sparks-weekend-to-attract-30-plus-competitors",
+        "https://www.ewu.edu/apply/visit-ewu/maps/"
+      ]
+    },
+    {
+      "id": "whitworth-university",
+      "name": "Whitworth University",
+      "kind": "School",
+      "what": "Private Christian university whose Mathematics and Computer Science department, in the Eric Johnston Science Center, offers a B.S. in Computer Science and B.A. programs in interdisciplinary and UI/UX computer science, plus applied mathematics and bioinformatics. A $20M PACCAR Engineering Building, opened to students in April 2026, has electronics, optics, machining and prototyping labs.",
+      "website": "whitworth.edu",
+      "address": "300 W Hawthorne Rd",
+      "city": "Spokane",
+      "lng": -117.418049,
+      "lat": 47.751656,
+      "cadence": null,
+      "focus": "Computer science, engineering",
+      "people": [],
+      "lastActive": "PACCAR Engineering Building in use from April 2026 and new required course Serving Humanity With Computing, reported 28 May 2026",
+      "sources": [
+        "https://www.whitworth.edu/cms/academics/mathematics-and-computer-science/",
+        "https://www.inlander.com/news/a-computer-science-course-pushes-students-into-the-community-plus-a-new-building-brings-more/article_ca783157-241f-4ba1-bed7-21b7c45a7d1a.html"
+      ]
+    },
+    {
+      "id": "washington-state-university-spokane",
+      "name": "Washington State University Spokane",
+      "kind": "School",
+      "what": "WSU's health sciences campus in the University District, with the Elson S. Floyd College of Medicine, College of Nursing and College of Pharmacy & Pharmaceutical Sciences. It runs Spokane MESA, a STEM program for grades 6-12 that has served the Spokane region for over 35 years. No computer science or engineering degree is listed on its home page.",
+      "website": "spokane.wsu.edu",
+      "address": "412 E Spokane Falls Blvd",
+      "city": "Spokane",
+      "lng": -117.402619,
+      "lat": 47.660179,
+      "cadence": null,
+      "focus": "Health sciences, STEM outreach",
+      "people": [],
+      "lastActive": "Spokane MESA middle-school team named Washington's top engineering team and headed to the national competition, reported 17 June 2026",
+      "sources": [
+        "https://spokane.wsu.edu/",
+        "https://spokane.wsu.edu/mesa/",
+        "https://news.wsu.edu/news/2026/06/17/wsu-program-launches-young-innovators-onto-national-stage/"
+      ]
+    },
+    {
+      "id": "washington-state-university-pullman",
+      "name": "Washington State University Pullman",
+      "kind": "School",
+      "what": "WSU's flagship campus, where the Voiland College of Engineering and Architecture hosts the School of Electrical Engineering and Computer Science and student organisations' VCEA Innovation Expo.",
+      "website": "wsu.edu",
+      "address": "410 SE Dairy Rd",
+      "city": "Pullman",
+      "lng": -117.146095,
+      "lat": 46.72642,
+      "cadence": null,
+      "focus": "Engineering, computer science",
+      "people": [],
+      "lastActive": "VCEA Innovation Expo, 3 April 2026",
+      "sources": [
+        "https://vcea.wsu.edu/faculty-staff/?p=11202",
+        "https://school.eecs.wsu.edu/contact/",
+        "https://admission.wsu.edu/visits/"
+      ]
+    },
+    {
+      "id": "university-of-idaho",
+      "name": "University of Idaho",
+      "kind": "School",
+      "what": "Idaho's land-grant university. Its Department of Computer Science offers computer science (B.S., M.S., Ph.D.), cybersecurity (B.S., M.S., Ph.D.), artificial intelligence (B.S., M.S., M.Engr.) and robotics automation certificates in Moscow and Coeur d'Alene; the Coeur d'Alene programs are housed in the Hedlund Building on the North Idaho College campus.",
+      "website": "uidaho.edu",
+      "address": "875 Perimeter Dr",
+      "city": "Moscow",
+      "lng": -117.02439,
+      "lat": 46.72728,
+      "cadence": null,
+      "focus": "Computer science, cybersecurity, AI, robotics",
+      "people": [],
+      "lastActive": "Faculty Senate approved a B.S. in artificial intelligence, 24 February 2026 (Argonaut)",
+      "sources": [
+        "https://www.uidaho.edu/engr/departments/cs/degrees",
+        "https://www.uidaho.edu/newsroom/bridging-gaps-in-tech-education",
+        "https://news.google.com/rss/search?q=%22North+Idaho+College%22+computer+science+OR+robotics+OR+cybersecurity+2026"
+      ]
+    },
+    {
+      "id": "north-idaho-college",
+      "name": "North Idaho College",
+      "kind": "School",
+      "what": "Community college in Coeur d'Alene whose programs include Computer Information Technology, Computer Science, Cybersecurity and Networking, and Industrial Robotics and Automation. Its Hedlund Building houses computer science programs shared with the University of Idaho under the North Idaho Fellowship for Excellence in Computer Science and Robotics Engineering, which began in fall 2024 and runs four years.",
+      "website": "nic.edu",
+      "address": "1000 W Garden Ave",
+      "city": "Coeur d'Alene",
+      "lng": -116.796415,
+      "lat": 47.676455,
+      "cadence": null,
+      "focus": "Computer and information technology, robotics",
+      "people": [],
+      "lastActive": "NIC X-Labs helps area employers innovate, Coeur d'Alene Press, 27 January 2026",
+      "sources": [
+        "https://www.nic.edu/",
+        "https://www.uidaho.edu/newsroom/bridging-gaps-in-tech-education",
+        "https://news.google.com/rss/search?q=%22North+Idaho+College%22+computer+science+OR+robotics+OR+cybersecurity+2026"
+      ]
+    },
+    {
+      "id": "community-colleges-of-spokane",
+      "name": "Community Colleges of Spokane",
+      "kind": "School",
+      "what": "Community Colleges of Spokane, branded Spokane Colleges, is the district of Spokane Community College and Spokane Falls Community College; this row uses Spokane Falls, where the cybersecurity programs are. SFCC offers an AAS in Information Technology/Cybersecurity and a Bachelor of Applied Science in Cybersecurity, and its cybersecurity program is a Center of Academic Excellence. It plans an artificial intelligence certificate from fall 2026.",
+      "website": "spokane.edu",
+      "address": "3410 W Whistalks Way",
+      "city": "Spokane",
+      "lng": -117.464814,
+      "lat": 47.676331,
+      "cadence": null,
+      "focus": "Cybersecurity, information technology, AI",
+      "people": [],
+      "lastActive": "Spokane Falls AI certificate announced for fall 2026, Spokesman-Review, 28 August 2025",
+      "sources": [
+        "https://sfcc.spokane.edu/What-to-Study/Bachelors/Cybersecurity-Bachelor-of-Applied-Science",
+        "https://sfcc.spokane.edu/About-Us/Contact-Us/Maps",
+        "https://www.sbctc.edu/blogs/news-links/2025/august/2025-08-28",
+        "https://www.spokane.edu/"
+      ]
     }
   ]
 }

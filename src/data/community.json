@@ -3440,35 +3440,47 @@
   {
    "id": "dave-talarico",
    "name": "Dave Talarico",
-   "role": "Co-founder, Imprezzio; principal, Dark Capital",
+   "role": "President, Mivation; co-founder, Imprezzio",
    "summary": "Co-founded Spokane software company Imprezzio in 2004 with Kelly Birr. He is a principal in Spokane holding company Dark Capital, which Imprezzio was the flagship subsidiary of and which now focuses on growing Mivation. Imprezzio now resells intellectual property.",
    "roles": [
+    "President, Mivation",
     "Co-founder, Imprezzio (2004-)",
     "Principal, Dark Capital"
    ],
-   "companies": [],
-   "history": [],
+   "companies": [
+    "mivation"
+   ],
+   "history": [
+    "imprezzio"
+   ],
    "links": [],
    "sources": [
-    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company",
+    "https://mivation.com/about-us"
    ],
-   "note": "Imprezzio and Dark Capital are not in the company list, so no ids are set. Single source."
+   "note": "Mivation role from its About page (fetched 2026-10-14)."
   },
   {
    "id": "kelly-birr",
    "name": "Kelly Birr",
-   "role": "Co-founder, Imprezzio",
+   "role": "Chief Technology & Privacy Officer, Mivation; co-founder, Imprezzio",
    "summary": "Co-founded Spokane software company Imprezzio in 2004 with Dave Talarico.",
    "roles": [
+    "Chief Technology & Privacy Officer, Mivation",
     "Co-founder, Imprezzio (2004-)"
    ],
-   "companies": [],
-   "history": [],
+   "companies": [
+    "mivation"
+   ],
+   "history": [
+    "imprezzio"
+   ],
    "links": [],
    "sources": [
-    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company",
+    "https://mivation.com/about-us"
    ],
-   "note": "Single source; the article does not describe his current role."
+   "note": "Mivation role from its About page (fetched 2026-10-14)."
   },
   {
    "id": "paul-berger",
@@ -3510,18 +3522,22 @@
    "id": "amit-dhingra",
    "name": "Amit Dhingra",
    "role": "Founder, Phytelligence; leader, NuPhy (Pullman)",
-   "summary": "Washington State University horticulture professor who founded Phytelligence to commercialize tree-fruit propagation tools. In November 2020, after Cowles Co. of Spokane acquired Phytelligence's assets and its WSU technology licenses, he began leading the new Pullman-based company NuPhy.",
+   "summary": "Washington State University horticulture professor who founded Phytelligence to commercialize tree-fruit propagation tools. In November 2020, after Cowles Co. of Spokane acquired Phytelligence's assets and its WSU technology licenses, he began leading the new Pullman-based company NuPhy. The company he began leading in 2020, NuPhy, was renamed Qualterra in September 2022.",
    "roles": [
     "Founder, Phytelligence",
     "Leader, NuPhy (2020-)"
    ],
-   "companies": [],
+   "companies": [
+    "qualterra"
+   ],
    "history": [
     "phytelligence"
    ],
    "links": [],
    "sources": [
-    "https://goodfruit.com/nuphy-gives-new-life-to-phytelligence-tissue-culture-technology-from-wsu"
+    "https://goodfruit.com/nuphy-gives-new-life-to-phytelligence-tissue-culture-technology-from-wsu",
+    "https://www.spokanejournal.com/articles/266-innovation-on-the-horizon-ag-tech-company-qualterra-expands-its-operations-into-spokane-county",
+    "https://www.spokanejournal.com/articles/16892-qualterra-grows-production-workforce-product-lines"
    ],
    "note": "Facts are as of the November 2020 Good Fruit Grower article; current role not checked."
   },
@@ -3576,6 +3592,280 @@
     "https://springbrooksoftware.com/?p=2056"
    ],
    "note": "Single source; no other coverage found."
+  },
+  {
+   "id": "austin-garner",
+   "name": "Austin Garner",
+   "role": "Director of accounts management, Egnyte Spokane office (2017)",
+   "summary": "Led Egnyte's Spokane office as director of accounts management. In March 2017 the office, then about 30 employees, moved from Spokane Valley to roughly 13,000 sq. ft. in the Luigi's Building at 245 W. Main in downtown Spokane, with plans to grow to 50 or more.",
+   "roles": [
+    "Director of accounts management, Egnyte Spokane (2017)"
+   ],
+   "companies": [],
+   "history": [
+    "egnyte-spokane"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/egnyte-inc-sets-growth-plan-in-motion-with-move/"
+   ],
+   "note": "Single source (Spokane Journal, March 30, 2017); current role not verified."
+  },
+  {
+   "id": "jeff-brown",
+   "name": "Jeff Brown",
+   "role": "Mivation (CEO as of 2022)",
+   "summary": "Named CEO of Mivation, the Spokane insurance-performance software company Dark Capital launched in 2019, in a November 2022 Spokane Journal article, which also says he invested early in Next IT.",
+   "roles": [
+    "CEO, Mivation (as of November 2022)",
+    "Early investor, Next IT"
+   ],
+   "companies": [
+    "mivation"
+   ],
+   "history": [
+    "next-it"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company"
+   ],
+   "note": "Single source; the name is common, so only the facts in this Journal article are used."
+  },
+  {
+   "id": "buck-somes",
+   "name": "Buck Somes",
+   "role": "CEO, GenPrime",
+   "summary": "CEO of GenPrime, a privately held Spokane biotechnology company founded in 1997 at Eastern Washington University. It makes a digital reader and mobile app that reads diagnostic tests such as lateral flow assays, selling to businesses that build the tests. Based at 502 W. Riverside, downtown Spokane (2021).",
+   "roles": [
+    "CEO, GenPrime"
+   ],
+   "companies": [],
+   "history": [
+    "genprime"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/"
+   ],
+   "note": "Single source (Spokane Journal, July 29, 2021). The lead note's 2007 CEO date was not confirmed from an opened page and is omitted."
+  },
+  {
+   "id": "richard-van-bibber",
+   "name": "Richard Van Bibber",
+   "role": "Chief Technology Officer, GenPrime",
+   "summary": "Chief technology officer of Spokane diagnostics company GenPrime, developer of a digital reader and app for lateral flow tests. Based in Western Washington and works in Spokane every other week (2021).",
+   "roles": [
+    "Chief Technology Officer, GenPrime"
+   ],
+   "companies": [],
+   "history": [
+    "genprime"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/"
+   ],
+   "note": "Single source (2021); current role not verified."
+  },
+  {
+   "id": "tom-douthitt",
+   "name": "Tom Douthitt",
+   "role": "Chief Commercial Officer, GenPrime",
+   "summary": "Chief commercial officer of Spokane diagnostics company GenPrime, which sells a digital test reader and mobile app to businesses that build diagnostic tests. Based in Western Washington and works in Spokane every other week (2021).",
+   "roles": [
+    "Chief Commercial Officer, GenPrime"
+   ],
+   "companies": [],
+   "history": [
+    "genprime"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/"
+   ],
+   "note": "Single source (2021); current role not verified."
+  },
+  {
+   "id": "mike-werner",
+   "name": "Mike Werner",
+   "role": "CEO, Qualterra; former CEO, Imprezzio",
+   "summary": "CEO of Qualterra, an agricultural technology company headquartered in Pullman with a Spokane office at Fuel Coworking. It covers plant propagation, molecular diagnostics and plant disease testing, biomass processing and biochar. Headcount was 38 in March 2025, up 46% from 26 in 2022. Earlier he was CEO of Spokane insurance-software company Imprezzio.",
+   "roles": [
+    "CEO, Qualterra",
+    "CEO, Imprezzio"
+   ],
+   "companies": [
+    "qualterra"
+   ],
+   "history": [
+    "imprezzio"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/16892-qualterra-grows-production-workforce-product-lines"
+   ],
+   "note": "Imprezzio CEO role is from the directory owner, who worked there; no public source names him."
+  },
+  {
+   "id": "nancy-vorhees",
+   "name": "Nancy Vorhees",
+   "role": "Retired chief operations officer, INHS; telemedicine pioneer",
+   "summary": "Spent nearly 50 years in Spokane health care. As chief operations officer of Inland Northwest Health Services from 1998 until its 2016 merger with Providence Sacred Heart, she built the region's telehealth infrastructure and is known as the 'mother of telemedicine' in the Inland Northwest. Named a 2024 Spokane Journal Icon.",
+   "roles": [
+    "Chief operations officer, INHS (1998-2016)",
+    "Interim executive director, Spokane Teaching Health Center (to 2018)",
+    "Board member, Spokane International Airport"
+   ],
+   "companies": [],
+   "history": [
+    "inhs"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/15978-2024-icons-nancy-vorhees"
+   ],
+   "note": null
+  },
+  {
+   "id": "mason-burley",
+   "name": "Mason Burley",
+   "role": "CEO, Urbanova",
+   "summary": "CEO of Urbanova since 2022. Urbanova is a smart-city collaboration established in 2017 and based at the WSU Center for Innovation in Spokane. In June 2025 its board signed an MOU to merge with Intent LLC into a regional energy innovation cluster.",
+   "roles": [
+    "CEO, Urbanova (2022-)"
+   ],
+   "companies": [],
+   "history": [
+    "urbanova"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17243-urbanova-intent-merge-to-form-energy-cluster"
+   ],
+   "note": "Article names the merger partner as Intent LLC, not Novara; Novara link not verified here. Kim Zentz (existing) is the former Urbanova CEO."
+  },
+  {
+   "id": "john-hemmingson",
+   "name": "John Hemmingson",
+   "role": "Founder and Chairman, Lakeside Companies",
+   "summary": "Founded Lakeside Companies in 1997 after a career in mergers, public offerings, start-ups and divestitures. The Coeur d'Alene-based group spans education, aerospace, real estate, agriculture, oil and gas and construction, including ATC Manufacturing. Took the Chairman role when David Weeks became CEO in 2025. Gonzaga University trustee; Spokane Journal People of Influence 2024 and Business Leader of the Year 2025.",
+   "roles": [
+    "Founder and Chairman, Lakeside Companies",
+    "Trustee, Gonzaga University"
+   ],
+   "companies": [
+    "atc-manufacturing"
+   ],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://thinklakeside.com/about"
+   ],
+   "note": "Self-published company page; the page lists Coeur d'Alene as the office."
+  },
+  {
+   "id": "brady-ryan",
+   "name": "Brady Ryan",
+   "role": "Manager, CoMotion Labs @ Spokane",
+   "summary": "Manager of CoMotion Labs @ Spokane, the University of Washington startup program at the UW Spokane Center in downtown Spokane, launched in 2017. Previously commercialization and business development manager at Life Science Washington and program manager for the WINGS medtech angel network.",
+   "roles": [
+    "Manager, CoMotion Labs @ Spokane (2017-)",
+    "Commercialization manager, Life Science Washington",
+    "Program manager, WINGS"
+   ],
+   "companies": [],
+   "history": [
+    "comotion-labs-spokane"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.washington.edu/innovation/2017/01/31/comotion-labs-expands-to-spokane/"
+   ],
+   "note": "2017 source; current role not verified."
+  },
+  {
+   "id": "andy-barrett",
+   "name": "Andy Barrett",
+   "role": "Chairman, Berg Companies; co-lead, Toolbox",
+   "summary": "Chairman and majority owner of Spokane Valley-based Berg Co. In 2015 co-led Toolbox with Tom Simpson, a manufacturing business incubator near the McKinstry Innovation Center in the University District where established companies and mentors share expertise, tools and equipment with startups.",
+   "roles": [
+    "Chairman and majority owner, Berg Co.",
+    "Co-lead, Toolbox incubator (2015)"
+   ],
+   "companies": [
+    "berg-companies"
+   ],
+   "history": [
+    "mckinstry-innovation-center"
+   ],
+   "links": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/manufacturing-startup-incubator-launches-in-spokanes-university-district"
+   ],
+   "note": "Single source (Feb 12, 2015); current role not verified. Toolbox itself has no history entry id."
+  },
+  {
+   "id": "scott-griffith",
+   "name": "Scott Griffith",
+   "role": "Associate professor of computer science, Whitworth University",
+   "summary": "Associate professor of computer science and mathematics at Whitworth University. Taught the first semester of 'Serving Humanity With Computing', a required course in which computer science students complete a semester-long project helping the Inland Northwest community.",
+   "roles": [
+    "Associate professor, computer science and mathematics, Whitworth University"
+   ],
+   "companies": [],
+   "history": [],
+   "links": [],
+   "sources": [
+    "https://www.inlander.com/news/a-computer-science-course-pushes-students-into-the-community-plus-a-new-building-brings-more/article_ca783157-241f-4ba1-bed7-21b7c45a7d1a.html"
+   ],
+   "note": "Single source (Inlander, May 28, 2026)."
+  },
+  {
+   "id": "seth-preus",
+   "name": "Seth Preus",
+   "role": "Founder and advisor, Mivation",
+   "summary": "Founder of Mivation, the Spokane company behind RacingSnail commission and sales-performance software for insurance agencies, where he is now an advisor.",
+   "roles": [
+    "Founder and advisor, Mivation"
+   ],
+   "companies": [
+    "mivation"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Mivation",
+     "url": "https://mivation.com"
+    }
+   ],
+   "sources": [
+    "https://mivation.com/about-us"
+   ],
+   "note": "Single source: the company's own About page."
+  },
+  {
+   "id": "jerome-carlile",
+   "name": "Jerome Carlile",
+   "role": "SVP of Client Success and co-founder, Mivation",
+   "summary": "Co-founder of Mivation, the Spokane insurance-performance software company, where he leads client success.",
+   "roles": [
+    "SVP of Client Success and co-founder, Mivation"
+   ],
+   "companies": [
+    "mivation"
+   ],
+   "history": [],
+   "links": [
+    {
+     "label": "Mivation",
+     "url": "https://mivation.com"
+    }
+   ],
+   "sources": [
+    "https://mivation.com/about-us"
+   ],
+   "note": "Single source: the company's own About page."
   }
  ]
 }

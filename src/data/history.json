@@ -626,6 +626,237 @@
    "sources": [
     "https://proprivacy.com/email/review/scryptmail"
    ]
+  },
+  {
+   "id": "ascent-gis",
+   "name": "Ascent GIS",
+   "kind": "unknown",
+   "founded": null,
+   "year": null,
+   "place": "618 W Holmberg Ln, Spokane",
+   "district": "north-monroe",
+   "what": "Spokane GIS firm offering GIS consulting, geospatial application development, and geospatial data acquisition and management for government, utility, university, forestry and agriculture clients; its Esri partner listing says it provided ArcGIS training and support to the Port of Whitman County.",
+   "outcome": "Esri's partner listing (undated, 15+ years in business) is the latest source found. No 2025-26 evidence of operations; ascentgis.com could not be loaded.",
+   "people": [],
+   "sources": [
+    "https://www.esri.com/partners/ascent-gis-inc-a2T70000000TNKbEAO"
+   ],
+   "lng": -117.420764,
+   "lat": 47.744862
+  },
+  {
+   "id": "digideal",
+   "name": "DigiDeal",
+   "kind": "unknown",
+   "founded": null,
+   "year": null,
+   "place": "5123 E. Third Ave, Spokane Valley",
+   "district": "valley",
+   "what": "Maker of electronic multiplayer gaming tables for casinos. In October 2012 it unveiled the DTS-A five-seat touch-screen table and a virtual attendant at the Global Gaming Expo in Las Vegas; the Journal said it had operated in Spokane since 1998.",
+   "outcome": "Last covered by the Spokane Journal in October 2012; a June 2011 trade report covers a distribution deal with TCS John Huxley. digideal.com now redirects to a domain-sale page. No 2025-26 evidence found.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/7615-digideal-creates-new-gaming-table-for-casinos",
+    "https://www.intergameonline.com/land-based-gaming/news/tcs-john-huxley-to-work-with-digideal"
+   ]
+  },
+  {
+   "id": "egnyte-spokane",
+   "name": "Egnyte (Spokane office)",
+   "kind": "unknown",
+   "founded": null,
+   "year": null,
+   "place": "245 W. Main Ave, downtown Spokane",
+   "district": "downtown",
+   "what": "Spokane office of Mountain View-based content collaboration company Egnyte. Egnyte opened it in February 2014 in Spokane Valley (15404 E. Springfield; its blog called it the company's first Center of Excellence), and moved it in April 2017 to the second and third floors of the Luigi's Building at 245 W. Main, with about 30 staff. Austin Garner was director of accounts management for the office.",
+   "outcome": "Egnyte itself continues to operate. Its current contact page lists offices in Mountain View, Raleigh, Draper, Poznan, Reading and Mumbai, with no Spokane office. The Spokane Journal last covered the Spokane office in March 2017.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/egnyte-inc-sets-growth-plan-in-motion-with-move/",
+    "https://www.egnyte.com/blog/post/egnyte-expands-centers-of-excellence-to-further-support-its-growing-customer-base",
+    "https://www.egnyte.com/contact"
+   ]
+  },
+  {
+   "id": "apana",
+   "name": "APANA",
+   "kind": "unknown",
+   "founded": null,
+   "year": null,
+   "place": "Bellingham, WA",
+   "district": "bellingham",
+   "what": "Bellingham, Washington water-management company pairing IoT sensors and cloud analytics to monitor water flow and pressure in commercial facilities; Costco was an early adopter. It raised an $11M Series B in April 2019 led by Kurita Water Industries, which had also led its earlier $3.5M Series A (January 2017).",
+   "outcome": "Last covered by GeekWire in April 2019 (Series B) in the sources found; a Semtech customer story labelled 2020 describes it as operating. No later evidence found.",
+   "people": [],
+   "sources": [
+    "https://globalventuring.com/kurita-drinks-to-apanas-b-round",
+    "https://www.semtech.com/resources/customer-stories/apana-smart-water-leakage-detection",
+    "https://news.google.com/rss/search?q=APANA+water+Bellingham+GeekWire"
+   ]
+  },
+  {
+   "id": "genprime",
+   "name": "GenPrime",
+   "kind": "unknown",
+   "founded": 1997,
+   "year": null,
+   "place": "502 W. Riverside, downtown Spokane",
+   "district": "downtown",
+   "what": "Biotechnology company founded on the Eastern Washington University campus in 1997 that built a digital reader and mobile app for diagnostic tests, image-analysis software for lateral flow assays, and earlier products for counting bacteria and yeast, detecting biological threats and detecting drug use.",
+   "outcome": "Last covered by the Spokane Journal in July 2021 (11 employees, CEO Buck Somes). genprime.com now belongs to an unrelated fertility-care company.",
+   "people": [
+    "buck-somes"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/",
+    "https://www.genprime.com"
+   ]
+  },
+  {
+   "id": "inhs",
+   "name": "Inland Northwest Health Services (INHS)",
+   "kind": "exited",
+   "founded": 1994,
+   "year": 2021,
+   "place": "Spokane",
+   "district": "downtown",
+   "what": "Nonprofit created in 1994 by executives from Spokane's four major hospitals. Its services included Northwest MedStar critical care transport, St. Luke's Rehabilitation, Northwest TeleHealth and a hospital health-IT division, Information Resource Management, later called Engage.",
+   "outcome": "Providence announced in November 2013 that it would become INHS's sole member. Providence's INHS page says that as of January 1, 2021 the organisation became part of Providence Health & Services - Washington and no longer operates as a separate organisation. A nonprofit-records profile gives the date as December 31, 2020, and says Engage assets went to Engage IT Services in April 2020, which merged into Tegria Services Group in December 2020.",
+   "people": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inland_Northwest_Health_Services",
+    "https://providence.org/lp/inhs",
+    "https://www.spokanejournal.com/articles/6545-inhs-looks-to-grow-with-providence",
+    "https://impala.digital/public/profiles/91-1307555/programs"
+   ]
+  },
+  {
+   "id": "sblive-sports",
+   "name": "SBLive Sports",
+   "kind": "unknown",
+   "founded": 2014,
+   "year": null,
+   "place": "809 W. Main Ave, downtown Spokane",
+   "district": "downtown",
+   "what": "National high school sports media company (scores, rankings, articles, video) founded in 2014 as VarCity Sports, renamed Scorebook Live and later rebranded SBLive. It partnered with Sports Illustrated in 2021; Cowles Ventures was its largest investor.",
+   "outcome": "Last covered by the Spokane Journal in July 2023, which reported 40 full-time staff and almost $14M in funding. SBLive-branded content still appeared on Sports Illustrated in 2024 headlines, but no source shows a current Spokane office.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/sblive-sports-secures-14-million-in-funding",
+    "https://news.google.com/rss/search?q=SBLive+Sports+Spokane"
+   ]
+  },
+  {
+   "id": "mckinstry-innovation-center",
+   "name": "McKinstry Innovation Center",
+   "kind": "unknown",
+   "founded": 2012,
+   "year": null,
+   "place": "850 E. Spokane Falls Blvd, University District",
+   "district": "university",
+   "what": "Clean-technology incubator run by McKinstry in about 38,000 sq ft of the historic Spokane & Inland Empire Railroad Building. Its first tenants included H-Source, KOA Ventures, the Energy + Ecology Innovation Lab and angel investor Tom Simpson. Its grand opening was in October 2012.",
+   "outcome": "Last covered in the sources found in February 2015, when the Journal described the Toolbox manufacturing incubator renting space nearby in a McKinstry-owned building. No 2025-26 evidence of an incubator at this address. McKinstry itself remains active in Spokane: it co-hosted Sparks Weekend in 2023 and is a founding mission partner of Novara Energy Alliance.",
+   "people": [
+    "tom-simpson",
+    "pete-chase"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/7577-mckinstry-lands-four-new-tenants",
+    "https://www.spokanejournal.com/local-news/manufacturing-startup-incubator-launches-in-spokanes-university-district",
+    "https://www.spokanejournal.com/articles/15528-sparks-weekend-to-attract-30-plus-competitors",
+    "https://www.spokanejournal.com/articles/18274-novara-energy-alliance-launches-to-power-energy-innovation",
+    "https://www.cantwell.senate.gov/news/press-releases/cantwell-joins-mckinstry-to-open-new-innovation-center-in-spokane"
+   ]
+  },
+  {
+   "id": "comotion-labs-spokane",
+   "name": "CoMotion Labs @ Spokane",
+   "kind": "unknown",
+   "founded": 2017,
+   "year": null,
+   "place": "UW Spokane Center, 201 W. Main St",
+   "district": "downtown",
+   "what": "University of Washington CoMotion innovation-hub office in downtown Spokane, announced in early 2017 to share UW tools and connections with Eastern Washington entrepreneurs, with programming, mentoring, advising and an entrepreneur speaker series. Initial focus areas were manufacturing, health care, agriculture and robotics; Brady Ryan was hired as manager.",
+   "outcome": "Last covered by the Spokane Journal in February 2017 in the sources found. The CoMotion Labs page does not mention Spokane.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/uw-set-to-expand-comotion-to-spokane/",
+    "https://www.washington.edu/innovation/2017/01/31/comotion-labs-expands-to-spokane/",
+    "https://comotion.uw.edu/labs/"
+   ]
+  },
+  {
+   "id": "spokane-stem-network",
+   "name": "Spokane STEM Network",
+   "kind": "unknown",
+   "founded": 2012,
+   "year": null,
+   "place": "Greater Spokane Incorporated, Spokane",
+   "district": "downtown",
+   "what": "Regional nonprofit of leaders from early learning, K-12, higher education, business and community organizations that launched in May 2012 to advance STEM learning and innovation; one of seven STEM networks in Washington. Greater Spokane Incorporated took over day-to-day operations in January 2014 with Alisha Benson as executive director.",
+   "outcome": "Last covered in the sources found in November 2014, when Avista gave $200,000 as a founding partner. No later source found, and none for 2025-26.",
+   "people": [
+    "alisha-benson"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/6492-spokane-stem-network-integrates-with-gsi",
+    "https://www.cleantechalliance.org/2014/11/25/avista-invests-200000-in-spokane-stem-network-as-a-founding-partner/"
+   ]
+  },
+  {
+   "id": "startup-weekend-spokane",
+   "name": "Startup Weekend Spokane",
+   "kind": "exited",
+   "founded": null,
+   "year": null,
+   "place": "Avista headquarters, 1411 E. Mission Ave, Spokane",
+   "district": "east-central",
+   "what": "Weekend event series where entrepreneurs pitched ideas, formed teams and built startups; the 10th edition ran November 10-12, 2017 at Avista's headquarters.",
+   "outcome": "The Spokane Journal describes Sparks Weekend as its successor; the November 17-19, 2023 edition was run by Ignite Northwest and hosted by Eastern Washington University and McKinstry at the Catalyst Building. See the Sparks Weekend entry.",
+   "people": [
+    "april-needham"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/3591-startups-weekend-to-kick-off-friday",
+    "https://www.spokanejournal.com/articles/15528-sparks-weekend-to-attract-30-plus-competitors"
+   ]
+  },
+  {
+   "id": "urbanova",
+   "name": "Urbanova",
+   "kind": "exited",
+   "founded": 2017,
+   "year": 2026,
+   "place": "WSU Center for Innovation, University District, Spokane",
+   "district": "university",
+   "what": "Nonprofit founded in 2017 as a smart-city collaboration of the City of Spokane, Washington State University, Avista, McKinstry and Itron, testing technologies such as smart streetlights and air-quality sensors in the University District before turning to research on energy use, housing and public health.",
+   "outcome": "Signed a memorandum of understanding with INTENT (Inland Northwest Center for Energy and Decarbonization) in June 2025; the combined organisation launched as Novara Energy Alliance in May 2026.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17243-urbanova-intent-merge-to-form-energy-cluster",
+    "https://www.spokanejournal.com/articles/18274-novara-energy-alliance-launches-to-power-energy-innovation",
+    "https://www.spokesman.com/stories/2026/may/21/avista-backed-novara-energy-alliance-to-promote-co/"
+   ]
+  },
+  {
+   "id": "imprezzio",
+   "name": "Imprezzio",
+   "kind": "closed",
+   "founded": 2004,
+   "year": null,
+   "place": "Spokane",
+   "district": "downtown",
+   "what": "Marketing and lead management software for insurance carriers and their agents, founded in Spokane in 2004 by Dave Talarico and Kelly Birr; the flagship subsidiary of Spokane holding company Dark Capital. Russell Page and later Mike Werner served as CEO.",
+   "outcome": "Left its office in the early days of COVID-19 and was turned into a company that resells its intellectual property. Dark Capital's focus moved to Mivation, launched in 2019, which absorbed Imprezzio's RacingSnail software.",
+   "people": [
+    "dave-talarico",
+    "kelly-birr",
+    "mike-werner"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company",
+    "https://www.imprezzio.com"
+   ]
   }
  ]
 }
