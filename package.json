@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev",
-    "build": "tsc --noEmit && vp build",
+    "build": "tsc --noEmit && vp build && node scripts/markdown-twins.mjs",
     "preview": "vp preview",
     "typecheck": "tsc --noEmit",
     "lint": "vp lint",
@@ -60,9 +60,11 @@
     "@types/node": "^22.20.5",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@types/turndown": "^5.0.6",
     "@vitejs/plugin-react": "^4.7.0",
     "playwright": "^1.63.0",
     "tailwindcss": "^4.3.3",
+    "turndown": "^7.2.4",
     "typescript": "~5.9.3",
     "vite": "npm:@voidzero-dev/vite-plus-core@1.3.0",
     "vite-plus": "1.3.0"
