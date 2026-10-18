@@ -18,13 +18,21 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", </>; rel=\"alternate\"; type=\"text/markdown\""
+          "value": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", </>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/api-catalog>; rel=\"api-catalog\""
         },
         {
           "key": "Vary",
           "value": "Accept"
         }
       ]
+    },
+    {
+      "source": "/.well-known/api-catalog",
+      "headers": [{ "key": "Content-Type", "value": "application/linkset+json" }]
+    },
+    {
+      "source": "/data/openapi.json",
+      "headers": [{ "key": "Content-Type", "value": "application/openapi+json" }]
     },
     {
       "source": "/:path(companies|employers|terms|privacy)",

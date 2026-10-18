@@ -1,0 +1,13 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://spokanetechjobs.com/data/",
+      "service-desc": [
+        { "href": "https://spokanetechjobs.com/data/openapi.json", "type": "application/openapi+json" }
+      ],
+      "service-doc": [
+        { "href": "https://spokanetechjobs.com/data/", "type": "text/html" }
+      ]
+    }
+  ]
+}

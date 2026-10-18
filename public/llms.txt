@@ -193,6 +193,9 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [companies.json](https://spokanetechjobs.com/data/companies.json): the directory as JSON
 - [jobs.json](https://spokanetechjobs.com/data/jobs.json): open roles as JSON
 - [llms-full.txt](https://spokanetechjobs.com/llms-full.txt): the whole directory in plain text
+- [OpenAPI description](https://spokanetechjobs.com/data/openapi.json): schemas for companies.json and jobs.json
+- [Open data docs](https://spokanetechjobs.com/data/): how to read the files
+- [API catalog](https://spokanetechjobs.com/.well-known/api-catalog): RFC 9727 linkset
 
 ## Pages
 

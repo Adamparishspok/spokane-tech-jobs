@@ -353,6 +353,9 @@ ${companies.map(line).join("\n")}
 - [companies.json](${SITE}/data/companies.json): the directory as JSON
 - [jobs.json](${SITE}/data/jobs.json): open roles as JSON
 - [llms-full.txt](${SITE}/llms-full.txt): the whole directory in plain text
+- [OpenAPI description](${SITE}/data/openapi.json): schemas for companies.json and jobs.json
+- [Open data docs](${SITE}/data/): how to read the files
+- [API catalog](${SITE}/.well-known/api-catalog): RFC 9727 linkset
 
 ## Pages
 

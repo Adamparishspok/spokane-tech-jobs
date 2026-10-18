@@ -1,0 +1,226 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Spokane Tech Jobs open data",
+    "version": "1.0.0",
+    "summary": "Read-only JSON exports of the Spokane Tech Jobs directory.",
+    "description": "Two static JSON files, regenerated from the directory database by db/export-open-data.ts and committed to the repository. There is no query language, pagination, authentication or rate limit: fetch the file and filter it yourself. Every field is sourced from public records or null; a null is a fact nobody has published, not a zero. A file is only as fresh as its `generated` timestamp.",
+    "termsOfService": "https://spokanetechjobs.com/terms/",
+    "contact": {
+      "name": "Spokane Tech Jobs",
+      "url": "https://spokanetechjobs.com",
+      "email": "hello@spokanetechjobs.com"
+    },
+    "license": { "name": "CC BY 4.0", "identifier": "CC-BY-4.0" }
+  },
+  "externalDocs": {
+    "description": "Human-readable documentation",
+    "url": "https://spokanetechjobs.com/data/"
+  },
+  "servers": [
+    { "url": "https://spokanetechjobs.com/data", "description": "Production (static files)" }
+  ],
+  "security": [],
+  "tags": [{ "name": "Open data", "description": "Static JSON files; no authentication." }],
+  "paths": {
+    "/companies.json": {
+      "get": {
+        "operationId": "getCompanies",
+        "summary": "The company directory",
+        "description": "Every published company, ordered by name.",
+        "tags": ["Open data"],
+        "responses": {
+          "200": {
+            "description": "The directory.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/CompaniesFile" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/jobs.json": {
+      "get": {
+        "operationId": "getJobs",
+        "summary": "Open job listings",
+        "description": "Every published, unexpired job, newest first. Each job names its company by `company_id`, which matches `id` in companies.json.",
+        "tags": ["Open data"],
+        "responses": {
+          "200": {
+            "description": "The open roles.",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/JobsFile" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "DatasetMeta": {
+        "type": "object",
+        "required": ["name", "url", "licence", "attribution", "generated", "note"],
+        "properties": {
+          "name": { "type": "string", "examples": ["Spokane Tech Jobs directory"] },
+          "url": { "type": "string", "format": "uri", "examples": ["https://spokanetechjobs.com"] },
+          "licence": { "type": "string", "examples": ["CC BY 4.0"] },
+          "attribution": {
+            "type": "string",
+            "description": "Credit this name when reusing the data.",
+            "examples": ["Spokane Tech Jobs"]
+          },
+          "generated": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When the export was run."
+          },
+          "note": { "type": "string" }
+        }
+      },
+      "CompaniesFile": {
+        "allOf": [
+          { "$ref": "#/components/schemas/DatasetMeta" },
+          {
+            "type": "object",
+            "required": ["companies"],
+            "properties": {
+              "companies": {
+                "type": "array",
+                "items": { "$ref": "#/components/schemas/Company" }
+              }
+            }
+          }
+        ]
+      },
+      "JobsFile": {
+        "allOf": [
+          { "$ref": "#/components/schemas/DatasetMeta" },
+          {
+            "type": "object",
+            "required": ["jobs"],
+            "properties": {
+              "jobs": {
+                "type": "array",
+                "items": { "$ref": "#/components/schemas/Job" }
+              }
+            }
+          }
+        ]
+      },
+      "Company": {
+        "type": "object",
+        "required": [
+          "id", "name", "tagline", "about", "headcount", "founded", "stage",
+          "workplace", "address", "zip", "lng", "lat", "website", "phone",
+          "logo_url", "district", "city", "state", "industry"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Slug. The company page is /companies/{id}.html.",
+            "examples": ["14four"]
+          },
+          "name": { "type": "string" },
+          "tagline": { "type": "string" },
+          "about": { "type": "string", "description": "May repeat the tagline." },
+          "headcount": {
+            "type": ["integer", "null"],
+            "minimum": 1,
+            "description": "Number of people, where published."
+          },
+          "founded": {
+            "type": ["integer", "null"],
+            "minimum": 1850,
+            "maximum": 2100,
+            "description": "Founding year, where published."
+          },
+          "stage": {
+            "type": ["string", "null"],
+            "enum": ["Bootstrapped", "Seed", "Series A", "Series B", "Employee-owned", "Private", null],
+            "description": "Funding stage, where published."
+          },
+          "workplace": {
+            "type": ["string", "null"],
+            "enum": ["On-site", "Hybrid", "Remote-first", null],
+            "description": "Null for every company in the current export."
+          },
+          "address": { "type": "string", "description": "Street address; empty string when unknown." },
+          "zip": { "type": "string", "description": "Empty string when unknown." },
+          "lng": { "type": "number", "description": "WGS 84 longitude." },
+          "lat": { "type": "number", "description": "WGS 84 latitude." },
+          "website": {
+            "type": ["string", "null"],
+            "description": "Host without a scheme, for example `14four.com`. Prepend https://."
+          },
+          "phone": { "type": ["string", "null"], "description": "As published." },
+          "logo_url": {
+            "type": ["string", "null"],
+            "description": "Path on this site, for example `/logos/14four.png`. Prepend the site origin."
+          },
+          "district": {
+            "type": "string",
+            "description": "Neighbourhood or town, for example Kendall Yards or Moscow."
+          },
+          "city": { "type": "string" },
+          "state": { "type": "string", "enum": ["WA", "ID"] },
+          "industry": { "type": "string", "examples": ["Developer tools"] }
+        }
+      },
+      "Job": {
+        "type": "object",
+        "required": [
+          "id", "title", "discipline", "level", "employment", "workplace",
+          "pay_low", "pay_high", "hourly", "summary", "posted_at", "expires_at",
+          "apply_url", "company_id", "company"
+        ],
+        "properties": {
+          "id": { "type": "string", "format": "uuid" },
+          "title": { "type": "string" },
+          "discipline": {
+            "type": "string",
+            "enum": ["Engineering", "Design", "Data", "Product", "Operations", "Sales", "Support"]
+          },
+          "level": { "type": "string", "enum": ["Junior", "Mid", "Senior", "Staff", "Lead"] },
+          "employment": {
+            "type": "string",
+            "enum": ["Full-time", "Contract", "Internship", "Apprentice"]
+          },
+          "workplace": { "type": "string", "enum": ["On-site", "Hybrid", "Remote-first"] },
+          "pay_low": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9]+(\\.[0-9]+)?$",
+            "description": "Lower bound in USD as a decimal string, for example `90000.00`. Null together with pay_high when the employer posts no pay."
+          },
+          "pay_high": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9]+(\\.[0-9]+)?$",
+            "description": "Upper bound in USD as a decimal string. Null together with pay_low."
+          },
+          "hourly": {
+            "type": "boolean",
+            "description": "True when pay is per hour, false when it is per year."
+          },
+          "summary": { "type": "string", "description": "The posting's own summary; may be empty." },
+          "posted_at": { "type": "string", "format": "date-time" },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Only unexpired jobs are exported."
+          },
+          "apply_url": {
+            "type": ["string", "null"],
+            "format": "uri",
+            "description": "The employer's own application or careers page."
+          },
+          "company_id": { "type": "string", "description": "Matches `id` of a Company." },
+          "company": { "type": "string", "description": "The company name." }
+        }
+      }
+    }
+  }
+}
