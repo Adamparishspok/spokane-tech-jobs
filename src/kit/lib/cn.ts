@@ -14,13 +14,22 @@ import { extendTailwindMerge } from "tailwind-merge";
  */
 const merge = extendTailwindMerge({
   extend: {
+    /* The measurement tokens (theme.css): unregistered, `cn("h-btn-md",
+       "h-10")` keeps both and stylesheet order picks the height. */
+    theme: {
+      spacing: [
+        ...["sm", "md", "lg", "xl"].flatMap((s) => [`btn-${s}`, `btn-px-${s}`]),
+        "field",
+      ],
+    },
     classGroups: {
+      duration: [{ duration: ["tap", "pop", "hover", "card", "layout"] }],
       rounded: [{ rounded: ["chip", "field", "card", "panel"] }],
       /* Same problem for the type roles in theme.css: unregistered, merge
          reads `text-meta` as a colour and `cn("text-meta", "text-ink-3")`
          silently drops the size. */
       "font-size": [
-        { text: ["label", "meta", "secondary", "title", "display"] },
+        { text: ["label", "meta", "secondary", "title", "display", "micro", "action", "wordmark", "lead"] },
       ],
     },
   },

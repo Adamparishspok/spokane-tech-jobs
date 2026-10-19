@@ -11,10 +11,10 @@ const badge = cva(
         count:
           "num min-w-[1.625rem] rounded-full border border-line bg-surface px-1.5 py-0.5 text-meta text-ink-3",
         /* A tag on a record — "Sales", "Contracts". */
-        label: "rounded-md px-1.5 py-0.5 text-meta",
+        label: "rounded-chip px-1.5 py-0.5 text-meta",
         /* Neutral state chip — "You", "Default". */
-        chip: "rounded-md border border-line bg-surface px-1.5 py-0.5 text-meta text-ink-3",
-        ok: "rounded-md bg-ok-soft px-1.5 py-0.5 text-meta text-ok-2",
+        chip: "rounded-chip border border-line bg-surface px-1.5 py-0.5 text-meta text-ink-3",
+        ok: "rounded-chip bg-ok-soft px-1.5 py-0.5 text-meta text-ok-2",
         /* Tags on a record, by what they mean. `brand` is reserved for the
            one fact a reader scans for (posted pay); `hiring` is open roles;
            everything else (industry, size, stage) is `neutral`. */

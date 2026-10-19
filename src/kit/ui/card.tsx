@@ -40,7 +40,7 @@ export function RowCard({
     <Comp
       data-slot="row-card"
       className={cn(
-        "group rounded-card border border-line bg-surface shadow-[var(--shadow-card)] transition-[border-color,box-shadow] duration-150 hover:border-line-3 hover:shadow-[var(--shadow-pop)]",
+        "group rounded-card border border-line bg-surface shadow-[var(--shadow-card)] transition-[border-color,box-shadow] duration-pop hover:border-line-3 hover:shadow-[var(--shadow-pop)]",
         className,
       )}
       {...props}

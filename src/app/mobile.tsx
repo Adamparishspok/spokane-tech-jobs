@@ -1,5 +1,6 @@
 import { cn } from "@kit/lib/cn";
 import { useTheme } from "@kit/lib/theme";
+import { DUR } from "@kit/lib/motion";
 import {
   Button,
   Menu,
@@ -317,7 +318,7 @@ const PEEK = 88;
 const SPRING = { type: "spring", stiffness: 420, damping: 42 } as const;
 const INSTANT = { duration: 0 } as const;
 /** Reduced motion: sheets fade in place rather than travel. */
-const FADE = { duration: 0.15, ease: "easeOut" } as const;
+const FADE = { duration: DUR.pop, ease: "easeOut" } as const;
 
 /** The floating switch between the map and the list. */
 export function MapListToggle({

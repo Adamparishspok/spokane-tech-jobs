@@ -28,7 +28,7 @@ export function StepProgress({
       )}
     >
       <span
-        className="block h-full rounded-full bg-ok transition-[width] duration-500 ease-[var(--ease-out-quint)]"
+        className="block h-full rounded-full bg-ok transition-[width] duration-layout ease-out-quint"
         style={{ width: `${pct}%` }}
       />
     </span>

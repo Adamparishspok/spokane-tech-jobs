@@ -60,7 +60,7 @@ export function FilterPill({
           {current ? labelOf(current) : value}
           <ChevronDown
             className={cn(
-              "text-ink-4 transition-transform duration-200",
+              "text-ink-4 transition-transform duration-hover",
               open && "rotate-180",
             )}
           />

@@ -61,7 +61,7 @@ export function Welcome({
           <DialogTitle className="font-display text-display font-normal text-balance text-ink">
             The Inland Northwest tech scene, on one map
           </DialogTitle>
-          <DialogDescription className="text-[0.9375rem] leading-relaxed text-pretty text-ink-2">
+          <DialogDescription className="text-lead leading-relaxed text-pretty text-ink-2">
             A free directory of the companies, open roles and people that make
             up tech in Spokane, Eastern Washington and North Idaho. Every
             listing is sourced from public records, every job comes from the

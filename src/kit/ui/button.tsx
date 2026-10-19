@@ -9,7 +9,7 @@ import { cn } from "../lib/cn";
  * rather than a flat fill (`.accent-fill`, defined in the app's theme).
  */
 const button = cva(
-  "relative inline-flex shrink-0 items-center justify-center gap-1.5 rounded-field font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-150 disabled:pointer-events-none disabled:opacity-45 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "relative inline-flex shrink-0 items-center justify-center gap-1.5 rounded-field font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-hover disabled:pointer-events-none disabled:opacity-45 [&_svg]:pointer-events-none [&_svg]:shrink-0",
   {
     variants: {
       variant: {
@@ -25,17 +25,17 @@ const button = cva(
         "danger-ghost": "text-danger hover:bg-danger-soft",
       },
       size: {
-        sm: "h-7 px-2.5 text-secondary [&_svg]:size-3.5",
-        md: "h-9 px-3.5 text-sm [&_svg]:size-4",
-        lg: "h-10 px-5 text-sm [&_svg]:size-4",
+        sm: "h-btn-sm px-btn-px-sm text-secondary [&_svg]:size-3.5",
+        md: "h-btn-md px-btn-px-md text-sm [&_svg]:size-4",
+        lg: "h-btn-lg px-btn-px-lg text-sm [&_svg]:size-4",
         /* Obsidian's scale: a 48px control on an 8px radius. Added when the
            second app landed rather than overridden per call site — a size is
            the kit's job, and every app that wants a taller button wants the
            same icon and label sizes with it. */
-        xl: "h-12 px-5 text-action [&_svg]:size-[1.125rem]",
-        "icon-xl": "size-12 [&_svg]:size-[1.125rem]",
-        icon: "size-9 [&_svg]:size-4",
-        "icon-sm": "size-7 [&_svg]:size-3.5",
+        xl: "h-btn-xl px-btn-px-xl text-action [&_svg]:size-[1.125rem]",
+        "icon-xl": "size-btn-xl [&_svg]:size-[1.125rem]",
+        icon: "size-btn-md [&_svg]:size-4",
+        "icon-sm": "size-btn-sm [&_svg]:size-3.5",
       },
       block: { true: "w-full", false: "" },
     },

@@ -1200,7 +1200,7 @@ const Marker = memo(function Marker({
     >
       <span
         className={cn(
-          "relative block rounded-full transition-transform duration-150",
+          "relative block rounded-full transition-transform duration-pop",
           active && "scale-110",
         )}
       >
@@ -1261,7 +1261,7 @@ const Marker = memo(function Marker({
             translucent, so road labels do not show through the name. */}
         <span
           className={cn(
-            "pointer-events-none absolute top-full left-1/2 mt-1.5 -translate-x-1/2 rounded-chip border border-line-2 bg-solid px-1.5 py-0.5 text-meta font-medium whitespace-nowrap text-ink shadow-[var(--shadow-pop)] transition-opacity duration-100",
+            "pointer-events-none absolute top-full left-1/2 mt-1.5 -translate-x-1/2 rounded-chip border border-line-2 bg-solid px-1.5 py-0.5 text-meta font-medium whitespace-nowrap text-ink shadow-[var(--shadow-pop)] transition-opacity duration-tap",
             active ? "opacity-100" : "opacity-0",
           )}
         >
@@ -1329,7 +1329,7 @@ const ClusterMarker = memo(function ClusterMarker({
           busy a spot is; faces say whose it is. */}
       <span
         className={cn(
-          "flex items-center transition-transform duration-150 hover:scale-105",
+          "flex items-center transition-transform duration-pop hover:scale-105",
           active && "scale-105",
         )}
       >

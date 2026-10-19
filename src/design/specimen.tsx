@@ -281,7 +281,7 @@ export function Specimen() {
             </TabsList>
           </Tabs>
           {/* The kit's out-then-in swap, at the timing every view change
-              uses: 120ms out, 240ms in, 6px of travel. */}
+              uses: a tap-tier exit, a hover-tier entrance, 6px of travel. */}
           <PageSwap swapKey={tab} className="pt-3 text-sm text-ink-2">
             {tab === "about" && "About: who they are and where they sit."}
             {tab === "jobs" && "Jobs: three open roles, newest first."}

@@ -22,6 +22,13 @@
    instead of from here. */
 @source "../";
 
+/* Sets `--tw-duration` too, like Tailwind's own `duration-*`, so a
+   `transition-[...]` utility on the same element cannot win on sort order. */
+@utility duration-* {
+  --tw-duration: --value(--duration-*);
+  transition-duration: --value(--duration-*);
+}
+
 @theme {
   /* Instrument Sans: a grotesque with slightly narrow caps, which is what lets
      a 320px list column carry a company name, a district and a headcount on
@@ -179,6 +186,32 @@
   --text-action--line-height: 1.25rem;
   --text-wordmark: 1.25rem; /* 20px: "Spokane Tech Jobs", on two lines */
   --text-wordmark--line-height: 1.05;
+  /* 15px lead copy (the welcome dialog). An in-between step, so no leading of
+     its own: the call site sets it. */
+  --text-lead: 0.9375rem;
+
+  /* Control measurements, read by the kit Button and Field. */
+  --spacing-btn-sm: 1.75rem;
+  --spacing-btn-px-sm: 0.625rem;
+  --spacing-btn-md: 2.25rem;
+  --spacing-btn-px-md: 0.875rem;
+  --spacing-btn-lg: 2.5rem;
+  --spacing-btn-px-lg: 1.25rem;
+  --spacing-btn-xl: 3rem;
+  --spacing-btn-px-xl: 1.25rem;
+  --spacing-field: 2.125rem; /* one notch shorter than a button */
+
+  /* Motion tiers: one tempo, smaller things faster. tap: a press or icon
+     swap. pop: a menu or popover. hover: a control answering the pointer.
+     card: a card lifting, a page swap. layout: a panel or the page reflowing.
+     Exits run a tier shorter and ease in. `@kit/lib/motion` mirrors these. */
+  --duration-tap: 100ms;
+  --duration-pop: 150ms;
+  --duration-hover: 200ms;
+  --duration-card: 300ms;
+  --duration-layout: 500ms;
+  --duration-handoff: 50ms;
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
 
   /* A card here is a hairline plus one pixel of lift. The map supplies all the
      depth this screen needs; a drop shadow on every row would fight it. */
@@ -200,6 +233,77 @@
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---- Neutrals as a formula ---------------------------------------------------
+ *
+ * The opaque neutrals (ground, panel, the hovered edge, the ink ramp) are
+ *   paper + depth x ladder step   or   ink-l + ink-step x ladder step
+ * in OKLCH at one hue, fitted to the hex they replace (worst dE 1.5 light,
+ * 1.3 dark, before the dark ink-4 contrast fix). The glass tints (surface,
+ * field, surface-2/3 and the light rules) are alpha over the map, not opaque
+ * colours, and stay as they are; so do brand, hiring, status and map
+ * colours.
+ *
+ * Light runs at the grounds' warm hue (100) with a nearly neutral ink, as the
+ * ink notes above describe; dark runs cool (185). A var() inside a custom
+ * property resolves where it is declared, so the formulas sit on :root and
+ * again on the dark root. */
+@layer base {
+  :root {
+    --hue: 100;
+    --tint: 0.004;
+    --paper: 1;
+    --depth: 0.0277;
+    --ink-l: 0.2106;
+    --ink-step: 0.1291;
+    --ink-tint: 0.004;
+
+    --n-ground: -1;
+    --n-panel: 0;
+    --n-line-3: -6.05;
+    --n-ink: 0;
+    --n-ink-2: 1;
+    --n-ink-3: 2.3;
+    --n-ink-4: 2.55;
+  }
+
+  [data-proto="spokane"][data-theme="dark"] {
+    --hue: 185;
+    --tint: 0.01;
+    --paper: 0.229;
+    --depth: 0.0502;
+    --ink-l: 0.9614;
+    --ink-step: 0.106;
+    --ink-tint: 0.0115;
+
+    --n-ground: -1;
+    --n-panel: -0.6;
+    --n-line: 1.2;
+    --n-line-2: 2.2;
+    --n-line-3: 3.3;
+    --n-ink: 0;
+    --n-ink-2: -1;
+    --n-ink-3: -2.5;
+    /* -3.1 fits the old #808a89, which was 4.1:1 on solid (the segmented
+       thumb); -2.9 clears 4.5. */
+    --n-ink-4: -2.9;
+
+    /* Opaque in dark only; light's rules are ink tints on glass. */
+    --color-line: oklch(calc(var(--paper) + var(--depth) * var(--n-line)) var(--tint) var(--hue));
+    --color-line-2: oklch(calc(var(--paper) + var(--depth) * var(--n-line-2)) var(--tint) var(--hue));
+  }
+
+  :root,
+  [data-proto="spokane"][data-theme="dark"] {
+    --color-ground: oklch(calc(var(--paper) + var(--depth) * var(--n-ground)) var(--tint) var(--hue));
+    --color-panel: oklch(calc(var(--paper) + var(--depth) * var(--n-panel)) var(--tint) var(--hue));
+    --color-line-3: oklch(calc(var(--paper) + var(--depth) * var(--n-line-3)) var(--tint) var(--hue));
+    --color-ink: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink)) var(--ink-tint) var(--hue));
+    --color-ink-2: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-2)) var(--ink-tint) var(--hue));
+    --color-ink-3: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-3)) var(--ink-tint) var(--hue));
+    --color-ink-4: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-4)) var(--ink-tint) var(--hue));
+  }
 }
 
 @layer base {
@@ -234,8 +338,6 @@
      app graduated, and a stale selector here means dark mode silently falls
      back to the kit's own greys — this app's whole dark palette missing. */
   [data-proto="spokane"][data-theme="dark"] {
-    --color-ground: #0e1112;
-    --color-panel: #15191a;
     --color-surface: rgb(255 255 255 / 0.07);
     --color-solid: #232a2b;
     --color-surface-2: rgb(255 255 255 / 0.05);
@@ -249,15 +351,8 @@
     --color-glass-2: rgb(255 255 255 / 0.06);
     --color-glass-line: rgb(255 255 255 / 0.12);
 
-    --color-ink: #eef1f0;
-    --color-ink-2: #cdd3d2;
-    --color-ink-3: #98a2a1;
-    --color-ink-4: #808a89; /* 5.1:1 on dark glass; #6e7877 was 3.98 */
     --color-ink-faint: #58605f;
 
-    --color-line: #232a2b;
-    --color-line-2: #313939;
-    --color-line-3: #414a49;
 
     --color-brand: #2fb578;
     --color-brand-2: #4fca90;

@@ -321,19 +321,19 @@
      plugin: the plugin's utilities would land in a cascade layer, and layered
      rules lose to the landing site's unlayered global reset. */
   .pop-anim[data-state="open"] {
-    animation: proto-pop-in 130ms var(--ease-out-quint);
+    animation: proto-pop-in var(--duration-pop) var(--ease-out-quint);
   }
 
   .pop-anim[data-state="closed"] {
-    animation: proto-pop-out 90ms ease-in forwards;
+    animation: proto-pop-out var(--duration-tap) var(--ease-exit) forwards;
   }
 
   .sheet-anim[data-state="open"] {
-    animation: proto-sheet-in 240ms var(--ease-out-quint);
+    animation: proto-sheet-in var(--duration-hover) var(--ease-out-quint);
   }
 
   .sheet-anim[data-state="closed"] {
-    animation: proto-sheet-out 170ms ease-in forwards;
+    animation: proto-sheet-out var(--duration-pop) var(--ease-exit) forwards;
   }
 
   .sheet-anim[data-side="left"] {
@@ -341,11 +341,11 @@
   }
 
   .veil-anim[data-state="open"] {
-    animation: proto-fade-in 150ms linear;
+    animation: proto-fade-in var(--duration-pop) linear;
   }
 
   .veil-anim[data-state="closed"] {
-    animation: proto-fade-out 110ms linear forwards;
+    animation: proto-fade-out var(--duration-tap) linear forwards;
   }
 }
 

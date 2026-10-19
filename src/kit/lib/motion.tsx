@@ -8,17 +8,21 @@ import {
 } from "motion/react";
 import type { ReactNode } from "react";
 
+/** The motion tiers in seconds, the same values as the `--duration-*` tokens
+ *  in theme.css: tap, pop, hover, card, layout. */
+export const DUR = { tap: 0.1, pop: 0.15, hover: 0.2, card: 0.3, layout: 0.5 } as const;
+
 /**
  * The kit's one motion vocabulary. Every view change in an app goes out, then
- * in, on these numbers: a quiet 120ms exit, a 240ms ease-out enter, and no
+ * in, on these tiers: a quiet tap-tier exit, a hover-tier ease-out enter, and no
  * more than 6px of travel. Short travel is the point: the content is the same
  * kind of thing before and after, so it should feel like a page turning in
  * place, not a slide arriving from somewhere.
  */
 export const MOTION = {
   ease: [0.22, 1, 0.36, 1] as const,
-  exit: 0.12,
-  enter: 0.24,
+  exit: DUR.tap,
+  enter: DUR.hover,
   travel: 6,
 } as const;
 
