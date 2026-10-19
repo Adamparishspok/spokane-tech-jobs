@@ -8,8 +8,8 @@
    "kind": "closed",
    "founded": 2010,
    "year": 2020,
-   "place": "Downtown Spokane",
-   "district": "downtown",
+   "place": "2818 N. Sullivan Rd, Spokane Valley",
+   "district": "valley",
    "what": "Short-term rental company that put branded units inside downtown apartment buildings in cities across the US.",
    "outcome": "Shut down permanently in May 2020 when pandemic travel bans erased its revenue and a planned ~$30M round fell through. It had raised about $60M and passed $100M in revenue in 2019.",
    "people": [
@@ -17,8 +17,11 @@
    ],
    "sources": [
     "https://spokanejournal.com/local-news/stay-alfred-closes-its-doors-permanently",
-    "https://shorttermrentalz.com/news/stay-alfred-closure-permanent/"
-   ]
+    "https://shorttermrentalz.com/news/stay-alfred-closure-permanent/",
+    "https://www.spokanejournal.com/local-news/stay-alfred-closes-its-doors-permanently"
+   ],
+   "lng": -117.19412,
+   "lat": 47.682943
   },
   {
    "id": "etailz",
@@ -26,8 +29,8 @@
    "kind": "exited",
    "founded": 2008,
    "year": 2016,
-   "place": "Spokane",
-   "district": "downtown",
+   "place": "2818 N. Sullivan Rd, Spokane Valley",
+   "district": "valley",
    "what": "E-commerce company, founded as GreenCupboards, that grew into a platform selling and managing brands on Amazon and other marketplaces.",
    "outcome": "Acquired by Trans World Entertainment for $75M in 2016. The business was renamed Kaspien in 2020 and wound down, ceasing operations by May 2024.",
    "people": [
@@ -37,9 +40,12 @@
    "sources": [
     "https://www.geekwire.com/2016/qa-meet-30-year-old-entrepreneur-just-sold-profitable-e-commerce-company-cool-75m/",
     "https://www.geekwire.com/2020/e-commerce-growth-platform-etailz-changes-name-kaspien/",
-    "https://www.sec.gov/Archives/edgar/data/795212/000114036123058191/ef20016853_ex99-1.htm"
+    "https://www.sec.gov/Archives/edgar/data/795212/000114036123058191/ef20016853_ex99-1.htm",
+    "https://www.sec.gov/Archives/edgar/data/795212/000114036122016432/0001140361-22-016432-index.html"
    ],
-   "acquirer": "Trans World Entertainment"
+   "acquirer": "Trans World Entertainment",
+   "lng": -117.19412,
+   "lat": 47.682943
   },
   {
    "id": "rohinni",
@@ -65,7 +71,7 @@
    "kind": "closed",
    "founded": 2000,
    "year": 2026,
-   "place": "Spokane Valley",
+   "place": "12825 E. Mirabeau Pkwy, Spokane Valley",
    "district": "valley",
    "what": "Electronics contract manufacturer spun out of Itron in 2000, later owned by UK-based Volex.",
    "outcome": "Volex announced in 2026 that the Spokane Valley plant will close at the end of the year, moving work to Irvine, California; a WARN notice covers 124 layoffs.",
@@ -73,7 +79,9 @@
    "sources": [
     "https://www.spokanejournal.com/articles/18094-servatron-to-close-at-end-of-year",
     "https://www.spokesman.com/stories/2026/jun/04/servatron-to-lay-off-124-end-spokane-valley-operat/"
-   ]
+   ],
+   "lng": -117.231488,
+   "lat": 47.687161
   },
   {
    "id": "vivato",
@@ -101,14 +109,14 @@
    "district": "valley",
    "what": "Auction-style residential real estate bidding platform, launched as Ruumr.",
    "outcome": "Acquired by Dallas-based Auction.io in May 2023; terms undisclosed. Its founder joined Auction.io's board.",
-   "acquirer": "Auction.io",
    "people": [
     "jordan-allen"
    ],
    "sources": [
     "https://spokanejournal.com/articles/15383-dallas-based-auction-io-acquires-property-tech-startup-doorsey",
     "https://www.geekwire.com/2023/auction-hosting-site-auction-io-acquires-home-bidding-platform-doorsey/"
-   ]
+   ],
+   "acquirer": "Auction.io"
   },
   {
    "id": "risklens",
@@ -116,15 +124,17 @@
    "kind": "exited",
    "founded": null,
    "year": 2023,
-   "place": "Downtown Spokane",
+   "place": "601 W. Main Ave, Spokane",
    "district": "downtown",
    "what": "Cyber risk quantification software built on the FAIR standard.",
    "outcome": "Acquired by Palo Alto-based Safe Security in mid-2023; terms undisclosed.",
-   "acquirer": "Safe Security",
    "people": [],
    "sources": [
     "https://www.spokanejournal.com/articles/15291-risklens-acquired-by-california-company"
-   ]
+   ],
+   "acquirer": "Safe Security",
+   "lng": -117.421558,
+   "lat": 47.65881
   },
   {
    "id": "paw-print-genetics",
@@ -134,18 +144,18 @@
    "year": 2021,
    "place": "Spokane",
    "district": "hillyard",
-   "lng": -117.40693,
-   "lat": 47.707847,
    "what": "Genetic disease testing lab for dogs, cats and birds.",
    "outcome": "Acquired by Neogen Corp. in a deal completed in late 2021; terms undisclosed. The brand is now merging into Orivet.",
-   "acquirer": "Neogen",
    "people": [
     "lisa-shaffer"
    ],
    "sources": [
     "https://www.spokanejournal.com/local-news/paw-print-genetics-acquired-by-neogen/",
     "https://www.spokanejournal.com/articles/7421-signature-genomics-co-founder-starts-new-venture"
-   ]
+   ],
+   "acquirer": "Neogen",
+   "lng": -117.40693,
+   "lat": 47.707847
   },
   {
    "id": "next-it",
@@ -153,18 +163,21 @@
    "kind": "exited",
    "founded": 2002,
    "year": 2017,
-   "place": "Spokane Valley",
+   "place": "12809 E. Mirabeau Pkwy, Spokane Valley",
    "district": "valley",
    "what": "Conversational AI company behind enterprise virtual assistants for Alaska Airlines, Amtrak, Aetna and the US Army.",
    "outcome": "Acquired by Verint Systems in December 2017 for $29.5M in cash plus up to $21.5M in contingent payments.",
-   "acquirer": "Verint",
    "people": [
     "fred-brown"
    ],
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0001166388/000116638817000129/vrnt-dec1920178xkxexh991xp.htm",
-    "https://www.spokanejournal.com/articles/3483-new-york-tech-company-acquires-next-it"
-   ]
+    "https://www.spokanejournal.com/articles/3483-new-york-tech-company-acquires-next-it",
+    "https://www.spokanejournal.com/articles/5691-next-it-to-move-to-valley"
+   ],
+   "acquirer": "Verint",
+   "lng": -117.233867,
+   "lat": 47.686802
   },
   {
    "id": "telect",
@@ -172,18 +185,21 @@
    "kind": "exited",
    "founded": 1982,
    "year": 2017,
-   "place": "Liberty Lake",
+   "place": "2111 N. Molter Rd, Liberty Lake",
    "district": "liberty-lake",
    "what": "Maker of DC power distribution and fiber and copper interconnect products for telecom networks and data centers. Founded in Spokane Valley in 1982 by Bill and Judi Williams, it moved to Liberty Lake in 1989 and peaked in 2000 at $265M in revenue and 2,300 employees.",
    "outcome": "Acquired by Amphenol in July 2017; terms undisclosed. Merged with All Systems Broadband in 2019 to form Amphenol Network Solutions, still in Liberty Lake.",
-   "acquirer": "Amphenol",
-   "successor": "amphenol-network-solutions",
    "people": [],
    "sources": [
     "https://s21.q4cdn.com/564806605/files/doc_financials/2017/Updates-12032020/2017_07_26-PR-2Q-2017-Results.pdf",
     "https://www.spokanejournal.com/articles/2566-telect-merges-with-sister-company",
-    "https://spokesman.com/stories/2017/jul/26/telect-history"
-   ]
+    "https://spokesman.com/stories/2017/jul/26/telect-history",
+    "https://www.spokesman.com/stories/1999/oct/09/telect-expanding-construction-to-begin-next-month/"
+   ],
+   "acquirer": "Amphenol",
+   "successor": "amphenol-network-solutions",
+   "lng": -117.091377,
+   "lat": 47.675171
   },
   {
    "id": "ecova",
@@ -191,17 +207,20 @@
    "kind": "exited",
    "founded": null,
    "year": 2014,
-   "place": "Spokane",
+   "place": "1313 N. Atlantic St, Spokane",
    "district": "downtown",
    "what": "Avista subsidiary providing energy and utility expense management for multi-site businesses; renamed Ecova in 2011.",
    "outcome": "Avista sold Ecova to a subsidiary of GDF SUEZ (now ENGIE) for $335M in cash in July 2014. It continued as ENGIE Impact, which Arcadia acquired in May 2026 to form a combined energy management platform.",
-   "acquirer": "GDF SUEZ (ENGIE), then Arcadia",
    "people": [],
    "sources": [
     "https://investor.avistacorp.com/node/17061/html",
     "https://www.engieimpact.com/office/spokane-wa",
-    "https://www.esgdive.com/news/arcadia-acquires-engie-impact-unified-energy-management-platform/819341/"
-   ]
+    "https://www.esgdive.com/news/arcadia-acquires-engie-impact-unified-energy-management-platform/819341/",
+    "https://www.spokanejournal.com/local-news/ecova-remodels-corporate-offices-here"
+   ],
+   "acquirer": "GDF SUEZ (ENGIE), then Arcadia",
+   "lng": -117.413467,
+   "lat": 47.669409
   },
   {
    "id": "purcell-systems",
@@ -211,16 +230,16 @@
    "year": 2013,
    "place": "Spokane Valley",
    "district": "valley",
-   "lng": -117.189153,
-   "lat": 47.684311,
    "what": "Designer and manufacturer of thermally managed outdoor equipment and battery enclosures for telecom, utility, rail and military customers.",
    "outcome": "Acquired by EnerSys for $115M in October 2013.",
-   "acquirer": "EnerSys",
    "people": [],
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0001289308/000128930813000014/ens-09182013xex991.htm",
     "https://www.batterypoweronline.com/news/enersys-completes-acquisition-of-purcell-systems-inc/"
-   ]
+   ],
+   "acquirer": "EnerSys",
+   "lng": -117.189153,
+   "lat": 47.684311
   },
   {
    "id": "signature-genomics",
@@ -228,18 +247,21 @@
    "kind": "exited",
    "founded": 2003,
    "year": 2010,
-   "place": "Spokane",
+   "place": "2820 N. Astor St, Spokane",
    "district": "downtown",
    "what": "Diagnostic genetics lab and the first to offer microarray-based testing for developmental disabilities.",
    "outcome": "Acquired by PerkinElmer for $90M in cash in May 2010, with about 120 employees.",
-   "acquirer": "PerkinElmer",
    "people": [
     "lisa-shaffer"
    ],
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0000031791/000119312510083051/d8k.htm",
-    "https://www.labmanager.com/perkinelmer-enters-into-agreement-to-acquire-signature-genomic-laboratories-19714"
-   ]
+    "https://www.labmanager.com/perkinelmer-enters-into-agreement-to-acquire-signature-genomic-laboratories-19714",
+    "https://www.spokanejournal.com/articles/11558-biotech-concern-pushes-frontiers-signature-genomic-expects"
+   ],
+   "acquirer": "PerkinElmer",
+   "lng": -117.40414,
+   "lat": 47.683886
   },
   {
    "id": "world-wide-packets",
@@ -247,11 +269,10 @@
    "kind": "exited",
    "founded": 2000,
    "year": 2008,
-   "place": "Spokane Valley",
+   "place": "12730 E. Mirabeau Pkwy, Spokane Valley",
    "district": "valley",
    "what": "Carrier Ethernet equipment maker that shipped more than 70,000 units to over 100 customers in 25 countries.",
    "outcome": "Acquired by Ciena in March 2008 for roughly $290–305M in cash and stock; about 180 employees joined Ciena. Ciena closed the Spokane Valley office at 12730 Mirabeau Parkway at the end of October 2018.",
-   "acquirer": "Ciena",
    "people": [
     "bernard-daines"
    ],
@@ -259,7 +280,10 @@
     "https://www.lightwaveonline.com/home/article/16662564/ciena-to-acquire-world-wide-packets",
     "https://spokesman.com/stories/2008/jan/23/world-wide-packets-to-be-sold",
     "https://www.spokanejournal.com/local-news/ciena-corp-to-close-its-spokane-valley-office-this-fall/"
-   ]
+   ],
+   "acquirer": "Ciena",
+   "lng": -117.233774,
+   "lat": 47.68581
   },
   {
    "id": "itronix",
@@ -267,16 +291,19 @@
    "kind": "exited",
    "founded": null,
    "year": 2005,
-   "place": "Spokane",
+   "place": "801 S. Stevens St, Spokane",
    "district": "downtown",
    "what": "Maker of rugged laptops and handheld computers for field workforces.",
    "outcome": "Acquired by General Dynamics in 2005. GD closed the Spokane operation in 2009, costing about 380 local jobs, and retired the product line by 2013.",
-   "acquirer": "General Dynamics",
    "people": [],
    "sources": [
     "https://spokesman.com/stories/2013/may/02/era-of-itronix-comes-to-an-end",
-    "https://circuitsassembly.com/ca/editorial/menu-news/16708-gd-itronix-set-to-close-spokane-plant-updated.html"
-   ]
+    "https://circuitsassembly.com/ca/editorial/menu-news/16708-gd-itronix-set-to-close-spokane-plant-updated.html",
+    "https://www.spokanejournal.com/articles/13451-itronix-seeks-new-location"
+   ],
+   "acquirer": "General Dynamics",
+   "lng": -117.41838,
+   "lat": 47.648135
   },
   {
    "id": "packet-engines",
@@ -288,14 +315,14 @@
    "district": "downtown",
    "what": "Gigabit Ethernet networking hardware pioneer.",
    "outcome": "Acquired by Alcatel in December 1998 at an implied value of about $315M. Alcatel ended production in 2001 and laid off about 150 Spokane employees.",
-   "acquirer": "Alcatel",
    "people": [
     "bernard-daines"
    ],
    "sources": [
     "https://www.lightwaveonline.com/network-design/packet-transport/article/16655729/alcatel-paris-entered-into-a-definitive-agreement-to-purchase-packet-engines-inc-spokane-wa",
     "https://www.lightreading.com/cable-technology/alcatel-s-packet-engines-break-down"
-   ]
+   ],
+   "acquirer": "Alcatel"
   },
   {
    "id": "xpenseone",
@@ -305,8 +332,6 @@
    "year": 2020,
    "place": "Downtown Spokane",
    "district": "downtown",
-   "lng": -117.416896,
-   "lat": 47.653442,
    "what": "Fintech startup, incorporated as Obloco Inc., that built white-label expense reporting and receipt-capture software banks offered to their small-business customers. Washington Trust Bank launched it in 2018.",
    "outcome": "Raised a seed round led by Big Horn Ventures in December 2017 and was still operating in March 2020, in the Falls Fintech accelerator in Sioux Falls. It shut down later in 2020, according to co-founder Adam Parish.",
    "people": [
@@ -323,7 +348,9 @@
     "https://finovate.com/category/obloco/",
     "https://www.startupsiouxfalls.com/2020/03/falls-fintech-kicks-off-inaugural-accelerator-on-monday-march-9/",
     "https://atomparish.com/work/xpenseone"
-   ]
+   ],
+   "lng": -117.416896,
+   "lat": 47.653442
   },
   {
    "id": "pacinian",
@@ -331,9 +358,8 @@
    "kind": "exited",
    "founded": 2007,
    "year": 2012,
-   "place": "Spokane",
-   "district": "downtown",
-   "acquirer": "Synaptics",
+   "place": "665 N. Riverpoint Blvd, Spokane",
+   "district": "university",
    "what": "Touch-keyboard technology startup co-founded by Jim Schlosser, Cody Peterson and Andy Huska.",
    "outcome": "Acquired by Synaptics in 2012.",
    "people": [
@@ -343,8 +369,12 @@
    ],
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/0000817720/000119312512449129/d415185d10q.htm",
-    "Directory owner, 2026-10-03: co-founders"
-   ]
+    "Directory owner, 2026-10-03: co-founders",
+    "https://www.spokanejournal.com/articles/11161-startup-seeks-to-put-touch-into-touch-screens"
+   ],
+   "acquirer": "Synaptics",
+   "lng": -117.403307,
+   "lat": 47.66222
   },
   {
    "id": "vega-cloud",
@@ -354,8 +384,6 @@
    "year": 2026,
    "place": "Liberty Lake",
    "district": "liberty-lake",
-   "lng": -117.081732,
-   "lat": 47.68139,
    "what": "FinOps software that automated cloud cost optimization for multi-cloud environments, started in April 2020 by Kris Bliesner and five colleagues from 2nd Watch.",
    "outcome": "Stopped operating in January 2026 when a planned sale to a strategic buyer fell through, and went into receivership. It had raised $2.3M in 2020 and a $9M round in 2022, and grew to 30 people.",
    "people": [
@@ -367,7 +395,9 @@
     "https://www.spokanejournal.com/articles/1600-vega-cloud-secures-2-3-million-in-venture-capital",
     "https://www.spokanejournal.com/articles/338-vega-cloud-completes-9m-funding-round",
     "https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future"
-   ]
+   ],
+   "lng": -117.081732,
+   "lat": 47.68139
   },
   {
    "id": "staffready",
@@ -377,16 +407,16 @@
    "year": 2026,
    "place": "Downtown Spokane",
    "district": "downtown",
-   "lng": -117.419042,
-   "lat": 47.658801,
    "what": "Cloud-based clinical workforce management software for hospital departments, built by the Spokane company that began as Maplewood Software.",
    "outcome": "Dallas-based Exa Capital acquired Maplewood Software and its spin-off StaffReady in April 2026.",
-   "acquirer": "Exa Capital",
    "people": [],
    "sources": [
     "https://www.spokanejournal.com/articles/18142-maplewood-staffready-acquired-by-dallas-company",
     "https://www.staffready.com/about-us/"
-   ]
+   ],
+   "acquirer": "Exa Capital",
+   "lng": -117.419042,
+   "lat": 47.658801
   },
   {
    "id": "fisher-s-technology",
@@ -396,16 +426,16 @@
    "year": 2026,
    "place": "Millwood",
    "district": "millwood",
-   "lng": -117.30581,
-   "lat": 47.6637,
    "what": "Office technology dealer providing copiers, printers, document management and managed IT services, with locations across Idaho, Montana, Utah and Spokane.",
    "outcome": "Acquired by Loffler Companies in July 2026; it keeps operating under its own name.",
-   "acquirer": "Loffler Companies",
    "people": [],
    "sources": [
     "https://www.prnewswire.com/news-releases/loffler-companies-acquires-fishers-technology-expanding-into-the-intermountain-west-and-pacific-northwest-302820510.html",
     "https://fisherstech.com/locations"
-   ]
+   ],
+   "acquirer": "Loffler Companies",
+   "lng": -117.30581,
+   "lat": 47.6637
   },
   {
    "id": "coffee-crafters",
@@ -415,16 +445,16 @@
    "year": 2025,
    "place": "Post Falls",
    "district": "post-falls",
-   "lng": -117.012155,
-   "lat": 47.700075,
    "what": "Maker of fluid-bed coffee roasters, accessories and resources for starting or growing a roasting business.",
    "outcome": "Hermetheus Coffee founder Jason Scott took over ownership in December 2025. In June 2026 it launched the Duo, a compact all-electric two-pound roaster.",
-   "acquirer": "Hermetheus Coffee",
    "people": [],
    "sources": [
     "https://dailycoffeenews.com/2025/12/15/hermetheus-coffee-acquires-roaster-maker-coffee-crafters/",
     "https://dailycoffeenews.com/2026/06/30/coffee-crafters-returns-to-its-roots-with-new-2-pound-roaster-the-duo/"
-   ]
+   ],
+   "acquirer": "Hermetheus Coffee",
+   "lng": -117.012155,
+   "lat": 47.700075
   },
   {
    "id": "vaagen-timbers",
@@ -434,16 +464,16 @@
    "year": 2025,
    "place": "Colville",
    "district": "colville",
-   "lng": -117.921836,
-   "lat": 48.554703,
    "what": "Manufacturer of cross-laminated timber and glue-laminated mass timber products.",
    "outcome": "Acquired by Vaagen Brothers Lumber in November 2025, bringing both Colville companies under the same ownership.",
-   "acquirer": "Vaagen Brothers Lumber",
    "people": [],
    "sources": [
     "https://www.building-products.com/vaagen-bros-acquires-vaagen-timbers/",
     "https://vaagentimbers.com/"
-   ]
+   ],
+   "acquirer": "Vaagen Brothers Lumber",
+   "lng": -117.921836,
+   "lat": 48.554703
   },
   {
    "id": "2nd-watch",
@@ -451,7 +481,7 @@
    "kind": "exited",
    "founded": 2010,
    "year": 2023,
-   "place": "Liberty Lake",
+   "place": "2310 N. Molter Rd, Liberty Lake",
    "district": "liberty-lake",
    "what": "Cloud services company headquartered in Liberty Lake, co-founded in 2010 by Kris Bliesner and Jeff Aden, and a provider of Amazon Web Services; about 80 people worked at the Liberty Lake headquarters in 2017.",
    "outcome": "Became part of Ollion in 2023, a new brand formed by four managed public cloud providers.",
@@ -463,7 +493,9 @@
     "https://www.spokanejournal.com/articles/4119-2nd-watch-expects-to-add-100-jobs-this-year",
     "https://structureresearch.net/?p=88635",
     "https://www.spokanejournal.com/articles/1699-former-2nd-watch-colleagues-start-vega"
-   ]
+   ],
+   "lng": -117.091008,
+   "lat": 47.678495
   },
   {
    "id": "bias-software",
@@ -475,7 +507,6 @@
    "district": "downtown",
    "what": "Accounting software for local governments and special districts, co-founded by Mark Felchlin and Wes Hein, with more than 250 customers, most in Washington.",
    "outcome": "Acquired by Springbrook Software, announced January 15, 2020; the whole BIAS team joined Springbrook, which said it would keep the BIAS Spokane office.",
-   "acquirer": "Springbrook Software",
    "people": [
     "mark-felchlin",
     "wes-hein"
@@ -483,7 +514,8 @@
    "sources": [
     "https://springbrooksoftware.com/?p=2056",
     "https://www.spokanejournal.com/articles/8572-small-business-watch"
-   ]
+   ],
+   "acquirer": "Springbrook Software"
   },
   {
    "id": "demand-energy",
@@ -491,19 +523,22 @@
    "kind": "exited",
    "founded": null,
    "year": 2017,
-   "place": "Liberty Lake",
+   "place": "1232 N. Murray Ln, Liberty Lake",
    "district": "liberty-lake",
    "what": "Energy storage company whose DEN.OS (Distributed Energy Network Optimization System) software controls platform manages storage and distributed resources in real time; it had completed 24 projects, mostly in New York City.",
    "outcome": "Acquired by Enel Green Power North America, announced in January 2017.",
-   "acquirer": "Enel Green Power North America",
    "people": [
     "gregg-patterson"
    ],
    "sources": [
     "https://www.spokanejournal.com/articles/4214-liberty-lake-based-demand-energy-acquired",
     "https://www.renewableenergyworld.com/energy-storage/enel-buys-energy-storage-services-firm-demand-energy/",
-    "https://pv-magazine-usa.com/2017/01/16/enel-acquires-u-s-storage-company-demand-energy/"
-   ]
+    "https://pv-magazine-usa.com/2017/01/16/enel-acquires-u-s-storage-company-demand-energy/",
+    "https://www.energy.gov/node/338785"
+   ],
+   "acquirer": "Enel Green Power North America",
+   "lng": -117.074974,
+   "lat": 47.668842
   },
   {
    "id": "incyte-diagnostics",
@@ -511,17 +546,20 @@
    "kind": "exited",
    "founded": null,
    "year": 2025,
-   "place": "Spokane Valley",
+   "place": "13103 E. Mansfield Ave, Spokane Valley",
    "district": "valley",
    "what": "Clinical and anatomic pathology laboratory based at 13103 E Mansfield Ave in Spokane Valley, with labs in Tukwila, Richland and Missoula and patient service centers across the Inland Northwest.",
    "outcome": "Labcorp agreed in May 2025 to buy its clinical pathology business and select anatomic pathology technical assets; the acquisition took effect December 8, 2025. Incyte's pathologists continue to provide professional pathology interpretation.",
-   "acquirer": "Labcorp",
    "people": [],
    "sources": [
     "https://www.spokanejournal.com/articles/17096-global-company-to-acquire-select-assets-of-incyte-diagnostics",
     "https://incytediagnostics.com/",
-    "https://www.labcorp.com/labcorp-acquire-select-assets-incyte-diagnostics-clinical-and-anatomic-pathology-testing-businesses"
-   ]
+    "https://www.labcorp.com/labcorp-acquire-select-assets-incyte-diagnostics-clinical-and-anatomic-pathology-testing-businesses",
+    "https://www.incytediagnostics.com/about/contact-us/"
+   ],
+   "acquirer": "Labcorp",
+   "lng": -117.22834,
+   "lat": 47.67841
   },
   {
    "id": "katerra-spokane",
@@ -529,7 +567,7 @@
    "kind": "closed",
    "founded": null,
    "year": 2021,
-   "place": "Spokane Valley",
+   "place": "19202 E. Garland Ave, Spokane Valley",
    "district": "valley",
    "what": "Cross-laminated timber factory of about 270,000 sq ft at 19202 E Garland Ave in Spokane Valley.",
    "outcome": "The plant closed in early June 2021 when Katerra shut down. Mercer International, through subsidiary Blue Varsity LLC, bought the site in August 2021 for $50 million.",
@@ -537,7 +575,9 @@
    "sources": [
     "https://www.spokesman.com/stories/2021/jun/02/construction-startup-katerra-inc-reportedly-shutti/",
     "https://www.spokanejournal.com/local-news/mercer-international-buys-closed-katerra-plant-in-spokane-valley/"
-   ]
+   ],
+   "lng": -117.147953,
+   "lat": 47.690235
   },
   {
    "id": "nighthawk-radiology",
@@ -545,18 +585,21 @@
    "kind": "exited",
    "founded": 2001,
    "year": 2010,
-   "place": "Coeur d'Alene",
+   "place": "601 Front Ave, Coeur d'Alene",
    "district": "coeur-dalene",
    "what": "Teleradiology company started in Coeur d'Alene in 2001 by Dr. Paul Berger, Jon Berger and Chris Huber, reading imaging studies remotely for hospitals.",
    "outcome": "Acquired by Virtual Radiologic (vRad) on December 22, 2010 for about $170 million ($6.50 a share). The main office had moved to Scottsdale earlier in 2010, and about 70 employees remained in Coeur d'Alene at the time of the sale.",
-   "acquirer": "Virtual Radiologic (vRad)",
    "people": [
     "paul-berger",
     "chris-huber"
    ],
    "sources": [
-    "https://www.spokesman.com/stories/2010/dec/23/teleradiology-firm-bought/"
-   ]
+    "https://www.spokesman.com/stories/2010/dec/23/teleradiology-firm-bought/",
+    "https://www.sec.gov/Archives/edgar/data/0001292470/000119312509033116/d10k.htm"
+   ],
+   "acquirer": "Virtual Radiologic (vRad)",
+   "lng": -116.777767,
+   "lat": 47.672858
   },
   {
    "id": "paml",
@@ -564,17 +607,20 @@
    "kind": "exited",
    "founded": null,
    "year": 2017,
-   "place": "Spokane (University District)",
+   "place": "629 N. Iron Ct, Spokane",
    "district": "university",
    "what": "Spokane-headquartered reference laboratory owned by Providence and CHI, testing samples from eight states with about $300 million a year in revenue; more than 1,600 employees, about 500 in the Spokane area.",
    "outcome": "Sale to LabCorp announced February 23, 2017; LabCorp completed the acquisition in 2017.",
-   "acquirer": "LabCorp",
    "people": [],
    "sources": [
     "https://spokesman.com/stories/2017/feb/23/labcorp-buying-spokane-based-paml",
     "https://www.labcorp.com/labcorp-acquire-pathology-associates-medical-laboratories-providence-health-services-and-catholic",
-    "https://www.sec.gov/Archives/edgar/data/920148/000092014817000057/exhibit991pr5417pm.htm"
-   ]
+    "https://www.sec.gov/Archives/edgar/data/920148/000092014817000057/exhibit991pr5417pm.htm",
+    "https://www.spokanejournal.com/articles/5572-paml-achieves-record-volume"
+   ],
+   "acquirer": "LabCorp",
+   "lng": -117.39169,
+   "lat": 47.66288
   },
   {
    "id": "phytelligence",
@@ -601,16 +647,19 @@
    "kind": "exited",
    "founded": null,
    "year": 2014,
-   "place": "Spokane Valley",
+   "place": "15913 E. Euclid Ave, Spokane Valley",
    "district": "valley",
    "what": "Fuel cell stack and system developer, spun off from Avista in 2003, with 53 employees per a December 2013 report.",
    "outcome": "Plug Power acquired ReliOn's assets in April 2014 for about $4 million, adding 34 fuel-cell patents, and kept ReliOn as its stationary-power product brand with sales handled from the Spokane office.",
-   "acquirer": "Plug Power",
    "people": [],
    "sources": [
     "https://www.spokanejournal.com/articles/6318-new-york-company-acquires-spokane-valley-fuel-cell-maker-relion",
-    "https://www.ir.plugpower.com/press-releases/news-details/2014/Plug-Power-Structures-ReliOn-as-Stationary-Power-Product-Brand-2014-11-11/default.aspx"
-   ]
+    "https://www.ir.plugpower.com/press-releases/news-details/2014/Plug-Power-Structures-ReliOn-as-Stationary-Power-Product-Brand-2014-11-11/default.aspx",
+    "https://www.spokanejournal.com/articles/11036-relion-plans-to-introduce-smaller-fuel-cell"
+   ],
+   "acquirer": "Plug Power",
+   "lng": -117.19002,
+   "lat": 47.68548
   },
   {
    "id": "scryptmail",
@@ -650,7 +699,7 @@
    "kind": "unknown",
    "founded": null,
    "year": null,
-   "place": "5123 E. Third Ave, Spokane Valley",
+   "place": "5123 E. 3rd Ave, Spokane Valley",
    "district": "valley",
    "what": "Maker of electronic multiplayer gaming tables for casinos. In October 2012 it unveiled the DTS-A five-seat touch-screen table and a virtual attendant at the Global Gaming Expo in Las Vegas; the Journal said it had operated in Spokane since 1998.",
    "outcome": "Last covered by the Spokane Journal in October 2012; a June 2011 trade report covers a distribution deal with TCS John Huxley. digideal.com now redirects to a domain-sale page. No 2025-26 evidence found.",
@@ -658,7 +707,9 @@
    "sources": [
     "https://www.spokanejournal.com/articles/7615-digideal-creates-new-gaming-table-for-casinos",
     "https://www.intergameonline.com/land-based-gaming/news/tcs-john-huxley-to-work-with-digideal"
-   ]
+   ],
+   "lng": -117.335237,
+   "lat": 47.654844
   },
   {
    "id": "egnyte-spokane",
@@ -666,7 +717,7 @@
    "kind": "unknown",
    "founded": null,
    "year": null,
-   "place": "245 W. Main Ave, downtown Spokane",
+   "place": "245 W. Main Ave, Spokane",
    "district": "downtown",
    "what": "Spokane office of Mountain View-based content collaboration company Egnyte. Egnyte opened it in February 2014 in Spokane Valley (15404 E. Springfield; its blog called it the company's first Center of Excellence), and moved it in April 2017 to the second and third floors of the Luigi's Building at 245 W. Main, with about 30 staff. Austin Garner was director of accounts management for the office.",
    "outcome": "Egnyte itself continues to operate. Its current contact page lists offices in Mountain View, Raleigh, Draper, Poznan, Reading and Mumbai, with no Spokane office. The Spokane Journal last covered the Spokane office in March 2017.",
@@ -675,7 +726,9 @@
     "https://www.spokanejournal.com/local-news/egnyte-inc-sets-growth-plan-in-motion-with-move/",
     "https://www.egnyte.com/blog/post/egnyte-expands-centers-of-excellence-to-further-support-its-growing-customer-base",
     "https://www.egnyte.com/contact"
-   ]
+   ],
+   "lng": -117.415241,
+   "lat": 47.658814
   },
   {
    "id": "apana",
@@ -700,7 +753,7 @@
    "kind": "unknown",
    "founded": 1997,
    "year": null,
-   "place": "502 W. Riverside, downtown Spokane",
+   "place": "502 W. Riverside Ave, Spokane",
    "district": "downtown",
    "what": "Biotechnology company founded on the Eastern Washington University campus in 1997 that built a digital reader and mobile app for diagnostic tests, image-analysis software for lateral flow assays, and earlier products for counting bacteria and yeast, detecting biological threats and detecting drug use.",
    "outcome": "Last covered by the Spokane Journal in July 2021 (11 employees, CEO Buck Somes). genprime.com now belongs to an unrelated fertility-care company.",
@@ -710,7 +763,9 @@
    "sources": [
     "https://www.spokanejournal.com/local-news/medical-diagnostics-developer-prime-for-growth/",
     "https://www.genprime.com"
-   ]
+   ],
+   "lng": -117.419813,
+   "lat": 47.658217
   },
   {
    "id": "inhs",
@@ -736,7 +791,7 @@
    "kind": "unknown",
    "founded": 2014,
    "year": null,
-   "place": "809 W. Main Ave, downtown Spokane",
+   "place": "809 W. Main Ave, Spokane",
    "district": "downtown",
    "what": "National high school sports media company (scores, rankings, articles, video) founded in 2014 as VarCity Sports, renamed Scorebook Live and later rebranded SBLive. It partnered with Sports Illustrated in 2021; Cowles Ventures was its largest investor.",
    "outcome": "Last covered by the Spokane Journal in July 2023, which reported 40 full-time staff and almost $14M in funding. SBLive-branded content still appeared on Sports Illustrated in 2024 headlines, but no source shows a current Spokane office.",
@@ -744,7 +799,9 @@
    "sources": [
     "https://www.spokanejournal.com/local-news/sblive-sports-secures-14-million-in-funding",
     "https://news.google.com/rss/search?q=SBLive+Sports+Spokane"
-   ]
+   ],
+   "lng": -117.424353,
+   "lat": 47.658737
   },
   {
    "id": "mckinstry-innovation-center",
@@ -752,7 +809,7 @@
    "kind": "unknown",
    "founded": 2012,
    "year": null,
-   "place": "850 E. Spokane Falls Blvd, University District",
+   "place": "850 E. Spokane Falls Blvd, Spokane",
    "district": "university",
    "what": "Clean-technology incubator run by McKinstry in about 38,000 sq ft of the historic Spokane & Inland Empire Railroad Building. Its first tenants included H-Source, KOA Ventures, the Energy + Ecology Innovation Lab and angel investor Tom Simpson. Its grand opening was in October 2012.",
    "outcome": "Last covered in the sources found in February 2015, when the Journal described the Toolbox manufacturing incubator renting space nearby in a McKinstry-owned building. No 2025-26 evidence of an incubator at this address. McKinstry itself remains active in Spokane: it co-hosted Sparks Weekend in 2023 and is a founding mission partner of Novara Energy Alliance.",
@@ -766,7 +823,9 @@
     "https://www.spokanejournal.com/articles/15528-sparks-weekend-to-attract-30-plus-competitors",
     "https://www.spokanejournal.com/articles/18274-novara-energy-alliance-launches-to-power-energy-innovation",
     "https://www.cantwell.senate.gov/news/press-releases/cantwell-joins-mckinstry-to-open-new-innovation-center-in-spokane"
-   ]
+   ],
+   "lng": -117.397513,
+   "lat": 47.660789
   },
   {
    "id": "comotion-labs-spokane",
@@ -774,7 +833,7 @@
    "kind": "unknown",
    "founded": 2017,
    "year": null,
-   "place": "UW Spokane Center, 201 W. Main St",
+   "place": "201 W. Main Ave, Spokane",
    "district": "downtown",
    "what": "University of Washington CoMotion innovation-hub office in downtown Spokane, announced in early 2017 to share UW tools and connections with Eastern Washington entrepreneurs, with programming, mentoring, advising and an entrepreneur speaker series. Initial focus areas were manufacturing, health care, agriculture and robotics; Brady Ryan was hired as manager.",
    "outcome": "Last covered by the Spokane Journal in February 2017 in the sources found. The CoMotion Labs page does not mention Spokane.",
@@ -783,7 +842,9 @@
     "https://www.spokanejournal.com/local-news/uw-set-to-expand-comotion-to-spokane/",
     "https://www.washington.edu/innovation/2017/01/31/comotion-labs-expands-to-spokane/",
     "https://comotion.uw.edu/labs/"
-   ]
+   ],
+   "lng": -117.413575,
+   "lat": 47.658766
   },
   {
    "id": "spokane-stem-network",
@@ -827,7 +888,7 @@
    "kind": "exited",
    "founded": 2017,
    "year": 2026,
-   "place": "WSU Center for Innovation, University District, Spokane",
+   "place": "120 N. Pine St, Spokane",
    "district": "university",
    "what": "Nonprofit founded in 2017 as a smart-city collaboration of the City of Spokane, Washington State University, Avista, McKinstry and Itron, testing technologies such as smart streetlights and air-quality sensors in the University District before turning to research on energy use, housing and public health.",
    "outcome": "Signed a memorandum of understanding with INTENT (Inland Northwest Center for Energy and Decarbonization) in June 2025; the combined organisation launched as Novara Energy Alliance in May 2026.",
@@ -836,7 +897,9 @@
     "https://www.spokanejournal.com/articles/17243-urbanova-intent-merge-to-form-energy-cluster",
     "https://www.spokanejournal.com/articles/18274-novara-energy-alliance-launches-to-power-energy-innovation",
     "https://www.spokesman.com/stories/2026/may/21/avista-backed-novara-energy-alliance-to-promote-co/"
-   ]
+   ],
+   "lng": -117.40761,
+   "lat": 47.65879
   },
   {
    "id": "imprezzio",
@@ -844,7 +907,7 @@
    "kind": "closed",
    "founded": 2004,
    "year": null,
-   "place": "Spokane",
+   "place": "1520 W. 3rd Ave, Spokane",
    "district": "downtown",
    "what": "Marketing and lead management software for insurance carriers and their agents, founded in Spokane in 2004 by Dave Talarico and Kelly Birr; the flagship subsidiary of Spokane holding company Dark Capital. Russell Page and later Mike Werner served as CEO.",
    "outcome": "Left its office in the early days of COVID-19 and was turned into a company that resells its intellectual property. Dark Capital's focus moved to Mivation, launched in 2019, which absorbed Imprezzio's RacingSnail software.",
@@ -856,6 +919,364 @@
    "sources": [
     "https://www.spokanejournal.com/local-news/whats-happening-with-imprezzio-software-company",
     "https://www.imprezzio.com"
+   ],
+   "lng": -117.435101,
+   "lat": 47.65383
+  },
+  {
+   "id": "quest-aircraft",
+   "name": "Quest Aircraft",
+   "kind": "exited",
+   "founded": null,
+   "year": 2019,
+   "place": "1200 Turbine Dr, Sandpoint",
+   "district": "sandpoint",
+   "what": "Sandpoint maker of the Kodiak 100, a turboprop utility aircraft built for rough strips and floats.",
+   "outcome": "Bought by France's Daher, maker of the TBM turboprops, which announced the deal in June 2019 and completed it that October. The Sandpoint plant, with about 240 employees, became Daher's first US industrial site and builds the Kodiak today.",
+   "people": [],
+   "sources": [
+    "https://aopa.org/news-and-media/all-news/2019/june/13/turboprop-manufacturer-daher-acquires-quest-aircraft",
+    "https://www.daher.com/en/with-its-completion-of-the-quest-aircraft-companys-acquisition-daher-establishes-a-complete-scope-of-u-s-industrial-activities/",
+    "https://www.aviationpros.com/home/company/12046070/quest-aircraft-company"
+   ],
+   "acquirer": "Daher",
+   "successor": "daher-aircraft-kodiak",
+   "lng": -116.56476,
+   "lat": 48.29829
+  },
+  {
+   "id": "key-technology",
+   "name": "Key Technology",
+   "kind": "exited",
+   "founded": null,
+   "year": 2018,
+   "place": "150 Avery St, Walla Walla",
+   "district": "walla-walla",
+   "what": "Walla Walla maker of optical inspection and digital sorting systems, vibratory conveyors and processing equipment for the food industry.",
+   "outcome": "Acquired by Duravant for about $175M in a cash tender offer completed in March 2018, leaving the NASDAQ. It stayed headquartered in Walla Walla as a Duravant subsidiary.",
+   "people": [],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0000906193/000090619318000011/a8kexhibit991pressreleas.htm",
+    "https://www.confectionerynews.com/Article/2018/01/26/Duravant-to-acquire-Key-Technology-for-175m/",
+    "https://www.sec.gov/Archives/edgar/data/0000906193/000110465903028898/a03-6319_210k.htm"
+   ],
+   "acquirer": "Duravant",
+   "lng": -118.359248,
+   "lat": 46.059155
+  },
+  {
+   "id": "spraycool",
+   "name": "SprayCool",
+   "kind": "exited",
+   "founded": 1988,
+   "year": 2010,
+   "place": "2218 N. Molter Rd, Liberty Lake",
+   "district": "liberty-lake",
+   "what": "Electronics cooling company that sprayed coolant directly onto hot components. It began in Clarkston in 1988 as Isothermal Research and moved to Liberty Lake in 2002.",
+   "outcome": "Parker Aerospace bought the assets of SprayCool Data Systems in 2010 and ran the Liberty Lake site for aircraft systems development and testing. Parker announced in 2015 that it would close the site.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/6951-parker-aerospace-builds-upon-spraycool-legacy",
+    "https://www.spokanejournal.com/articles/5158-parker-aerospace-will-close-liberty-lake-plant"
+   ],
+   "acquirer": "Parker Aerospace",
+   "lng": -117.090348,
+   "lat": 47.677939
+  },
+  {
+   "id": "hollister-stier",
+   "name": "Hollister-Stier Laboratories",
+   "kind": "exited",
+   "founded": 1921,
+   "year": 2007,
+   "place": "3525 N. Regal St, Spokane",
+   "district": "hillyard",
+   "what": "Allergenic extract and contract pharmaceutical maker founded in Spokane in 1921 by Guy Hollister and Dr. Robert Stier, on North Regal since 1969.",
+   "outcome": "Bought by India's Jubilant Organosys for $122.5M in 2007, with a pledge to keep the company and its 450 employees in Spokane. It became Jubilant HollisterStier in 2011.",
+   "people": [],
+   "sources": [
+    "https://spokesman.com/stories/2007/apr/25/india-based-company-buys-hollisterstier",
+    "https://www.hsallergy.com/who-we-are/history/"
+   ],
+   "acquirer": "Jubilant Organosys",
+   "successor": "jubilant-hollisterstier",
+   "lng": -117.369018,
+   "lat": 47.690446
+  },
+  {
+   "id": "isoray",
+   "name": "IsoRay",
+   "kind": "exited",
+   "founded": null,
+   "year": 2023,
+   "place": "350 Hills St, Richland",
+   "district": "richland",
+   "what": "Richland maker of Cesium-131 brachytherapy seeds, small radioactive implants used to treat cancer.",
+   "outcome": "Merged with Viewpoint Molecular Targeting in February 2023 to form Perspective Therapeutics, which still makes the Cesium-131 seeds.",
+   "people": [],
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/728387/000143774923011946/isr20230214_10kt.htm",
+    "https://clayandmilk.com/2023/02/13/viewpoint-molecular-targeting-isoray-complete-merger/"
+   ],
+   "acquirer": "Viewpoint Molecular Targeting",
+   "lng": -119.26915,
+   "lat": 46.339135
+  },
+  {
+   "id": "hitechnique",
+   "name": "HiTechnique",
+   "kind": "exited",
+   "founded": null,
+   "year": 2019,
+   "place": "1330 N. Washington St, Spokane",
+   "district": "downtown",
+   "what": "Spokane managed IT services firm founded by Dan Shuler.",
+   "outcome": "Acquired by Utah IT provider Executech in February 2019. It is now Executech's Spokane office.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2682-spokane-it-firm-hitechnique-acquired-by-executech",
+    "https://executech.com/locations/spokane/"
+   ],
+   "acquirer": "Executech",
+   "successor": "executech",
+   "lng": -117.416414,
+   "lat": 47.669617
+  },
+  {
+   "id": "configio",
+   "name": "Configio",
+   "kind": "exited",
+   "founded": 2005,
+   "year": 2017,
+   "place": "1421 N. Mullan Rd, Spokane Valley",
+   "district": "valley",
+   "what": "Cloud software for event and activity organisations to manage members, participants and marketing data. It started in 2005 as Intertech Professionals inside the Mt. Spokane Church and became My Custom IT, then Configio.",
+   "outcome": "Acquired by Florida's Community Brands in 2017, which kept its 20 employees.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/3760-florida-company-acquires-spokane-valley-based-software-developer-configio-llc"
+   ],
+   "acquirer": "Community Brands",
+   "lng": -117.282032,
+   "lat": 47.670211
+  },
+  {
+   "id": "easystreet-systems",
+   "name": "EasyStreet Systems",
+   "kind": "exited",
+   "founded": null,
+   "year": 2025,
+   "place": "6021 E. Mansfield Ave, Spokane Valley",
+   "district": "valley",
+   "what": "Spokane Valley maker of lightweight composite smart poles for small-cell wireless networks.",
+   "outcome": "Acquired in April 2025 by Digicomm International, a Colorado telecom distributor and manufacturer, to add wireless to its smart-city offerings.",
+   "people": [
+    "pete-chase"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/17049-digicomm-international-acquires-valley-based-easystreet-systems"
+   ],
+   "acquirer": "Digicomm International",
+   "lng": -117.323406,
+   "lat": 47.678432
+  },
+  {
+   "id": "quest-integration",
+   "name": "Quest Integration",
+   "kind": "exited",
+   "founded": null,
+   "year": 2020,
+   "place": "Post Falls",
+   "district": "post-falls",
+   "what": "Post Falls reseller and support team for manufacturing design software and 3D printing hardware, with about 30 employees.",
+   "outcome": "Acquired by California's Hawk Ridge Systems in 2020, keeping its team in Post Falls and eventually taking the Hawk Ridge name.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1629-california-company-acquires-quest-integration"
+   ],
+   "acquirer": "Hawk Ridge Systems"
+  },
+  {
+   "id": "cascade-defense",
+   "name": "Cascade Defense",
+   "kind": "exited",
+   "founded": 2017,
+   "year": 2021,
+   "place": "12710 E. Mirabeau Pkwy, Spokane Valley",
+   "district": "valley",
+   "what": "IT security services firm, founded in 2017 by Steve Sims and Eric Foster, offering managed firewalls, email security and network design to organisations without their own security staff.",
+   "outcome": "Acquired in 2021 by South Carolina's Green Cloud Technologies, which planned to double its Spokane Valley workforce and rebranded it as Green Cloud.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1354-cascade-defense-acquired-by-south-carolina-company"
+   ],
+   "acquirer": "Green Cloud Technologies",
+   "lng": -117.234862,
+   "lat": 47.68572
+  },
+  {
+   "id": "clearrf",
+   "name": "ClearRF",
+   "kind": "exited",
+   "founded": 2009,
+   "year": 2021,
+   "place": "12825 E. Mirabeau Pkwy, Spokane Valley",
+   "district": "valley",
+   "what": "Maker of cellular signal amplifiers for machine-to-machine and IoT devices, founded in 2009 by six Servatron employees and built by Servatron. Customers included Avista and two state transportation departments.",
+   "outcome": "Acquired by Montreal's Siyata Mobile in 2021 for $700,000.",
+   "people": [
+    "tod-byers"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1244-canadian-company-acquires-clearrf"
+   ],
+   "acquirer": "Siyata Mobile",
+   "lng": -117.231488,
+   "lat": 47.687161
+  },
+  {
+   "id": "focused-fitness",
+   "name": "Focused Fitness",
+   "kind": "exited",
+   "founded": 2002,
+   "year": 2021,
+   "place": "2426 S. Dishman Mica Rd, Spokane Valley",
+   "district": "valley",
+   "what": "Physical education software and K-12 fitness and nutrition curriculum, started in 2002 by Karen Cowan and Ron Malm. Teachers used it to gather student fitness data.",
+   "outcome": "Sold to School Health Corp. in September 2021, which hired all 12 employees. Revenue had been about $1.2M a year.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/900-focused-fitness-sold-to-illinois-company"
+   ],
+   "acquirer": "School Health Corp.",
+   "lng": -117.268682,
+   "lat": 47.634437
+  },
+  {
+   "id": "ag-energy-solutions",
+   "name": "Ag Energy Solutions",
+   "kind": "exited",
+   "founded": 2010,
+   "year": 2021,
+   "place": "Spokane Valley",
+   "district": "valley",
+   "what": "Agricultural renewable technology company that turned farm biomass into products, operating since 2010.",
+   "outcome": "Acquired by Pullman plant science company NuPhy at the end of 2021. Its CEO Mike Werner became CEO of the combined company, which holds the Qualterra name.",
+   "people": [
+    "mike-werner"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/765-ag-energy-acquired-by-pullman-based-nuphy",
+    "https://trademark.justia.com/owners/nuphy-inc-5239115"
+   ],
+   "acquirer": "NuPhy",
+   "successor": "qualterra"
+  },
+  {
+   "id": "healthcare-resource-group",
+   "name": "Healthcare Resource Group",
+   "kind": "exited",
+   "founded": 1994,
+   "year": 2022,
+   "place": "12610 E. Mirabeau Pkwy, Spokane Valley",
+   "district": "valley",
+   "what": "Revenue cycle management for hospitals: medical billing, remote coding, prior authorisations and payment plans. Founded in California in 1994, it grew to about 400 employees serving 77 health care clients.",
+   "outcome": "Acquired by Alabama health software company CPSI in March 2022.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/705-healthcare-resource-group-acquired"
+   ],
+   "acquirer": "CPSI",
+   "lng": -117.23649,
+   "lat": 47.68577
+  },
+  {
+   "id": "tel-west",
+   "name": "Tel-West Business Communications",
+   "kind": "exited",
+   "founded": 1984,
+   "year": 2020,
+   "place": "7311 E. Broadway Ave, Spokane Valley",
+   "district": "valley",
+   "what": "Business phone and voice communications provider, founded in 1984 and led for years by Danette Harmon.",
+   "outcome": "Acquired in June 2020 by Coeur d'Alene internet provider Intermax Networks, which kept its Spokane office for its voice division.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/1796-intermax-networks-acquires-tel-west"
+   ],
+   "acquirer": "Intermax Networks",
+   "lng": -117.306368,
+   "lat": 47.664421
+  },
+  {
+   "id": "engage",
+   "name": "Engage",
+   "kind": "exited",
+   "founded": null,
+   "year": 2013,
+   "place": "Spokane",
+   "district": "downtown",
+   "what": "Spokane Meditech consultancy that implemented, optimised and hosted the Meditech health records system for about 165 hospital clients.",
+   "outcome": "Bought by Providence in 2013. In 2020 Providence folded it into Tegria, a new health care services company, as Engage IT Services.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/2407-providence-acquires-epic-consultant-bluetree",
+    "https://www.geekwire.com/2020/providence-combines-9-existing-investments-form-new-healthcare-services-company-tegria/"
+   ],
+   "acquirer": "Providence"
+  },
+  {
+   "id": "rec-silicon-moses-lake",
+   "name": "REC Silicon (Moses Lake plant)",
+   "kind": "closed",
+   "founded": null,
+   "year": 2025,
+   "place": "3322 Road N NE, Moses Lake",
+   "district": "moses-lake",
+   "what": "Polysilicon plant making the high-purity silicon used in solar panels and electronics.",
+   "outcome": "REC Silicon stopped polysilicon production at Moses Lake in early 2025 after its main customer's qualification test failed, keeping the silane gas unit in a restartable state. About 224 jobs were lost.",
+   "people": [],
+   "sources": [
+    "https://pv-magazine-usa.com/2025/01/02/rec-silicon-shuts-down-operations-in-moses-lake",
+    "https://basinbusinessjournal.com/news/2025/feb/02/rec-silicon-reopens-closes-in-moses-lake-during-bumpy-journey/",
+    "https://rmp.envirodatagov.org/risk-management-plans/rmp_facility/100000117269"
+   ],
+   "lng": -119.198711,
+   "lat": 47.134919
+  },
+  {
+   "id": "alien-gear-holsters",
+   "name": "Alien Gear Holsters",
+   "kind": "exited",
+   "founded": null,
+   "year": 2026,
+   "place": "4411 W. Riverbend Ave, Post Falls",
+   "district": "post-falls",
+   "what": "Maker of injection-molded holsters and firearm accessories, sold direct online to consumers and to law enforcement, military and security buyers. Its North Idaho operations date to 2013.",
+   "outcome": "Bought in April 2026 by Safariland, part of Cadre Holdings, for $10.3M at a court-approved auction. It had 108 employees in a 70,000 sq ft Post Falls plant.",
+   "people": [],
+   "sources": [
+    "https://www.spokanejournal.com/articles/18220-safariland-llc-buys-alien-gear-for-103m"
+   ],
+   "acquirer": "Safariland",
+   "lng": -117.00722,
+   "lat": 47.704831
+  },
+  {
+   "id": "infinia",
+   "name": "Infinia",
+   "kind": "closed",
+   "founded": null,
+   "year": 2013,
+   "place": "Kennewick",
+   "district": "kennewick",
+   "what": "Kennewick developer of free-piston Stirling engines, whose PowerDish turned concentrated sunlight into electricity. Investors included Paul Allen and Vinod Khosla.",
+   "outcome": "Later based in Ogden, Utah, it filed for Chapter 11 in September 2013, and Israel's Qnergy bought its assets that November to carry the Stirling technology on.",
+   "people": [],
+   "sources": [
+    "https://www.renewableenergyworld.com/energy-business/energy-finance/equus-total-return-invests-3-m-in-renewable-energy-48987/",
+    "https://legacy.xconomy.com/?p=39016",
+    "https://www.inknowvation.com/sbir/story/stirling-engine-developer-qnergy-acquires-us-based-infinia-0"
    ]
   }
  ]
