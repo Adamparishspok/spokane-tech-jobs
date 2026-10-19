@@ -58,8 +58,8 @@ test.describe("the directory", () => {
   }) => {
     await openApp(page);
     await tab(page, "Jobs");
-    await page.getByRole("button", { name: "Any pay" }).click();
-    await page.getByRole("menuitemradio", { name: /\$125k\+/ }).click();
+    await page.getByRole("button", { name: "Pay", exact: true }).click();
+    await page.getByRole("radio", { name: /\$125k\+/ }).click();
     await expect(
       page.getByRole("button", { name: /\$125k\+/ }),
     ).toBeVisible();

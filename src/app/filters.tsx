@@ -1,6 +1,5 @@
 import { cn } from "@kit/lib/cn";
 import {
-  FilterPill,
   Pill,
   Popover,
   PopoverContent,
@@ -8,7 +7,7 @@ import {
   Separator,
 } from "@kit/ui";
 import { Check, ChevronDown, Search, X } from "lucide-react";
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, useState } from "react";
 import {
   DISCIPLINES,
   INDUSTRIES,
@@ -418,6 +417,52 @@ export function MultiFilter<T extends string>({
   );
 }
 
+/**
+ * The pay floor: one choice, so it closes on pick, but it is built like
+ * `MultiFilter` rather than from the kit's `FilterPill`, whose larger neutral
+ * pill stood out in a row of these.
+ */
+function PayFilter({
+  value,
+  onChange,
+}: {
+  value: number;
+  onChange: (value: number) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const current = PAY_FLOORS.find((f) => f.value === value);
+  return (
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild>
+        <Pill type="button" variant="brand" active={value > 0}>
+          {value > 0 && current ? current.short : "Pay"}
+          <ChevronDown className="opacity-60" />
+        </Pill>
+      </PopoverTrigger>
+      <PopoverContent align="start" className="w-56 p-1">
+        <div role="radiogroup" aria-label="Minimum pay">
+          {PAY_FLOORS.map((f) => (
+            <button
+              key={f.value}
+              type="button"
+              role="radio"
+              aria-checked={f.value === value}
+              onClick={() => {
+                onChange(f.value);
+                setOpen(false);
+              }}
+              className="flex w-full items-center gap-2 rounded-[6px] px-2 py-1.5 text-left text-sm text-ink-2 hover:bg-surface-2"
+            >
+              <span className="flex-1 truncate">{f.label}</span>
+              {f.value === value && <Check className="size-3.5 text-ink" />}
+            </button>
+          ))}
+        </div>
+      </PopoverContent>
+    </Popover>
+  );
+}
+
 /** A boolean filter that is its own pill — no menu for a single yes/no. */
 export function TogglePill({
   label,
@@ -474,15 +519,7 @@ export function FilterBar({
       )}
 
       {tab === "jobs" && (
-        <FilterPill
-          value={String(query.minPay)}
-          neutral="0"
-          options={PAY_FLOORS.map((f) => ({
-            value: String(f.value),
-            label: f.label,
-          }))}
-          onChange={(v) => set("minPay", Number(v))}
-        />
+        <PayFilter value={query.minPay} onChange={(v) => set("minPay", v)} />
       )}
 
       <MultiFilter

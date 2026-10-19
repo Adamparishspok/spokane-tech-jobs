@@ -436,3 +436,11 @@
     mask-image: linear-gradient(to bottom, black calc(100% - 2rem), transparent);
   }
 }
+
+/* Dark `--color-solid` is darker than a segmented track on glass, so the
+   selected face sank into it. It lifts a step above the track instead.
+   Unlayered, so it beats the thumb's `bg-solid` utility. */
+[data-theme="dark"] [data-slot="segmented-thumb"] {
+  background: #384141;
+  border-color: var(--color-line-3);
+}

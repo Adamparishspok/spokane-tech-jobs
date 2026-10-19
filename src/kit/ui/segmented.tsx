@@ -60,6 +60,7 @@ export function Segmented<T extends string>({
           >
             {on && (
               <m.span
+                data-slot="segmented-thumb"
                 layoutId={layoutId}
                 transition={
                   reduce
