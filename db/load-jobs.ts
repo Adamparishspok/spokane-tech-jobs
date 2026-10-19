@@ -10,13 +10,14 @@
  * the posting mapped onto this board's closed vocabularies — and the research
  * file says so in its own header.
  *
- * Expiry is ninety days from the load, not from the original posted date. A
- * role posted months ago and still open on the company's board today is a
- * live listing, and dating its expiry from the original posting would land it
- * here already dead. Re-running the loader is a re-verification, so it
- * restarts the ninety days; a listing dropped from the research file simply
- * runs its clock out. Where the employer published a closing date and it comes
- * sooner, that wins — a listing should not outlive the posting it points at.
+ * Expiry is ninety days from the load. Re-running the loader is a
+ * re-verification, so it restarts the ninety days; a listing dropped from the
+ * research file simply runs its clock out. Two things cut it shorter, and the
+ * sooner wins. Where the employer published a closing date, a listing should
+ * not outlive the posting it points at. And nothing stays up more than three
+ * months past its own posted date: a role still on a company's board after
+ * that is more often a forgotten posting than an open one, and a board full of
+ * them is how local boards die. A row already past that is not loaded.
  *
  * db/research/feed-jobs.json, written by db/fetch-jobs.ts, loads the same way
  * with a shorter clock: twenty-one days. Those rows are read off a feed rather
@@ -101,6 +102,8 @@ const companies = new Set(
 
 const ninetyDays = Date.now() + 90 * 24 * 60 * 60 * 1000;
 const day = 24 * 60 * 60 * 1000;
+/** Three months: no listing stays up longer than this past its posted date. */
+const MAX_AGE_DAYS = 90;
 
 let loaded = 0;
 for (const j of file.jobs) {
@@ -112,14 +115,20 @@ for (const j of file.jobs) {
     );
   }
   const postedAt = j.posted_at ?? new Date().toISOString();
+  const stale = Date.parse(postedAt) + MAX_AGE_DAYS * day;
   const expiresAt = new Date(
     Math.min(
       Date.now() + j.days * day,
       j.closes_at ? Date.parse(j.closes_at) : Infinity,
+      stale,
     ),
   ).toISOString();
   if (Date.parse(expiresAt) <= Date.now()) {
-    console.log(`  skip  ${j.id} — closed ${j.closes_at}`);
+    console.log(
+      stale <= Date.now()
+        ? `  skip  ${j.id} — posted ${postedAt.slice(0, 10)}, over ${MAX_AGE_DAYS} days ago`
+        : `  skip  ${j.id} — closed ${j.closes_at}`,
+    );
     continue;
   }
   await sql`
