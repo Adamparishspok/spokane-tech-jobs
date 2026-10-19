@@ -129,6 +129,11 @@ for (const j of file.jobs) {
         ? `  skip  ${j.id} — posted ${postedAt.slice(0, 10)}, over ${MAX_AGE_DAYS} days ago`
         : `  skip  ${j.id} — closed ${j.closes_at}`,
     );
+    /* An earlier load may have put it up with a later expiry: end it now. */
+    await sql`
+      update jobs set expires_at = ${expiresAt}
+      where id = ${uuidFor(j.id)} and expires_at > ${expiresAt}
+    `;
     continue;
   }
   await sql`
