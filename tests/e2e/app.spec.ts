@@ -52,6 +52,21 @@ test.describe("the directory", () => {
     await page.keyboard.press("Escape");
     await expect(detail).toBeHidden();
   });
+
+  test("a pay floor keeps the roles whose range reaches it", async ({
+    page,
+  }) => {
+    await openApp(page);
+    await tab(page, "Jobs");
+    await page.getByRole("button", { name: "Any pay" }).click();
+    await page.getByRole("menuitemradio", { name: /\$125k\+/ }).click();
+    await expect(
+      page.getByRole("button", { name: /\$125k\+/ }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: /Senior Firmware Engineer/ }),
+    ).toBeVisible();
+  });
 });
 
 test.describe("loading and failure", () => {
@@ -62,9 +77,9 @@ test.describe("loading and failure", () => {
     await page.goto("/");
     await expect(page.getByLabel("Loading")).toBeVisible();
     await expect(
-      page.getByText(/0 companies|No companies|Nothing on the map/),
+      page.getByText(/0 roles|No roles|Nothing on the map/),
     ).toHaveCount(0);
-    await expect(page.getByText("3 companies")).toBeVisible();
+    await expect(page.getByText("1 role", { exact: true })).toBeVisible();
     await expect(page.getByLabel("Loading")).toBeHidden();
   });
 

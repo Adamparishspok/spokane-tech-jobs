@@ -1,11 +1,11 @@
 import { expect, test } from "@playwright/test";
-import { useFixtures } from "./helpers";
+import { openApp, useFixtures } from "./helpers";
 
 /* The phone layout: map first, the list as a sheet, filters as a sheet. Runs
    in the `phone` project only. */
 test.beforeEach(async ({ page }) => {
   await useFixtures(page);
-  await page.goto("/");
+  await openApp(page);
   await expect(page.getByText("3 companies")).toBeVisible();
 });
 
@@ -17,11 +17,15 @@ const sheetTop = (page: import("@playwright/test").Page) =>
 test("the list is a sheet over the map, and the button swaps them", async ({
   page,
 }) => {
+  /* Half way both are on screen and the pill is hidden; the count lowers
+     the sheet to a peek, where the pill appears. */
   const half = await sheetTop(page);
+  await page.getByRole("button", { name: "3 companies" }).click();
+  const vh = page.viewportSize()!.height;
+  await expect.poll(() => sheetTop(page)).toBeGreaterThan(vh - 140);
   await page.getByRole("button", { name: /^List/ }).click();
   await expect.poll(() => sheetTop(page)).toBeLessThan(half - 100);
   await page.getByRole("button", { name: /^Map/ }).click();
-  const vh = page.viewportSize()!.height;
   await expect.poll(() => sheetTop(page)).toBeGreaterThan(vh - 140);
 });
 

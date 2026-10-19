@@ -7,6 +7,10 @@ import { expect, test, type Page } from "@playwright/test";
  */
 
 async function ready(page: Page) {
+  /* Skip the first-visit welcome dialog, which covers the zoom buttons. */
+  await page.addInitScript(() =>
+    localStorage.setItem("spokane-tech-jobs-welcomed", "1"),
+  );
   await page.goto("/");
   await page.waitForFunction(() => (window as any).__map?.loaded?.());
   await page.waitForTimeout(800);

@@ -34,6 +34,7 @@ import {
 } from "lucide-react";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
 import {
+  hasAddress,
   districtLabel,
   districtPlace,
   districtFull,
@@ -282,6 +283,12 @@ export function CompanyDetail({
                   )}
                   {districtPlace(company.district)}{" "}
                   <span className="num">{company.zip}</span>
+                  {!hasAddress(company) && (
+                    <span className="block text-meta text-ink-4">
+                      No street address published, so it has no pin on the
+                      map.
+                    </span>
+                  )}
                 </Fact>
                 <Fact icon={<Globe />} label="Website">
                   <a
@@ -1191,7 +1198,7 @@ export function PastDetail({
           {past.place}
           {!isExact(past) && (
             <span className="block text-meta text-ink-4">
-              No street address was sourced; the pin marks the area.
+              No street address was sourced, so it has no pin on the map.
             </span>
           )}
         </Fact>

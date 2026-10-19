@@ -42,8 +42,8 @@ import type { Viewer } from "../db/auth";
 import { DISCIPLINES, INDUSTRIES, SIZE_BANDS, WORKPLACES } from "../domain";
 import { ORG_KINDS } from "../ecosystem";
 import type { RailItem } from "./chrome";
-import { DISCORD_INVITE, plural } from "./chrome";
-import { EMPTY_QUERY, isFiltered, type Query } from "./filters";
+import { DISCORD_INVITE, GITHUB_URL, plural } from "./chrome";
+import { EMPTY_QUERY, PAY_FLOORS, isFiltered, type Query } from "./filters";
 import { WEEKLY_EMAIL, WeeklyEmail } from "./forms";
 import type { Tab } from "./browse";
 import { MapKey, type MapLegend } from "../map/map-view";
@@ -682,6 +682,24 @@ function FilterSheetBody({
                 onChange={(v) => set("disciplines", v)}
               />
             )}
+            {tab === "jobs" && (
+              <section className="border-b border-line py-5">
+                <h3 className="text-base font-semibold text-ink">Pay</h3>
+                <p className="mt-0.5 mb-3 text-sm text-ink-3">
+                  Hourly roles count at 40 hours a week
+                </p>
+                <Segmented
+                  className="w-full"
+                  aria-label="Minimum pay"
+                  value={String(query.minPay)}
+                  onChange={(v) => set("minPay", Number(v))}
+                  items={PAY_FLOORS.map((f) => ({
+                    value: String(f.value),
+                    label: f.short,
+                  }))}
+                />
+              </section>
+            )}
             <Chips
               title="Industry"
               options={INDUSTRIES}
@@ -884,6 +902,9 @@ export function MobileMenu({
           </MenuItem>
           <MenuSeparator />
           <MenuItem asChild>
+            <a href="/about/">About this site</a>
+          </MenuItem>
+          <MenuItem asChild>
             <a href="/employers/">For employers</a>
           </MenuItem>
           <MenuItem asChild>
@@ -901,6 +922,11 @@ export function MobileMenu({
           </MenuItem>
           <MenuItem asChild>
             <a href="/privacy/">Privacy Policy</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+              Source on GitHub
+            </a>
           </MenuItem>
         </MenuContent>
       </Menu>

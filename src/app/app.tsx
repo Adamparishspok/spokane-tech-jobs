@@ -25,6 +25,7 @@ import {
   type ComponentProps,
 } from "react";
 import {
+  hasAddress,
   hueFor,
   type Company,
   type Job,
@@ -39,6 +40,7 @@ import {
   orgPlace,
   figure as findFigure,
   pastCompany,
+  isExact,
   placeOf,
   type Figure,
   type Org,
@@ -90,6 +92,7 @@ import {
 } from "./detail";
 import { AddCompany, EditProfile, PostJob, Suggest } from "./forms";
 import { AdminDialog, useIsAdmin } from "./admin";
+import { Welcome } from "./welcome";
 import type { ProfileMatch } from "./matches";
 import {
   EMPTY_QUERY,
@@ -128,8 +131,8 @@ type FormKind = "company" | "job" | "profile" | "suggest";
  */
 
 const NAV: RailItem[] = [
-  { id: "companies", label: "Companies", icon: <Building2 /> },
   { id: "jobs", label: "Jobs", icon: <Briefcase /> },
+  { id: "companies", label: "Companies", icon: <Building2 /> },
   { id: "people", label: "People", icon: <Users /> },
   { id: "news", label: "News", icon: <Newspaper /> },
   { id: "community", label: "Community", icon: <Sparkles /> },
@@ -226,7 +229,7 @@ function Root() {
 
   const [authOpen, setAuthOpen] = useState(false);
 
-  const [tab, setTab] = useState<Tab>("companies");
+  const [tab, setTab] = useState<Tab>("jobs");
   /* One query per section. A search typed on Companies is about companies:
      carried over to People it would hide everybody for no reason the People
      tab shows. Each tab keeps its own, and comes back to it. */
@@ -375,7 +378,7 @@ function Root() {
    */
   const pins: Pin[] = useMemo(() => {
     if (tab === "companies") {
-      return shownCompanies.map((c) => ({
+      return shownCompanies.filter(hasAddress).map((c) => ({
         id: c.id,
         at: { lng: c.lng, lat: c.lat },
         label: c.name,
@@ -390,7 +393,8 @@ function Root() {
     if (tab === "jobs") {
       const byCompany = new Map<string, number>();
       for (const job of shownJobs)
-        byCompany.set(job.companyId, (byCompany.get(job.companyId) ?? 0) + 1);
+        if (hasAddress(companyOf(job.companyId)))
+          byCompany.set(job.companyId, (byCompany.get(job.companyId) ?? 0) + 1);
       return [...byCompany].map(([id, count]) => {
         const c = companyOf(id);
         return {
@@ -446,9 +450,9 @@ function Root() {
     }
 
     if (tab === "history") {
-      return shownPast.map((p) => ({
+      return shownPast.filter(isExact).map((p) => ({
         id: p.id,
-        at: placeOf(p),
+        at: placeOf(p)!,
         label: p.name,
         logo: null,
         hue: hueFor(p.name),
@@ -461,11 +465,15 @@ function Root() {
     const byCompany = new Map<string, number>();
     /* A community figure has no address of their own; their mark is the
        company they are part of now, where that company is in the directory. */
+    const pinned = (id: string | null) => {
+      const c = id ? findCompany(id) : null;
+      return c !== null && hasAddress(c);
+    };
     for (const f of shownFigures)
       for (const id of f.companies)
-        if (findCompany(id)) byCompany.set(id, (byCompany.get(id) ?? 0) + 1);
+        if (pinned(id)) byCompany.set(id, (byCompany.get(id) ?? 0) + 1);
     for (const person of shownPeople)
-      if (person.companyId)
+      if (person.companyId && pinned(person.companyId))
         byCompany.set(
           person.companyId,
           (byCompany.get(person.companyId) ?? 0) + 1,
@@ -573,8 +581,9 @@ function Root() {
     if (!selectedCompanyId) return;
     const past = pastCompany(selectedCompanyId);
     const o = findOrg(selectedCompanyId);
+    const company = findCompany(selectedCompanyId);
     const c: LngLat | null =
-      findCompany(selectedCompanyId) ??
+      (company && hasAddress(company) ? company : null) ??
       (past && placeOf(past)) ??
       (o && orgPlace(o));
     if (!c) return;
@@ -1056,6 +1065,7 @@ function Root() {
           {isAdmin && (
             <AdminDialog open={adminOpen} onOpenChange={setAdminOpen} />
           )}
+          <Welcome companies={companies.length} jobs={jobs.length} />
         </PortalHost>
       </TooltipProvider>
     </div>

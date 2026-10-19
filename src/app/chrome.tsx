@@ -182,6 +182,9 @@ export function Rail({
     spokanetech.org links to; a shared invite usually lasts only seven days. */
 export const DISCORD_INVITE = "https://discord.gg/wHrSJNgpnP";
 
+/** The repository. The code is MIT and the data CC BY 4.0. */
+export const GITHUB_URL = "https://github.com/Adamparishspok/spokane-tech-jobs";
+
 /* The static pages, reachable from inside the app. Plain links: they are
    separate documents, and opening one should be an ordinary navigation. */
 function SiteMenu() {
@@ -197,6 +200,9 @@ function SiteMenu() {
           </Button>
         </MenuTrigger>
         <MenuContent side="right" align="end">
+          <MenuItem asChild>
+            <a href="/about/">About this site</a>
+          </MenuItem>
           <MenuItem asChild>
             <a href="/employers/">For employers</a>
           </MenuItem>
@@ -216,6 +222,11 @@ function SiteMenu() {
           </MenuItem>
           <MenuItem asChild>
             <a href="/privacy/">Privacy Policy</a>
+          </MenuItem>
+          <MenuItem asChild>
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+              Source on GitHub
+            </a>
           </MenuItem>
         </MenuContent>
       </Menu>

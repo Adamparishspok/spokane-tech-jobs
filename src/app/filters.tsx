@@ -1,5 +1,6 @@
 import { cn } from "@kit/lib/cn";
 import {
+  FilterPill,
   Pill,
   Popover,
   PopoverContent,
@@ -21,6 +22,7 @@ import {
   type Person,
   type SizeBand,
   type Workplace,
+  annualPay,
 } from "../domain";
 import type { Figure, Org, OrgKind, PastCompany, PastKind } from "../ecosystem";
 import type { NewsStory } from "../news";
@@ -53,6 +55,8 @@ export type Query = {
   pastKind: PastKind | "all";
   /** Community only: investors, coworking, groups and the rest. */
   orgKinds: OrgKind[];
+  /** Jobs only: the least a role's posted range must reach, per year. 0 is any. */
+  minPay: number;
   /**
    * The map viewport, when the person has asked for it. Null means the whole
    * region — panning the map does not silently drop results, it offers to.
@@ -70,8 +74,19 @@ export const EMPTY_QUERY: Query = {
   openToOnly: false,
   pastKind: "all",
   orgKinds: [],
+  minPay: 0,
   area: null,
 };
+
+/* The pay floors, as yearly figures with the hourly rate beside each, so a
+   contract role at $40/hr and a salaried one at $85k sit on one scale. */
+export const PAY_FLOORS = [
+  { value: 0, label: "Any pay", short: "Any" },
+  { value: 50_000, label: "$50k+ · $24/hr", short: "$50k+" },
+  { value: 75_000, label: "$75k+ · $36/hr", short: "$75k+" },
+  { value: 100_000, label: "$100k+ · $48/hr", short: "$100k+" },
+  { value: 125_000, label: "$125k+ · $60/hr", short: "$125k+" },
+] as const;
 
 export const isFiltered = (q: Query) =>
   q.text.trim() !== "" ||
@@ -83,6 +98,7 @@ export const isFiltered = (q: Query) =>
   q.openToOnly ||
   q.pastKind !== "all" ||
   q.orgKinds.length > 0 ||
+  q.minPay > 0 ||
   q.area !== null;
 
 const match = (haystack: string[], text: string) => {
@@ -135,6 +151,9 @@ export function filterJobs(
       return false;
     if (q.workplaces.length && !q.workplaces.includes(j.workplace))
       return false;
+    /* Same rule as size: a listing with no posted pay is not claimed to
+       clear any floor, so a pay filter excludes it. */
+    if (q.minPay > 0 && (annualPay(j) ?? 0) < q.minPay) return false;
     if (q.area && !within(q.area, { lng: c.lng, lat: c.lat })) return false;
     return match([j.title, j.summary, c.name, j.discipline, j.level], q.text);
   });
@@ -451,6 +470,18 @@ export function FilterBar({
           options={DISCIPLINES}
           value={query.disciplines}
           onChange={(v) => set("disciplines", v)}
+        />
+      )}
+
+      {tab === "jobs" && (
+        <FilterPill
+          value={String(query.minPay)}
+          neutral="0"
+          options={PAY_FLOORS.map((f) => ({
+            value: String(f.value),
+            label: f.label,
+          }))}
+          onChange={(v) => set("minPay", Number(v))}
         />
       )}
 

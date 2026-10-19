@@ -10,6 +10,7 @@ import {
   payRange,
   postedLabel,
   sizeBand,
+  hasAddress,
   type Company,
   type Job,
   type Person,
@@ -217,15 +218,23 @@ export function BrowsePanel({
      is a mismatch a person will notice and distrust, so it is stated rather
      than left to be discovered — and the people it concerns are exactly the
      ones most likely to be looking. */
+  const pinned = (id: string | null) => {
+    const c = id ? company(id) : null;
+    return c !== null && hasAddress(c);
+  };
   const offMap =
-    tab === "people"
-      ? people.filter((p) => !p.companyId).length +
-        figures.filter((f) => !f.companies.some((id) => company(id))).length
-      : tab === "history"
-        ? past.filter((p) => !isExact(p)).length
-        : tab === "community"
-          ? orgs.filter((o) => !orgPlace(o)).length
-          : 0;
+    tab === "companies"
+      ? companies.filter((c) => !hasAddress(c)).length
+      : tab === "jobs"
+        ? jobs.filter((j) => !pinned(j.companyId)).length
+        : tab === "people"
+          ? people.filter((p) => !pinned(p.companyId)).length +
+            figures.filter((f) => !f.companies.some(pinned)).length
+          : tab === "history"
+            ? past.filter((p) => !isExact(p)).length
+            : tab === "community"
+              ? orgs.filter((o) => !orgPlace(o)).length
+              : 0;
 
   /* The rows, the same on a desktop panel and a phone's sheet. On a phone
      the search and filters live in the top bar instead of this header. */
@@ -259,10 +268,12 @@ export function BrowsePanel({
             aria-label={copy.title}
             className={cn(
               "list-mask h-full divide-y divide-line overflow-y-auto",
-              /* On a phone the Map pill floats over the foot of the list:
-                 the last row scrolls clear of it. */
-              variant === "sheet" &&
-                "pb-[calc(5rem+env(safe-area-inset-bottom))]",
+              /* On a phone the Map pill floats over the foot of the list,
+                 and on a panel the 2rem mask does: either way the last row
+                 scrolls clear of it. */
+              variant === "sheet"
+                ? "pb-[calc(5rem+env(safe-area-inset-bottom))]"
+                : "pb-8",
             )}
           >
             {tab === "companies" &&
@@ -434,14 +445,25 @@ export function BrowsePanel({
               <span>
                 <span className="num">{offMap}</span> of these{" "}
                 {offMap === 1 ? "has" : "have"} no sourced street address, so{" "}
-                {offMap === 1 ? "its pin marks" : "their pins mark"} the area,
-                not the building.
+                {offMap === 1 ? "it has" : "they have"} no pin on the map.
+              </span>
+            ) : tab === "companies" || tab === "jobs" ? (
+              <span>
+                <span className="num">{offMap}</span> of these{" "}
+                {tab === "jobs"
+                  ? `${offMap === 1 ? "is" : "are"} at a company with`
+                  : offMap === 1
+                    ? "has"
+                    : "have"}{" "}
+                no published street address, so{" "}
+                {offMap === 1 ? "it has" : "they have"} no pin on the map.
               </span>
             ) : (
               <span>
                 <span className="num">{offMap}</span> of these{" "}
-                {offMap === 1 ? "is" : "are"} not at a company in the directory,
-                so {offMap === 1 ? "it has" : "they have"} no pin on the map.
+                {offMap === 1 ? "is" : "are"} not at a directory company with a
+                street address, so {offMap === 1 ? "it has" : "they have"} no
+                pin on the map.
               </span>
             )}
           </p>

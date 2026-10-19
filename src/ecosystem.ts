@@ -16,7 +16,7 @@ import history from "./data/history.json";
 import leaders from "./data/leaders.json";
 import organisations from "./data/organisations.json";
 import type { LngLat } from "./map/projection";
-import { DISTRICTS, type DistrictId } from "./map/spokane";
+import type { DistrictId } from "./map/spokane";
 
 export type Figure = {
   id: string;
@@ -194,22 +194,17 @@ export const orgPlace = (o: Org): LngLat | null =>
     ? { lng: o.lng, lat: o.lat }
     : null;
 
-const districtAt = new Map(DISTRICTS.map((d) => [d.id, d.at]));
-
 /** Whether a pin stands on a sourced street address or only on its area. */
 export const isExact = (p: PastCompany) =>
   p.lng !== undefined && p.lat !== undefined;
 
 /**
- * Where the pin goes. Most of the graveyard predates anybody writing down a
- * street address, so a company with only a city gets its area's centre — a
- * classification, like a live company's district, and labelled as such
- * wherever it is shown.
+ * Where the pin goes, or null. Most of the graveyard predates anybody writing
+ * down a street address, and a company with only a city has no pin: its
+ * area's centre would claim a place nobody sourced.
  */
-export const placeOf = (p: PastCompany): LngLat =>
-  isExact(p)
-    ? { lng: p.lng!, lat: p.lat! }
-    : (districtAt.get(p.district) ?? { lng: -117.42503, lat: 47.659017 });
+export const placeOf = (p: PastCompany): LngLat | null =>
+  isExact(p) ? { lng: p.lng!, lat: p.lat! } : null;
 
 export const PAST_KIND_LABEL: Record<PastKind, string> = {
   exited: "Acquired",

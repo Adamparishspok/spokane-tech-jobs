@@ -275,6 +275,23 @@ export function payRange(job: Job): string {
   return `${k(job.payLow)}–${k(job.payHigh)}`;
 }
 
+/**
+ * The top of a job's posted range as a yearly figure, so hourly and salaried
+ * listings compare on one scale. An hourly rate counts as full time: 40 hours
+ * a week, 52 weeks. Null where the posting names no pay.
+ */
+export function annualPay(job: Job): number | null {
+  if (job.payHigh === null) return null;
+  return job.hourly ? job.payHigh * 2080 : job.payHigh;
+}
+
+/**
+ * Whether a company has a published street address. One without is in the
+ * directory but not on the map: a pin on its area's centre would say it is
+ * there, and twenty of them stacked downtown read as one place.
+ */
+export const hasAddress = (c: Company) => c.address.trim() !== "";
+
 export function postedLabel(days: number): string {
   if (days === 0) return "Today";
   if (days === 1) return "Yesterday";

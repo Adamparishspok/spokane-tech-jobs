@@ -14,6 +14,11 @@ type Options = {
  * except fonts.
  */
 export async function useFixtures(page: Page, opts: Options = {}) {
+  /* A first visit opens the welcome dialog over everything; specs start as
+     a returning visitor. */
+  await page.addInitScript(() =>
+    localStorage.setItem("spokane-tech-jobs-welcomed", "1"),
+  );
   const tables: Record<string, unknown[]> = {
     companies: F.COMPANIES,
     live_jobs: F.JOBS,
@@ -77,9 +82,16 @@ export function watchErrors(page: Page) {
   return errors;
 }
 
-/** Open the app and wait for the first rows. */
+/**
+ * Open the app, wait for the first rows, and go to Companies. Jobs is the
+ * first tab, but most of what these specs check starts from a company.
+ */
 export async function openApp(page: Page, path = "/") {
   await page.goto(path);
+  await expect(
+    page.getByRole("button", { name: /Senior Firmware Engineer/ }).first(),
+  ).toBeVisible();
+  await tab(page, "Companies");
   await expect(page.getByRole("button", { name: "Itron" }).first()).toBeVisible();
 }
 
