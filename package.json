@@ -10,6 +10,7 @@
     "lint": "vp lint",
     "format": "vp fmt",
     "shots": "node shots/shoot.mjs",
+    "test": "vp test run src",
     "test:e2e": "playwright test",
     "test:e2e:update": "playwright test --update-snapshots",
     "db:push": "bun --env-file=.env.local run db/push.ts",
