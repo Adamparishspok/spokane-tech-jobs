@@ -166,6 +166,15 @@ const HAND_PICKED = new Set([
   "pacific-microdevices.png", // the arcs from its header logo
   "qualterra.png", // its leaf, from qualterraag.com
   "seven2.png", // the crossed flags from its header SVG, not a 48px .ico
+  "electronic-transfer.png", // the globe from its wordmark; logo.dev served a card terminal
+  "firegang.png", // the flame, its 192px site icon
+  "mototrax.png", // the M shield from its header logo
+  "s2media.png", // its roundel, the 192px site icon
+  "torchlight.png", // the T drop, its 192px site icon
+  "orgs/lakeside-companies.png", // its gold mark; logo.dev served Architerra's
+  "orgs/spokane-rust.png", // Ferris, the icon its own site declares
+  "places/carte-coffee.png", // the same cup as orgs/
+  "places/evergreen-bioscience-innovation-cluster.png", // the same as orgs/
   /* Coffee shops and groups with no site, or none with a mark on it: from
      their own social profiles, or for the .NET group its sponsor's page. */
   "orgs/atticus-coffee-and-gifts.png",
