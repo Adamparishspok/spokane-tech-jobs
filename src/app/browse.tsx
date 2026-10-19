@@ -936,11 +936,11 @@ function RowsLoading() {
           <span className="size-10 shrink-0 animate-pulse motion-reduce:animate-none rounded-card bg-surface-3" />
           <span className="grid flex-1 content-start gap-2 pt-1">
             <span
-              className="h-3 animate-pulse motion-reduce:animate-none rounded-chip bg-surface-3"
+              className="h-3 animate-pulse motion-reduce:animate-none rounded bg-surface-3"
               style={{ width: `${55 + ((i * 17) % 35)}%` }}
             />
-            <span className="h-2.5 w-[85%] animate-pulse motion-reduce:animate-none rounded-chip bg-surface-2" />
-            <span className="h-2.5 w-[40%] animate-pulse motion-reduce:animate-none rounded-chip bg-surface-2" />
+            <span className="h-2.5 w-[85%] animate-pulse motion-reduce:animate-none rounded bg-surface-2" />
+            <span className="h-2.5 w-[40%] animate-pulse motion-reduce:animate-none rounded bg-surface-2" />
           </span>
         </li>
       ))}
