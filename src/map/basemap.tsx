@@ -243,7 +243,7 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
           strokeWidth={3}
           paintOrder="stroke"
           strokeLinejoin="round"
-          fontSize={11}
+          style={{ fontSize: "var(--text-label)" }}
           fontWeight={600}
           textAnchor="middle"
           letterSpacing="0.02em"
@@ -268,7 +268,7 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
             (() => {
               const { x, y } = p.project(HUB.at);
               return (
-                <text x={x} y={y} fontSize={13} fontWeight={700}>
+                <text x={x} y={y} style={{ fontSize: "var(--text-secondary)" }} fontWeight={700}>
                   {HUB.name}
                 </text>
               );
@@ -295,7 +295,7 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
             strokeWidth={2}
             paintOrder="stroke"
             strokeLinejoin="round"
-            fontSize={10}
+            style={{ fontSize: "var(--text-micro)" }}
             fontWeight={600}
             letterSpacing="0.14em"
           >

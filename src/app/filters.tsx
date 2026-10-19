@@ -303,7 +303,7 @@ export function SearchField({
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         aria-label={placeholder}
-        className="h-9 w-full rounded-field border border-line-2 bg-field pr-8 pl-8 text-base text-ink pointer-fine:text-sm transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
+        className="h-9 w-full rounded-field border border-field-line bg-field pr-8 pl-8 text-base text-ink pointer-fine:text-sm transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
       />
       {value && (
         <button
@@ -383,7 +383,7 @@ export function MultiFilter<T extends string>({
               role="checkbox"
               aria-checked={value.includes(option)}
               onClick={() => toggle(option)}
-              className="flex w-full items-center gap-2 rounded-[6px] px-2 py-1.5 text-left text-sm text-ink-2 hover:bg-surface-2"
+              className="flex w-full items-center gap-2 rounded-row px-2 py-1.5 text-left text-sm text-ink-2 hover:bg-surface-2"
             >
               <span
                 aria-hidden
@@ -391,7 +391,7 @@ export function MultiFilter<T extends string>({
                   "grid size-4 shrink-0 place-items-center rounded-[0.25rem] border transition-colors",
                   value.includes(option)
                     ? "border-brand bg-brand text-brand-ink"
-                    : "border-line-3 bg-surface",
+                    : "border-field-line bg-surface",
                 )}
               >
                 {value.includes(option) && <Check className="size-3" />}
@@ -406,7 +406,7 @@ export function MultiFilter<T extends string>({
             <button
               type="button"
               onClick={() => onChange([])}
-              className="w-full rounded-[6px] px-2 py-1.5 text-left text-secondary text-ink-3 hover:bg-surface-2"
+              className="w-full rounded-row px-2 py-1.5 text-left text-secondary text-ink-3 hover:bg-surface-2"
             >
               Clear {label.toLowerCase()}
             </button>
@@ -451,7 +451,7 @@ function PayFilter({
                 onChange(f.value);
                 setOpen(false);
               }}
-              className="flex w-full items-center gap-2 rounded-[6px] px-2 py-1.5 text-left text-sm text-ink-2 hover:bg-surface-2"
+              className="flex w-full items-center gap-2 rounded-row px-2 py-1.5 text-left text-sm text-ink-2 hover:bg-surface-2"
             >
               <span className="flex-1 truncate">{f.label}</span>
               {f.value === value && <Check className="size-3.5 text-ink" />}

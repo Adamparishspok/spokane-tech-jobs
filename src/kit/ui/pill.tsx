@@ -23,7 +23,7 @@ const pill = cva(
         /* The app's toolbar pill: 28px, fully round. */
         sm: "h-7 rounded-full px-2.5 text-secondary [&_svg]:size-3.5",
         /* The comps' filter control: 34px on the field radius. */
-        md: "h-[2.125rem] gap-1.5 rounded-field px-2.5 text-secondary shadow-[var(--shadow-card)] [&_svg]:size-3.5",
+        md: "h-field gap-1.5 rounded-field px-2.5 text-secondary shadow-[var(--shadow-card)] [&_svg]:size-3.5",
       },
       variant: { neutral: "", brand: "", hiring: "" },
       on: {

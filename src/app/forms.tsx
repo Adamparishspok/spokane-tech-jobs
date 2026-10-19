@@ -230,7 +230,7 @@ function DistrictField({
         name="district"
         value={value}
         onChange={(e) => onChange(e.target.value as DistrictId)}
-        className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+        className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
       >
         {AREAS.map((area) => (
           <optgroup key={area} label={area}>
@@ -245,7 +245,7 @@ function DistrictField({
 
       <div className="relative mt-1 h-36 overflow-hidden rounded-card border border-line-2">
         <Basemap camera={camera} size={{ width: 470, height: 144 }} />
-        <span className="absolute top-1/2 left-1/2 grid size-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-surface bg-hiring text-white shadow-[var(--shadow-marker)]">
+        <span className="absolute top-1/2 left-1/2 grid size-6 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-surface bg-hiring text-hiring-ink shadow-[var(--shadow-marker)]">
           <MapPin className="size-3.5" />
         </span>
       </div>
@@ -451,7 +451,7 @@ export function AddCompany({
           <select
             id="company-stage"
             name="company-stage"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue="Bootstrapped"
           >
             {STAGES.map((stage) => (
@@ -466,7 +466,7 @@ export function AddCompany({
           <select
             id="company-industry"
             name="company-industry"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue=""
           >
             <option value="" disabled>
@@ -698,7 +698,7 @@ export function PostJob({
             <select
               id="job-company"
               name="job-company"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               {mine.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -743,7 +743,7 @@ export function PostJob({
               }
               value={discipline}
               onChange={(e) => setDiscipline(e.target.value as Discipline)}
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               <option value="" disabled>
                 Choose one
@@ -768,7 +768,7 @@ export function PostJob({
             <select
               id="job-workplace"
               name="job-workplace"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Hybrid"
             >
               {WORKPLACES.map((w) => (
@@ -785,7 +785,7 @@ export function PostJob({
             <select
               id="job-level"
               name="job-level"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Mid"
             >
               {LEVELS.map((l) => (
@@ -800,7 +800,7 @@ export function PostJob({
             <select
               id="job-employment"
               name="job-employment"
-              className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Full-time"
             >
               {EMPLOYMENTS.map((e) => (
@@ -1175,7 +1175,7 @@ export function EditProfile({
           <select
             id="profile-company"
             name="profile-company"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue={mine?.companyId ?? ""}
           >
             <option value="">Not currently working</option>
@@ -1338,7 +1338,7 @@ export function Suggest({
           <select
             id="suggest-kind"
             name="suggest-kind"
-            className="h-[2.125rem] w-full rounded-field border border-line-2 bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue={SUGGEST_DEFAULT[tab] ?? "other"}
           >
             {SUGGEST_KINDS.map((k) => (

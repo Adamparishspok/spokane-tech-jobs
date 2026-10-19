@@ -93,6 +93,8 @@
   --color-line: rgb(22 25 26 / 0.08); /* rules inside a card or list */
   --color-line-2: rgb(22 25 26 / 0.13); /* the edge of a card, button, field, panel */
   --color-line-3: #cbc8be; /* the hovered edge */
+  /* A field or checkbox edge: 3:1 on every ground. */
+  --color-field-line: #7f7e7c;
 
   /* Brand: ponderosa green. Three depths doing three jobs — the filled button,
      the link, and the text on a tinted chip. They are not interchangeable: the
@@ -163,6 +165,9 @@
   --radius-field: 0.5rem; /* 8px — buttons, inputs, filter pills */
   --radius-card: 0.75rem; /* 12px — list rows, cards */
   --radius-panel: 1rem; /* 16px — panels, sheets, the auth card */
+  /* A row inside a p-1 popover, concentric with it: the panel less its
+     padding (12px). */
+  --radius-row: calc(var(--radius-panel) - 0.25rem);
 
   /* Type roles. Five sizes, named for the job rather than the pixel count, so
      a panel title and a detail title cannot drift a pixel apart again. Body
@@ -264,8 +269,11 @@
     --n-line-3: -6.05;
     --n-ink: 0;
     --n-ink-2: 1;
-    --n-ink-3: 2.3;
-    --n-ink-4: 2.55;
+    --n-ink-3: 2.15;
+    --n-ink-4: 2.25;
+    /* Moved from 2.3 and 2.55 so both clear 4.5:1 on surface-3 (hovered rows),
+       and a field edge at 3:1 on every ground. */
+    --n-field-line: -14.7;
   }
 
   [data-proto="spokane"][data-theme="dark"] {
@@ -288,6 +296,7 @@
     /* -3.1 fits the old #808a89, which was 4.1:1 on solid (the segmented
        thumb); -2.9 clears 4.5. */
     --n-ink-4: -2.9;
+    --n-field-line: 6.4;
 
     /* Opaque in dark only; light's rules are ink tints on glass. */
     --color-line: oklch(calc(var(--paper) + var(--depth) * var(--n-line)) var(--tint) var(--hue));
@@ -299,6 +308,7 @@
     --color-ground: oklch(calc(var(--paper) + var(--depth) * var(--n-ground)) var(--tint) var(--hue));
     --color-panel: oklch(calc(var(--paper) + var(--depth) * var(--n-panel)) var(--tint) var(--hue));
     --color-line-3: oklch(calc(var(--paper) + var(--depth) * var(--n-line-3)) var(--tint) var(--hue));
+    --color-field-line: oklch(calc(var(--paper) + var(--depth) * var(--n-field-line)) var(--tint) var(--hue));
     --color-ink: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink)) var(--ink-tint) var(--hue));
     --color-ink-2: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-2)) var(--ink-tint) var(--hue));
     --color-ink-3: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-3)) var(--ink-tint) var(--hue));

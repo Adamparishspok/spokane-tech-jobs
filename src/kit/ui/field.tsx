@@ -11,7 +11,7 @@ import { cn } from "../lib/cn";
    colour, a border plus a soft ring, so it reads as the same family as the
    outline every other control gets. */
 const FIELD =
-  "w-full rounded-field border border-line-2 bg-surface px-3 text-base text-ink transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-focus focus-visible:ring-[3px] focus-visible:ring-focus/20 disabled:opacity-50 md:text-sm";
+  "w-full rounded-field border border-field-line bg-surface px-3 text-base text-ink transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-focus focus-visible:ring-[3px] focus-visible:ring-focus/20 disabled:opacity-50 md:text-sm";
 
 export function Input({ className, ...props }: ComponentProps<"input">) {
   return (
