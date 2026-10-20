@@ -4,9 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev",
+    "prepare": "vp config",
     "build": "tsc --noEmit && vp build && node scripts/markdown-twins.mjs",
     "preview": "vp preview",
     "typecheck": "tsc --noEmit",
+    "check": "vp check",
     "lint": "vp lint",
     "format": "vp fmt",
     "shots": "node shots/shoot.mjs",
@@ -58,6 +60,7 @@
   "devDependencies": {
     "@playwright/test": "1.63.0",
     "@tailwindcss/vite": "^4.3.3",
+    "@types/bun": "^1.4.3",
     "@types/node": "^22.20.5",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
