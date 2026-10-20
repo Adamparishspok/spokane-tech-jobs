@@ -32,7 +32,11 @@ const pill = cva(
       },
     },
     compoundVariants: [
-      { on: true, variant: "neutral", class: "border-ink-3 bg-surface text-ink" },
+      {
+        on: true,
+        variant: "neutral",
+        class: "border-ink-3 bg-surface text-ink",
+      },
       {
         on: true,
         variant: "brand",
@@ -74,7 +78,10 @@ export function Pill({
       data-on={(pressed ?? active) || undefined}
       aria-pressed={pressed}
       type={asChild ? type : (type ?? "button")}
-      className={cn(pill({ variant, size, on: !!(pressed ?? active) }), className)}
+      className={cn(
+        pill({ variant, size, on: !!(pressed ?? active) }),
+        className,
+      )}
       {...props}
     />
   );

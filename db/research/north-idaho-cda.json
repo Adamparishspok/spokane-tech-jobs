@@ -317,10 +317,7 @@
       "headcount": null,
       "industry": "Education",
       "what": "Mobile app and CMS platform that brings local history to life where it happened, now focused on Coeur d'Alene.",
-      "sources": [
-        "https://historik.com/",
-        "https://historik.com/terms"
-      ]
+      "sources": ["https://historik.com/", "https://historik.com/terms"]
     },
     {
       "name": "Selkirk Sport",

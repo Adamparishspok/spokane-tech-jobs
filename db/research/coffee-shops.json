@@ -30,9 +30,7 @@
       "lat": 47.661625,
       "phone": "(509) 385-2040",
       "why": "Indaba describes its Kendall Yards location as being about \"Farmer's Markets, local meet ups, and casual hang outs.\"",
-      "sources": [
-        "https://www.indabacoffee.com/summit"
-      ]
+      "sources": ["https://www.indabacoffee.com/summit"]
     },
     {
       "name": "New Love Coffee (Kendall Yards)",
@@ -63,9 +61,7 @@
       "lat": 47.715693,
       "phone": null,
       "why": "Has a conference room that can be reserved in person, first come, first served.",
-      "sources": [
-        "https://www.newlovecoffee.com/pages/locations"
-      ]
+      "sources": ["https://www.newlovecoffee.com/pages/locations"]
     },
     {
       "name": "New Love Coffee (Liberty Lake)",

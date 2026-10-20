@@ -81,10 +81,7 @@ export function MenuLabel({
   return (
     <DropdownMenuPrimitive.Label
       data-slot="menu-label"
-      className={cn(
-        "px-2 py-1.5 text-meta font-medium text-ink-4",
-        className,
-      )}
+      className={cn("px-2 py-1.5 text-meta font-medium text-ink-4", className)}
       {...props}
     />
   );

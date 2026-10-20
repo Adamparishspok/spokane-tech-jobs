@@ -405,7 +405,7 @@ function useSheetFocus(
 
   useEffect(() => {
     const sheet = ref.current;
-    if (!sheet) return;
+    if (!sheet) return undefined;
     const opener =
       document.activeElement instanceof HTMLElement
         ? document.activeElement
@@ -473,7 +473,7 @@ export function DetailSheet({
 }: {
   children: ReactNode;
   onClose: () => void;
-  onBack?: () => void;
+  onBack?: (() => void) | undefined;
 }) {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
@@ -861,7 +861,7 @@ export function MobileMenu({
   viewer: Viewer | null;
   onSignIn: () => void;
   onAccount: () => void;
-  onAdmin?: () => void;
+  onAdmin?: (() => void) | undefined;
   onSignOut: () => void;
 }) {
   const { setTheme } = useTheme();
@@ -883,9 +883,7 @@ export function MobileMenu({
             <>
               <MenuLabel>{viewer.email}</MenuLabel>
               <MenuItem onSelect={onAccount}>Your profile</MenuItem>
-              {onAdmin && (
-                <MenuItem onSelect={onAdmin}>Review queue</MenuItem>
-              )}
+              {onAdmin && <MenuItem onSelect={onAdmin}>Review queue</MenuItem>}
               <MenuItem onSelect={onSignOut}>Sign out</MenuItem>
             </>
           ) : (

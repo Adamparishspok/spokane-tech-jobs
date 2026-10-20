@@ -16,7 +16,10 @@ export default defineConfig({
   testDir: "tests/e2e",
   snapshotPathTemplate: "{testDir}/__screenshots__/{projectName}/{arg}{ext}",
   fullyParallel: true,
-  reporter: [["list"], ["html", { open: "never", outputFolder: "tests/report" }]],
+  reporter: [
+    ["list"],
+    ["html", { open: "never", outputFolder: "tests/report" }],
+  ],
   outputDir: "tests/results",
   expect: {
     toHaveScreenshot: {
@@ -34,7 +37,10 @@ export default defineConfig({
     {
       name: "desktop",
       testIgnore: /(mapbox|mobile)\.spec/,
-      use: { baseURL: "http://localhost:5210", viewport: { width: 1440, height: 900 } },
+      use: {
+        baseURL: "http://localhost:5210",
+        viewport: { width: 1440, height: 900 },
+      },
     },
     {
       name: "phone",
@@ -49,13 +55,17 @@ export default defineConfig({
     {
       name: "mapbox",
       testMatch: /mapbox\.spec/,
-      use: { baseURL: "http://localhost:5211", viewport: { width: 1440, height: 900 } },
+      use: {
+        baseURL: "http://localhost:5211",
+        viewport: { width: 1440, height: 900 },
+      },
     },
   ],
   webServer: [
     {
       /* An empty token in the environment wins over .env.local. */
-      command: "VITE_MAPBOX_TOKEN= VITE_WEEKLY_EMAIL=on npx vite --port 5210 --strictPort",
+      command:
+        "VITE_MAPBOX_TOKEN= VITE_WEEKLY_EMAIL=on npx vite --port 5210 --strictPort",
       url: "http://localhost:5210",
       reuseExistingServer: !process.env.CI,
     },

@@ -69,7 +69,11 @@ const jobs = (await sql`
    way into a page; the facts are untouched, only the punctuation between
    clauses changes. Titles are fixed once, below, so every output (the pages,
    their JSON-LD, jobs.json and llms.txt) shows the same one. */
-const plain = (v: unknown) => dashless(String(v ?? ""), ", ");
+/** Strings and numbers as text; anything else (null, objects) as nothing. */
+const asText = (v: unknown) =>
+  typeof v === "string" ? v : typeof v === "number" ? String(v) : "";
+
+const plain = (v: unknown) => dashless(asText(v), ", ");
 
 for (const j of jobs) {
   j.title = dashless(String(j.title));
@@ -170,7 +174,9 @@ const EMPLOYMENT: Record<string, string> = {
 };
 
 const iso = (v: unknown) =>
-  v === null || v === undefined ? undefined : new Date(String(v)).toISOString();
+  typeof v === "string" || typeof v === "number" || v instanceof Date
+    ? new Date(v).toISOString()
+    : undefined;
 
 /** The board's pay format, as payRange in src/domain.ts writes it. */
 const pay = (j: Row) => {
@@ -204,8 +210,14 @@ const posting = (c: Row, j: Row) => ({
   /* Google requires a description. The summary is the posting's own words;
      a row without one is described by its classification, which is what the
      page shows for it too. */
-  description: plain(j.summary) || `${j.title}: ${j.level} ${j.discipline}, ${j.employment}, ${j.workplace}.`,
-  identifier: { "@type": "PropertyValue", name: "Spokane Tech Jobs", value: j.id },
+  description:
+    plain(j.summary) ||
+    `${j.title}: ${j.level} ${j.discipline}, ${j.employment}, ${j.workplace}.`,
+  identifier: {
+    "@type": "PropertyValue",
+    name: "Spokane Tech Jobs",
+    value: j.id,
+  },
   datePosted: iso(j.posted_at),
   validThrough: iso(j.expires_at),
   employmentType: EMPLOYMENT[String(j.employment)],
@@ -236,7 +248,7 @@ const role = (j: Row) =>
 
 /* The tagline plus a full stop is still the tagline. */
 const same = (a: unknown, b: unknown) => {
-  const n = (v: unknown) => String(v ?? "").trim().replace(/\.$/, "");
+  const n = (v: unknown) => asText(v).trim().replace(/\.$/, "");
   return n(a) === n(b);
 };
 

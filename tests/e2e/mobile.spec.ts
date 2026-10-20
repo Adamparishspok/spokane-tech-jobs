@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 import { openApp, useFixtures } from "./helpers";
 
 /* The phone layout: map first, the list as a sheet, filters as a sheet. Runs
@@ -9,7 +9,7 @@ test.beforeEach(async ({ page }) => {
   await expect(page.getByText("3 companies")).toBeVisible();
 });
 
-const sheetTop = (page: import("@playwright/test").Page) =>
+const sheetTop = (page: Page) =>
   page
     .getByRole("region", { name: "Results" })
     .evaluate((el) => el.getBoundingClientRect().top);

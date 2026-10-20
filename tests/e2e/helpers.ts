@@ -29,7 +29,8 @@ export async function useFixtures(page: Page, opts: Options = {}) {
   };
 
   await page.route(/\.apirest\./, async (route) => {
-    const table = new URL(route.request().url()).pathname.split("/").pop()!;
+    const table =
+      new URL(route.request().url()).pathname.split("/").pop() ?? "";
     if (opts.delay) await new Promise((r) => setTimeout(r, opts.delay));
     if (opts.fail === table)
       return route.fulfill({
@@ -52,7 +53,8 @@ export async function useFixtures(page: Page, opts: Options = {}) {
   await page.route(/\.neonauth\./, (route) => {
     const path = new URL(route.request().url()).pathname;
     if (path.endsWith("/token/anonymous")) {
-      const b64 = (o: object) => Buffer.from(JSON.stringify(o)).toString("base64url");
+      const b64 = (o: object) =>
+        Buffer.from(JSON.stringify(o)).toString("base64url");
       const exp = Math.floor(Date.now() / 1000) + 3600;
       const token = `${b64({ alg: "none", typ: "JWT" })}.${b64({ sub: "anon", role: "anonymous", exp })}.x`;
       return route.fulfill({
@@ -92,7 +94,9 @@ export async function openApp(page: Page, path = "/") {
     page.getByRole("button", { name: /Senior Firmware Engineer/ }).first(),
   ).toBeVisible();
   await tab(page, "Companies");
-  await expect(page.getByRole("button", { name: "Itron" }).first()).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Itron" }).first(),
+  ).toBeVisible();
 }
 
 export const tab = (page: Page, name: string) =>

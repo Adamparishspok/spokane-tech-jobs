@@ -16,7 +16,7 @@ import {
 } from "@kit/ui";
 import { Monitor, Moon, Plus, Sun } from "lucide-react";
 import { useState } from "react";
-import { payRange, postedLabel } from "../domain";
+import { payRange, postedLabel, type Company, type Job } from "../domain";
 import { useDirectory } from "../db/directory";
 import { Basemap } from "../map/basemap";
 import { HOME } from "../map/spokane";
@@ -102,9 +102,7 @@ export function Specimen() {
               ["ink-4", "text-ink-4"],
             ].map(([name, cls]) => (
               <p key={name} className={`text-sm ${cls}`}>
-                <span className="num mr-3 text-meta opacity-60">
-                  {name}
-                </span>
+                <span className="num mr-3 text-meta opacity-60">{name}</span>
                 {/* Derived, even here. A specimen that prints a number the
                     product would disagree with is the first place a stale
                     figure hides. */}
@@ -131,9 +129,9 @@ export function Specimen() {
           </div>
           <p className="mt-3 max-w-prose text-secondary leading-relaxed text-ink-3">
             Brand and accent are separate on purpose: green is the product's own
-            voice (nav, links, map marks), and basalt is the surface a
-            committed action sits on. Ember is neither. It has one job, which is
-            a company with an open role, and it never means "good".
+            voice (nav, links, map marks), and basalt is the surface a committed
+            action sits on. Ember is neither. It has one job, which is a company
+            with an open role, and it never means "good".
           </p>
         </Section>
 
@@ -165,9 +163,7 @@ export function Specimen() {
           <div className="grid gap-3">
             {/* Each line is labelled with the role token that sets it, so
                 the specimen cannot quote a size the scale no longer has. */}
-            <p className="font-display text-display text-ink">
-              Get on the map
-            </p>
+            <p className="font-display text-display text-ink">Get on the map</p>
             <p className="-mt-2 text-meta text-ink-3">
               Display (text-display, 28px), the serif headline
             </p>
@@ -212,8 +208,12 @@ export function Specimen() {
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-3">
             <Switch checked={on} onCheckedChange={setOn} />
-            <label className="flex items-center gap-2 text-sm text-ink-2">
+            <label
+              htmlFor="specimen-open-to-work"
+              className="flex items-center gap-2 text-sm text-ink-2"
+            >
               <Checkbox
+                id="specimen-open-to-work"
                 checked={checked}
                 onCheckedChange={(v) => setChecked(!!v)}
               />
@@ -225,10 +225,18 @@ export function Specimen() {
             <Badge variant="hiring">3 open roles</Badge>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            <Pill variant="brand" pressed={remote} onClick={() => setRemote(!remote)}>
+            <Pill
+              variant="brand"
+              pressed={remote}
+              onClick={() => setRemote(!remote)}
+            >
               Remote
             </Pill>
-            <Pill variant="hiring" pressed={hiring} onClick={() => setHiring(!hiring)}>
+            <Pill
+              variant="hiring"
+              pressed={hiring}
+              onClick={() => setHiring(!hiring)}
+            >
               Hiring
             </Pill>
             <FilterPill
@@ -383,9 +391,7 @@ function Section({
 }) {
   return (
     <section className="mt-10">
-      <h2 className="mb-3 text-meta font-medium text-ink-3">
-        {title}
-      </h2>
+      <h2 className="mb-3 text-meta font-medium text-ink-3">{title}</h2>
       {children}
     </section>
   );
@@ -424,7 +430,7 @@ const FALLBACK_COMPANY = {
   email: "",
   phone: "",
   claimed: true,
-} as const satisfies import("../domain").Company;
+} as const satisfies Company;
 
 const FALLBACK_JOB = {
   id: "example-job",
@@ -440,7 +446,7 @@ const FALLBACK_JOB = {
   summary: "",
   responsibilities: [],
   requirements: [],
-} as const satisfies import("../domain").Job;
+} as const satisfies Job;
 
 /* Default export so the app can `lazy(() => import("../design/specimen"))`
    and keep this page, and the kit pieces only it uses, out of the main chunk. */

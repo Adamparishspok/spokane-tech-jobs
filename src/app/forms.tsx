@@ -164,7 +164,10 @@ function useSubmit(onDone: () => void) {
 }
 
 /** One field out of a FormData, trimmed, never undefined. */
-const str = (data: FormData, key: string) => String(data.get(key) ?? "").trim();
+const str = (data: FormData, key: string) => {
+  const value = data.get(key);
+  return typeof value === "string" ? value.trim() : "";
+};
 
 /** One textarea of newline-separated bullets, blanks dropped. */
 const lines = (data: FormData, key: string) =>
@@ -287,7 +290,7 @@ export function AddCompany({
       return;
     }
     const at = DISTRICTS.find((d) => d.id === district) ?? DISTRICTS[0];
-    run(async () => {
+    void run(async () => {
       await addCompany(
         {
           name: name.trim(),
@@ -628,7 +631,7 @@ export function PostJob({
       document.getElementById(first)?.focus();
       return;
     }
-    run(() =>
+    void run(() =>
       postJob(
         {
           companyId: str(data, "job-company"),
@@ -828,9 +831,13 @@ export function PostJob({
             >
               Pay range (required)
             </span>
-            <label className="flex items-center gap-2 text-secondary text-ink-3">
+            <label
+              htmlFor="job-hourly"
+              className="flex items-center gap-2 text-secondary text-ink-3"
+            >
               Hourly
               <Switch
+                id="job-hourly"
                 checked={hourly}
                 onCheckedChange={setHourly}
                 aria-label="Quote this role hourly"
@@ -1021,7 +1028,7 @@ export function EditProfile({
         return;
       }
     }
-    run(() =>
+    void run(() =>
       saveProfile(
         {
           name: name || viewer.name,
@@ -1227,8 +1234,12 @@ export function EditProfile({
 
         <Separator />
 
-        <label className="flex items-start gap-3 rounded-card border border-line-2 bg-surface-2 p-3">
+        <label
+          htmlFor="profile-open-to"
+          className="flex items-start gap-3 rounded-card border border-line-2 bg-surface-2 p-3"
+        >
           <Switch
+            id="profile-open-to"
             checked={openTo}
             onCheckedChange={setOpenTo}
             className="mt-0.5"
@@ -1369,11 +1380,7 @@ export function Suggest({
             placeholder="https://"
           />
         </FieldRow>
-        <FieldRow
-          label="Anything else"
-          htmlFor="suggest-note"
-          hint="Optional."
-        >
+        <FieldRow label="Anything else" htmlFor="suggest-note" hint="Optional.">
           <Textarea id="suggest-note" name="suggest-note" rows={3} />
         </FieldRow>
       </div>
@@ -1415,7 +1422,7 @@ export function ClaimListing({
 
   const submit = (data: FormData) => {
     if (!viewer) return;
-    run(async () => {
+    void run(async () => {
       await requestClaim(
         company.id,
         str(data, "claim-email"),

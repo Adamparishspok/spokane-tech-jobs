@@ -343,9 +343,7 @@
       "headcount": null,
       "industry": "Aerospace",
       "what": "Builds aircraft floats, including the 1500 Amphib, 2200 and 3400 Amphib models, in Priest River.",
-      "sources": [
-        "https://www.aerocet.com/contact"
-      ]
+      "sources": ["https://www.aerocet.com/contact"]
     },
     {
       "name": "Lightcast",
@@ -462,9 +460,7 @@
       "headcount": null,
       "industry": "Aerospace",
       "what": "Aviation services at Lewiston's airport: fixed base operator, aircraft maintenance, avionics and flight training.",
-      "sources": [
-        "https://www.hillcrestaircraft.com"
-      ]
+      "sources": ["https://www.hillcrestaircraft.com"]
     }
   ]
 }

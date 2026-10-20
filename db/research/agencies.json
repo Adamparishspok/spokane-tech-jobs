@@ -15,10 +15,7 @@
       "founded": null,
       "headcount": null,
       "what": "Digital studio building games, AR experiences, 3D animation, websites and campaign work for national brands.",
-      "sources": [
-        "https://www.14four.com/",
-        "https://www.14four.com/about"
-      ]
+      "sources": ["https://www.14four.com/", "https://www.14four.com/about"]
     },
     {
       "name": "SEVEN2",
@@ -35,10 +32,7 @@
       "headcount": null,
       "what": "Digital creative agency producing online advertising, social content, video, voice skills and websites.",
       "note": "Shares its street address with 14Four.",
-      "sources": [
-        "https://seven2.com/",
-        "https://seven2.com/about"
-      ]
+      "sources": ["https://seven2.com/", "https://seven2.com/about"]
     },
     {
       "name": "helveticka",
@@ -54,9 +48,7 @@
       "founded": null,
       "headcount": null,
       "what": "Branding and design studio doing identity systems, logos, copywriting and annual reports.",
-      "sources": [
-        "https://helveticka.com/"
-      ]
+      "sources": ["https://helveticka.com/"]
     },
     {
       "name": "Propaganda Creative",
@@ -91,9 +83,7 @@
       "founded": 2019,
       "headcount": null,
       "what": "Creative agency for branding, websites, packaging design and organic social strategy.",
-      "sources": [
-        "https://maker--made.com/"
-      ]
+      "sources": ["https://maker--made.com/"]
     },
     {
       "name": "The Woodshop",
@@ -148,10 +138,7 @@
       "founded": null,
       "headcount": null,
       "what": "Spokane advertising agency.",
-      "sources": [
-        "https://quisenberry.net/",
-        "https://quisenberry.net/contact"
-      ]
+      "sources": ["https://quisenberry.net/", "https://quisenberry.net/contact"]
     },
     {
       "name": "Treatment Creative",
@@ -187,9 +174,7 @@
       "founded": null,
       "headcount": null,
       "what": "Advertising agency doing brand and digital strategy, logo, graphic and website design, TV/video and media strategy.",
-      "sources": [
-        "https://amplifiads.com/"
-      ]
+      "sources": ["https://amplifiads.com/"]
     },
     {
       "name": "QUINN",
@@ -205,9 +190,7 @@
       "founded": 1969,
       "headcount": null,
       "what": "Full-service advertising agency.",
-      "sources": [
-        "https://quinn.agency/"
-      ]
+      "sources": ["https://quinn.agency/"]
     },
     {
       "name": "Enleaf",
@@ -223,9 +206,7 @@
       "founded": 2009,
       "headcount": null,
       "what": "Digital marketing agency doing SEO, PPC and web design.",
-      "sources": [
-        "https://www.enleaf.com/contact/"
-      ]
+      "sources": ["https://www.enleaf.com/contact/"]
     },
     {
       "name": "Hatch Advertising",
@@ -261,10 +242,7 @@
       "founded": null,
       "headcount": null,
       "what": "Branding and packaging design agency.",
-      "sources": [
-        "https://caavadesign.com/",
-        "https://caavadesign.com/contact"
-      ]
+      "sources": ["https://caavadesign.com/", "https://caavadesign.com/contact"]
     },
     {
       "name": "Free Rein Marketing",
@@ -280,9 +258,7 @@
       "founded": null,
       "headcount": null,
       "what": "Boutique advertising, marketing and public relations agency serving the Tri-Cities.",
-      "sources": [
-        "https://www.freereinmarketing.com/"
-      ]
+      "sources": ["https://www.freereinmarketing.com/"]
     },
     {
       "name": "YB Marketing (Yakima Branding)",

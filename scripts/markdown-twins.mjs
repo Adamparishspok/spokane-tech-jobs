@@ -19,9 +19,16 @@ const walk = (dir) => {
       continue;
     }
     // The SPA shell (dist/index.html) has no content; "/" is served llms.txt.
-    if (!e.name.endsWith(".html") || p === join(dist, "index.html") || e.name === "404.html") continue;
+    if (
+      !e.name.endsWith(".html") ||
+      p === join(dist, "index.html") ||
+      e.name === "404.html"
+    )
+      continue;
     const html = readFileSync(p, "utf8");
-    const title = (html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "").replace(/\s+/g, " ").trim();
+    const title = (html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "")
+      .replace(/\s+/g, " ")
+      .trim();
     const body = html.match(/<body[^>]*>([\s\S]*)<\/body>/)?.[1] ?? "";
     const md = td.turndown(body).replace(/\n{3,}/g, "\n\n");
     writeFileSync(p.replace(/\.html$/, ".md"), `# ${title}\n\n${md}\n`);

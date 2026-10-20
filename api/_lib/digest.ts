@@ -78,7 +78,7 @@ export function pacific(at: Date) {
   return {
     date: `${parts.year}-${parts.month}-${parts.day}`,
     hour: Number(parts.hour),
-    weekday: parts.weekday as string,
+    weekday: parts.weekday,
   };
 }
 
@@ -189,14 +189,21 @@ export async function loadDigest(
   const news = readNews()
     .items.filter((n) => n.date > from && n.date <= to && names.has(n.company))
     .sort((a, b) => b.date.localeCompare(a.date))
-    .map((n) => ({
-      company: names.get(n.company)!,
-      companyId: n.company,
-      date: n.date,
-      headline: n.headline,
-      source: n.source,
-      url: n.url,
-    }));
+    .flatMap((n) => {
+      const company = names.get(n.company);
+      return company === undefined
+        ? []
+        : [
+            {
+              company,
+              companyId: n.company,
+              date: n.date,
+              headline: n.headline,
+              source: n.source,
+              url: n.url,
+            },
+          ];
+    });
 
   return {
     week: weekOf(now),

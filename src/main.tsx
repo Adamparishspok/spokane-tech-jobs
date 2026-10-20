@@ -17,7 +17,9 @@ if (import.meta.env.VITE_MAPBOX_TOKEN) {
 /* No auth provider. The Neon SDK holds the session itself — including an
    anonymous token for readers with no account — so `useViewer` reads it
    directly and there is no context to wrap the tree in. */
-createRoot(document.getElementById("root")!).render(
+const rootEl = document.getElementById("root");
+if (!rootEl) throw new Error("index.html has no #root element");
+createRoot(rootEl).render(
   <StrictMode>
     {/* Every motion/react animation below honours prefers-reduced-motion. */}
     <MotionRoot>

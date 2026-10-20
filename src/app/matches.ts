@@ -13,7 +13,13 @@ import { FIGURES } from "../ecosystem";
 
 export type ProfileMatch =
   | { kind: "person"; person: Person; claimed: boolean }
-  | { kind: "figure"; id: string; name: string; role: string; claimed: boolean };
+  | {
+      kind: "figure";
+      id: string;
+      name: string;
+      role: string;
+      claimed: boolean;
+    };
 
 /* Case, accents, punctuation and spacing are not what makes two names
    different people. */

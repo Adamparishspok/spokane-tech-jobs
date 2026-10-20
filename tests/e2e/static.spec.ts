@@ -21,13 +21,19 @@ for (const [name, path, heading] of PAGES) {
       );
       expect(overflow).toBeLessThanOrEqual(0);
       await page.evaluate(() => document.fonts.ready);
-      await expect(page).toHaveScreenshot(`${name}-${scheme}.png`, { fullPage: true });
+      await expect(page).toHaveScreenshot(`${name}-${scheme}.png`, {
+        fullPage: true,
+      });
     });
   }
 }
 
 test("employer calls to action open the right forms", async ({ page }) => {
   await page.goto("/employers/index.html");
-  await expect(page.getByRole("link", { name: "Post a job" }).first()).toHaveAttribute("href", "/#post-job");
-  await expect(page.getByRole("link", { name: "Add your company" }).first()).toHaveAttribute("href", "/#add-company");
+  await expect(
+    page.getByRole("link", { name: "Post a job" }).first(),
+  ).toHaveAttribute("href", "/#post-job");
+  await expect(
+    page.getByRole("link", { name: "Add your company" }).first(),
+  ).toHaveAttribute("href", "/#add-company");
 });

@@ -80,6 +80,12 @@ import { Monogram, logoFor, orgLogoFor } from "../design/brand";
 import { Fact, Panel } from "./chrome";
 import { ClaimListing } from "./forms";
 
+/** One field out of a FormData, trimmed, never undefined. */
+const formText = (data: FormData, key: string) => {
+  const value = data.get(key);
+  return typeof value === "string" ? value.trim() : "";
+};
+
 /**
  * The detail column.
  *
@@ -104,7 +110,7 @@ function DetailTitle({ children }: { children: React.ReactNode }) {
   const focusOnMount = useContext(FocusTitle);
   const ref = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
-    if (!focusOnMount) return;
+    if (!focusOnMount) return undefined;
     /* A frame later, so the app has already noted what opened the column
        (it restores focus there on close) before focus moves in. */
     const id = requestAnimationFrame(() =>
@@ -130,7 +136,7 @@ export function DetailPanel({
 }: {
   children: React.ReactNode;
   onClose: () => void;
-  onBack?: () => void;
+  onBack?: (() => void) | undefined;
 }) {
   return (
     <Panel className="pointer-events-auto w-[25rem] shrink-0">
@@ -200,9 +206,7 @@ export function CompanyDetail({
             className="size-12 text-base"
           />
           <div className="min-w-0 flex-1">
-            <DetailTitle>
-              {company.name}
-            </DetailTitle>
+            <DetailTitle>{company.name}</DetailTitle>
             <p className="text-secondary text-pretty text-ink-3">
               {company.tagline}
             </p>
@@ -285,8 +289,7 @@ export function CompanyDetail({
                   <span className="num">{company.zip}</span>
                   {!hasAddress(company) && (
                     <span className="block text-meta text-ink-4">
-                      No street address published, so it has no pin on the
-                      map.
+                      No street address published, so it has no pin on the map.
                     </span>
                   )}
                 </Fact>
@@ -533,9 +536,7 @@ export function JobDetail({
   return (
     <article className="px-5 py-4">
       <header>
-        <DetailTitle>
-          {job.title}
-        </DetailTitle>
+        <DetailTitle>{job.title}</DetailTitle>
         {/* The whole card opens the company, not just its name: the logo is
             what the eye lands on, and a target that small is a miss on a
             phone. */}
@@ -715,9 +716,7 @@ export function PersonDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <DetailTitle>
-            {person.name}
-          </DetailTitle>
+          <DetailTitle>{person.name}</DetailTitle>
           <p className="text-secondary text-ink-3">{person.role}</p>
         </div>
         {person.openTo && <Badge variant="hiring">Open to work</Badge>}
@@ -835,9 +834,7 @@ export function FigureDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <DetailTitle>
-            {figure.name}
-          </DetailTitle>
+          <DetailTitle>{figure.name}</DetailTitle>
           <p className="text-secondary text-ink-3">{figure.role}</p>
           {profile && (
             <p className="mt-1 flex items-center gap-1 text-meta text-ok-2">
@@ -852,30 +849,31 @@ export function FigureDetail({
         {figure.summary}
       </p>
 
-      {profile && (profile.openTo || profile.bio || profile.skills.length > 0) && (
-        <section className="mt-5">
-          <SectionTitle>In {figure.name.split(" ")[0]}'s words</SectionTitle>
-          {profile.openTo && (
-            <Badge variant="hiring" className="mt-2">
-              Open to work
-            </Badge>
-          )}
-          {profile.bio && (
-            <p className="mt-2 text-sm leading-relaxed text-ink-2">
-              {profile.bio}
-            </p>
-          )}
-          {profile.skills.length > 0 && (
-            <div className="mt-2 flex flex-wrap gap-1">
-              {profile.skills.map((skill) => (
-                <Badge variant="neutral" key={skill}>
-                  {skill}
-                </Badge>
-              ))}
-            </div>
-          )}
-        </section>
-      )}
+      {profile &&
+        (profile.openTo || profile.bio || profile.skills.length > 0) && (
+          <section className="mt-5">
+            <SectionTitle>In {figure.name.split(" ")[0]}'s words</SectionTitle>
+            {profile.openTo && (
+              <Badge variant="hiring" className="mt-2">
+                Open to work
+              </Badge>
+            )}
+            {profile.bio && (
+              <p className="mt-2 text-sm leading-relaxed text-ink-2">
+                {profile.bio}
+              </p>
+            )}
+            {profile.skills.length > 0 && (
+              <div className="mt-2 flex flex-wrap gap-1">
+                {profile.skills.map((skill) => (
+                  <Badge variant="neutral" key={skill}>
+                    {skill}
+                  </Badge>
+                ))}
+              </div>
+            )}
+          </section>
+        )}
 
       {own && (
         <Button size="sm" className="mt-4" onClick={onEditProfile}>
@@ -1076,8 +1074,8 @@ function ClaimFigure({
             await requestFigureClaim(
               figure.id,
               figure.name,
-              String(data.get("figure-claim-email") ?? "").trim(),
-              String(data.get("figure-claim-note") ?? "").trim(),
+              formText(data, "figure-claim-email"),
+              formText(data, "figure-claim-note"),
               viewer.id,
             );
             notePersonClaimRequest(key);
@@ -1155,9 +1153,7 @@ export function PastDetail({
           className="size-12 text-base grayscale"
         />
         <div className="min-w-0 flex-1">
-          <DetailTitle>
-            {past.name}
-          </DetailTitle>
+          <DetailTitle>{past.name}</DetailTitle>
           <p className="text-secondary text-ink-3">{past.what}</p>
         </div>
       </header>
@@ -1281,9 +1277,7 @@ export function OrgDetail({
           className="size-12 text-base"
         />
         <div className="min-w-0 flex-1">
-          <DetailTitle>
-            {org.name}
-          </DetailTitle>
+          <DetailTitle>{org.name}</DetailTitle>
           <p className="text-secondary text-ink-3">{org.kind}</p>
         </div>
       </header>
@@ -1527,7 +1521,13 @@ function LinkedRecord({
  * Where every sentence above came from. An editorial record that does not show
  * its sources is an opinion with a layout.
  */
-function Sources({ urls, note }: { urls: string[]; note?: string }) {
+function Sources({
+  urls,
+  note,
+}: {
+  urls: string[];
+  note?: string | undefined;
+}) {
   return (
     <section className="mt-6 border-t border-line pt-4">
       <SectionTitle>Sources</SectionTitle>
@@ -1732,8 +1732,8 @@ function ClaimProfile({
     run(async () => {
       await requestPersonClaim(
         person.id,
-        String(data.get("person-claim-email") ?? "").trim(),
-        String(data.get("person-claim-note") ?? "").trim(),
+        formText(data, "person-claim-email"),
+        formText(data, "person-claim-note"),
         viewer.id,
       );
       notePersonClaimRequest(person.id);
@@ -1753,7 +1753,7 @@ function ClaimProfile({
           className="mt-3 grid gap-3"
           onSubmit={(e) => {
             e.preventDefault();
-            request(new FormData(e.currentTarget));
+            void request(new FormData(e.currentTarget));
           }}
         >
           <FieldRow
@@ -1828,7 +1828,7 @@ function ClaimProfile({
           className="mt-3 flex gap-2"
           onSubmit={(e) => {
             e.preventDefault();
-            verify();
+            void verify();
           }}
         >
           <Input

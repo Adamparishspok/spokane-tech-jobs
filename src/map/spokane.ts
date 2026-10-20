@@ -710,13 +710,13 @@ export const districtName = (id: DistrictId) =>
 
 /** "Spokane, WA" — the city line of an address in this district. */
 export const districtPlace = (id: DistrictId) => {
-  const d = DISTRICTS.find((d) => d.id === id);
+  const d = DISTRICTS.find((x) => x.id === id);
   return d ? `${d.city}, ${d.state}` : "Spokane, WA";
 };
 
 /** "Logan, Spokane, WA" — or just "Pullman, WA" where the district is the town. */
 export const districtFull = (id: DistrictId) => {
-  const d = DISTRICTS.find((d) => d.id === id);
+  const d = DISTRICTS.find((x) => x.id === id);
   return !d || d.name === d.city
     ? districtPlace(id)
     : `${d.name}, ${districtPlace(id)}`;

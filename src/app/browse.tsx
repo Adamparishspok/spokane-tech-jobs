@@ -107,7 +107,12 @@ const ROW: Variants = {
 };
 
 export type Tab =
-  "companies" | "jobs" | "people" | "news" | "community" | "history";
+  | "companies"
+  | "jobs"
+  | "people"
+  | "news"
+  | "community"
+  | "history";
 
 /** The two tabs read from the editorial records rather than the database. */
 /** The header action's label. Every section has one; the researched tabs
@@ -249,10 +254,7 @@ export function BrowsePanel({
         <RowsLoading />
       ) : empty ? (
         firstDay && !editorial && tab !== "news" ? (
-          <FirstDay
-            tab={tab as "companies" | "jobs" | "people"}
-            onAdd={onAdd}
-          />
+          <FirstDay tab={tab} onAdd={onAdd} />
         ) : (
           <NoResults noun={copy.noun} onClear={() => onQuery(EMPTY_QUERY)} />
         )
@@ -597,9 +599,7 @@ const CompanyRow = memo(function CompanyRow({
             </span>
           )}
         </div>
-        <p className="truncate text-secondary text-ink-3">
-          {company.tagline}
-        </p>
+        <p className="truncate text-secondary text-ink-3">{company.tagline}</p>
         <p className="mt-1 flex items-center gap-1.5 text-meta text-ink-4">
           <MapPin className="size-3" />
           {districtLabel(company.district)}
@@ -652,7 +652,9 @@ const JobRow = memo(function JobRow({
             {payRange(job)}
           </Badge>
           <Badge variant="neutral">{job.workplace}</Badge>
-          {job.employment !== "Full-time" && <Badge variant="neutral">{job.employment}</Badge>}
+          {job.employment !== "Full-time" && (
+            <Badge variant="neutral">{job.employment}</Badge>
+          )}
           <span className="num ml-auto text-meta text-ink-4">
             {postedLabel(job.posted)}
           </span>
@@ -715,7 +717,9 @@ const FigureRow = memo(function FigureRow({
   return (
     <Row
       id={figure.id}
-      match={(h) => h === figure.id || (h !== null && figure.companies.includes(h))}
+      match={(h) =>
+        h === figure.id || (h !== null && figure.companies.includes(h))
+      }
       {...rest}
     >
       <Monogram name={figure.name} hue={hueFor(figure.name)} round />
@@ -837,9 +841,7 @@ const PastRow = memo(function PastRow({
             {past.name}
           </h3>
           <span className="ml-auto shrink-0">
-            <Badge variant="neutral">
-              {PAST_KIND_LABEL[past.kind]}
-            </Badge>
+            <Badge variant="neutral">{PAST_KIND_LABEL[past.kind]}</Badge>
           </span>
         </div>
         <p className="truncate text-secondary text-ink-3">{past.what}</p>

@@ -152,11 +152,12 @@ export function MapboxBasemap({
   handlers.current = { onUserMove, onMoveEnd };
 
   useEffect(() => {
-    if (!host.current || !MAPBOX_TOKEN) return;
+    if (!host.current || !MAPBOX_TOKEN) return undefined;
+    const hostEl = host.current;
     let cancelled = false;
     let instance: MapboxMap | null = null;
 
-    (async () => {
+    void (async () => {
       const [mod] = await Promise.all([
         import("mapbox-gl"),
         import("mapbox-gl/dist/mapbox-gl.css"),
@@ -166,7 +167,7 @@ export function MapboxBasemap({
       const mapboxgl = mod.default;
       mapboxgl.accessToken = MAPBOX_TOKEN;
 
-      instance = new mapboxgl.Map({
+      const created = new mapboxgl.Map({
         container: host.current,
         style: `mapbox://styles/mapbox/${theme === "dark" ? "dark-v11" : "light-v11"}`,
         center: [camera.center.lng, camera.center.lat],
@@ -181,28 +182,29 @@ export function MapboxBasemap({
         dragRotate: false,
         touchZoomRotate: false,
       }) as unknown as MapboxMap;
+      instance = created;
 
-      map.current = instance;
+      map.current = created;
       /* The end-to-end tests measure camera behaviour on the live map
          (tests/e2e/mapbox.spec.ts). Dev builds only. */
-      if (import.meta.env.DEV) (window as { __map?: unknown }).__map = instance;
+      if (import.meta.env.DEV) (window as { __map?: unknown }).__map = created;
 
-      instance.on("style.load", () => retone(instance!));
+      created.on("style.load", () => retone(created));
       /* The panes go solid while the map moves (theme.css `[data-moving]`),
          so frosting is not recomputed under them on every frame. */
       const root = host.current.closest("[data-proto]");
-      instance.on("movestart", (e) => {
+      created.on("movestart", (e) => {
         root?.setAttribute("data-moving", "");
         if (e?.originalEvent) handlers.current.onUserMove();
       });
-      instance.on("moveend", () => root?.removeAttribute("data-moving"));
+      created.on("moveend", () => root?.removeAttribute("data-moving"));
       /* The camera prop is echoed back from here, and the push-down effect
          below compares against the live map before easing — so the echo of a
          settled move is a no-op rather than the map fighting the mouse. */
-      instance.on("moveend", () =>
+      created.on("moveend", () =>
         handlers.current.onMoveEnd({
-          center: instance!.getCenter(),
-          zoom: instance!.getZoom(),
+          center: created.getCenter(),
+          zoom: created.getZoom(),
         }),
       );
 
@@ -213,14 +215,14 @@ export function MapboxBasemap({
          drift: pins placed for the destination over a basemap that has not
          arrived. Mapbox's transform is set from the constructor options, so
          `project` is right from the first frame. */
-      onReady(instance);
+      onReady(created);
     })();
 
     return () => {
       cancelled = true;
       onReady(null);
-      host.current?.closest("[data-proto]")?.removeAttribute("data-moving");
-      map.current?.remove();
+      hostEl?.closest("[data-proto]")?.removeAttribute("data-moving");
+      instance?.remove();
       map.current = null;
     };
     /* Deliberately mounts once. The camera and theme are pushed in by the two

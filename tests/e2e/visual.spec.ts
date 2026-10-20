@@ -27,7 +27,10 @@ test("community", async ({ page }) => {
 });
 
 test("region view", async ({ page }, info) => {
-  test.skip(info.project.name === "phone", "zoom controls are a desktop affordance");
+  test.skip(
+    info.project.name === "phone",
+    "zoom controls are a desktop affordance",
+  );
   const out = page.getByRole("button", { name: /zoom out/i }).first();
   /* The button disables itself at the limit, possibly between the check and
      the click, so each click is allowed to find it already done. */

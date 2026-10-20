@@ -8,7 +8,13 @@ import {
   FieldRow,
   Input,
 } from "@kit/ui";
-import { Check, Circle, RefreshCw, ShieldCheck, TriangleAlert } from "lucide-react";
+import {
+  Check,
+  Circle,
+  RefreshCw,
+  ShieldCheck,
+  TriangleAlert,
+} from "lucide-react";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { hasAuth, signInWithEmail, signUpWithEmail } from "../db/auth";
 import { explain } from "../db/client";
@@ -49,9 +55,7 @@ export function AuthDialog({
   /** Opens a matched profile or figure, where its claim lives. */
   onClaim: (match: ProfileMatch) => void;
 }) {
-  const [screen, setScreen] = useState<"signin" | "signup" | "match">(
-    "signin",
-  );
+  const [screen, setScreen] = useState<"signin" | "signup" | "match">("signin");
   const [name, setName] = useState("");
   const [matches, setMatches] = useState<ProfileMatch[]>([]);
   const [email, setEmail] = useState("");
@@ -434,7 +438,9 @@ function MatchScreen({
           tabIndex={-1}
           className="mt-4 font-display text-display text-ink outline-none"
         >
-          {open.length > 0 ? "We think this might be you" : "That name is taken"}
+          {open.length > 0
+            ? "We think this might be you"
+            : "That name is taken"}
         </h2>
       </DialogTitle>
       <DialogDescription className="mt-1 text-secondary text-ink-3">
@@ -458,7 +464,9 @@ function MatchScreen({
                 className="size-9"
               />
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-semibold text-ink">{name}</p>
+                <p className="truncate text-sm font-semibold text-ink">
+                  {name}
+                </p>
                 <p className="truncate text-secondary text-ink-3">
                   {m.claimed ? "Already claimed" : role}
                 </p>
@@ -545,7 +553,7 @@ function Stage({
 
   useLayoutEffect(() => {
     const el = host.current;
-    if (!el) return;
+    if (!el) return undefined;
     const ro = new ResizeObserver(([entry]) =>
       setSize({
         width: entry.contentRect.width,

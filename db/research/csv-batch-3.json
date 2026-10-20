@@ -74,9 +74,7 @@
       "founded": 2009,
       "headcount": null,
       "what": "Augmented and virtual reality studio that builds AR/VR experiences, mobile apps and websites for clients.",
-      "sources": [
-        "https://www.gravityjack.com/"
-      ]
+      "sources": ["https://www.gravityjack.com/"]
     },
     {
       "name": "Limelyte Technology Group",
@@ -92,9 +90,7 @@
       "founded": null,
       "headcount": null,
       "what": "Custom software development agency building enterprise, AI, title-industry and mobile applications.",
-      "sources": [
-        "https://www.limelyte.com/"
-      ]
+      "sources": ["https://www.limelyte.com/"]
     },
     {
       "name": "Executech",
@@ -110,9 +106,7 @@
       "founded": null,
       "headcount": null,
       "what": "Managed IT services and IT support provider; this is its Spokane office.",
-      "sources": [
-        "https://www.executech.com/locations"
-      ]
+      "sources": ["https://www.executech.com/locations"]
     },
     {
       "name": "Cerium Networks",
@@ -166,9 +160,7 @@
       "founded": null,
       "headcount": null,
       "what": "Designs, installs and services fire, life-safety and security systems for facilities; this is its Spokane office.",
-      "sources": [
-        "https://abscosolutions.com/"
-      ]
+      "sources": ["https://abscosolutions.com/"]
     },
     {
       "name": "North by Northwest",
@@ -184,9 +176,7 @@
       "founded": null,
       "headcount": null,
       "what": "Full-service film and video production studio.",
-      "sources": [
-        "https://nxnw.net/"
-      ]
+      "sources": ["https://nxnw.net/"]
     },
     {
       "name": "Wipliance",
@@ -202,9 +192,7 @@
       "founded": null,
       "headcount": null,
       "what": "Home automation, audio-video and lighting-control integrator with a Spokane Valley showroom.",
-      "sources": [
-        "https://wipliance.com/locations/spokane"
-      ]
+      "sources": ["https://wipliance.com/locations/spokane"]
     },
     {
       "name": "Alphy",
@@ -220,9 +208,7 @@
       "founded": null,
       "headcount": null,
       "what": "Makes HarmCheck, AI communication-compliance software that flags harmful or non-compliant messages before they are sent.",
-      "sources": [
-        "https://alphyco.com/"
-      ]
+      "sources": ["https://alphyco.com/"]
     },
     {
       "name": "Krambu",
@@ -238,10 +224,7 @@
       "founded": null,
       "headcount": null,
       "what": "AI infrastructure company providing GPU clusters, colocation, cloud compute and dedicated servers from its own AI data centers.",
-      "sources": [
-        "https://krambu.com/",
-        "https://krambu.com/contact/"
-      ]
+      "sources": ["https://krambu.com/", "https://krambu.com/contact/"]
     },
     {
       "name": "Incluud",
@@ -257,10 +240,7 @@
       "founded": null,
       "headcount": null,
       "what": "AI decision-intelligence platform with products for regulatory compliance, contract management and NCAA athletic departments.",
-      "sources": [
-        "https://incluud.com/",
-        "https://incluud.com/contact/"
-      ]
+      "sources": ["https://incluud.com/", "https://incluud.com/contact/"]
     },
     {
       "name": "Cyan",

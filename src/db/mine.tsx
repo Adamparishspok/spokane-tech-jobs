@@ -69,7 +69,7 @@ export function MineProvider({ children }: { children: ReactNode }) {
       setPersonClaimIds(EMPTY);
       setError(null);
       setReady(true);
-      return;
+      return undefined;
     }
 
     let live = true;

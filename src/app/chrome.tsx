@@ -72,7 +72,7 @@ export function Rail({
   onNavigate: (id: string) => void;
   onAccount: () => void;
   /** Only for an account in the admins table. */
-  onAdmin?: () => void;
+  onAdmin?: (() => void) | undefined;
   /** Null when signed out, which is a normal way to use this product. */
   viewer: Viewer | null;
   onSignIn: () => void;
@@ -373,9 +373,7 @@ export function Fact({
     <div className="flex gap-2.5">
       <span className="mt-0.5 text-ink-4 [&_svg]:size-4">{icon}</span>
       <div className="min-w-0">
-        <dt className="text-meta font-medium text-ink-3">
-          {label}
-        </dt>
+        <dt className="text-meta font-medium text-ink-3">{label}</dt>
         <dd className="text-sm text-ink-2">{children}</dd>
       </div>
     </div>

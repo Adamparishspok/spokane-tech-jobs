@@ -125,7 +125,9 @@ for (const statement of all) {
   } catch (error) {
     console.error(`\nFAILED: ${describe(statement)}\n`);
     console.error(statement);
-    console.error(`\n${error instanceof Error ? error.message : error}`);
+    console.error(
+      `\n${error instanceof Error ? error.message : String(error)}`,
+    );
     process.exit(1);
   }
 }

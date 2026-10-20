@@ -60,9 +60,7 @@ test.describe("the directory", () => {
     await tab(page, "Jobs");
     await page.getByRole("button", { name: "Pay", exact: true }).click();
     await page.getByRole("radio", { name: /\$125k\+/ }).click();
-    await expect(
-      page.getByRole("button", { name: /\$125k\+/ }),
-    ).toBeVisible();
+    await expect(page.getByRole("button", { name: /\$125k\+/ })).toBeVisible();
     await expect(
       page.getByRole("button", { name: /Senior Firmware Engineer/ }),
     ).toBeVisible();

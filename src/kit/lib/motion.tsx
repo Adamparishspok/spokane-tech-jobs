@@ -10,7 +10,13 @@ import type { ReactNode } from "react";
 
 /** The motion tiers in seconds, the same values as the `--duration-*` tokens
  *  in theme.css: tap, pop, hover, card, layout. */
-export const DUR = { tap: 0.1, pop: 0.15, hover: 0.2, card: 0.3, layout: 0.5 } as const;
+export const DUR = {
+  tap: 0.1,
+  pop: 0.15,
+  hover: 0.2,
+  card: 0.3,
+  layout: 0.5,
+} as const;
 
 /**
  * The kit's one motion vocabulary. Every view change in an app goes out, then

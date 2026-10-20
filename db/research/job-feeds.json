@@ -120,9 +120,7 @@
     {
       "company": "gravity-jack",
       "provider": "smartrecruiters",
-      "boards": [
-        "GravityJack"
-      ],
+      "boards": ["GravityJack"],
       "remote_ok": true
     },
     {
@@ -166,9 +164,7 @@
       "provider": "workday",
       "endpoint": "https://inlandimaging.wd5.myworkdayjobs.com/wday/cxs/inlandimaging/Nuvodia_Careers",
       "remote_ok": true,
-      "local_names": [
-        "Sullivan Valley Commons"
-      ]
+      "local_names": ["Sullivan Valley Commons"]
     },
     {
       "company": "openeye",
@@ -179,10 +175,7 @@
     {
       "company": "pyrotek",
       "provider": "smartrecruiters",
-      "boards": [
-        "Pyrotek1",
-        "Pyrotek3"
-      ],
+      "boards": ["Pyrotek1", "Pyrotek3"],
       "remote_ok": true
     },
     {

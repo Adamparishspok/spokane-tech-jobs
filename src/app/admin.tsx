@@ -35,7 +35,7 @@ export function useIsAdmin(viewerId: string | null) {
   useEffect(() => {
     if (!viewerId) {
       setAdmin(false);
-      return;
+      return undefined;
     }
     let live = true;
     void amAdmin().then((yes) => live && setAdmin(yes));

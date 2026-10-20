@@ -64,7 +64,7 @@ async function get(url: string, init?: RequestInit) {
   for (let wait = 2000; ; wait *= 2) {
     const res = await fetch(url, {
       ...init,
-      headers: { ...UA, ...(init?.headers ?? {}) },
+      headers: { ...UA, ...Object.fromEntries(new Headers(init?.headers)) },
     });
     if (res.status === 429 && wait <= 32000) {
       await Bun.sleep(wait);
@@ -75,7 +75,7 @@ async function get(url: string, init?: RequestInit) {
   }
 }
 const getJson = async (url: string, init?: RequestInit) =>
-  (await get(url, init)).json() as Promise<any>;
+  (await get(url, init)).json();
 const getText = async (url: string) => (await get(url)).text();
 
 /** A few at a time: these are other people's servers. */
@@ -94,7 +94,7 @@ async function pooled<T, R>(items: T[], n: number, fn: (t: T) => Promise<R>) {
 }
 
 /** The schema.org JobPosting a detail page embeds, which most ATSs do. */
-function jobPosting(page: string): any | null {
+function jobPosting(page: string): any {
   for (const m of page.matchAll(
     /<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi,
   )) {
@@ -314,7 +314,7 @@ const READ: Record<string, (f: Feed) => Promise<Raw[]>> = {
       `https://ats.rippling.com/api/v2/board/${f.board}/jobs?page=0&pageSize=100`,
     );
     /* The list repeats a posting once per location. */
-    const ids = [...new Set(d.items.map((j: any) => j.id as string))];
+    const ids = [...new Set<string>(d.items.map((j: any) => j.id as string))];
     return pooled(ids, 4, async (id) => {
       const p = await getJson(
         `https://ats.rippling.com/api/v2/board/${f.board}/jobs/${id}`,
@@ -401,7 +401,10 @@ const READ: Record<string, (f: Feed) => Promise<Raw[]>> = {
         title: p.requisitionTitle,
         location: (p.requisitionLocations ?? [])
           .map((l: any) =>
-            [l.address?.cityName, l.address?.countrySubdivisionLevel1?.codeValue]
+            [
+              l.address?.cityName,
+              l.address?.countrySubdivisionLevel1?.codeValue,
+            ]
               .filter(Boolean)
               .join(", "),
           )
@@ -430,7 +433,9 @@ const READ: Record<string, (f: Feed) => Promise<Raw[]>> = {
 
   /* JazzHR (applytojob.com) publishes each board as an XML export. */
   async jazzhr(f) {
-    const xml = await getText(`https://app.jazz.co/feeds/export/jobs/${f.board}`);
+    const xml = await getText(
+      `https://app.jazz.co/feeds/export/jobs/${f.board}`,
+    );
     const tag = (job: string, name: string) =>
       new RegExp(`<${name}><!\\[CDATA\\[([\\s\\S]*?)\\]\\]></${name}>`).exec(
         job,
@@ -636,7 +641,7 @@ function payOf(body: string) {
     "gi",
   );
   for (const m of body.matchAll(re)) {
-    const lead = body.slice(Math.max(0, m.index! - 60), m.index! + m[0].length);
+    const lead = body.slice(Math.max(0, m.index - 60), m.index + m[0].length);
     if (/commission|bonus|on.target|\bote\b/i.test(lead)) continue;
     /* "$110,000k" is a typo for $110,000, not $110M: a K only multiplies a
        number written short. */
@@ -747,7 +752,7 @@ for (const f of feeds) {
     raws = await read(f);
   } catch (e) {
     failed.push({ company: f.company, error: String(e) });
-    console.log(`  fail  ${f.company} — ${e}`);
+    console.log(`  fail  ${f.company} — ${String(e)}`);
     continue;
   }
   let kept = 0;

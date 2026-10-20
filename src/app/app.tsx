@@ -184,7 +184,7 @@ const PLACE_OF_ORG: Record<OrgKind, PlaceKind> = {
 /* The design specimen is a dev route. Loaded on demand, so the whole kit
    barrel it pulls in does not ship to every visitor. */
 const Specimen = lazy(() =>
-  import("../design/specimen").then((m) => ({ default: m.Specimen })),
+  import("../design/specimen").then((mod) => ({ default: mod.Specimen })),
 );
 
 /** What the detail column is showing. */
@@ -450,16 +450,23 @@ function Root() {
     }
 
     if (tab === "history") {
-      return shownPast.filter(isExact).map((p) => ({
-        id: p.id,
-        at: placeOf(p)!,
-        label: p.name,
-        logo: null,
-        hue: hueFor(p.name),
-        unit: "company",
-        hiring: false,
-        ghost: true,
-      }));
+      return shownPast.flatMap((p) => {
+        const at = isExact(p) ? placeOf(p) : null;
+        return at
+          ? [
+              {
+                id: p.id,
+                at,
+                label: p.name,
+                logo: null,
+                hue: hueFor(p.name),
+                unit: "company",
+                hiring: false,
+                ghost: true,
+              },
+            ]
+          : [];
+      });
     }
 
     const byCompany = new Map<string, number>();
@@ -504,6 +511,7 @@ function Root() {
     shownNews,
     companyOf,
     findCompany,
+    jobsAt,
   ]);
   const legend = useMemo(() => legendOf(pins), [pins]);
 
