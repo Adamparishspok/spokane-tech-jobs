@@ -83,7 +83,7 @@ export function ThemeProvider({
      have been painted. */
   const lastResolved = useRef(resolved);
   useLayoutEffect(() => {
-    if (lastResolved.current === resolved) return;
+    if (lastResolved.current === resolved) return undefined;
     lastResolved.current = resolved;
     const root = document.documentElement;
     root.classList.add("no-transitions");

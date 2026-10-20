@@ -50,14 +50,17 @@ const walk = (dir: string) => {
     );
     const run = spawnSync("cwebp", [
       "-quiet",
-      "-q", "85",
-      "-alpha_q", "100",
+      "-q",
+      "85",
+      "-alpha_q",
+      "100",
       ...(width > SIZE ? ["-resize", String(SIZE), "0"] : []),
       path,
-      "-o", webp,
+      "-o",
+      webp,
     ]);
     if (run.status !== 0) {
-      console.log(`  fail  ${path.slice(root.length)}: ${run.stderr}`);
+      console.log(`  fail  ${path.slice(root.length)}: ${String(run.stderr)}`);
       continue;
     }
     before += statSync(path).size;

@@ -140,9 +140,7 @@
       "headcount": null,
       "what": "Intellectual property law firm headquartered in Spokane, with offices in other U.S. cities.",
       "note": "A law firm, not a software company. Listed because the patent analytics firm 601West started as one of its business units.",
-      "sources": [
-        "https://www.leehayes.com/contact"
-      ]
+      "sources": ["https://www.leehayes.com/contact"]
     },
     {
       "name": "xCraft",
@@ -199,9 +197,7 @@
       "headcount": null,
       "what": "Independent cybersecurity and digital privacy news site that publishes guides, tutorials and reviews.",
       "note": "The published address has a box number and may be a mailbox rather than an office.",
-      "sources": [
-        "https://cyberinsider.com/about/"
-      ]
+      "sources": ["https://cyberinsider.com/about/"]
     },
     {
       "name": "Qualterra",
@@ -260,9 +256,7 @@
       "headcount": null,
       "what": "Online marketplace where local farms, bakers and makers sell to customers who pick up their orders weekly at a set place and time.",
       "note": "Its site says it is based in Spokane but names no founders and gives no street address.",
-      "sources": [
-        "https://organicnearby.com/about"
-      ]
+      "sources": ["https://organicnearby.com/about"]
     },
     {
       "name": "Sweetbox Delivery",

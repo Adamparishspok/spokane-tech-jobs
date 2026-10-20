@@ -62,7 +62,7 @@ export type Company = {
    * Optional on the type because the seed fixtures predate it and a company
    * added through the app has none until somebody fetches one.
    */
-  logo?: string | null;
+  logo?: string | null | undefined;
   tagline: string;
   about: string;
   industry: Industry;

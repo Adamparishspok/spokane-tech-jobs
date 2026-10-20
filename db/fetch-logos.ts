@@ -227,7 +227,7 @@ async function grab(domain: string) {
   if (dev) return dev;
 
   const candidates: { url: string; own: boolean }[] = [
-    ...(await declared(domain)).map((url) => ({ url, own: true })),
+    ...(await declared(domain)).map((href) => ({ url: href, own: true })),
     {
       url: `https://www.google.com/s2/favicons?sz=256&domain=${domain}`,
       own: false,

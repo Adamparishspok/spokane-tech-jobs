@@ -55,7 +55,10 @@ export function Welcome({
   };
 
   return (
-    <Dialog open={open} onOpenChange={(next) => (next ? setOpen(true) : close())}>
+    <Dialog
+      open={open}
+      onOpenChange={(next) => (next ? setOpen(true) : close())}
+    >
       <DialogContent className="max-w-[30rem] gap-0 p-6 sm:p-7">
         <DialogHeader className="gap-3 text-left">
           <DialogTitle className="font-display text-display font-normal text-balance text-ink">

@@ -1503,4 +1503,3 @@ export const PEOPLE: Person[] = [
     years: 7,
   },
 ];
-

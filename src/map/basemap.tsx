@@ -130,9 +130,16 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
     >
       <rect width={size.width} height={size.height} fill="var(--color-map)" />
 
-      {BLOCKS.map((b, i) => {
+      {BLOCKS.map((b) => {
         const r = rect(b, p);
-        return <rect key={i} {...r} fill="var(--color-map-2)" rx={1.5} />;
+        return (
+          <rect
+            key={`${b.w},${b.s},${b.e},${b.n}`}
+            {...r}
+            fill="var(--color-map-2)"
+            rx={1.5}
+          />
+        );
       })}
 
       {PARKS.map((park) => {
@@ -268,7 +275,12 @@ export function Basemap({ camera, size }: { camera: Camera; size: Size }) {
             (() => {
               const { x, y } = p.project(HUB.at);
               return (
-                <text x={x} y={y} style={{ fontSize: "var(--text-secondary)" }} fontWeight={700}>
+                <text
+                  x={x}
+                  y={y}
+                  style={{ fontSize: "var(--text-secondary)" }}
+                  fontWeight={700}
+                >
                   {HUB.name}
                 </text>
               );

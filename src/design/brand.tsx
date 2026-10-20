@@ -101,9 +101,9 @@ export function Monogram({
    * added by somebody else and never get one — so the two are drawn the same
    * size and shape, and a row looks deliberate either way.
    */
-  logo?: string | null;
-  className?: string;
-  round?: boolean;
+  logo?: string | null | undefined;
+  className?: string | undefined;
+  round?: boolean | undefined;
 }) {
   /* A favicon that fails to load leaves a broken-image glyph, which is worse
      than the monogram it replaced. Failing back in state means the fallback is
@@ -199,8 +199,8 @@ export function PlaceMark({
   id: string;
   name: string;
   kind: PlaceKind;
-  className?: string;
-  round?: boolean;
+  className?: string | undefined;
+  round?: boolean | undefined;
 }) {
   /* The place's own logo when logo.dev or its site has one: Indaba's mark is
      how people recognise Indaba. The kind icon is the fallback, and a better

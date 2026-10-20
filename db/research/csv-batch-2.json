@@ -15,10 +15,7 @@
       "founded": 2011,
       "headcount": null,
       "what": "Makes NFC, UHF RFID and barcode software, hardware and encoded tags that link physical objects to digital identities.",
-      "sources": [
-        "https://gototags.com/contact",
-        "https://gototags.com/about"
-      ]
+      "sources": ["https://gototags.com/contact", "https://gototags.com/about"]
     },
     {
       "name": "CDL PowerSuite",
@@ -34,9 +31,7 @@
       "founded": null,
       "headcount": null,
       "what": "FMCSA-compliance software for CDL schools, motor carriers, fleets and government agencies: driver training records, qualification files and audit readiness.",
-      "sources": [
-        "https://www.cdlpowersuite.com/"
-      ]
+      "sources": ["https://www.cdlpowersuite.com/"]
     },
     {
       "name": "Litehouse Health",
@@ -92,10 +87,7 @@
       "founded": null,
       "headcount": null,
       "what": "Reports residents' rent payments to the major credit bureaus on behalf of property managers.",
-      "sources": [
-        "https://credhub.com/",
-        "https://credhub.com/privacy-policy"
-      ]
+      "sources": ["https://credhub.com/", "https://credhub.com/privacy-policy"]
     },
     {
       "name": "REtokens",

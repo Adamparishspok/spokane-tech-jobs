@@ -202,7 +202,12 @@ export async function listMyPersonClaims(viewerId: string): Promise<string[]> {
   );
 }
 
-export type SuggestionKind = "news" | "feed" | "community" | "history" | "other";
+export type SuggestionKind =
+  | "news"
+  | "feed"
+  | "community"
+  | "history"
+  | "other";
 
 /** A tip for a researched tab. A row somebody reads; nothing publishes. */
 export async function suggest(
@@ -407,6 +412,6 @@ export async function listIndustries() {
     .select("id,name")
     .order("sort");
   if (error) throw error;
-  industriesCache = (data ?? []) as { id: string; name: string }[];
+  industriesCache = data ?? [];
   return industriesCache;
 }

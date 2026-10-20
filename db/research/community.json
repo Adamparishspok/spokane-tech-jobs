@@ -161,9 +161,7 @@
       "why": "Downtown coworking with drop-in days, hot desks, permanent desks and private suites for small teams.",
       "schedule": null,
       "venue": null,
-      "sources": [
-        "https://www.workatfellow.com/"
-      ]
+      "sources": ["https://www.workatfellow.com/"]
     },
     {
       "name": "StartUp Spokane",
@@ -198,9 +196,7 @@
       "why": "Burbity's U-District location offering coworking and private office space.",
       "schedule": null,
       "venue": null,
-      "sources": [
-        "https://burbity.com/sprague/"
-      ]
+      "sources": ["https://burbity.com/sprague/"]
     },
     {
       "name": "Burbity Workspaces (Sullivan Valley Commons)",
@@ -235,9 +231,7 @@
       "why": "Coworking hot desks, dedicated desks, private offices and meeting rooms between Spokane and Coeur d'Alene, five minutes from I-90.",
       "schedule": null,
       "venue": null,
-      "sources": [
-        "https://burbity.com/liberty-lake/"
-      ]
+      "sources": ["https://burbity.com/liberty-lake/"]
     },
     {
       "name": "SpaceShare CDA",
@@ -272,9 +266,7 @@
       "why": "Moscow's open-plan coworking space with 24/7 access, desks and private booths, fiber internet and a conference room, rented month to month.",
       "schedule": null,
       "venue": null,
-      "sources": [
-        "https://moscowork.com/"
-      ]
+      "sources": ["https://moscowork.com/"]
     },
     {
       "name": "The Plaza Downtown",
@@ -309,9 +301,7 @@
       "why": "Mercantile's flagship downtown Wenatchee coworking space, with day and flex passes, fixed desks with 24/7 access, office suites, conference rooms and event space.",
       "schedule": null,
       "venue": null,
-      "sources": [
-        "https://www.mercantilewenatchee.com/"
-      ]
+      "sources": ["https://www.mercantilewenatchee.com/"]
     },
     {
       "name": "Spokane Python User Group (Coffee & Code)",

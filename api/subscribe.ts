@@ -22,7 +22,7 @@ export async function POST(request: Request) {
   } catch {
     return Response.json({ ok: false, message: "Send JSON." }, { status: 400 });
   }
-  const email = String(body.email ?? "")
+  const email = (typeof body.email === "string" ? body.email : "")
     .trim()
     .toLowerCase();
   if (!looksLikeEmail(email))
@@ -31,7 +31,7 @@ export async function POST(request: Request) {
       { status: 400 },
     );
   /* A field people never see. Anything that filled it in is not a person. */
-  if (String(body.website ?? "") !== "") return OK();
+  if (body.website != null && body.website !== "") return OK();
 
   const sql = db();
   const token = newToken();

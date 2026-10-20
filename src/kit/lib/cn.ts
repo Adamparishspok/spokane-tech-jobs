@@ -29,7 +29,19 @@ const merge = extendTailwindMerge({
          reads `text-meta` as a colour and `cn("text-meta", "text-ink-3")`
          silently drops the size. */
       "font-size": [
-        { text: ["label", "meta", "secondary", "title", "display", "micro", "action", "wordmark", "lead"] },
+        {
+          text: [
+            "label",
+            "meta",
+            "secondary",
+            "title",
+            "display",
+            "micro",
+            "action",
+            "wordmark",
+            "lead",
+          ],
+        },
       ],
     },
   },

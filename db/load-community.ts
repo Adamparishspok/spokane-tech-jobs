@@ -108,7 +108,8 @@ for (const p of places) {
 }
 
 const counts = places.reduce<Record<string, number>>((n, p) => {
-  n[p.kind!] = (n[p.kind!] ?? 0) + 1;
+  const kind = p.kind ?? "unknown";
+  n[kind] = (n[kind] ?? 0) + 1;
   return n;
 }, {});
 console.log(`  places  ${places.length}`, counts);

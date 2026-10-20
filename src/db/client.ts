@@ -22,7 +22,7 @@ import { BetterAuthReactAdapter } from "@neondatabase/neon-js/auth/react/adapter
  * showing a single company.
  */
 
-const url = import.meta.env.VITE_NEON_DATABASE_URL as string | undefined;
+const url: string | undefined = import.meta.env.VITE_NEON_DATABASE_URL;
 
 /**
  * Whether this build has a backend at all.

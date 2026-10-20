@@ -54,7 +54,7 @@ export function useViewer(): Viewer | null {
        and let the forms open against a session that can write nothing. */
     if (user.isAnonymous) return null;
 
-    const id = String(user.id);
+    const id = user.id;
     let hue = 0;
     for (let i = 0; i < id.length; i++)
       hue = (hue * 31 + id.charCodeAt(i)) % 360;

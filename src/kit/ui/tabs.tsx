@@ -1,6 +1,12 @@
 import * as TabsPrimitive from "@radix-ui/react-tabs";
 import { m, useReducedMotion } from "motion/react";
-import { createContext, useContext, useId, type ComponentProps } from "react";
+import {
+  createContext,
+  useContext,
+  useId,
+  useMemo,
+  type ComponentProps,
+} from "react";
 import { cn } from "../lib/cn";
 
 /**
@@ -13,18 +19,23 @@ import { cn } from "../lib/cn";
  * a trigger, so `Tabs` puts the controlled value in context; an uncontrolled
  * `Tabs` falls back to a static rule per trigger.
  */
-const TabsCtx = createContext<{ value?: string; layoutId: string } | null>(
-  null,
-);
+const TabsCtx = createContext<{
+  value?: string | undefined;
+  layoutId: string;
+} | null>(null);
 
 export function Tabs({
   value,
   ...props
 }: ComponentProps<typeof TabsPrimitive.Root>) {
   const layoutId = useId();
+  const ctx = useMemo(() => ({ value, layoutId }), [value, layoutId]);
   return (
-    <TabsCtx.Provider value={{ value, layoutId }}>
-      <TabsPrimitive.Root value={value} {...props} />
+    <TabsCtx.Provider value={ctx}>
+      <TabsPrimitive.Root
+        {...(value === undefined ? {} : { value })}
+        {...props}
+      />
     </TabsCtx.Provider>
   );
 }

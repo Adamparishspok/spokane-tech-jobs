@@ -19,8 +19,10 @@ const badge = cva(
            one fact a reader scans for (posted pay); `hiring` is open roles;
            everything else (industry, size, stage) is `neutral`. */
         neutral: "rounded-chip bg-surface-3 px-1.5 py-0.5 text-meta text-ink-3",
-        brand: "rounded-chip bg-brand-soft px-1.5 py-0.5 text-meta text-brand-deep",
-        hiring: "rounded-chip bg-hiring-soft px-1.5 py-0.5 text-meta text-hiring-2",
+        brand:
+          "rounded-chip bg-brand-soft px-1.5 py-0.5 text-meta text-brand-deep",
+        hiring:
+          "rounded-chip bg-hiring-soft px-1.5 py-0.5 text-meta text-hiring-2",
       },
     },
     defaultVariants: { variant: "chip" },

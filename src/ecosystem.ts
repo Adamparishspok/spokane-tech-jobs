@@ -172,9 +172,7 @@ export const leadersOf = (id: string): Leader[] => LEADERS[id] ?? [];
 
 /** "2013–2019", "2019–present", "2016–?", "–2012"; null when undated. */
 export const tenure = (l: Leader) =>
-  l.from === null && l.to === null
-    ? null
-    : `${l.from ?? ""}–${l.to ?? "?"}`;
+  l.from === null && l.to === null ? null : `${l.from ?? ""}–${l.to ?? "?"}`;
 
 /** The People-tab entry for a name on an organisation, where there is one. */
 export const figureNamed = (name: string) => figureByName.get(name) ?? null;
@@ -204,7 +202,9 @@ export const isExact = (p: PastCompany) =>
  * area's centre would claim a place nobody sourced.
  */
 export const placeOf = (p: PastCompany): LngLat | null =>
-  isExact(p) ? { lng: p.lng!, lat: p.lat! } : null;
+  p.lng !== undefined && p.lat !== undefined
+    ? { lng: p.lng, lat: p.lat }
+    : null;
 
 export const PAST_KIND_LABEL: Record<PastKind, string> = {
   exited: "Acquired",

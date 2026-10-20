@@ -159,7 +159,11 @@ export const PLACES = [
 ];
 
 export const PLACE_PEOPLE = [
-  { place_id: "indaba-coffee-broadway", person_id: "riley-unclaimed", role: "Regular" },
+  {
+    place_id: "indaba-coffee-broadway",
+    person_id: "riley-unclaimed",
+    role: "Regular",
+  },
 ];
 
 export const INDUSTRIES = [

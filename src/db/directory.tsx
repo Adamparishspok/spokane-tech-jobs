@@ -88,8 +88,9 @@ type JobRow = {
   level: Level;
   employment: Employment;
   workplace: Workplace;
-  pay_low: number | null;
-  pay_high: number | null;
+  /* numeric(10,2): the driver hands back a string. */
+  pay_low: number | string | null;
+  pay_high: number | string | null;
   hourly: boolean;
   summary: string;
   responsibilities: string[];
@@ -263,13 +264,13 @@ export function DirectoryProvider({ children }: { children: ReactNode }) {
         "This build has no database configured. Copy .env.example to .env.local.",
       );
       setLoading(false);
-      return;
+      return undefined;
     }
 
     let live = true;
     setLoading(true);
 
-    (async () => {
+    void (async () => {
       const client = db();
       /* One embed on companies, so the industry's display name arrives with
          the row rather than as twenty-one extra requests. `live_jobs` is the

@@ -28,11 +28,15 @@
     },
     {
       "source": "/.well-known/api-catalog",
-      "headers": [{ "key": "Content-Type", "value": "application/linkset+json" }]
+      "headers": [
+        { "key": "Content-Type", "value": "application/linkset+json" }
+      ]
     },
     {
       "source": "/data/openapi.json",
-      "headers": [{ "key": "Content-Type", "value": "application/openapi+json" }]
+      "headers": [
+        { "key": "Content-Type", "value": "application/openapi+json" }
+      ]
     },
     {
       "source": "/:path(companies|employers|terms|privacy)",

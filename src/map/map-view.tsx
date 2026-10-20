@@ -77,7 +77,7 @@ export type Pin = {
   at: LngLat;
   label: string;
   /** The company's self-hosted logo, or null for its monogram. */
-  logo?: string | null;
+  logo?: string | null | undefined;
   /** The monogram's hue, used when there is no logo. */
   hue: number;
   /** What the mark counts on this tab. */
@@ -155,7 +155,7 @@ type Placed = { key: string; pins: Pin[]; offset: Point };
    would sit almost on top of each other become a number. */
 const CLUSTER_PX = 22;
 
-function cluster(
+function clusterPins(
   pins: Pin[],
   p: Projector,
   size: Size,
@@ -209,7 +209,7 @@ function cluster(
       c.pins.length === 1
         ? c.pins[0].id
         : `cluster:${c.pins
-            .map((p) => p.id)
+            .map((pin) => pin.id)
             .sort()
             .join("|")}`;
 
@@ -299,7 +299,7 @@ export function MapView({
   onHover: (id: string | null) => void;
   padding: Padding;
   theme: "light" | "dark";
-  onSearchArea?: () => void;
+  onSearchArea?: (() => void) | undefined;
   areaSearched?: boolean;
   /**
    * Pixels already occupied at the top-centre of the map by something the app
@@ -433,7 +433,7 @@ export function MapView({
 
   useLayoutEffect(() => {
     const el = host.current;
-    if (!el) return;
+    if (!el) return undefined;
     const ro = new ResizeObserver(([entry]) => {
       const box = entry.contentRect;
       const next = { width: box.width, height: box.height };
@@ -521,7 +521,12 @@ export function MapView({
   const clusters = useMemo(
     () =>
       size.width
-        ? cluster(pins, project, size, mapbox ? mapbox.getZoom() : live.zoom)
+        ? clusterPins(
+            pins,
+            project,
+            size,
+            mapbox ? mapbox.getZoom() : live.zoom,
+          )
         : [],
     [pins, project, size, live.zoom, mapbox],
   );
@@ -616,7 +621,7 @@ export function MapView({
   /* The panes go solid while the map is dragged (theme.css `[data-moving]`),
      so frosting is not recomputed under them on every frame. */
   useEffect(() => {
-    if (!dragging) return;
+    if (!dragging) return undefined;
     const root = host.current?.closest("[data-proto]");
     root?.setAttribute("data-moving", "");
     return () => root?.removeAttribute("data-moving");
@@ -624,7 +629,7 @@ export function MapView({
 
   useEffect(() => {
     const el = host.current;
-    if (!el || mapbox) return;
+    if (!el || mapbox) return undefined;
 
     /* Registered natively rather than through React, because a passive wheel
        listener cannot preventDefault and the page would scroll under the map

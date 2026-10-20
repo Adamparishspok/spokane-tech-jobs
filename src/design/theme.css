@@ -91,7 +91,9 @@
   /* Ink tints, not opaque greys: everything sits on glass now, and an opaque
      #eceae4 rule on 68% white glass was 1.08:1, so list rows ran together. */
   --color-line: rgb(22 25 26 / 0.08); /* rules inside a card or list */
-  --color-line-2: rgb(22 25 26 / 0.13); /* the edge of a card, button, field, panel */
+  --color-line-2: rgb(
+    22 25 26 / 0.13
+  ); /* the edge of a card, button, field, panel */
   --color-line-3: #cbc8be; /* the hovered edge */
   /* A field or checkbox edge: 3:1 on every ground. */
   --color-field-line: #7f7e7c;
@@ -299,20 +301,45 @@
     --n-field-line: 6.4;
 
     /* Opaque in dark only; light's rules are ink tints on glass. */
-    --color-line: oklch(calc(var(--paper) + var(--depth) * var(--n-line)) var(--tint) var(--hue));
-    --color-line-2: oklch(calc(var(--paper) + var(--depth) * var(--n-line-2)) var(--tint) var(--hue));
+    --color-line: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-line)) var(--tint) var(--hue)
+    );
+    --color-line-2: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-line-2)) var(--tint) var(--hue)
+    );
   }
 
   :root,
   [data-proto="spokane"][data-theme="dark"] {
-    --color-ground: oklch(calc(var(--paper) + var(--depth) * var(--n-ground)) var(--tint) var(--hue));
-    --color-panel: oklch(calc(var(--paper) + var(--depth) * var(--n-panel)) var(--tint) var(--hue));
-    --color-line-3: oklch(calc(var(--paper) + var(--depth) * var(--n-line-3)) var(--tint) var(--hue));
-    --color-field-line: oklch(calc(var(--paper) + var(--depth) * var(--n-field-line)) var(--tint) var(--hue));
-    --color-ink: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink)) var(--ink-tint) var(--hue));
-    --color-ink-2: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-2)) var(--ink-tint) var(--hue));
-    --color-ink-3: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-3)) var(--ink-tint) var(--hue));
-    --color-ink-4: oklch(calc(var(--ink-l) + var(--ink-step) * var(--n-ink-4)) var(--ink-tint) var(--hue));
+    --color-ground: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-ground)) var(--tint) var(--hue)
+    );
+    --color-panel: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-panel)) var(--tint) var(--hue)
+    );
+    --color-line-3: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-line-3)) var(--tint) var(--hue)
+    );
+    --color-field-line: oklch(
+      calc(var(--paper) + var(--depth) * var(--n-field-line)) var(--tint)
+        var(--hue)
+    );
+    --color-ink: oklch(
+      calc(var(--ink-l) + var(--ink-step) * var(--n-ink)) var(--ink-tint)
+        var(--hue)
+    );
+    --color-ink-2: oklch(
+      calc(var(--ink-l) + var(--ink-step) * var(--n-ink-2)) var(--ink-tint)
+        var(--hue)
+    );
+    --color-ink-3: oklch(
+      calc(var(--ink-l) + var(--ink-step) * var(--n-ink-3)) var(--ink-tint)
+        var(--hue)
+    );
+    --color-ink-4: oklch(
+      calc(var(--ink-l) + var(--ink-step) * var(--n-ink-4)) var(--ink-tint)
+        var(--hue)
+    );
   }
 }
 
@@ -362,7 +389,6 @@
     --color-glass-line: rgb(255 255 255 / 0.12);
 
     --color-ink-faint: #58605f;
-
 
     --color-brand: #2fb578;
     --color-brand-2: #4fca90;
@@ -538,7 +564,11 @@
       black calc(100% - 2rem),
       transparent
     );
-    mask-image: linear-gradient(to bottom, black calc(100% - 2rem), transparent);
+    mask-image: linear-gradient(
+      to bottom,
+      black calc(100% - 2rem),
+      transparent
+    );
   }
 }
 

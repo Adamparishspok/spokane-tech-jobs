@@ -7,5 +7,7 @@ p.on("pageerror", (e) => errs.push(String(e)));
 await p.goto("http://localhost:5184/", { waitUntil: "networkidle" });
 await p.waitForTimeout(2500);
 await p.screenshot({ path: "/tmp/stj.png" });
-console.log(errs.length ? "ERRORS:\n" + errs.slice(0,8).join("\n---\n") : "ok");
+console.log(
+  errs.length ? "ERRORS:\n" + errs.slice(0, 8).join("\n---\n") : "ok",
+);
 await b.close();
