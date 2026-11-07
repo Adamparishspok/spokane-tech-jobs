@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google Analytics (GA4 through the Google tag). Production host only,
+         so local dev, e2e runs and Vercel previews never count as visits. -->
+    <script>
+      if (location.hostname === "spokanetechjobs.com") {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag("js", new Date());
+        const s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtm.js?id=GTM-K4F4FT4D";
+        document.head.append(s);
+      }
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -16,7 +29,7 @@
       <header class="top"><a class="mark" href="/">Spokane Tech Jobs</a><nav><a href="/">Browse the map</a></nav></header>
       <main>
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated October 9, 2026</p>
+        <p class="meta">Last updated November 7, 2026</p>
         <p class="note">This is a plain-language starter policy. A full version is on the way; what's below is accurate to how the site works today.</p>
 
         <h2>What we collect</h2>
@@ -26,17 +39,18 @@
           <li><strong>Saved jobs:</strong> private to you. No employer, and no one else, can see who saved a job.</li>
           <li><strong>Emails on file for listed profiles:</strong> kept private and used only to let the right person claim their profile. They're never shown or published.</li>
           <li><strong>The weekly email:</strong> if you sign up, we keep your email address, whether you've confirmed or unsubscribed, and when each of those happened. It's used only to send the Monday email, and only after you click the confirmation link we send. No account needed.</li>
+          <li><strong>Site visits:</strong> Google Analytics records which pages are viewed, how visitors arrived, their device and browser, and their approximate location (city level). It sets first-party cookies to count return visits. We use it only to learn what's useful on the site. Google signals and advertising features are turned off.</li>
         </ul>
 
         <h2>What we don't do</h2>
         <ul>
           <li>We don't sell your information or share it with advertisers.</li>
           <li>We don't run ad trackers.</li>
-          <li>Company logos are hosted on this site rather than loaded from third parties, so your browser isn't telling other companies what you're looking at.</li>
+          <li>Company logos are hosted on this site rather than loaded from third parties, so the companies listed here can't see who views their page.</li>
         </ul>
 
         <h2>Services we use</h2>
-        <p>The directory runs on Neon (database and sign-in) and is hosted on Vercel. The map is drawn by Mapbox, which receives the map area you're viewing in order to send map tiles. The weekly email is sent through Resend, which receives the address it's delivering to.</p>
+        <p>The directory runs on Neon (database and sign-in) and is hosted on Vercel. The map is drawn by Mapbox, which receives the map area you're viewing in order to send map tiles. The weekly email is sent through Resend, which receives the address it's delivering to. Visit statistics are collected by Google Analytics, which receives the pages you view.</p>
 
         <h2>Public information</h2>
         <p>Company listings, published job posts and listed profiles are public by design, and company data is published as open data. A profile is public only while it's listed. You can unlist or delete yours at any time, and it comes off the site immediately.</p>
