@@ -240,6 +240,28 @@
         "https://moto-trax.com/policies/terms-of-service",
         "https://www.spokanejournal.com/local-news/investors-enticed-by-snow-cycling-manufacturer-mototrax/"
       ]
+    },
+    {
+      "name": "Modam Health",
+      "website": "modamhealth.com",
+      "address": null,
+      "city": "Spokane",
+      "state": "WA",
+      "zip": null,
+      "district": "downtown",
+      "lng": null,
+      "lat": null,
+      "phone": null,
+      "founded": null,
+      "headcount": null,
+      "what": "Partners with health systems to design, develop and operate consumer-focused ambulatory care networks.",
+      "note": "Listed for its Spokane co-founder and CEO, Ryan Fix, per the directory's owner. The site says only that it operates across the United States, so the pin is Spokane's centre, not an office.",
+      "sources": [
+        "https://modamhealth.com/",
+        "https://modamhealth.com/about",
+        "https://modamhealth.com/careers",
+        "Directory owner, 2026-11-09: Modam Health is a Spokane startup co-founded by its CEO, Ryan Fix, who earlier co-founded Arevo Health"
+      ]
     }
   ]
 }

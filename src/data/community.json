@@ -3870,6 +3870,34 @@
     "https://mivation.com/about-us"
    ],
    "note": "Single source: the company's own About page."
+  },
+  {
+   "id": "ryan-fix",
+   "name": "Ryan Fix",
+   "role": "Co-founder & CEO, Modam Health",
+   "summary": "Spokane health care founder. Co-founded Arevo Health in 2013, building software that helped employers and their people make sense of benefits and health care costs, and now co-founds and leads Modam Health, which builds and runs consumer-focused ambulatory care networks with health systems.",
+   "roles": [
+    "Co-founder and CEO, Modam Health",
+    "Co-founder and CEO, Arevo Health (2013–)"
+   ],
+   "companies": [
+    "modam-health"
+   ],
+   "history": [
+    "arevo"
+   ],
+   "links": [
+    {
+     "label": "modamhealth.com",
+     "url": "https://modamhealth.com"
+    }
+   ],
+   "sources": [
+    "https://modamhealth.com/about",
+    "https://www.spokanejournal.com/articles/6340-arevo-shortens-name-seeks-to-broaden-applications-for-software",
+    "https://www.spokanejournal.com/local-news/arevo-plans-reintroduction-to-health-care-markets",
+    "Directory owner, 2026-11-09: Modam Health is a Spokane startup co-founded by its CEO, Ryan Fix, who earlier co-founded Arevo Health"
+   ]
   }
  ]
 }
