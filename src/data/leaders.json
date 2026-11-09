@@ -313,6 +313,41 @@
           "https://www.omnisciahealth.com/about-us"
         ]
       }
+    ],
+    "arevo": [
+      {
+        "name": "Ryan Fix",
+        "person": "ryan-fix",
+        "title": "Co-founder and CEO",
+        "from": 2013,
+        "to": null,
+        "sources": [
+          "https://www.spokanejournal.com/articles/6340-arevo-shortens-name-seeks-to-broaden-applications-for-software",
+          "https://www.spokanejournal.com/local-news/arevo-plans-reintroduction-to-health-care-markets"
+        ]
+      }
+    ],
+    "modam-health": [
+      {
+        "name": "Ryan Fix",
+        "person": "ryan-fix",
+        "title": "Co-founder and CEO",
+        "from": null,
+        "to": "present",
+        "sources": [
+          "https://modamhealth.com/about"
+        ]
+      },
+      {
+        "name": "Mark Mariani, MD",
+        "person": null,
+        "title": "Co-founder and President",
+        "from": null,
+        "to": "present",
+        "sources": [
+          "https://modamhealth.com/about"
+        ]
+      }
     ]
   }
 }

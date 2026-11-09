@@ -1278,6 +1278,26 @@
     "https://legacy.xconomy.com/?p=39016",
     "https://www.inknowvation.com/sbir/story/stirling-engine-developer-qnergy-acquires-us-based-infinia-0"
    ]
+  },
+  {
+   "id": "arevo",
+   "name": "Arevo Health",
+   "kind": "unknown",
+   "founded": 2013,
+   "year": null,
+   "place": "518 W. Riverside Ave, Spokane",
+   "district": "downtown",
+   "what": "Spokane health care software company. Its Pulse software combined benefits, HR, payroll and performance data for employers; by 2018 its platform mined claims data from self-funded health plans to show cost differences between providers, with analytics, employee engagement and marketplace products. It shortened its name to Arevo in 2014.",
+   "outcome": "Raised a seed round from three investors, including Tom Simpson, in September 2018 and planned a second round for spring 2019. That Spokane Journal story is the latest source found; nobody published how it ended.",
+   "people": [
+    "ryan-fix"
+   ],
+   "sources": [
+    "https://www.spokanejournal.com/articles/6340-arevo-shortens-name-seeks-to-broaden-applications-for-software",
+    "https://www.spokanejournal.com/local-news/arevo-plans-reintroduction-to-health-care-markets"
+   ],
+   "lng": -117.420493,
+   "lat": 47.658225
   }
  ]
 }
