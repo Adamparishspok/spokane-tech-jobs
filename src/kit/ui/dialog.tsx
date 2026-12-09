@@ -32,7 +32,7 @@ export function DialogContent({
       >
         {children}
         {showClose && (
-          <DialogPrimitive.Close className="absolute top-2 right-2 grid size-8 place-items-center rounded-field text-ink-3 transition-colors hover:bg-surface-3 hover:text-ink">
+          <DialogPrimitive.Close className="touch-target absolute top-2 right-2 grid size-8 place-items-center rounded-field text-ink-3 transition-colors hover:bg-surface-3 hover:text-ink">
             <X className="size-4" />
             <span className="sr-only">Close</span>
           </DialogPrimitive.Close>

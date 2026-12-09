@@ -878,7 +878,12 @@ export function MobileMenu({
             <MenuIcon className="size-[1.125rem]" />
           </button>
         </MenuTrigger>
-        <MenuContent align="end" className="min-w-56">
+        {/* Scrolls when a short landscape screen cannot show every item, and
+            each item is a 44px row. */}
+        <MenuContent
+          align="end"
+          className="max-h-(--radix-dropdown-menu-content-available-height) min-w-56 overflow-y-auto **:data-[slot=menu-item]:min-h-11"
+        >
           {viewer ? (
             <>
               <MenuLabel>{viewer.email}</MenuLabel>

@@ -9,7 +9,7 @@ import { cn } from "../lib/cn";
  * rather than a flat fill (`.accent-fill`, defined in the app's theme).
  */
 const button = cva(
-  "relative inline-flex shrink-0 items-center justify-center gap-1.5 rounded-field font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-hover disabled:pointer-events-none disabled:opacity-45 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "touch-target relative inline-flex shrink-0 items-center justify-center gap-1.5 rounded-field font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-hover disabled:pointer-events-none disabled:opacity-45 [&_svg]:pointer-events-none [&_svg]:shrink-0",
   {
     variants: {
       variant: {

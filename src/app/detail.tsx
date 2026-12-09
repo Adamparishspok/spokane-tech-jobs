@@ -296,7 +296,7 @@ export function CompanyDetail({
                 <Fact icon={<Globe />} label="Website">
                   <a
                     href={`https://${company.website}`}
-                    className="inline-flex items-center gap-0.5 font-medium text-brand-2 underline-offset-2 hover:underline"
+                    className="touch-target relative inline-flex items-center gap-0.5 font-medium text-brand-2 underline-offset-2 hover:underline"
                     target="_blank"
                     rel="noreferrer noopener"
                   >
@@ -641,7 +641,7 @@ export function JobDetail({
       <button
         type="button"
         onClick={() => onCompany(company)}
-        className="flex w-full items-center gap-2 rounded-card border border-line-2 bg-surface-2 px-3 py-2.5 text-left text-secondary text-ink-2 transition-colors hover:bg-surface-3"
+        className="flex w-full items-center gap-2 rounded-card border border-line-2 bg-surface-2 px-3 py-3 text-left text-secondary text-ink-2 transition-colors hover:bg-surface-3"
       >
         <Building2 className="size-4 text-ink-4" />
         More about {company.name}
