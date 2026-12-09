@@ -87,15 +87,16 @@ export function ThemeProvider({
     lastResolved.current = resolved;
     const root = document.documentElement;
     root.classList.add("no-transitions");
-    let inner = 0;
-    const outer = requestAnimationFrame(() => {
-      inner = requestAnimationFrame(() =>
-        root.classList.remove("no-transitions"),
-      );
-    });
+    const frames: number[] = [];
+    frames.push(
+      requestAnimationFrame(() => {
+        frames.push(
+          requestAnimationFrame(() => root.classList.remove("no-transitions")),
+        );
+      }),
+    );
     return () => {
-      cancelAnimationFrame(outer);
-      cancelAnimationFrame(inner);
+      frames.forEach(cancelAnimationFrame);
       root.classList.remove("no-transitions");
     };
   }, [resolved]);
