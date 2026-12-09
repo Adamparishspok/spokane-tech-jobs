@@ -1,0 +1,29 @@
+name: Correct a listing
+description: Something on the site is wrong, out of date or should come down.
+title: "Correct: "
+labels: ["data"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page
+      description: The link to the listing on spokanetechjobs.com.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source
+      description: A public URL that shows the right answer. Not needed if the listing is about you or your company and you want it removed.

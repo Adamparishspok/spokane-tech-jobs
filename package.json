@@ -1,6 +1,13 @@
 {
   "name": "spokane-tech-jobs",
   "private": true,
+  "license": "MIT",
+  "homepage": "https://spokanetechjobs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adamparishspok/spokane-tech-jobs.git"
+  },
+  "bugs": "https://github.com/Adamparishspok/spokane-tech-jobs/issues",
   "type": "module",
   "scripts": {
     "dev": "vp dev",

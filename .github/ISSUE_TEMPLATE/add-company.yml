@@ -1,0 +1,43 @@
+name: Add a company
+description: Suggest a company, organisation or space for the directory.
+title: "Add: "
+labels: ["data"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where it is
+      description: Street address if it is published, otherwise the town. Spokane, Eastern Washington or North Idaho.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it does
+      description: One or two plain sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Public URLs for each fact above, one per line. Anything without a source is left blank on the site.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Founding year, headcount, careers page. Only if published, with the link.

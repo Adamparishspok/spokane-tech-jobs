@@ -46,6 +46,21 @@ exactly the shape this wants. `bun run db:export` regenerates `public/` — the
 static page per company, the JSON, the sitemap and `llms.txt` — so what search
 engines and answer engines see is always something visible in the diff.
 
+[CONTRIBUTING.md](CONTRIBUTING.md) has the rules a row follows and how to run
+the app. Security problems go through [SECURITY.md](SECURITY.md), not a public
+issue.
+
+### What the two licences do not cover
+
+- **Company logos** in `public/logos/` are trademarks of the companies they
+  belong to. They are shown to identify each listing and are not licensed by
+  this repository.
+- **Fonts** in `public/fonts/` are Instrument Sans and Instrument Serif, under
+  the SIL Open Font License 1.1.
+- **The name and the mark.** "Spokane Tech Jobs" and its logo identify this
+  site. Fork the code and reuse the data freely, but run your copy under its
+  own name, with your own analytics and map keys.
+
 ## Where it came from
 
 It began as `prototypes/ponderosa` in the atomparish-site repo: a build-out of
