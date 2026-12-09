@@ -115,6 +115,12 @@
       }
       .top nav a { color: var(--ink-3); text-decoration: none; font-size: .9375rem; }
       .top nav a:hover { color: var(--ink); }
+      @media (pointer: coarse) {
+        header.top { padding: .5rem 0; }
+        .mark, .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+        .top nav a { padding: 0 .5rem; margin-right: -.5rem; }
+        footer a { display: inline-block; padding: .75rem .2rem; margin: -.75rem -.2rem; }
+      }
 
       .hero { padding: 4rem 0 3rem; max-width: 44rem; }
       .eyebrow {

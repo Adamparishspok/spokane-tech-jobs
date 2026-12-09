@@ -29,6 +29,21 @@
   transition-duration: --value(--duration-*);
 }
 
+/* A 44px hit area on a touch screen without changing how the control looks.
+   The ::after reaches out by whatever each axis lacks and by nothing where it
+   is already 44, so a wide-but-short pill only grows taller. The element must
+   be positioned (`relative`, `absolute` or `fixed`). Touch only: a mouse
+   keeps the exact edges it always had. */
+@utility touch-target {
+  @media (pointer: coarse) {
+    &::after {
+      content: "";
+      position: absolute;
+      inset: min(0px, calc((100% - 44px) / 2));
+    }
+  }
+}
+
 @theme {
   /* Instrument Sans: a grotesque with slightly narrow caps, which is what lets
      a 320px list column carry a company name, a district and a headcount on

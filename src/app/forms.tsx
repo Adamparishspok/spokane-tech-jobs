@@ -233,7 +233,7 @@ function DistrictField({
         name="district"
         value={value}
         onChange={(e) => onChange(e.target.value as DistrictId)}
-        className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+        className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
       >
         {AREAS.map((area) => (
           <optgroup key={area} label={area}>
@@ -454,7 +454,7 @@ export function AddCompany({
           <select
             id="company-stage"
             name="company-stage"
-            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue="Bootstrapped"
           >
             {STAGES.map((stage) => (
@@ -469,7 +469,7 @@ export function AddCompany({
           <select
             id="company-industry"
             name="company-industry"
-            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue=""
           >
             <option value="" disabled>
@@ -496,8 +496,8 @@ export function AddCompany({
                 key={option}
                 className={
                   workplace === option
-                    ? "flex h-8 flex-1 cursor-pointer items-center justify-center rounded-field border border-brand/35 bg-brand-faint text-secondary font-medium text-brand-deep has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
-                    : "flex h-8 flex-1 cursor-pointer items-center justify-center rounded-field border border-line-2 bg-surface text-secondary font-medium text-ink-2 hover:bg-surface-2 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
+                    ? "flex h-8 pointer-coarse:h-11 flex-1 cursor-pointer items-center justify-center rounded-field border border-brand/35 bg-brand-faint text-secondary font-medium text-brand-deep has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
+                    : "flex h-8 pointer-coarse:h-11 flex-1 cursor-pointer items-center justify-center rounded-field border border-line-2 bg-surface text-secondary font-medium text-ink-2 hover:bg-surface-2 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand"
                 }
               >
                 <input
@@ -701,7 +701,7 @@ export function PostJob({
             <select
               id="job-company"
               name="job-company"
-              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               {mine.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -746,7 +746,7 @@ export function PostJob({
               }
               value={discipline}
               onChange={(e) => setDiscipline(e.target.value as Discipline)}
-              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             >
               <option value="" disabled>
                 Choose one
@@ -771,7 +771,7 @@ export function PostJob({
             <select
               id="job-workplace"
               name="job-workplace"
-              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Hybrid"
             >
               {WORKPLACES.map((w) => (
@@ -788,7 +788,7 @@ export function PostJob({
             <select
               id="job-level"
               name="job-level"
-              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Mid"
             >
               {LEVELS.map((l) => (
@@ -803,7 +803,7 @@ export function PostJob({
             <select
               id="job-employment"
               name="job-employment"
-              className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+              className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
               defaultValue="Full-time"
             >
               {EMPLOYMENTS.map((e) => (
@@ -1182,7 +1182,7 @@ export function EditProfile({
           <select
             id="profile-company"
             name="profile-company"
-            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue={mine?.companyId ?? ""}
           >
             <option value="">Not currently working</option>
@@ -1349,7 +1349,7 @@ export function Suggest({
           <select
             id="suggest-kind"
             name="suggest-kind"
-            className="h-field w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
+            className="h-field pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field px-3 text-base text-ink outline-none md:text-sm focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15"
             defaultValue={SUGGEST_DEFAULT[tab] ?? "other"}
           >
             {SUGGEST_KINDS.map((k) => (

@@ -386,7 +386,7 @@ export function AuthDialog({
                 <button
                   type="button"
                   onClick={() => switchTo("signup")}
-                  className="font-medium text-brand-2 underline-offset-2 hover:underline"
+                  className="touch-target relative font-medium text-brand-2 underline-offset-2 hover:underline"
                 >
                   Create one
                 </button>
@@ -397,7 +397,7 @@ export function AuthDialog({
                 <button
                   type="button"
                   onClick={() => switchTo("signin")}
-                  className="font-medium text-brand-2 underline-offset-2 hover:underline"
+                  className="touch-target relative font-medium text-brand-2 underline-offset-2 hover:underline"
                 >
                   Sign in
                 </button>

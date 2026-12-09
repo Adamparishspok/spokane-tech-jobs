@@ -17,7 +17,7 @@ export function Input({ className, ...props }: ComponentProps<"input">) {
   return (
     <input
       data-slot="input"
-      className={cn(FIELD, "h-field", className)}
+      className={cn(FIELD, "h-field pointer-coarse:h-11", className)}
       {...props}
     />
   );

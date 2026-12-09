@@ -969,7 +969,7 @@ export function MapView({
                 onSearchArea();
               }}
               style={{ top: 16 + topInset }}
-              className="glass pointer-events-auto absolute left-1/2 -translate-x-1/2 rounded-full border px-4 py-2 text-secondary font-medium text-ink transition-colors hover:bg-surface-2"
+              className="touch-target glass pointer-events-auto absolute left-1/2 -translate-x-1/2 rounded-full border px-4 py-2 text-secondary font-medium text-ink transition-colors hover:bg-surface-2"
             >
               Search this area
             </button>
@@ -1184,7 +1184,7 @@ const Marker = memo(function Marker({
       tabIndex={tabbable ? 0 : -1}
       /* No `will-change`: a dense view held a hundred GPU layers for good.
          The translate3d composites while it moves. */
-      className="pointer-events-auto absolute top-0 left-0 rounded-full"
+      className="touch-target pointer-events-auto absolute top-0 left-0 rounded-full"
       style={{
         transform: markTransform(at.x, at.y),
         zIndex: active ? 20 : pin.hiring ? 10 : 5,
@@ -1319,7 +1319,7 @@ const ClusterMarker = memo(function ClusterMarker({
       ref={(el) => register(cluster.key, el)}
       data-mark={cluster.key}
       tabIndex={tabbable ? 0 : -1}
-      className="pointer-events-auto absolute top-0 left-0 rounded-full"
+      className="touch-target pointer-events-auto absolute top-0 left-0 rounded-full"
       style={{
         transform: markTransform(cluster.at.x, cluster.at.y),
         zIndex: 15,

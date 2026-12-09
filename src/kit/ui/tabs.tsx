@@ -71,7 +71,7 @@ export function TabsTrigger({
       data-slot="tabs-trigger"
       value={value}
       className={cn(
-        "relative -mb-px inline-flex items-center gap-2 rounded-[0.25rem] pb-2.5 text-secondary font-medium text-ink-3 transition-colors hover:text-ink data-[state=active]:text-ink",
+        "touch-target relative -mb-px inline-flex items-center gap-2 rounded-[0.25rem] pb-2.5 text-secondary font-medium text-ink-3 transition-colors hover:text-ink data-[state=active]:text-ink",
         !controlled &&
           "border-b-2 border-transparent data-[state=active]:border-ink-2",
         className,

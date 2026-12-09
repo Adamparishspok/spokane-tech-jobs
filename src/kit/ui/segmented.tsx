@@ -51,10 +51,10 @@ export function Segmented<T extends string>({
             value={item.value}
             aria-label={item.label ?? item.value}
             className={cn(
-              "relative inline-flex flex-1 items-center justify-center gap-1.5 rounded-[0.3125rem] font-medium whitespace-nowrap transition-colors",
+              "touch-target relative inline-flex flex-1 items-center justify-center gap-1.5 rounded-[0.3125rem] font-medium whitespace-nowrap transition-colors",
               size === "sm"
                 ? "h-6 px-2 text-meta [&_svg]:size-3.5"
-                : "h-7 px-4 text-secondary [&_svg]:size-4",
+                : "h-7 px-2 text-secondary sm:px-4 [&_svg]:size-4",
               on ? "text-ink" : "text-ink-3 hover:text-ink-2",
             )}
           >

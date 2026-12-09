@@ -49,3 +49,19 @@ p, li { text-wrap: pretty; }
 .ctas { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
 footer { padding: 3rem 0; font-size: .8125rem; color: var(--ink-3); }
 footer a { color: var(--ink-3); }
+/* A long code sample scrolls inside its own box rather than widening the page
+   (the open-data page's curl line made the whole page 727px wide on a phone). */
+pre { max-width: 100%; overflow-x: auto; }
+code { overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+/* Touch screens only, so a mouse keeps the layout it always had. Header and
+   footer links grow to a 44px hit area; the negative margins hand the extra
+   height back, so nothing on the page moves. */
+@media (pointer: coarse) {
+  header.top { padding: .5rem 0; }
+  .mark, .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .top nav a { padding: 0 .5rem; margin-right: -.5rem; }
+  .top nav a + a { margin-left: .25rem; }
+  footer a { display: inline-block; padding: .75rem .2rem; margin: -.75rem -.2rem; }
+  main li > a:first-child { display: inline-block; padding: .6rem 0; margin: -.6rem 0; }
+}

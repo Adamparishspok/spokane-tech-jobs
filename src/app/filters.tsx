@@ -303,7 +303,7 @@ export function SearchField({
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         aria-label={placeholder}
-        className="h-9 w-full rounded-field border border-field-line bg-field pr-8 pl-8 text-base text-ink pointer-fine:text-sm transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
+        className="h-9 pointer-coarse:h-11 w-full rounded-field border border-field-line bg-field pr-8 pl-8 text-base text-ink pointer-fine:text-sm transition-[border-color,box-shadow] outline-none placeholder:text-ink-4 focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/15 [&::-webkit-search-cancel-button]:appearance-none"
       />
       {value && (
         <button
