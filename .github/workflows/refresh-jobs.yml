@@ -2,8 +2,8 @@
 #
 # Every morning it reads each directory company's job-board feed
 # (db/fetch-jobs.ts), publishes what it finds (db/load-jobs.ts), rewrites the
-# static open-data files (db/export-open-data.ts) and commits the result to
-# main, which redeploys the site. Feed rows expire 21 days after the last run
+# static open-data files (db/export-open-data.ts) and merges the result into
+# main through a pull request, which redeploys the site. Feed rows expire 21 days after the last run
 # that still saw them, so a role an employer closes drops off on its own.
 #
 # Needs the repository secret DATABASE_URL (Neon, read-write). ADZUNA_APP_ID
@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: refresh-jobs
@@ -51,14 +52,24 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
+      # main only takes changes through a pull request (squash, no review
+      # required), so the bot opens one and merges it straight away.
       - name: Commit what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add db/research/feed-jobs.json public
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
+          branch="bot/refresh-jobs-$(date -u +%F)-${{ github.run_id }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
           git commit -m "data(jobs): daily feed refresh $(date -u +%F)"
-          git push
+          git push -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "data(jobs): daily feed refresh $(date -u +%F)" \
+            --body "Automated by .github/workflows/refresh-jobs.yml."
+          gh pr merge "$branch" --squash --delete-branch
