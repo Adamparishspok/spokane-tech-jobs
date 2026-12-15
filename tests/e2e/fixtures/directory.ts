@@ -46,8 +46,8 @@ export const COMPANIES = [
     id: "14four",
     name: "14Four",
     tagline: "Brand, web and digital product studio",
-    industry_id: "marketing-and-design",
-    industries: { name: "Marketing & design" },
+    industry_id: "agencies-and-studios",
+    industries: { name: "Agencies & studios" },
     district_id: "east-central",
     address: "1722 E Sprague Ave Ste 130",
     lng: -117.3856,
@@ -168,6 +168,6 @@ export const PLACE_PEOPLE = [
 
 export const INDUSTRIES = [
   { id: "cleantech", name: "Cleantech" },
-  { id: "marketing-and-design", name: "Marketing & design" },
+  { id: "agencies-and-studios", name: "Agencies & studios" },
   { id: "data-and-analytics", name: "Data & analytics" },
 ];

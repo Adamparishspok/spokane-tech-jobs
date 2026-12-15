@@ -293,7 +293,7 @@ export const COMPANIES: Company[] = [
     tagline: "Product design for companies without a design team",
     about:
       "Fourteen designers and researchers who work as one team inside a client's product org for six months at a time. Most of the region's Series A companies have had them in the building at some point.",
-    industry: "Design studio",
+    industry: "Agencies & studios",
     headcount: 14,
     founded: 2015,
     stage: "Bootstrapped",

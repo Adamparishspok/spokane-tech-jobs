@@ -31,10 +31,9 @@ export type Industry =
   | "Data & analytics"
   | "Robotics"
   | "E-commerce"
-  | "Design studio"
   | "Business software"
   | "IT services"
-  | "Marketing & design"
+  | "Agencies & studios"
   | "Life sciences"
   | "Legal & IP"
   | "Food & beverage"
@@ -186,11 +185,15 @@ export type Person = {
 export const INDUSTRIES: Industry[] = [
   "Advanced manufacturing",
   "Aerospace",
+  /* Design and marketing agencies, creative studios and custom-software dev
+     shops in one place. They hire the same designers, developers and
+     marketers the product companies do, and a directory of where that work
+     happens here is short a whole sector without them. */
+  "Agencies & studios",
   "Agtech",
   "Cleantech",
   "Cybersecurity",
   "Data & analytics",
-  "Design studio",
   "Developer tools",
   "E-commerce",
   "Education",
@@ -205,10 +208,6 @@ export const INDUSTRIES: Industry[] = [
      fit the prototype's fifteen categories would mislabel them. */
   "Business software",
   "IT services",
-  /* Agencies hire the same designers, developers and marketers the product
-     companies do, and a directory of where that work happens here is short a
-     whole sector without them. */
-  "Marketing & design",
   /* Diagnostics labs, pharma manufacturing and proteomics. "Health tech" is
      software and devices; a clinical genetics lab is neither. */
   "Life sciences",

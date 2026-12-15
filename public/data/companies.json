@@ -3,7 +3,7 @@
   "url": "https://spokanetechjobs.com",
   "licence": "CC BY 4.0",
   "attribution": "Spokane Tech Jobs",
-  "generated": "2026-10-11T23:17:08.235Z",
+  "generated": "2026-12-15T20:02:36.559Z",
   "note": "Every field is sourced or null. A null is a fact nobody has published, not a zero.",
   "companies": [
     {
@@ -25,7 +25,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "14four",
@@ -46,7 +46,49 @@
       "district": "East Central",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "20-miles-north",
+      "name": "20 Miles North",
+      "tagline": "Spokane web design, SEO and AI search optimization company building WordPress sites and offering hosting and maintenance",
+      "about": "Spokane web design, SEO and AI search optimization company building WordPress sites and offering hosting and maintenance.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "8308 N Kyle St",
+      "zip": "99208",
+      "lng": -117.450028,
+      "lat": 47.733985,
+      "website": "20milesnorth.com",
+      "phone": "509-475-1177",
+      "logo_url": null,
+      "district": "North Monroe",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "2dudes",
+      "name": "2Dudes",
+      "tagline": "Spokane website design and development agency offering hosting, SEO, graphic design and branding for Inland Northwest businesses",
+      "about": "Spokane website design and development agency offering hosting, SEO, graphic design and branding for Inland Northwest businesses.",
+      "headcount": null,
+      "founded": 2015,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "99201",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "2dudes.io",
+      "phone": "509-272-3833",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "4-degrees-real-estate",
@@ -193,7 +235,7 @@
       "district": "Lewiston",
       "city": "Lewiston",
       "state": "ID",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "aerocet",
@@ -319,7 +361,7 @@
       "district": "University District",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "anatek-labs",
@@ -364,6 +406,27 @@
       "industry": "Cleantech"
     },
     {
+      "id": "artisansco",
+      "name": "ArtisansCo",
+      "tagline": "Creative agency offering video production, art and design, branding and identity, and marketing",
+      "about": "Creative agency offering video production, art and design, branding and identity, and marketing.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "theartisansco.com",
+      "phone": "509-771-1033",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "atomic",
       "name": "Atomic",
       "tagline": "Fintech whose APIs connect apps to people's payroll accounts, for direct deposit switching and income verification; one of its co-founders is based in Spokane",
@@ -385,6 +448,27 @@
       "industry": "Fintech"
     },
     {
+      "id": "averson-creative",
+      "name": "Averson Creative",
+      "tagline": "A female-led Spokane design studio doing branding, messaging and web design for mission-driven small businesses",
+      "about": "A female-led Spokane design studio doing branding, messaging and web design for mission-driven small businesses.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "1415 W 3rd Ave",
+      "zip": "99201",
+      "lng": -117.432726,
+      "lat": 47.653466,
+      "website": "aversoncreative.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "avista",
       "name": "Avista",
       "tagline": "Investor-owned energy utility; runs a substantial in-house engineering and grid-technology organisation",
@@ -404,6 +488,69 @@
       "city": "Spokane",
       "state": "WA",
       "industry": "Cleantech"
+    },
+    {
+      "id": "bci-creative",
+      "name": "BCi Creative",
+      "tagline": "Creative marketing and advertising agency doing design, web sites, multimedia and screen printing, founded in January 1997",
+      "about": "Creative marketing and advertising agency doing design, web sites, multimedia and screen printing, founded in January 1997.",
+      "headcount": null,
+      "founded": 1997,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4272,
+      "lat": 47.6752,
+      "website": "bcicreative.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "North Monroe",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "banner-marketing",
+      "name": "Banner Marketing",
+      "tagline": "A full-service marketing firm serving retailers with website design, print, digital advertising and social media",
+      "about": "A full-service marketing firm serving retailers with website design, print, digital advertising and social media.",
+      "headcount": null,
+      "founded": 1983,
+      "stage": null,
+      "workplace": null,
+      "address": "16201 E Indiana Ave Suite 3240",
+      "zip": "99216",
+      "lng": -117.194204,
+      "lat": 47.670671,
+      "website": "banner-marketing.mybigcommerce.com",
+      "phone": "509-922-7828",
+      "logo_url": null,
+      "district": "Spokane Valley",
+      "city": "Spokane Valley",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "barry-fresh-designs",
+      "name": "Barry Fresh Designs",
+      "tagline": "Family-owned creative studio for branding, graphic design, websites, and custom promotional products, founded in 2014",
+      "about": "Family-owned creative studio for branding, graphic design, websites, and custom promotional products, founded in 2014.",
+      "headcount": null,
+      "founded": 2014,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "99212",
+      "lng": -117.2395,
+      "lat": 47.6568,
+      "website": "barryfreshdesigns.com",
+      "phone": "509-599-6024",
+      "logo_url": null,
+      "district": "Spokane Valley",
+      "city": "Spokane Valley",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "bay-shore-systems",
@@ -469,6 +616,27 @@
       "industry": "Agtech"
     },
     {
+      "id": "birchell-creative-group",
+      "name": "Birchell Creative Group",
+      "tagline": "A marketing agency offering brand consulting, media and PR, visual design, websites, video and photography",
+      "about": "A marketing agency offering brand consulting, media and PR, visual design, websites, video and photography.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "birchellcreative.com",
+      "phone": "509-818-6110",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "blaze-barrier",
       "name": "Blaze Barrier",
       "tagline": "Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance",
@@ -488,6 +656,48 @@
       "city": "Spokane",
       "state": "WA",
       "industry": "Advanced manufacturing"
+    },
+    {
+      "id": "boom-creative",
+      "name": "Boom Creative",
+      "tagline": "Creative firm specializing in reality marketing: commercials, films, ads, websites, media placements and brand identities",
+      "about": "Creative firm specializing in reality marketing: commercials, films, ads, websites, media placements and brand identities.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "621 W Mallon Ave Ste 603",
+      "zip": "99201",
+      "lng": -117.421193,
+      "lat": 47.665288,
+      "website": "boomcreative.biz",
+      "phone": "509-252-0540",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "brand-it-advertising",
+      "name": "Brand It Advertising",
+      "tagline": "A full-service advertising agency for digital marketing, video production, logo design, and website design and development",
+      "about": "A full-service advertising agency for digital marketing, video production, logo design, and website design and development.",
+      "headcount": null,
+      "founded": 2009,
+      "stage": null,
+      "workplace": null,
+      "address": "122 N Raymond Rd Suite 2",
+      "zip": "99206",
+      "lng": -117.263945,
+      "lat": 47.658134,
+      "website": "branditadvertising.com",
+      "phone": "509-891-8300",
+      "logo_url": null,
+      "district": "Spokane Valley",
+      "city": "Spokane Valley",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "buck-knives",
@@ -571,7 +781,7 @@
       "district": "Coeur d'Alene",
       "city": "Coeur d'Alene",
       "state": "ID",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "carbonquest",
@@ -658,6 +868,27 @@
       "industry": "IT services"
     },
     {
+      "id": "chapter-and-verse",
+      "name": "Chapter & Verse",
+      "tagline": "An advertising and design agency, with Spokane and Seattle offices, that helps brands uncover and share their story",
+      "about": "An advertising and design agency, with Spokane and Seattle offices, that helps brands uncover and share their story.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "111 N Post St Ste 400",
+      "zip": "99201",
+      "lng": -117.423593,
+      "lat": 47.658029,
+      "website": "chapterandver.se",
+      "phone": "509-688-2200",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "chief-architect",
       "name": "Chief Architect",
       "tagline": "3D architectural home design software for builders, remodelers, kitchen and bath designers, and DIY home enthusiasts (Home Designer)",
@@ -718,7 +949,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "IT services"
+      "industry": "Agencies & studios"
     },
     {
       "id": "commerce-architects",
@@ -739,7 +970,7 @@
       "district": "University District",
       "city": "Spokane",
       "state": "WA",
-      "industry": "E-commerce"
+      "industry": "Agencies & studios"
     },
     {
       "id": "continuous-composites",
@@ -910,6 +1141,27 @@
       "industry": "Food & beverage"
     },
     {
+      "id": "dh",
+      "name": "DH",
+      "tagline": "Social impact agency using communication and creative strategy for branding, advertising, digital and public relations",
+      "about": "Social impact agency using communication and creative strategy for branding, advertising, digital and public relations.",
+      "headcount": 50,
+      "founded": 1996,
+      "stage": null,
+      "workplace": null,
+      "address": "313 W Riverside Ave",
+      "zip": "99201",
+      "lng": -117.416297,
+      "lat": 47.657906,
+      "website": "wearedh.com",
+      "phone": "509-444-2350",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "doma-coffee-roasting-company",
       "name": "DOMA Coffee Roasting Company",
       "tagline": "Wholesale specialty coffee roaster with a training Coffee Lab at its Post Falls headquarters and the Doma Café on the Spokane River",
@@ -950,6 +1202,27 @@
       "city": "Sandpoint",
       "state": "ID",
       "industry": "Aerospace"
+    },
+    {
+      "id": "designing-fresh",
+      "name": "Designing Fresh",
+      "tagline": "Boutique branding and web design firm specializing in logos, websites and Shopify development, established in 2006",
+      "about": "Boutique branding and web design firm specializing in logos, websites and Shopify development, established in 2006.",
+      "headcount": null,
+      "founded": 2006,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "designingfresh.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "dice-throne",
@@ -1057,6 +1330,48 @@
       "industry": "IT services"
     },
     {
+      "id": "electronic-transfer",
+      "name": "Electronic Transfer",
+      "tagline": "Merchant services provider offering credit card processing, mobile and online payments, point of sale software and ACH to retailers, firearms dealers, nonprofits and membership businesses",
+      "about": "Merchant services provider offering credit card processing, mobile and online payments, point of sale software and ACH to retailers, firearms dealers, nonprofits and membership businesses.",
+      "headcount": null,
+      "founded": 1989,
+      "stage": null,
+      "workplace": null,
+      "address": "3107 E Mission Ave",
+      "zip": "99202",
+      "lng": -117.364971,
+      "lat": 47.672174,
+      "website": "electronictransfer.com",
+      "phone": "(800) 757-5453",
+      "logo_url": "/logos/electronic-transfer.png",
+      "district": "East Central",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Fintech"
+    },
+    {
+      "id": "ellis-media-marketing",
+      "name": "Ellis Media Marketing",
+      "tagline": "Advertising and marketing agency covering digital, social media, traditional media, SEO, PPC and websites",
+      "about": "Advertising and marketing agency covering digital, social media, traditional media, SEO, PPC and websites.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "99209",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "ellismediamarketing.com",
+      "phone": "(509) 954-6758",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "empire-airlines",
       "name": "Empire Airlines",
       "tagline": "Regional airline and heavy aircraft maintenance operation at Coeur d'Alene Airport, which has also developed agricultural drone operations",
@@ -1117,7 +1432,7 @@
       "district": "East Central",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "enverus",
@@ -1134,7 +1449,7 @@
       "lat": 47.6555,
       "website": "enverus.com",
       "phone": null,
-      "logo_url": null,
+      "logo_url": "/logos/enverus.png",
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
@@ -1246,6 +1561,27 @@
       "industry": "IT services"
     },
     {
+      "id": "firegang",
+      "name": "Firegang",
+      "tagline": "Dental marketing agency whose Practice 360 Program bundles custom websites, SEO, PPC, Facebook ads, review management and call coaching for dental practices",
+      "about": "Dental marketing agency whose Practice 360 Program bundles custom websites, SEO, PPC, Facebook ads, review management and call coaching for dental practices.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "159 S Lincoln St, Suite 301C",
+      "zip": "99201",
+      "lng": -117.424786,
+      "lat": 47.655201,
+      "website": "firegang.com",
+      "phone": "(800) 398-0979",
+      "logo_url": "/logos/firegang.png",
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "flame-innovation",
       "name": "Flame Innovation",
       "tagline": "Family-owned maker of wood stoves and the patented Revolve smokeless fire pit, whose airfoil design spins the flame for cleaner combustion",
@@ -1285,7 +1621,7 @@
       "district": "Kennewick",
       "city": "Kennewick",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "funnersoft",
@@ -1309,6 +1645,27 @@
       "industry": "Games"
     },
     {
+      "id": "geek-web-services",
+      "name": "Geek Web Services",
+      "tagline": "Spokane web development firm offering web design, custom web and iOS applications, and hosting",
+      "about": "Spokane web development firm offering web design, custom web and iOS applications, and hosting.",
+      "headcount": null,
+      "founded": 2010,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "geekwebservices.com",
+      "phone": "509-720-7526",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "general-hypersonics",
       "name": "General Hypersonics",
       "tagline": "Develops reusable, rocketless launch systems based on a ram accelerator, for hypersonic flight testing and suborbital launch",
@@ -1328,6 +1685,27 @@
       "city": "Spokane",
       "state": "WA",
       "industry": "Aerospace"
+    },
+    {
+      "id": "genesis-marketing",
+      "name": "Genesis Marketing",
+      "tagline": "A full-service marketing agency offering branding, graphic design, web development, paid and social media and media buying",
+      "about": "A full-service marketing agency offering branding, graphic design, web development, paid and social media and media buying.",
+      "headcount": null,
+      "founded": 2000,
+      "stage": null,
+      "workplace": null,
+      "address": "2703 N Pittsburg St",
+      "zip": "99207",
+      "lng": -117.384868,
+      "lat": 47.682508,
+      "website": "genesiscreatescolor.com",
+      "phone": "509-995-7700",
+      "logo_url": null,
+      "district": "Logan",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "genius-gourmet",
@@ -1516,7 +1894,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Design studio"
+      "industry": "Agencies & studios"
     },
     {
       "id": "ground-force-worldwide",
@@ -1642,7 +2020,7 @@
       "district": "Spokane Valley",
       "city": "Spokane Valley",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "hi-rel-laboratories",
@@ -1813,6 +2191,27 @@
       "industry": "Business software"
     },
     {
+      "id": "inphze",
+      "name": "Inphze",
+      "tagline": "Spokane web design and development studio building websites, ecommerce stores and custom web apps for businesses",
+      "about": "Spokane web design and development studio building websites, ecommerce stores and custom web apps for businesses.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "inphze.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "intellitect",
       "name": "IntelliTect",
       "tagline": "Software architecture and development consultancy; custom development, data and AI, cloud and integration",
@@ -1831,7 +2230,7 @@
       "district": "Browne's Addition",
       "city": "Spokane",
       "state": "WA",
-      "industry": "IT services"
+      "industry": "Agencies & studios"
     },
     {
       "id": "intermax-networks",
@@ -1937,6 +2336,27 @@
       "city": "Spokane Valley",
       "state": "WA",
       "industry": "Advanced manufacturing"
+    },
+    {
+      "id": "kinetek-media",
+      "name": "Kinetek Media",
+      "tagline": "Boutique digital marketing agency providing branding, content, strategy and web design",
+      "about": "Boutique digital marketing agency providing branding, content, strategy and web design.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "157 S Howard St #406",
+      "zip": "99201",
+      "lng": -117.420961,
+      "lat": 47.655156,
+      "website": "kinetekmedia.com",
+      "phone": "(509) 850-7000",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "kochava",
@@ -2062,7 +2482,7 @@
       "district": "Sandpoint",
       "city": "Sandpoint",
       "state": "ID",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "limelyte-technology-group",
@@ -2083,7 +2503,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "IT services"
+      "industry": "Agencies & studios"
     },
     {
       "id": "litehouse-foods",
@@ -2209,7 +2629,28 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "market-vision",
+      "name": "Market Vision",
+      "tagline": "A full-service advertising agency offering media buying, TV and video production, social, paid search, print and web design",
+      "about": "A full-service advertising agency offering media buying, TV and video production, social, paid search, print and web design.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "3925 N Monroe St",
+      "zip": "99205",
+      "lng": -117.425948,
+      "lat": 47.693751,
+      "website": "marketvisionads.com",
+      "phone": "509-325-8487",
+      "logo_url": null,
+      "district": "North Monroe",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "matchwood-brewing-company",
@@ -2296,6 +2737,27 @@
       "industry": "Data & analytics"
     },
     {
+      "id": "modam-health",
+      "name": "Modam Health",
+      "tagline": "Partners with health systems to design, develop and operate consumer-focused ambulatory care networks",
+      "about": "Partners with health systems to design, develop and operate consumer-focused ambulatory care networks.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "modamhealth.com",
+      "phone": null,
+      "logo_url": "/logos/modam-health.png",
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Health tech"
+    },
+    {
       "id": "monarch-mountain-coffee",
       "name": "Monarch Mountain Coffee",
       "tagline": "Sandpoint coffee company selling its own blends, such as Cafe' Magnific and Espresso Trifecta, online",
@@ -2315,6 +2777,27 @@
       "city": "Sandpoint",
       "state": "ID",
       "industry": "Food & beverage"
+    },
+    {
+      "id": "mototrax",
+      "name": "MotoTrax",
+      "tagline": "Maker of snow bike conversion kits that turn dirt bikes into snow bikes, with fit kits for KTM, Yamaha, Kawasaki, Honda, GASGAS, Husqvarna, Suzuki and Beta; moved from Moscow, Idaho to Spokane in 2017",
+      "about": "Maker of snow bike conversion kits that turn dirt bikes into snow bikes, with fit kits for KTM, Yamaha, Kawasaki, Honda, GASGAS, Husqvarna, Suzuki and Beta; moved from Moscow, Idaho to Spokane in 2017.",
+      "headcount": null,
+      "founded": 2015,
+      "stage": null,
+      "workplace": null,
+      "address": "3517 E Trent Ave",
+      "zip": "99202",
+      "lng": -117.358479,
+      "lat": 47.670049,
+      "website": "moto-trax.com",
+      "phone": "(509) 850-0889",
+      "logo_url": "/logos/mototrax.png",
+      "district": "East Central",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Advanced manufacturing"
     },
     {
       "id": "nrs",
@@ -2377,7 +2860,7 @@
       "district": "Garland",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "northwest-swiss",
@@ -2629,7 +3112,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "proto-technologies",
@@ -2692,7 +3175,7 @@
       "district": "Pullman",
       "city": "Pullman",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "pyrotek",
@@ -2734,13 +3217,13 @@
       "district": "Garland",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "qualterra",
       "name": "Qualterra",
       "tagline": "Agtech company doing plant propagation, plant disease testing, biomass processing and biochar production",
-      "about": "Agtech company doing plant propagation, plant disease testing, biomass processing and biochar production.",
+      "about": "Agtech company doing plant propagation, plant disease testing, biomass processing and biochar production. Formerly NuPhy Inc.; renamed Qualterra in September 2022.",
       "headcount": 38,
       "founded": 2010,
       "stage": null,
@@ -2776,7 +3259,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "qurrent",
@@ -2863,6 +3346,27 @@
       "industry": "Advanced manufacturing"
     },
     {
+      "id": "s2media",
+      "name": "S2Media",
+      "tagline": "Maker of prepared microbiology culture media, buffers, diluents and reagents in an FDA-registered, cGMP facility, including Chameleon COLOREX chromogenic media made with CHROMagar powders",
+      "about": "Maker of prepared microbiology culture media, buffers, diluents and reagents in an FDA-registered, cGMP facility, including Chameleon COLOREX chromogenic media made with CHROMagar powders.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "2205 N Woodruff Rd, Suite 9",
+      "zip": "99036",
+      "lng": -117.272767,
+      "lat": 47.677381,
+      "website": "s2cm.com",
+      "phone": "(509) 919-3714",
+      "logo_url": "/logos/s2media.png",
+      "district": "Spokane Valley",
+      "city": "Spokane Valley",
+      "state": "WA",
+      "industry": "Life sciences"
+    },
+    {
       "id": "seven2",
       "name": "SEVEN2",
       "tagline": "Digital creative agency producing online advertising, social content, video, voice skills and websites",
@@ -2881,7 +3385,7 @@
       "district": "East Central",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "safeguard-equipment",
@@ -3115,6 +3619,27 @@
       "industry": "E-commerce"
     },
     {
+      "id": "spokesman-digital",
+      "name": "Spokesman Digital",
+      "tagline": "The Spokesman-Review's marketing arm, offering web development, SEO, social media, listings and local digital and print advertising",
+      "about": "The Spokesman-Review's marketing arm, offering web development, SEO, social media, listings and local digital and print advertising.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "999 W Riverside Ave",
+      "zip": "99201",
+      "lng": -117.426562,
+      "lat": 47.658172,
+      "website": "spokesmandigital.com",
+      "phone": "509-459-5095",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "sport-scope",
       "name": "Sport Scope",
       "tagline": "Pole-mounted end-zone cameras and replay systems for sporting events, plus livestreaming software",
@@ -3178,6 +3703,69 @@
       "industry": "Advanced manufacturing"
     },
     {
+      "id": "station-seven",
+      "name": "Station Seven",
+      "tagline": "Spokane web design studio and Squarespace template shop offering template setup and custom website design services",
+      "about": "Spokane web design studio and Squarespace template shop offering template setup and custom website design services.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "stnsvn.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "strategy-labs",
+      "name": "Strategy Labs",
+      "tagline": "Paid media agency that manages ads, analytics and creative for brands, tied to profit rather than clicks",
+      "about": "Paid media agency that manages ads, analytics and creative for brands, tied to profit rather than clicks.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "1722 E Sprague Ave Suite 130",
+      "zip": "99202",
+      "lng": -117.385337,
+      "lat": 47.657181,
+      "website": "strategylabs.us",
+      "phone": null,
+      "logo_url": null,
+      "district": "East Central",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "stuart-advertising",
+      "name": "Stuart Advertising",
+      "tagline": "A full-service advertising agency offering digital marketing, video production and web design for Spokane-area businesses",
+      "about": "A full-service advertising agency offering digital marketing, video production and web design for Spokane-area businesses.",
+      "headcount": null,
+      "founded": 1998,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "stuartadvertising.com",
+      "phone": "509-448-5601",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "survey-noodle",
       "name": "Survey Noodle",
       "tagline": "AI-assisted survey platform that writes survey questions, follows up with respondents and summarizes the results",
@@ -3220,6 +3808,27 @@
       "industry": "Food & beverage"
     },
     {
+      "id": "talk-fast-social",
+      "name": "Talk Fast Social",
+      "tagline": "Social media and creative marketing agency offering content, digital advertising, branding, strategy, management and consulting",
+      "about": "Social media and creative marketing agency offering content, digital advertising, branding, strategy, management and consulting.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "304 W Pacific Ave Suite 210",
+      "zip": "99201",
+      "lng": -117.416612,
+      "lat": 47.655161,
+      "website": "talkfastsocial.com",
+      "phone": "(509) 596-0090",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
       "id": "tamarack-aerospace-group",
       "name": "Tamarack Aerospace Group",
       "tagline": "Designs, certifies and installs Active Winglets and other aircraft modifications at Sandpoint Airport",
@@ -3259,7 +3868,28 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "thinking-cap-communications-and-amc",
+      "name": "Thinking Cap Communications & AMC",
+      "tagline": "A communications, branding and marketing company, also an association management company, serving businesses and nonprofits",
+      "about": "A communications, branding and marketing company, also an association management company, serving businesses and nonprofits.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "tcapdesign.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "tierpoint",
@@ -3302,6 +3932,27 @@
       "city": "Sandpoint",
       "state": "ID",
       "industry": "Aerospace"
+    },
+    {
+      "id": "torchlight",
+      "name": "TorchLight",
+      "tagline": "Managed IT, managed security, penetration testing, compliance and fractional vCISO firm serving regulated organizations such as banks, credit unions, healthcare and government; formerly Intrinium, which rebranded its cybersecurity operations as TorchLight in 2021 under founder Nolan Garrett",
+      "about": "Managed IT, managed security, penetration testing, compliance and fractional vCISO firm serving regulated organizations such as banks, credit unions, healthcare and government; formerly Intrinium, which rebranded its cybersecurity operations as TorchLight in 2021 under founder Nolan Garrett.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "23505 E Appleway Ave, Suite 200 #100",
+      "zip": "99019",
+      "lng": -117.089181,
+      "lat": 47.677849,
+      "website": "torchlight.io",
+      "phone": "(509) 465-1234",
+      "logo_url": "/logos/torchlight.png",
+      "district": "Liberty Lake",
+      "city": "Liberty Lake",
+      "state": "WA",
+      "industry": "Cybersecurity"
     },
     {
       "id": "tractor-beverage-co",
@@ -3364,7 +4015,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "two-barrels",
@@ -3448,7 +4099,7 @@
       "district": "University District",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Design studio"
+      "industry": "Agencies & studios"
     },
     {
       "id": "vata7",
@@ -3491,6 +4142,69 @@
       "city": "Pullman",
       "state": "WA",
       "industry": "Life sciences"
+    },
+    {
+      "id": "vexing-media",
+      "name": "Vexing Media",
+      "tagline": "A Spokane team offering website design, graphic design and branding, marketing, video and virtual event services",
+      "about": "A Spokane team offering website design, graphic design and branding, marketing, video and virtual event services.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "vexingmedia.com",
+      "phone": null,
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "victory-media",
+      "name": "Victory Media",
+      "tagline": "A full-service marketing agency offering video production, branding, web design, digital media and traditional advertising",
+      "about": "A full-service marketing agency offering video production, branding, web design, digital media and traditional advertising.",
+      "headcount": 14,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "2310 N Swing Ln Suite 102",
+      "zip": "99019",
+      "lng": -117.088763,
+      "lat": 47.678524,
+      "website": "govictory.agency",
+      "phone": "509-255-8658",
+      "logo_url": null,
+      "district": "Liberty Lake",
+      "city": "Liberty Lake",
+      "state": "WA",
+      "industry": "Agencies & studios"
+    },
+    {
+      "id": "wcg-creative",
+      "name": "WCG Creative",
+      "tagline": "A Spokane creative marketing agency specializing in video, photography, branding and digital marketing for small businesses",
+      "about": "A Spokane creative marketing agency specializing in video, photography, branding and digital marketing for small businesses.",
+      "headcount": null,
+      "founded": null,
+      "stage": null,
+      "workplace": null,
+      "address": "",
+      "zip": "",
+      "lng": -117.4225,
+      "lat": 47.6555,
+      "website": "wcgcreative.com",
+      "phone": "509-434-6621",
+      "logo_url": null,
+      "district": "Downtown",
+      "city": "Spokane",
+      "state": "WA",
+      "industry": "Agencies & studios"
     },
     {
       "id": "wagstaff",
@@ -3574,7 +4288,7 @@
       "district": "Walla Walla",
       "city": "Walla Walla",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "yb-marketing-yakima-branding",
@@ -3595,7 +4309,7 @@
       "district": "Yakima",
       "city": "Yakima",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "helveticka",
@@ -3616,7 +4330,7 @@
       "district": "Downtown",
       "city": "Spokane",
       "state": "WA",
-      "industry": "Marketing & design"
+      "industry": "Agencies & studios"
     },
     {
       "id": "xcraft",
