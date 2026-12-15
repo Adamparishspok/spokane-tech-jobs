@@ -78,7 +78,7 @@ const file = {
     ...read("real-companies.json").companies,
     ...read("agencies.json").companies.map((c) => ({
       ...c,
-      industry: "Marketing & design",
+      industry: "Agencies & studios",
     })),
     /* The user's regional list, researched in batches. Their industries are
        chosen per company in csv-industries.json, for the same reason as the
@@ -113,9 +113,9 @@ const INDUSTRY: Record<string, string> = {
   "Corporate Tools": "Business software",
   "ENGIE Impact": "Data & analytics",
   Avista: "Cleantech",
-  IntelliTect: "IT services",
+  IntelliTect: "Agencies & studios",
   Nuvodia: "IT services",
-  "Commerce Architects": "E-commerce",
+  "Commerce Architects": "Agencies & studios",
   Spiceology: "E-commerce",
   "Gravity Jack": "IT services",
   "Two Barrels": "Business software",
@@ -124,13 +124,13 @@ const INDUSTRY: Record<string, string> = {
   Wagstaff: "Advanced manufacturing",
   "Pearson Packaging Systems": "Robotics",
   "Gestalt Diagnostics": "Health tech",
-  "14Four": "Design studio",
-  Seven2: "Design studio",
+  "14Four": "Agencies & studios",
+  Seven2: "Agencies & studios",
   "Amphenol Network Solutions": "Advanced manufacturing",
   "Accra-Fab": "Advanced manufacturing",
   "MacKay Manufacturing": "Advanced manufacturing",
   TierPoint: "IT services",
-  "Limelyte Technology Group": "IT services",
+  "Limelyte Technology Group": "Agencies & studios",
   "Berg Companies": "Advanced manufacturing",
   CarbonQuest: "Cleantech",
   Medcurity: "Health tech",
@@ -143,7 +143,7 @@ const INDUSTRY: Record<string, string> = {
   "ExceptioNULL Games": "Games",
   FunnerSoft: "Games",
   "Nerd Ninjas": "Games",
-  Codespeed: "IT services",
+  Codespeed: "Agencies & studios",
   Glixin: "Cybersecurity",
   Wassoc: "Advanced manufacturing",
   Infinetix: "Advanced manufacturing",
@@ -209,6 +209,19 @@ for (const [i, name] of INDUSTRIES.entries()) {
     on conflict (id) do update set name = excluded.name, sort = excluded.sort
   `;
 }
+
+/* "Design studio" and "Marketing & design" became one category, "Agencies &
+   studios". Companies people added through the app under the old ids move
+   with it, and the industries the list no longer names are dropped. */
+await sql`
+  update companies set industry_id = 'agencies-and-studios'
+  where industry_id in ('design-studio', 'marketing-and-design')
+`;
+await sql`
+  delete from industries
+  where id <> all(${INDUSTRIES.map(industryId)})
+    and id not in (select industry_id from companies)
+`;
 
 /* A company that publishes no street address still has a town. It sits at
    that district's centre, which is what the add-company form does too until

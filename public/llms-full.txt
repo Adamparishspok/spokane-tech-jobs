@@ -2,8 +2,8 @@
 
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
-Generated: 2026-10-11
-Companies: 174. Open roles: 126.
+Generated: 2026-12-15
+Companies: 208. Open roles: 91.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -12,7 +12,7 @@ sourced is absent rather than estimated.
 
 Full-service creative and advertising agency with offices in Boise and Spokane.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Website: 116andwest.com
 
@@ -23,13 +23,39 @@ Page: https://spokanetechjobs.com/companies/116-and-west.html
 
 Digital studio building games, AR experiences, 3D animation, websites and campaign work for national brands.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: East Central
 Address: 1722 E Sprague Ave, Suite 130, Spokane, WA 99202
 Website: 14four.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/14four.html
+
+## 20 Miles North
+
+Spokane web design, SEO and AI search optimization company building WordPress sites and offering hosting and maintenance.
+
+Industry: Agencies & studios
+District: North Monroe
+Address: 8308 N Kyle St, Spokane, WA 99208
+Website: 20milesnorth.com
+Phone: 509-475-1177
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/20-miles-north.html
+
+## 2Dudes
+
+Spokane website design and development agency offering hosting, SEO, graphic design and branding for Inland Northwest businesses.
+
+Industry: Agencies & studios
+District: Downtown
+Founded: 2015
+Website: 2dudes.io
+Phone: 509-272-3833
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/2dudes.html
 
 ## 4 Degrees Real Estate
 
@@ -115,7 +141,7 @@ Page: https://spokanetechjobs.com/companies/advanced-input-systems.html
 
 Full-service advertising agency doing video, digital and social marketing, web design and public relations.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Lewiston
 Address: 313 D St, #100, Lewiston, ID 83501
 Founded: 1986
@@ -194,7 +220,7 @@ Page: https://spokanetechjobs.com/companies/amphenol-network-solutions.html
 
 Advertising agency doing brand and digital strategy, logo, graphic and website design, TV/video and media strategy.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: University District
 Address: 1003 E Trent Ave, Suite 140, Spokane, WA 99202
 Website: amplifiads.com
@@ -230,6 +256,18 @@ Website: aquipor.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/aquipor-technologies.html
 
+## ArtisansCo
+
+Creative agency offering video production, art and design, branding and identity, and marketing.
+
+Industry: Agencies & studios
+District: Downtown
+Website: theartisansco.com
+Phone: 509-771-1033
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/artisansco.html
+
 ## Atomic
 
 Fintech whose APIs connect apps to people's payroll accounts, for direct deposit switching and income verification; one of its co-founders is based in Spokane.
@@ -240,6 +278,18 @@ Website: atomicfi.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/atomic.html
+
+## Averson Creative
+
+A female-led Spokane design studio doing branding, messaging and web design for mission-driven small businesses.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 1415 W 3rd Ave, Spokane, WA 99201
+Website: aversoncreative.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/averson-creative.html
 
 ## Avista
 
@@ -253,6 +303,45 @@ Website: myavista.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/avista.html
+
+## BCi Creative
+
+Creative marketing and advertising agency doing design, web sites, multimedia and screen printing, founded in January 1997.
+
+Industry: Agencies & studios
+District: North Monroe
+Founded: 1997
+Website: bcicreative.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/bci-creative.html
+
+## Banner Marketing
+
+A full-service marketing firm serving retailers with website design, print, digital advertising and social media.
+
+Industry: Agencies & studios
+District: Spokane Valley
+Address: 16201 E Indiana Ave Suite 3240, Spokane Valley, WA 99216
+Founded: 1983
+Website: banner-marketing.mybigcommerce.com
+Phone: 509-922-7828
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/banner-marketing.html
+
+## Barry Fresh Designs
+
+Family-owned creative studio for branding, graphic design, websites, and custom promotional products, founded in 2014.
+
+Industry: Agencies & studios
+District: Spokane Valley
+Founded: 2014
+Website: barryfreshdesigns.com
+Phone: 509-599-6024
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/barry-fresh-designs.html
 
 ## Bay Shore Systems
 
@@ -294,6 +383,18 @@ Phone: (208) 882-9736
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/biotracking.html
 
+## Birchell Creative Group
+
+A marketing agency offering brand consulting, media and PR, visual design, websites, video and photography.
+
+Industry: Agencies & studios
+District: Downtown
+Website: birchellcreative.com
+Phone: 509-818-6110
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/birchell-creative-group.html
+
 ## Blaze Barrier
 
 Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance.
@@ -304,6 +405,33 @@ Website: blaze-barrier.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/blaze-barrier.html
+
+## Boom Creative
+
+Creative firm specializing in reality marketing: commercials, films, ads, websites, media placements and brand identities.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 621 W Mallon Ave Ste 603, Spokane, WA 99201
+Website: boomcreative.biz
+Phone: 509-252-0540
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/boom-creative.html
+
+## Brand It Advertising
+
+A full-service advertising agency for digital marketing, video production, logo design, and website design and development.
+
+Industry: Agencies & studios
+District: Spokane Valley
+Address: 122 N Raymond Rd Suite 2, Spokane Valley, WA 99206
+Founded: 2009
+Website: branditadvertising.com
+Phone: 509-891-8300
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/brand-it-advertising.html
 
 ## Buck Knives
 
@@ -348,7 +476,7 @@ Page: https://spokanetechjobs.com/companies/cdl-powersuite.html
 
 Branding and packaging design agency.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Coeur d'Alene
 Address: 1324 E Sherman Ave, Coeur d'Alene, ID 83814
 Website: caavadesign.com
@@ -405,6 +533,19 @@ Phone: (800) 217-0933
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/cerium-networks.html
 
+## Chapter & Verse
+
+An advertising and design agency, with Spokane and Seattle offices, that helps brands uncover and share their story.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 111 N Post St Ste 400, Spokane, WA 99201
+Website: chapterandver.se
+Phone: 509-688-2200
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/chapter-and-verse.html
+
 ## Chief Architect
 
 3D architectural home design software for builders, remodelers, kitchen and bath designers, and DIY home enthusiasts (Home Designer).
@@ -434,7 +575,7 @@ Page: https://spokanetechjobs.com/companies/code-lexica.html
 
 Digital agency building custom software, mobile apps, websites and web applications, with offices in Spokane and Coeur d'Alene.
 
-Industry: IT services
+Industry: Agencies & studios
 District: Downtown
 Address: 1024 W Railroad Alley, Spokane, WA 99201
 Website: codespeed.com
@@ -446,14 +587,14 @@ Page: https://spokanetechjobs.com/companies/codespeed.html
 
 Ecommerce software development: application development, cloud modernisation and commerce platform work. B Corp.
 
-Industry: E-commerce
+Industry: Agencies & studios
 District: University District
 Address: 601 E Riverside Avenue, Suite 530, Spokane, WA 99202
 Team: 45 people
 Founded: 2008
 Website: commerce-architects.com
 
-Open roles: Principal Sales Account Executive, Senior Software Engineer, Software Engineer (1-3 Years Experience)
+Open roles: none listed
 Page: https://spokanetechjobs.com/companies/commerce-architects.html
 
 ## Continuous Composites
@@ -559,6 +700,21 @@ Website: copow-foods.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/c-pow-foods.html
 
+## DH
+
+Social impact agency using communication and creative strategy for branding, advertising, digital and public relations.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 313 W Riverside Ave, Spokane, WA 99201
+Team: 50 people
+Founded: 1996
+Website: wearedh.com
+Phone: 509-444-2350
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/dh.html
+
 ## DOMA Coffee Roasting Company
 
 Wholesale specialty coffee roaster with a training Coffee Lab at its Post Falls headquarters and the Doma Café on the Spokane River.
@@ -582,8 +738,20 @@ Address: 1200 Turbine Drive, Sandpoint, ID 83864
 Website: kodiak.aero
 Phone: (208) 263-1111
 
-Open roles: Senior Tooling Designer, Manufacturing Engineer Final Assembly & Aircraft Systems, Senior Manufacturing Engineer, Manufacturing Engineer (Mid-Level), IT Business Analyst
+Open roles: Aircraft Certification Design Engineer, Senior Tooling Designer, Manufacturing Engineer Final Assembly & Aircraft Systems
 Page: https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html
+
+## Designing Fresh
+
+Boutique branding and web design firm specializing in logos, websites and Shopify development, established in 2006.
+
+Industry: Agencies & studios
+District: Downtown
+Founded: 2006
+Website: designingfresh.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/designing-fresh.html
 
 ## Dice Throne
 
@@ -649,6 +817,32 @@ Website: ednetics.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/ednetics.html
 
+## Electronic Transfer
+
+Merchant services provider offering credit card processing, mobile and online payments, point of sale software and ACH to retailers, firearms dealers, nonprofits and membership businesses.
+
+Industry: Fintech
+District: East Central
+Address: 3107 E Mission Ave, Spokane, WA 99202
+Founded: 1989
+Website: electronictransfer.com
+Phone: (800) 757-5453
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/electronic-transfer.html
+
+## Ellis Media Marketing
+
+Advertising and marketing agency covering digital, social media, traditional media, SEO, PPC and websites.
+
+Industry: Agencies & studios
+District: Downtown
+Website: ellismediamarketing.com
+Phone: (509) 954-6758
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/ellis-media-marketing.html
+
 ## Empire Airlines
 
 Regional airline and heavy aircraft maintenance operation at Coeur d'Alene Airport, which has also developed agricultural drone operations.
@@ -681,7 +875,7 @@ Page: https://spokanetechjobs.com/companies/encoder-products-company.html
 
 Digital marketing agency doing SEO, PPC and web design.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: East Central
 Address: 4249 E Pratt Ave, Suite B, Spokane, WA 99202
 Founded: 2009
@@ -738,7 +932,7 @@ Founded: 1996
 Website: f5.com
 Phone: (509) 343-3500
 
-Open roles: Hybrid Business Development Rep II, Digital Team - Territory Account Manager, Digital Territory Account Manager
+Open roles: Hybrid Business Development Rep II
 Page: https://spokanetechjobs.com/companies/f5.html
 
 ## FMI-EPS
@@ -767,6 +961,19 @@ Website: fatbeamfiber.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/fatbeam.html
 
+## Firegang
+
+Dental marketing agency whose Practice 360 Program bundles custom websites, SEO, PPC, Facebook ads, review management and call coaching for dental practices.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 159 S Lincoln St, Suite 301C, Spokane, WA 99201
+Website: firegang.com
+Phone: (800) 398-0979
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/firegang.html
+
 ## Flame Innovation
 
 Family-owned maker of wood stoves and the patented Revolve smokeless fire pit, whose airfoil design spins the flame for cleaner combustion.
@@ -784,7 +991,7 @@ Page: https://spokanetechjobs.com/companies/flame-innovation.html
 
 Boutique advertising, marketing and public relations agency serving the Tri-Cities.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Kennewick
 Address: 7903 W Grandridge Blvd, Suite R, Kennewick, WA 99336
 Website: freereinmarketing.com
@@ -805,6 +1012,19 @@ Website: funnersoft.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/funnersoft.html
 
+## Geek Web Services
+
+Spokane web development firm offering web design, custom web and iOS applications, and hosting.
+
+Industry: Agencies & studios
+District: Downtown
+Founded: 2010
+Website: geekwebservices.com
+Phone: 509-720-7526
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/geek-web-services.html
+
 ## General Hypersonics
 
 Develops reusable, rocketless launch systems based on a ram accelerator, for hypersonic flight testing and suborbital launch.
@@ -816,6 +1036,20 @@ Website: generalhypersonics.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/general-hypersonics.html
+
+## Genesis Marketing
+
+A full-service marketing agency offering branding, graphic design, web development, paid and social media and media buying.
+
+Industry: Agencies & studios
+District: Logan
+Address: 2703 N Pittsburg St, Spokane, WA 99207
+Founded: 2000
+Website: genesiscreatescolor.com
+Phone: 509-995-7700
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/genesis-marketing.html
 
 ## Genius Gourmet
 
@@ -923,7 +1157,7 @@ Page: https://spokanetechjobs.com/companies/granite-aviation.html
 
 Augmented and virtual reality studio that builds AR/VR experiences, mobile apps and websites for clients.
 
-Industry: Design studio
+Industry: Agencies & studios
 District: Downtown
 Founded: 2009
 Website: gravityjack.com
@@ -996,7 +1230,7 @@ Page: https://spokanetechjobs.com/companies/hardtarget.html
 
 Advertising agency doing traditional and digital advertising, graphic and website design, and event marketing.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Spokane Valley
 Address: 15413 E Valleyway Ave, #205A, Spokane Valley, WA
 Founded: 1954
@@ -1106,11 +1340,22 @@ Website: innovationcollective.co
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/innovation-collective.html
 
+## Inphze
+
+Spokane web design and development studio building websites, ecommerce stores and custom web apps for businesses.
+
+Industry: Agencies & studios
+District: Downtown
+Website: inphze.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/inphze.html
+
 ## IntelliTect
 
 Software architecture and development consultancy; custom development, data and AI, cloud and integration.
 
-Industry: IT services
+Industry: Agencies & studios
 District: Browne's Addition
 Address: 1720 W 4th Ave, Unit B, Spokane, WA 99201
 Website: intellitect.com
@@ -1156,7 +1401,7 @@ Founded: 1977
 Website: itron.com
 Phone: (509) 924-9900
 
-Open roles: Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Data Science, Distributed Intelligence, Intern - Artificial Intelligence
+Open roles: Sales Specialist, Sr. Manager, Sales - Eastern Territory, Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Artificial Intelligence, Intern - Data Science, Distributed Intelligence
 Page: https://spokanetechjobs.com/companies/itron.html
 
 ## Jubilant HollisterStier
@@ -1185,6 +1430,19 @@ Website: keytronic.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/key-tronic.html
+
+## Kinetek Media
+
+Boutique digital marketing agency providing branding, content, strategy and web design.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 157 S Howard St #406, Spokane, WA 99201
+Website: kinetekmedia.com
+Phone: (509) 850-7000
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/kinetek-media.html
 
 ## Kochava
 
@@ -1255,7 +1513,7 @@ Page: https://spokanetechjobs.com/companies/lightcast.html
 
 Print and digital marketing agency offering SEO, web development, social media and branding, and publisher of Living Local magazines for Sandpoint, Bonners Ferry, Coeur d'Alene and Gig Harbor.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Sandpoint
 Website: like-media.com
 Phone: (208) 946-0901
@@ -1267,7 +1525,7 @@ Page: https://spokanetechjobs.com/companies/like-media.html
 
 Custom software development agency building enterprise, AI, title-industry and mobile applications.
 
-Industry: IT services
+Industry: Agencies & studios
 District: Downtown
 Address: 28 W 3rd Ave, Ste 100, Spokane, WA 99201
 Website: limelyte.com
@@ -1345,7 +1603,7 @@ Page: https://spokanetechjobs.com/companies/mackay-manufacturing.html
 
 Creative agency for branding, websites, packaging design and organic social strategy.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Address: 304 W Pacific Ave, #290, Spokane, WA 99201
 Founded: 2019
@@ -1354,6 +1612,19 @@ Phone: (509) 934-0513
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/maker-made.html
+
+## Market Vision
+
+A full-service advertising agency offering media buying, TV and video production, social, paid search, print and web design.
+
+Industry: Agencies & studios
+District: North Monroe
+Address: 3925 N Monroe St, Spokane, WA 99205
+Website: marketvisionads.com
+Phone: 509-325-8487
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/market-vision.html
 
 ## Matchwood Brewing Company
 
@@ -1406,6 +1677,17 @@ Website: moatmetrics.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/moat-metrics.html
 
+## Modam Health
+
+Partners with health systems to design, develop and operate consumer-focused ambulatory care networks.
+
+Industry: Health tech
+District: Downtown
+Website: modamhealth.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/modam-health.html
+
 ## Monarch Mountain Coffee
 
 Sandpoint coffee company selling its own blends, such as Cafe' Magnific and Espresso Trifecta, online.
@@ -1417,6 +1699,20 @@ Website: monarchmountaincoffee.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/monarch-mountain-coffee.html
+
+## MotoTrax
+
+Maker of snow bike conversion kits that turn dirt bikes into snow bikes, with fit kits for KTM, Yamaha, Kawasaki, Honda, GASGAS, Husqvarna, Suzuki and Beta; moved from Moscow, Idaho to Spokane in 2017.
+
+Industry: Advanced manufacturing
+District: East Central
+Address: 3517 E Trent Ave, Spokane, WA 99202
+Founded: 2015
+Website: moto-trax.com
+Phone: (509) 850-0889
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/mototrax.html
 
 ## NRS
 
@@ -1447,7 +1743,7 @@ Page: https://spokanetechjobs.com/companies/nerd-ninjas.html
 
 Full-service film and video production studio.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Garland
 Address: 2614 N Monroe St, Spokane, WA 99205
 Website: nxnw.net
@@ -1479,7 +1775,7 @@ Address: 801 S Stevens St, Spokane, WA 99204
 Website: nuvodia.com
 Phone: (509) 461-2596
 
-Open roles: Deployment Systems Engineer II (NUVO), Help Desk Specialist I - Clinical Applications, Deployment Systems Engineer II
+Open roles: Help Desk Specialist III
 Page: https://spokanetechjobs.com/companies/nuvodia.html
 
 ## Omniscia AI
@@ -1505,7 +1801,7 @@ Founded: 1999
 Website: openeye.net
 Phone: (509) 232-5261
 
-Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II, RMA Operations Lead, Technical Support Representative, Digital Marketing Manager, Software QA Specialist II, Senior Software QA Specialist, Software Engineer II, Technical Product Manager
+Open roles: Software Engineer II, Senior Software Engineer, DevOps Engineer II, Customer Solutions Engineer, Department Administrator, Software Engineering, Systems Technician, Senior DevOps Engineer, RMA Operations Lead, Technical Support Representative
 Page: https://spokanetechjobs.com/companies/openeye.html
 
 ## OrganicNearby
@@ -1600,7 +1896,7 @@ Page: https://spokanetechjobs.com/companies/precision-quantomics.html
 
 Full-service design agency doing brand identity, websites and digital advertising campaigns.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Address: 123 S Wall St, Spokane, WA 99201
 Website: propagandacreative.com
@@ -1637,7 +1933,7 @@ Page: https://spokanetechjobs.com/companies/protogetic.html
 
 Outsourced marketing department for businesses, with a focus on financial advisors: strategy, web design and digital marketing.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Pullman
 Address: 1205 SE Professional Mall Blvd, Suite 113, Pullman, WA 99163
 Website: pullmanmarketing.com
@@ -1664,7 +1960,7 @@ Page: https://spokanetechjobs.com/companies/pyrotek.html
 
 Full-service advertising agency.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Garland
 Address: 727 W Garland Ave, Spokane, WA 99205
 Founded: 1969
@@ -1676,7 +1972,7 @@ Page: https://spokanetechjobs.com/companies/quinn.html
 
 ## Qualterra
 
-Agtech company doing plant propagation, plant disease testing, biomass processing and biochar production.
+Agtech company doing plant propagation, plant disease testing, biomass processing and biochar production. Formerly NuPhy Inc.; renamed Qualterra in September 2022.
 
 Industry: Agtech
 District: Pullman
@@ -1691,7 +1987,7 @@ Page: https://spokanetechjobs.com/companies/qualterra.html
 
 Spokane advertising agency.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Website: quisenberry.net
 Phone: (509) 325-0701
@@ -1751,11 +2047,24 @@ Website: rockymtnconstruction.com
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/rocky-mountain-construction.html
 
+## S2Media
+
+Maker of prepared microbiology culture media, buffers, diluents and reagents in an FDA-registered, cGMP facility, including Chameleon COLOREX chromogenic media made with CHROMagar powders.
+
+Industry: Life sciences
+District: Spokane Valley
+Address: 2205 N Woodruff Rd, Suite 9, Spokane Valley, WA 99036
+Website: s2cm.com
+Phone: (509) 919-3714
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/s2media.html
+
 ## SEVEN2
 
 Digital creative agency producing online advertising, social content, video, voice skills and websites.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: East Central
 Address: 1722 E Sprague Ave, Suite 130, Spokane, WA 99202
 Website: seven2.com
@@ -1816,7 +2125,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: Engineering Support Specialist, UX Designer, Associate Hardware Engineer, Power Engineer, Firmware Engineer - Protection Systems Platforms, Electrical Engineering Intern, Lead Instructional Designer, Associate Research Engineer - Power Systems, Hardware Engineer, Mechanical Engineer, Power Engineer, Associate Project Engineer - Design, Lead Mechanical Engineer, Project Manager III, Associate Business Intelligence Analyst - Quality, Associate User Experience Designer, Engineering Intern, Hardware Engineering Intern, Lead Hardware Engineer, Associate Integration and Automation Engineer, Product Engineer, Research Engineer - Power System Protection, Principal Engineer – Industrial, Software Engineer - Full Stack/ C#, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Principal Engineer - Automation, Principal Engineer - Protection, Principal Engineer - Data Center, Principal Engineer - Special Protection Systems, Associate Project Engineer - Automation, Welding Engineer, Engineering Support Specialist (Multiple Openings), Software Engineer (Multiple Locations), Engineering Intern, Process Engineer- Inspection Systems, Lead Mechanical Engineer, Senior Protection Engineer, Lead Quality Engineer, Mechanical Engineer, Engineering Support Specialist (Weekend Shift), Designer Intern, Application Engineer - Automation, Power System Protection Engineer, Mechanical Engineer, Mechanical/Robotics Engineering Technician I, Mechanical/Robotics Engineer, Research & Development Project Manager III, Mechanical Engineering Technician, Mechanical Engineer - Component Development, Associate Hardware Engineer, Firmware Engineering Manager, Engineering Manager – Product Security – Software Supply Chain, Lead Software Engineer: R&D Productivity Tools, Lead Firmware Engineer, Development Lead Engineer - Power Distribution & Reclosing, RTL Engineer, Lead Software Engineer - Full Stack + Kubernetes, Project Manager, Project Engineer - Protection, Project Engineer I, Associate Automation Engineer/PE I, Lead Electrical Engineer - Test Emphasis, Test Engineer, Process Engineer, Associate Research Engineer, Engineering Manager I, Process Engineering Technician 1 (3rd Shift), Firmware Engineering Manager, Electrical Engineer, Manufacturing Engineer, Lead Process Engineer, Hardware Engineer, Hardware Engineering Technician I, Electrical Engineer - Buildings & Construction, Project Manager II, Lead Controls Engineer, Instructional Designer, Associate Engineer - Engineering Rotation Program, Senior Substation Engineer (Physical Substation Design), Hardware Engineer, Lead Process Engineer, Senior Controls Engineer, Front-End Web Developer, Senior Engineering Technician, Senior Automation Engineer, Lead Research Engineer - Power Systems, Data Engineer
+Open roles: Associate Process Engineer, Mechanical/Robotics Engineering Technician I, Process Engineering Intern, Hardware Engineering Technician - Calibration, Lead Controls Engineer, Process Engineering Technician (Swing Shift), Power Engineer, Welding Engineer, Mechanical Engineer, Process Engineer, Automation Engineer, Hardware Engineer, Process Engineering Technician, Technical Marketing Program Manager, Power Systems Studies Engineer, Hardware Engineer, Engineering Manager - VI Magnetics, Hardware Engineering Technician, Project Engineer - Protection, Associate/ Software Engineer - Test Emphasis, Process Engineering Technician (Weekend Shift), Power Engineer - Circuits, Power Electronics Engineer - Circuits, Power Engineer Intern, Process Engineering Technician I, Process Engineering Technician I (Swing Shift), Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineer - AI, Distribution Controls Product Engineer, Mechanical Designer, Hardware Engineering Manager, Engineering Support Specialist (Manufacturing Test Infrastructure) (Day Shift), UI/UX Designer Intern, Engineering Intern, VHDL RTL Digital Logic Engineer, Mechanical/Electrical Engineer - Quality, Research Intern - Business Development, Firmware Engineer - Cybersecurity, Research & Development Project Manager III, Project Manager II, Compliance Engineer (EMC), Hardware Engineer, Compliance Engineer - Product Ecology, Mechanical Engineering Technician, Software Engineer Intern, Lead Process Engineer, Power Engineer, Associate Project Engineer - Design, Hardware Engineering Intern, Associate Integration and Automation Engineer, Research Engineer - Power System Protection, Product Engineer, Lead Hardware Engineer, Software Engineer - Full Stack/ C#, Principal Engineer – Network & Communications, Principal Engineer - Cybersecurity, Software Engineer (Multiple Locations), Senior Protection Engineer, Application Engineer - Automation, Associate Hardware Engineer, Development Lead Engineer - Power Distribution & Reclosing, Firmware Engineering Manager, Lead Firmware Engineer, Engineering Manager – Product Security – Software Supply Chain, RTL Engineer, Lead Software Engineer: R&D Productivity Tools
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries
@@ -1910,6 +2219,19 @@ Phone: (509) 241-3040
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/spiceology.html
 
+## Spokesman Digital
+
+The Spokesman-Review's marketing arm, offering web development, SEO, social media, listings and local digital and print advertising.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 999 W Riverside Ave, Spokane, WA 99201
+Website: spokesmandigital.com
+Phone: 509-459-5095
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/spokesman-digital.html
+
 ## Sport Scope
 
 Pole-mounted end-zone cameras and replay systems for sporting events, plus livestreaming software.
@@ -1950,6 +2272,42 @@ Phone: (208) 457-8000
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/stancraft-boats.html
 
+## Station Seven
+
+Spokane web design studio and Squarespace template shop offering template setup and custom website design services.
+
+Industry: Agencies & studios
+District: Downtown
+Website: stnsvn.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/station-seven.html
+
+## Strategy Labs
+
+Paid media agency that manages ads, analytics and creative for brands, tied to profit rather than clicks.
+
+Industry: Agencies & studios
+District: East Central
+Address: 1722 E Sprague Ave Suite 130, Spokane, WA 99202
+Website: strategylabs.us
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/strategy-labs.html
+
+## Stuart Advertising
+
+A full-service advertising agency offering digital marketing, video production and web design for Spokane-area businesses.
+
+Industry: Agencies & studios
+District: Downtown
+Founded: 1998
+Website: stuartadvertising.com
+Phone: 509-448-5601
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/stuart-advertising.html
+
 ## Survey Noodle
 
 AI-assisted survey platform that writes survey questions, follows up with respondents and summarizes the results. Started by Sandpoint entrepreneur Mike Peck.
@@ -1975,6 +2333,19 @@ Phone: (509) 821-8100
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/sweetbox-delivery.html
 
+## Talk Fast Social
+
+Social media and creative marketing agency offering content, digital advertising, branding, strategy, management and consulting.
+
+Industry: Agencies & studios
+District: Downtown
+Address: 304 W Pacific Ave Suite 210, Spokane, WA 99201
+Website: talkfastsocial.com
+Phone: (509) 596-0090
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/talk-fast-social.html
+
 ## Tamarack Aerospace Group
 
 Designs, certifies and installs Active Winglets and other aircraft modifications at Sandpoint Airport.
@@ -1992,7 +2363,7 @@ Page: https://spokanetechjobs.com/companies/tamarack-aerospace-group.html
 
 Creative agency doing branding, web design, social media management and digital marketing.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Address: 122 S Monroe St, Suite 203, Spokane, WA 99201
 Website: thewoodshopnw.com
@@ -2000,6 +2371,17 @@ Phone: (509) 413-2082
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/the-woodshop.html
+
+## Thinking Cap Communications & AMC
+
+A communications, branding and marketing company, also an association management company, serving businesses and nonprofits.
+
+Industry: Agencies & studios
+District: Downtown
+Website: tcapdesign.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/thinking-cap-communications-and-amc.html
 
 ## TierPoint
 
@@ -2025,6 +2407,19 @@ Website: timberlinehelicopters.com
 
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/timberline-helicopters.html
+
+## TorchLight
+
+Managed IT, managed security, penetration testing, compliance and fractional vCISO firm serving regulated organizations such as banks, credit unions, healthcare and government; formerly Intrinium, which rebranded its cybersecurity operations as TorchLight in 2021 under founder Nolan Garrett.
+
+Industry: Cybersecurity
+District: Liberty Lake
+Address: 23505 E Appleway Ave, Suite 200 #100, Liberty Lake, WA 99019
+Website: torchlight.io
+Phone: (509) 465-1234
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/torchlight.html
 
 ## Tractor Beverage Co.
 
@@ -2057,7 +2452,7 @@ Page: https://spokanetechjobs.com/companies/treasury4.html
 
 Worker-owned creative agency doing brand, design and creative strategy, a member of the Spokane Workers Cooperative.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Address: 628 1/2 N Monroe St, #303, Spokane, WA 99201
 Founded: 2015
@@ -2111,7 +2506,7 @@ Page: https://spokanetechjobs.com/companies/univision-computers.html
 
 Spokane architecture and interior design firm doing residential, commercial and hospitality projects.
 
-Industry: Design studio
+Industry: Agencies & studios
 District: University District
 Address: 402 E Sprague Ave, Spokane, WA 99202
 Website: upticstudios.com
@@ -2145,6 +2540,43 @@ Phone: (509) 334-5815
 Open roles: none listed
 Page: https://spokanetechjobs.com/companies/vmrd.html
 
+## Vexing Media
+
+A Spokane team offering website design, graphic design and branding, marketing, video and virtual event services.
+
+Industry: Agencies & studios
+District: Downtown
+Website: vexingmedia.com
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/vexing-media.html
+
+## Victory Media
+
+A full-service marketing agency offering video production, branding, web design, digital media and traditional advertising.
+
+Industry: Agencies & studios
+District: Liberty Lake
+Address: 2310 N Swing Ln Suite 102, Liberty Lake, WA 99019
+Team: 14 people
+Website: govictory.agency
+Phone: 509-255-8658
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/victory-media.html
+
+## WCG Creative
+
+A Spokane creative marketing agency specializing in video, photography, branding and digital marketing for small businesses.
+
+Industry: Agencies & studios
+District: Downtown
+Website: wcgcreative.com
+Phone: 509-434-6621
+
+Open roles: none listed
+Page: https://spokanetechjobs.com/companies/wcg-creative.html
+
 ## Wagstaff
 
 Builds direct-chill casting machinery, automation and technology for aluminium billet and ingot production.
@@ -2156,7 +2588,7 @@ Founded: 1946
 Website: wagstaff.com
 Phone: (509) 922-1404
 
-Open roles: Electrical Engineer, AT QA Support Technician, Electrical Engineering Manager, Electrical Engineer - R&D, Metallurgical Engineer 1 TS
+Open roles: Quality Assurance Engineer
 Page: https://spokanetechjobs.com/companies/wagstaff.html
 
 ## Wassoc
@@ -2182,14 +2614,14 @@ Address: 12410 E Mirabeau Pkwy, Ste 100, Spokane Valley, WA 99216
 Website: wipliance.com
 Phone: (509) 893-5588
 
-Open roles: Smart Home Outside Sales Representative
+Open roles: none listed
 Page: https://spokanetechjobs.com/companies/wipliance.html
 
 ## Wonderboy Creative
 
 Small owner-led web design, development and SEO shop, with wine and winery marketing among its focus areas.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Walla Walla
 Address: 213 S 2nd Ave, Walla Walla, WA 99362
 Website: wonderboycreative.com
@@ -2202,7 +2634,7 @@ Page: https://spokanetechjobs.com/companies/wonderboy-creative.html
 
 Branding and digital marketing agency doing web design, SEO, Google Ads and social media.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Yakima
 Website: yakimabranding.com
 Phone: (509) 901-9735
@@ -2214,7 +2646,7 @@ Page: https://spokanetechjobs.com/companies/yb-marketing-yakima-branding.html
 
 Branding and design studio doing identity systems, logos, copywriting and annual reports.
 
-Industry: Marketing & design
+Industry: Agencies & studios
 District: Downtown
 Address: 121 W Pacific Ave, Suite 100, Spokane, WA 99201
 Website: helveticka.com

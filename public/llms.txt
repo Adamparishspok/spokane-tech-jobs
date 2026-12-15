@@ -15,6 +15,8 @@ Employers: adding a company and posting jobs are both free, and listings run
 
 - [116 & West](https://spokanetechjobs.com/companies/116-and-west.html): Full-service creative and advertising agency with offices in Boise and Spokane
 - [14Four](https://spokanetechjobs.com/companies/14four.html): Digital studio building games, AR experiences, 3D animation, websites and campaign work for national brands
+- [20 Miles North](https://spokanetechjobs.com/companies/20-miles-north.html): Spokane web design, SEO and AI search optimization company building WordPress sites and offering hosting and maintenance
+- [2Dudes](https://spokanetechjobs.com/companies/2dudes.html): Spokane website design and development agency offering hosting, SEO, graphic design and branding for Inland Northwest businesses
 - [4 Degrees Real Estate](https://spokanetechjobs.com/companies/4-degrees-real-estate.html): Full-service real estate company (realty, property management and investment) started by brothers Jordan and Joel Tampien
 - [ALK Source Materials](https://spokanetechjobs.com/companies/alk-source-materials.html): ALK-Abello's source-materials laboratory, supplying pollens, mites, insect venoms and other allergen materials used in allergy immunotherapy and diagnostics
 - [ATC Manufacturing](https://spokanetechjobs.com/companies/atc-manufacturing.html): Thermoplastic composite parts for aerospace and defense
@@ -30,12 +32,20 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [AmpliFi Advertising](https://spokanetechjobs.com/companies/amplifi-advertising.html): Advertising agency doing brand and digital strategy, logo, graphic and website design, TV/video and media strategy
 - [Anatek Labs](https://spokanetechjobs.com/companies/anatek-labs.html): Accredited analytical lab testing drinking water and wastewater, including PFAS, with labs in Moscow and Spokane
 - [AquiPor Technologies](https://spokanetechjobs.com/companies/aquipor-technologies.html): Permeable concrete pavement that absorbs, filters and redirects stormwater, with a lower-CO2 formulation than conventional concrete
+- [ArtisansCo](https://spokanetechjobs.com/companies/artisansco.html): Creative agency offering video production, art and design, branding and identity, and marketing
 - [Atomic](https://spokanetechjobs.com/companies/atomic.html): Fintech whose APIs connect apps to people's payroll accounts, for direct deposit switching and income verification; one of its co-founders is based in Spokane
+- [Averson Creative](https://spokanetechjobs.com/companies/averson-creative.html): A female-led Spokane design studio doing branding, messaging and web design for mission-driven small businesses
 - [Avista](https://spokanetechjobs.com/companies/avista.html): Investor-owned energy utility; runs a substantial in-house engineering and grid-technology organisation
+- [BCi Creative](https://spokanetechjobs.com/companies/bci-creative.html): Creative marketing and advertising agency doing design, web sites, multimedia and screen printing, founded in January 1997
+- [Banner Marketing](https://spokanetechjobs.com/companies/banner-marketing.html): A full-service marketing firm serving retailers with website design, print, digital advertising and social media
+- [Barry Fresh Designs](https://spokanetechjobs.com/companies/barry-fresh-designs.html): Family-owned creative studio for branding, graphic design, websites, and custom promotional products, founded in 2014
 - [Bay Shore Systems](https://spokanetechjobs.com/companies/bay-shore-systems.html): U.S.-made foundation drilling rigs (LoDril excavator- and truck-mounted rigs) used for powerline tower and building foundations
 - [Berg Companies](https://spokanetechjobs.com/companies/berg-companies.html): Manufacturer of hard- and soft-wall shelter systems, fuel and water systems and power management, largely for military use
 - [BioTracking](https://spokanetechjobs.com/companies/biotracking.html): Developed and markets BioPRYN, an early blood-based pregnancy test for cattle and other ruminants, based on research at the University of Idaho
+- [Birchell Creative Group](https://spokanetechjobs.com/companies/birchell-creative-group.html): A marketing agency offering brand consulting, media and PR, visual design, websites, video and photography
 - [Blaze Barrier](https://spokanetechjobs.com/companies/blaze-barrier.html): Portable, flame-activated wildfire suppression modules (a fire line in a box) that deploy on contact with flames to stop a fire's advance
+- [Boom Creative](https://spokanetechjobs.com/companies/boom-creative.html): Creative firm specializing in reality marketing: commercials, films, ads, websites, media placements and brand identities
+- [Brand It Advertising](https://spokanetechjobs.com/companies/brand-it-advertising.html): A full-service advertising agency for digital marketing, video production, logo design, and website design and development
 - [Buck Knives](https://spokanetechjobs.com/companies/buck-knives.html): Knife maker since 1902, headquartered and manufacturing in Post Falls since 2005; every knife carries its Forever Warranty
 - [BuyWander](https://spokanetechjobs.com/companies/buywander.html): Online auction marketplace reselling truckloads of retail returns through daily no-reserve local auctions, using AI-assisted scanning and sorting
 - [CDL PowerSuite](https://spokanetechjobs.com/companies/cdl-powersuite.html): FMCSA-compliance software for CDL schools, motor carriers, fleets and government agencies
@@ -44,6 +54,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Carrot](https://spokanetechjobs.com/companies/carrot.html): Automated cashback offers that bring local businesses steady revenue, paid per sale rather than per click
 - [Cascadia Custom Molding](https://spokanetechjobs.com/companies/cascadia-custom-molding.html): Thermoplastic injection molding, mold construction and prototyping for aerospace, medical and electronics OEMs; part of VRC Engineered Solutions
 - [Cerium Networks](https://spokanetechjobs.com/companies/cerium-networks.html): Managed IT services provider offering networking, communications, cybersecurity, data center and AI solutions
+- [Chapter & Verse](https://spokanetechjobs.com/companies/chapter-and-verse.html): An advertising and design agency, with Spokane and Seattle offices, that helps brands uncover and share their story
 - [Chief Architect](https://spokanetechjobs.com/companies/chief-architect.html): 3D architectural home design software for builders, remodelers, kitchen and bath designers, and DIY home enthusiasts (Home Designer)
 - [Code Lexica](https://spokanetechjobs.com/companies/code-lexica.html): Tracks and cuts teams' AI coding-assistant spend, with a background sidecar for Claude Code, Codex and Cursor and a free usage dashboard
 - [Codespeed](https://spokanetechjobs.com/companies/codespeed.html): Digital agency building custom software, mobile apps, websites and web applications, with offices in Spokane and Coeur d'Alene
@@ -56,13 +67,17 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Cyan](https://spokanetechjobs.com/companies/cyan.html): Independent video game developer and publisher of the Myst series of adventure games
 - [CyberInsider](https://spokanetechjobs.com/companies/cyberinsider.html): Independent cybersecurity and digital privacy news site that publishes guides, tutorials and reviews
 - [Cōpow Foods](https://spokanetechjobs.com/companies/c-pow-foods.html): Organic prepared-meal company with cafés in Coeur d'Alene
+- [DH](https://spokanetechjobs.com/companies/dh.html): Social impact agency using communication and creative strategy for branding, advertising, digital and public relations
 - [DOMA Coffee Roasting Company](https://spokanetechjobs.com/companies/doma-coffee-roasting-company.html): Wholesale specialty coffee roaster with a training Coffee Lab at its Post Falls headquarters and the Doma Café on the Spokane River
 - [Daher Aircraft (Kodiak)](https://spokanetechjobs.com/companies/daher-aircraft-kodiak.html): Designs and builds the Kodiak, a 10-seat short takeoff and landing utility aircraft, in Sandpoint
+- [Designing Fresh](https://spokanetechjobs.com/companies/designing-fresh.html): Boutique branding and web design firm specializing in logos, websites and Shopify development, established in 2006
 - [Dice Throne](https://spokanetechjobs.com/companies/dice-throne.html): Designs and publishes Dice Throne, a strategic dice-and-card dueling tabletop game
 - [Diedrich Roasters](https://spokanetechjobs.com/companies/diedrich-roasters.html): Builds handcrafted coffee roasting machines, from boutique specialty roasters to large commercial systems, plus roasters for cacao, with consulting, training and support
 - [Dragon Jacket Insulation](https://spokanetechjobs.com/companies/dragon-jacket-insulation.html): Waterproof, reusable industrial pipe insulation, first developed for oilfield environments
 - [Drip7](https://spokanetechjobs.com/companies/drip7.html): Security awareness and compliance training platform that delivers daily microlearning lessons and phishing simulations
 - [Ednetics](https://spokanetechjobs.com/companies/ednetics.html): IT solutions provider for public-sector customers across the Western U.S., now part of MGT
+- [Electronic Transfer](https://spokanetechjobs.com/companies/electronic-transfer.html): Merchant services provider offering credit card processing, mobile and online payments, point of sale software and ACH to retailers, firearms dealers, nonprofits and membership businesses
+- [Ellis Media Marketing](https://spokanetechjobs.com/companies/ellis-media-marketing.html): Advertising and marketing agency covering digital, social media, traditional media, SEO, PPC and websites
 - [Empire Airlines](https://spokanetechjobs.com/companies/empire-airlines.html): Regional airline and heavy aircraft maintenance operation at Coeur d'Alene Airport, which has also developed agricultural drone operations
 - [Encoder Products Company](https://spokanetechjobs.com/companies/encoder-products-company.html): Designs and manufactures incremental and absolute rotary encoders for motion control, from its Sagle headquarters
 - [Enleaf](https://spokanetechjobs.com/companies/enleaf.html): Digital marketing agency doing SEO, PPC and web design
@@ -72,10 +87,13 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [F5](https://spokanetechjobs.com/companies/f5.html): Application delivery and security: load balancing, API security, fraud prevention and zero-trust access for multicloud applications
 - [FMI-EPS](https://spokanetechjobs.com/companies/fmi-eps.html): Expanded-polystyrene foam molding for insulation and packaging products
 - [Fatbeam](https://spokanetechjobs.com/companies/fatbeam.html): Fiber-optic internet provider offering dedicated internet, dark fiber and network services to businesses and institutions across the western U
+- [Firegang](https://spokanetechjobs.com/companies/firegang.html): Dental marketing agency whose Practice 360 Program bundles custom websites, SEO, PPC, Facebook ads, review management and call coaching for dental practices
 - [Flame Innovation](https://spokanetechjobs.com/companies/flame-innovation.html): Family-owned maker of wood stoves and the patented Revolve smokeless fire pit, whose airfoil design spins the flame for cleaner combustion
 - [Free Rein Marketing](https://spokanetechjobs.com/companies/free-rein-marketing.html): Boutique advertising, marketing and public relations agency serving the Tri-Cities
 - [FunnerSoft](https://spokanetechjobs.com/companies/funnersoft.html): Independent game studio founded by Lester Bloom; released the VR game PlanTechtor in 2019 and is developing a game built around paper-doll avatar customisation
+- [Geek Web Services](https://spokanetechjobs.com/companies/geek-web-services.html): Spokane web development firm offering web design, custom web and iOS applications, and hosting
 - [General Hypersonics](https://spokanetechjobs.com/companies/general-hypersonics.html): Develops reusable, rocketless launch systems based on a ram accelerator, for hypersonic flight testing and suborbital launch
+- [Genesis Marketing](https://spokanetechjobs.com/companies/genesis-marketing.html): A full-service marketing agency offering branding, graphic design, web development, paid and social media and media buying
 - [Genius Gourmet](https://spokanetechjobs.com/companies/genius-gourmet.html): Low-sugar, low-carb protein snacks and drinks
 - [Gestalt Diagnostics](https://spokanetechjobs.com/companies/gestalt-diagnostics.html): Digital pathology software, including the PathFlow platform and AI tools for reviewing pathology samples
 - [Gierd](https://spokanetechjobs.com/companies/gierd.html): Software that helps brands scale sales on online marketplaces such as Amazon, eBay and Walmart, with tools for pricing, demand forecasting, fraud protection and sales reconciliation
@@ -99,12 +117,14 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Incluud](https://spokanetechjobs.com/companies/incluud.html): AI decision-intelligence platform with products for regulatory compliance, contract management and NCAA athletic departments
 - [Infinetix](https://spokanetechjobs.com/companies/infinetix.html): Contract electrical engineering firm taking electronic products from concept to production
 - [Innovation Collective](https://spokanetechjobs.com/companies/innovation-collective.html): Builds innovation economies for cities
+- [Inphze](https://spokanetechjobs.com/companies/inphze.html): Spokane web design and development studio building websites, ecommerce stores and custom web apps for businesses
 - [IntelliTect](https://spokanetechjobs.com/companies/intellitect.html): Software architecture and development consultancy; custom development, data and AI, cloud and integration
 - [Intermax Networks](https://spokanetechjobs.com/companies/intermax-networks.html): Locally owned provider of fiber and fixed-wireless internet, hosted voice and managed IT services across the Inland Pacific Northwest
 - [Ithos Wellness](https://spokanetechjobs.com/companies/ithos-wellness.html): Digital health company building North, a behavioural-health navigation platform for veterans, first responders, healthcare workers and other high-stress groups
 - [Itron](https://spokanetechjobs.com/companies/itron.html): Utility and city resource measurement: electricity, gas and water metering, the networks behind them, and utility-grade SaaS
 - [Jubilant HollisterStier](https://spokanetechjobs.com/companies/jubilant-hollisterstier.html): Contract manufacturer of sterile injectable pharmaceuticals, providing fill-finish and lyophilization services
 - [Key Tronic](https://spokanetechjobs.com/companies/key-tronic.html): Electronic manufacturing services and computer peripherals
+- [Kinetek Media](https://spokanetechjobs.com/companies/kinetek-media.html): Boutique digital marketing agency providing branding, content, strategy and web design
 - [Kochava](https://spokanetechjobs.com/companies/kochava.html): Mobile attribution and marketing analytics platform for advertisers and publishers
 - [Krambu](https://spokanetechjobs.com/companies/krambu.html): AI infrastructure company providing GPU clusters, colocation, cloud compute and dedicated servers from its own AI data centers
 - [Kuma Stoves](https://spokanetechjobs.com/companies/kuma-stoves.html): American-made wood stoves, inserts and oil stoves, built from U.S.-sourced materials
@@ -118,11 +138,14 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [MINDS-i](https://spokanetechjobs.com/companies/minds-i.html): Durable, programmable robot, rover and drone kits with STEM curricula for schools
 - [MacKay Manufacturing](https://spokanetechjobs.com/companies/mackay-manufacturing.html): Family-owned precision CNC machining shop
 - [Maker + Made](https://spokanetechjobs.com/companies/maker-made.html): Creative agency for branding, websites, packaging design and organic social strategy
+- [Market Vision](https://spokanetechjobs.com/companies/market-vision.html): A full-service advertising agency offering media buying, TV and video production, social, paid search, print and web design
 - [Matchwood Brewing Company](https://spokanetechjobs.com/companies/matchwood-brewing-company.html): Sandpoint's neighborhood brewery and eatery, making handcrafted beer
 - [Medcurity](https://spokanetechjobs.com/companies/medcurity.html): HIPAA compliance software and services, including security risk analysis, penetration testing and staff training for healthcare organizations
 - [Mivation](https://spokanetechjobs.com/companies/mivation.html): Makes Racing Snail, software that automates producer commissions and tracks sales performance for insurance agencies
 - [Moat Metrics](https://spokanetechjobs.com/companies/moat-metrics.html): Competitive intelligence software, built on the Innovation Alpha AI platform bought from Aon, that analyzes companies' products, innovation and patent coverage
+- [Modam Health](https://spokanetechjobs.com/companies/modam-health.html): Partners with health systems to design, develop and operate consumer-focused ambulatory care networks
 - [Monarch Mountain Coffee](https://spokanetechjobs.com/companies/monarch-mountain-coffee.html): Sandpoint coffee company selling its own blends, such as Cafe' Magnific and Espresso Trifecta, online
+- [MotoTrax](https://spokanetechjobs.com/companies/mototrax.html): Maker of snow bike conversion kits that turn dirt bikes into snow bikes, with fit kits for KTM, Yamaha, Kawasaki, Honda, GASGAS, Husqvarna, Suzuki and Beta; moved from Moscow, Idaho to Spokane in 2017
 - [NRS](https://spokanetechjobs.com/companies/nrs.html): Designs paddling and river gear in-house in Moscow, including rafts, frames, life jackets and dry bags, sold through its catalog, website and Moscow flagship store
 - [Nerd Ninjas](https://spokanetechjobs.com/companies/nerd-ninjas.html): Independent game studio behind the VR game Rogue Piñatas: VRmageddon and the official developer of Dice Throne Digital
 - [North by Northwest](https://spokanetechjobs.com/companies/north-by-northwest.html): Full-service film and video production studio
@@ -149,6 +172,7 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [REtokens](https://spokanetechjobs.com/companies/retokens.html): Tokenizes real estate into digital securities and runs a marketplace for them through its FINRA-member broker-dealer, REtokens Capital
 - [Revival Tea Company](https://spokanetechjobs.com/companies/revival-tea-company.html): Spokane craft tea company that blends and sells specialty teas online and through its tasting rooms and cafes
 - [Rocky Mountain Construction](https://spokanetechjobs.com/companies/rocky-mountain-construction.html): Designs, builds and services roller coasters, including its patented I-Box steel track used to convert wooden coasters into steel hybrids
+- [S2Media](https://spokanetechjobs.com/companies/s2media.html): Maker of prepared microbiology culture media, buffers, diluents and reagents in an FDA-registered, cGMP facility, including Chameleon COLOREX chromogenic media made with CHROMagar powders
 - [SEVEN2](https://spokanetechjobs.com/companies/seven2.html): Digital creative agency producing online advertising, social content, video, voice skills and websites
 - [Safeguard Equipment](https://spokanetechjobs.com/companies/safeguard-equipment.html): Makes hard-hat-mounted hazard detectors that warn utility and field workers of electrocution risk, falls and impacts
 - [Sandpoint Computers](https://spokanetechjobs.com/companies/sandpoint-computers.html): Locally owned computer shop repairing Apple, Windows and Linux machines, with business network consulting, outsourced IT and network management
@@ -161,15 +185,22 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Sno Trac](https://spokanetechjobs.com/companies/sno-trac.html): Small-batch manufacturer that re-engineered the 1950s Swedish Snow Trac into a modern, American-made tracked snow vehicle, designed, fabricated and assembled in Bonners Ferry
 - [Space Screw](https://spokanetechjobs.com/companies/space-screw.html): Precision screw-machining shop founded to serve the aerospace industry; its threaded fittings end up on Boeing and Airbus aircraft
 - [Spiceology](https://spokanetechjobs.com/companies/spiceology.html): Direct-to-consumer spice company built on its own ecommerce stack
+- [Spokesman Digital](https://spokanetechjobs.com/companies/spokesman-digital.html): The Spokesman-Review's marketing arm, offering web development, SEO, social media, listings and local digital and print advertising
 - [Sport Scope](https://spokanetechjobs.com/companies/sport-scope.html): Pole-mounted end-zone cameras and replay systems for sporting events, plus livestreaming software
 - [Sprig Herbals](https://spokanetechjobs.com/companies/sprig-herbals.html): Produces whole-plant herbal extracts as flavor-forward formulas for food and drinks
 - [StanCraft Boats](https://spokanetechjobs.com/companies/stancraft-boats.html): Four-generation builder of handmade luxury wooden boats on a 9-acre Hayden campus
+- [Station Seven](https://spokanetechjobs.com/companies/station-seven.html): Spokane web design studio and Squarespace template shop offering template setup and custom website design services
+- [Strategy Labs](https://spokanetechjobs.com/companies/strategy-labs.html): Paid media agency that manages ads, analytics and creative for brands, tied to profit rather than clicks
+- [Stuart Advertising](https://spokanetechjobs.com/companies/stuart-advertising.html): A full-service advertising agency offering digital marketing, video production and web design for Spokane-area businesses
 - [Survey Noodle](https://spokanetechjobs.com/companies/survey-noodle.html): AI-assisted survey platform that writes survey questions, follows up with respondents and summarizes the results
 - [Sweetbox Delivery](https://spokanetechjobs.com/companies/sweetbox-delivery.html): Spokane bakery that delivers and ships stuffed bagels and sweets to homes and wholesale customers
+- [Talk Fast Social](https://spokanetechjobs.com/companies/talk-fast-social.html): Social media and creative marketing agency offering content, digital advertising, branding, strategy, management and consulting
 - [Tamarack Aerospace Group](https://spokanetechjobs.com/companies/tamarack-aerospace-group.html): Designs, certifies and installs Active Winglets and other aircraft modifications at Sandpoint Airport
 - [The Woodshop](https://spokanetechjobs.com/companies/the-woodshop.html): Creative agency doing branding, web design, social media management and digital marketing
+- [Thinking Cap Communications & AMC](https://spokanetechjobs.com/companies/thinking-cap-communications-and-amc.html): A communications, branding and marketing company, also an association management company, serving businesses and nonprofits
 - [TierPoint](https://spokanetechjobs.com/companies/tierpoint.html): Operates two colocation data centers in Liberty Lake offering colocation, private cloud, disaster recovery and managed services
 - [Timberline Helicopters](https://spokanetechjobs.com/companies/timberline-helicopters.html): Heavy-lift helicopter services, aerial firefighting and external-load work with a fleet of Black Hawk and K-MAX helicopters, plus a repair station
+- [TorchLight](https://spokanetechjobs.com/companies/torchlight.html): Managed IT, managed security, penetration testing, compliance and fractional vCISO firm serving regulated organizations such as banks, credit unions, healthcare and government; formerly Intrinium, which rebranded its cybersecurity operations as TorchLight in 2021 under founder Nolan Garrett
 - [Tractor Beverage Co.](https://spokanetechjobs.com/companies/tractor-beverage-co.html): Organic craft soft drinks, sustainably sourced, with an organic impact tracker that measures the environmental footprint of its ingredients
 - [Treasury4](https://spokanetechjobs.com/companies/treasury4.html): Treasury management software that unifies cash, payments, debt and banking data for corporate finance teams
 - [Treatment Creative](https://spokanetechjobs.com/companies/treatment-creative.html): Worker-owned creative agency doing brand, design and creative strategy, a member of the Spokane Workers Cooperative
@@ -179,6 +210,9 @@ Employers: adding a company and posting jobs are both free, and listings run
 - [Uptic Studios](https://spokanetechjobs.com/companies/uptic-studios.html): Spokane architecture and interior design firm doing residential, commercial and hospitality projects
 - [VATA7](https://spokanetechjobs.com/companies/vata7.html): Makes app-controlled smart LED visibility gear, including helmets and visors, for outdoor and road use
 - [VMRD](https://spokanetechjobs.com/companies/vmrd.html): Develops and manufactures veterinary diagnostic test kits and reagents, and provides biologics testing services
+- [Vexing Media](https://spokanetechjobs.com/companies/vexing-media.html): A Spokane team offering website design, graphic design and branding, marketing, video and virtual event services
+- [Victory Media](https://spokanetechjobs.com/companies/victory-media.html): A full-service marketing agency offering video production, branding, web design, digital media and traditional advertising
+- [WCG Creative](https://spokanetechjobs.com/companies/wcg-creative.html): A Spokane creative marketing agency specializing in video, photography, branding and digital marketing for small businesses
 - [Wagstaff](https://spokanetechjobs.com/companies/wagstaff.html): Builds direct-chill casting machinery, automation and technology for aluminium billet and ingot production
 - [Wassoc](https://spokanetechjobs.com/companies/wassoc.html): Subsea engineering firm making underwater imaging and lighting systems, sensors, geotechnical tools and seafloor drilling systems for ocean science and offshore work
 - [Wipliance](https://spokanetechjobs.com/companies/wipliance.html): Home automation, audio-video and lighting-control integrator with a Spokane Valley showroom
