@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-16. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-17. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -562,6 +562,50 @@
       "location": "Liberty Lake, Washington"
     },
     {
+      "id": "schweitzer-engineering-laboratories-mechanical-engineer-r-2026-21296",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Mechanical Engineer",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 89400,
+      "pay_high": 134100,
+      "hourly": false,
+      "summary": "As a Mechanical Engineer within Vertical Integration, you will help to specify materials and construction for magnetic components and design the infrastructure required to manufacture and test them. Based in Lewiston, ID.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-21296",
+      "posted_at": "2026-12-17T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-21296"
+      ],
+      "location": "Idaho - Lewiston"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-mechanical-engineer-2026-24552-1",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Mechanical Engineer",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 82000,
+      "pay_high": 122900,
+      "hourly": false,
+      "summary": "In this position, you will be working with internal and external customers to solve plastic injection molding problems. This includes both consulting on part design and designing tooling that meets the needs of the production teams. Based in Lewiston, ID.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-24552-1",
+      "posted_at": "2026-12-17T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-24552-1"
+      ],
+      "location": "Idaho - Lewiston"
+    },
+    {
       "id": "schweitzer-engineering-laboratories-lead-manufacturing-engineer-2026-23831-1",
       "company": "schweitzer-engineering-laboratories",
       "title": "Lead Manufacturing Engineer",
@@ -808,28 +852,6 @@
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Process-Engineer_2026-24221"
       ],
       "location": "Idaho - Moscow"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-mechanical-engineer-r-2026-21296",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Mechanical Engineer",
-      "discipline": "Engineering",
-      "level": "Mid",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 89400,
-      "pay_high": 134100,
-      "hourly": false,
-      "summary": "As a Mechanical Engineer within Magnetics Engineering, you will help to specify materials and construction for PCB mounted magnetic components and design the fixtures and tools required to manufacture and test them. Based in Lewiston, ID.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-21296",
-      "posted_at": "2026-12-09T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Engineer_2026-21296"
-      ],
-      "location": "Idaho - Lewiston"
     },
     {
       "id": "schweitzer-engineering-laboratories-power-engineer-r-2026-23013",
@@ -1461,28 +1483,6 @@
       "location": "Washington - Pullman; Washington - Lynnwood"
     },
     {
-      "id": "schweitzer-engineering-laboratories-engineering-intern-2026-24373-1",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Engineering Intern",
-      "discipline": "Engineering",
-      "level": "Junior",
-      "employment": "Internship",
-      "workplace": "On-site",
-      "pay_low": 24,
-      "pay_high": 33,
-      "hourly": true,
-      "summary": "Schweitzer Engineering Laboratories is looking for someone to join our Automation team as a Hardware Engineering Intern in our Pullman Washington location. As a Hardware Engineering Intern, you will assist a hardware team that is responsible for developing and maintaining the hardware platforms for Automation products. Based in Pullman, WA.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1",
-      "posted_at": "2026-11-09T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1"
-      ],
-      "location": "Washington - Pullman"
-    },
-    {
       "id": "schweitzer-engineering-laboratories-vhdl-rtl-digital-logic-engineer-2026-24676-1",
       "company": "schweitzer-engineering-laboratories",
       "title": "VHDL RTL Digital Logic Engineer",
@@ -1771,6 +1771,28 @@
       "location": "Washington - Spokane Valley"
     },
     {
+      "id": "schweitzer-engineering-laboratories-engineering-intern-n-2025-18137",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Intern",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Internship",
+      "workplace": "On-site",
+      "pay_low": 24,
+      "pay_high": 33,
+      "hourly": true,
+      "summary": "We are seeking a motivated and curious Engineering Intern to join our team for a hands-on learning experience with real-world engineering challenges. This internship will focus on firmware engineering supporting our Protection Systems Forensics team in Pullman, WA . Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137",
+      "posted_at": "2026-10-12T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
       "id": "schweitzer-engineering-laboratories-lead-process-engineer-r-2026-22586",
       "company": "schweitzer-engineering-laboratories",
       "title": "Lead Process Engineer",
@@ -1868,39 +1890,6 @@
       "closes_at": null,
       "sources": [
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Power-Engineer_2025-16945"
-      ],
-      "location": "Washington - Pullman"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-research-engineer-power-system-protection-s-2026-21862",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Research Engineer - Power System Protection",
-      "discipline": "Engineering",
-      "level": "Mid",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 89000,
-      "pay_high": 134100,
-      "hourly": false,
-      "summary": "Research and document new ideas and write new product specifications. Develop application notes, white papers, technical reports, and conference and journal papers on innovative applications or ideas. Based in Pullman, WA.",
-      "responsibilities": [
-        "Research and document new ideas and write new product specifications.",
-        "Develop application notes, white papers, technical reports, and conference and journal papers on innovative applications or ideas.",
-        "Conduct competitive product analysis.",
-        "Maintain a working knowledge of SEL products or solutions and a perspective of industry practices/trends.",
-        "Protect SEL Intellectual Property by writing patent and copyright applications."
-      ],
-      "requirements": [
-        "Electric power systems and practices and philosophies",
-        "Utility automation and control systems",
-        "Utility grade communication schemes",
-        "Digital signal processing practices"
-      ],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Research-Engineer---Power-Systems_2026-21862",
-      "posted_at": "2026-10-06T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Research-Engineer---Power-Systems_2026-21862"
       ],
       "location": "Washington - Pullman"
     },
@@ -2373,6 +2362,12 @@
   ],
   "excluded": [
     {
+      "company": "4-degrees-real-estate",
+      "title": "Maintenance Technician",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740415",
+      "reason": "not a role this board lists"
+    },
+    {
       "company": "advanced-input-systems",
       "title": "Manufacturing Engineer",
       "url": "https://advancedinput.bamboohr.com/careers/235",
@@ -2449,6 +2444,12 @@
       "title": "AI Systems Developer",
       "url": "https://advancedinput.bamboohr.com/careers/254",
       "reason": "no pay range on the posting"
+    },
+    {
+      "company": "advanced-input-systems",
+      "title": "Machine Operator - Screen Printing",
+      "url": "https://advancedinput.bamboohr.com/careers/255",
+      "reason": "not a role this board lists"
     },
     {
       "company": "atomic",
@@ -3136,6 +3137,36 @@
     },
     {
       "company": "f5",
+      "title": "Principal Product Manager, CX AI & Automation",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Canada-Homebase/Principal-Product-Manager--CX-AI---Automation_RP1038799",
+      "reason": "not in the region (Canada Homebase; Seattle; San Jose)"
+    },
+    {
+      "company": "f5",
+      "title": "Sr. Compliance Manager",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Sr-Compliance-Manager_RP1039787",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "f5",
+      "title": "Director, Global Ethics, Risk & Compliance",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Director--Global-Ethics--Risk---Compliance_RP1039755",
+      "reason": "not in the region (Seattle; Reston; San Jose)"
+    },
+    {
+      "company": "f5",
+      "title": "Sr Solutions Engineer",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Buenos-Aires/Sr-Solutions-Engineer_RP1039764",
+      "reason": "not in the region (Buenos Aires; Chile Homebase)"
+    },
+    {
+      "company": "f5",
+      "title": "Commodity Management Analyst II",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Commodity-Management-Analyst-II_RP1039636",
+      "reason": "not in the region (Seattle)"
+    },
+    {
+      "company": "f5",
       "title": "Payroll Analyst III",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Payroll-Analyst-III_RP1039723",
       "reason": "not in the region (Seattle)"
@@ -3388,12 +3419,6 @@
     },
     {
       "company": "f5",
-      "title": "Sr. Sales Licensing Partner",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Singapore-Office/Sr-Sales-Licensing-Partner_RP1039601",
-      "reason": "not in the region (Singapore Office)"
-    },
-    {
-      "company": "f5",
       "title": "Partner Technical Advisor - (AHEAD)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-IL/Partner-Technical-Advisor----AHEAD-_RP1039502",
       "reason": "not in the region (Field-IL)"
@@ -3439,12 +3464,6 @@
       "title": "DevOps Architect",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/DevOps-Architect_RP1039553",
       "reason": "not in the region (Hyderabad; Bangalore (Non-SEZ))"
-    },
-    {
-      "company": "f5",
-      "title": "Commodity Management Analyst II",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Commodity-Management-Analyst-II_RP1039636",
-      "reason": "not in the region (Seattle)"
     },
     {
       "company": "f5",
@@ -3583,12 +3602,6 @@
       "title": "Senior Software Engineer, Salesforce & AI",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Senior-Software-Engineer--Salesforce---AI_RP1039429",
       "reason": "not in the region (Hyderabad (SEZ))"
-    },
-    {
-      "company": "f5",
-      "title": "Channel Program Manager, North America",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Guadalajara/Channel-Program-Manager--North-America_RP1039426",
-      "reason": "not in the region (Guadalajara)"
     },
     {
       "company": "f5",
@@ -3889,18 +3902,6 @@
       "title": "Managed Security Services Engineer III",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Managed-Security-Services-Engineer-III_RP1039048",
       "reason": "not in the region (Hyderabad (SEZ))"
-    },
-    {
-      "company": "f5",
-      "title": "Software Engineer III",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Engineer-III_RP1039403",
-      "reason": "not in the region (Hyderabad (SEZ); Bangalore)"
-    },
-    {
-      "company": "f5",
-      "title": "Sr Software Engineer",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Sr-Software-Engineer_RP1039378",
-      "reason": "not in the region (Hyderabad (SEZ); Bangalore)"
     },
     {
       "company": "f5",
@@ -4270,12 +4271,6 @@
     },
     {
       "company": "f5",
-      "title": "Sr Manager - Software Engineering",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Sr-Manager---Software-Engineering_RP1039186",
-      "reason": "not in the region (Hyderabad (SEZ); Bangalore (Non-SEZ))"
-    },
-    {
-      "company": "f5",
       "title": "Senior Solutions Engineer",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/London/Senior-Solutions-Engineer_RP1038928-1",
       "reason": "not in the region (London)"
@@ -4303,12 +4298,6 @@
       "title": "Senior Solutions Engineer",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Czech-Republic-Homebase/Senior-Solutions-Engineer_RP1038830",
       "reason": "not in the region (Czech Republic Homebase; Austria Homebase)"
-    },
-    {
-      "company": "f5",
-      "title": "Principal Account Executive, BNK",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Singapore-Office/Principal-Account-Executive--BNK_RP1038725",
-      "reason": "not in the region (Singapore Office)"
     },
     {
       "company": "f5",
@@ -4732,6 +4721,12 @@
     },
     {
       "company": "itron",
+      "title": "Assistant(e) RH et Formation  - CDD 3 MOIS -F/H/NB",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/France-Macon/Assistant-e--RH-et-Formation--F-H-NB_JR103232",
+      "reason": "not in the region (France, Macon)"
+    },
+    {
+      "company": "itron",
       "title": "Sr. Manager, Financial Planning & Analysis",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Sr-Manager--Financial-Planning---Analysis_JR103229",
       "reason": "not a role this board lists"
@@ -4801,12 +4796,6 @@
       "title": "HR Business Partner (Night Shift)",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/HR-Business-Partner--Night-Shift-_JR103257",
       "reason": "not in the region (United States of America, South Carolina, West Union)"
-    },
-    {
-      "company": "itron",
-      "title": "Database Architect",
-      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/Hungary-Budapest/Architect-Database-Administrator_JR103218",
-      "reason": "not in the region (Hungary, Budapest)"
     },
     {
       "company": "itron",
@@ -5626,6 +5615,36 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
+      "title": "Process Improvement Specialist I",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Improvement-Specialist-I_2026-26223",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Property Maintenance Specialist I",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Property-Maintenance-Specialist-I_2026-26215",
+      "reason": "not in the region (North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Ensamblador",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colombia---Bogota/Ensamblador_2026-26185",
+      "reason": "not in the region (Colombia - Bogota)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer II - Commissioning",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Engineering-Manager-I_2026-24950",
+      "reason": "not in the region (India - Bengaluru)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Power Systems Software Product Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Power-Systems-Software-Product-Engineer_2026-26434",
+      "reason": "not in the region (North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
       "title": "ICT/Electronics Test Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Test-Engineer_2026-22751-1",
       "reason": "not in the region (Indiana - West Lafayette)"
@@ -5670,12 +5689,6 @@
       "company": "schweitzer-engineering-laboratories",
       "title": "R&D Associate Test Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/R-D-Associate-Test-Engineer_2026-22551-1",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Assembler",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Assembler_2026-25035",
       "reason": "not in the region (Mexico - San Luis Potosi)"
     },
     {
@@ -6418,12 +6431,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Engineering Manager I",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Engineering-Manager-I_2026-24950",
-      "reason": "not in the region (India - Bengaluru)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Engineer I - Design",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Project-Engineer-I---Design_2026-24960",
       "reason": "not in the region (India - Bengaluru)"
@@ -6466,12 +6473,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Electrical Engineering Intern",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Electrical-Engineering-Intern_2026-24188",
-      "reason": "not in the region (Colorado - Lakewood)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "PE - Protection for Data Center Eng team",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/PE---Protection-for-Data-Center-Eng-team_2026-21403",
       "reason": "not in the region (North Carolina - Charlotte; Georgia - Alpharetta; Ohio - Lewis Center; Pennsylvania - King of Prussia; Florida - Wesley Chapel)"
@@ -6493,12 +6494,6 @@
       "title": "Power Systems Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Illinois---Fairview-Heights/Application-Engineer---Protection_2026-24513",
       "reason": "not in the region (Illinois - Fairview Heights; Colorado - Lakewood)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Manufacturing Supervisor",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Manufacturing-Supervisor_2026-23062",
-      "reason": "not in the region (Indiana - West Lafayette)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6529,12 +6524,6 @@
       "title": "Power Systems Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Arizona---Phoenix/Power-Systems-Automation-Engineer_2026-24093",
       "reason": "not in the region (Arizona - Phoenix; Idaho - Boise; Pennsylvania - King of Prussia; Texas - Houston)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Buyer II",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Buyer-II_2026-23874",
-      "reason": "not a role this board lists"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6577,12 +6566,6 @@
       "title": "Trade Professional - HVAC",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Trade-Professional---HVAC_2026-24542",
       "reason": "not in the region (Indiana - West Lafayette)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Coordinator Intern",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Project-Coordinator-Intern_2026-24423",
-      "reason": "not in the region (Texas - Houston)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -7059,114 +7042,6 @@
       "reason": "no pay range on the posting"
     },
     {
-      "company": "tierpoint",
-      "title": "Operations Technician I",
-      "url": "https://careers-tierpoint.icims.com/jobs/3280/operations-technician-i/job",
-      "reason": "not in the region (Dallas, TX)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Operations Technician I",
-      "url": "https://careers-tierpoint.icims.com/jobs/3086/operations-technician-i/job",
-      "reason": "not in the region (Norristown, PA)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "MEP Technician I",
-      "url": "https://careers-tierpoint.icims.com/jobs/3085/mep-technician-i/job",
-      "reason": "not in the region (Breinigsville, PA)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "HDS Support Analyst",
-      "url": "https://careers-tierpoint.icims.com/jobs/3076/hds-support-analyst/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Customer Success Manager",
-      "url": "https://careers-tierpoint.icims.com/jobs/3115/customer-success-manager/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Security Engineer I",
-      "url": "https://careers-tierpoint.icims.com/jobs/3181/security-engineer-i/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Senior Client Executive",
-      "url": "https://careers-tierpoint.icims.com/jobs/3066/senior-client-executive/job",
-      "reason": "not in the region (FL; FL)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Private Cloud Engineer III",
-      "url": "https://careers-tierpoint.icims.com/jobs/3087/private-cloud-engineer-iii/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Senior Client Executive",
-      "url": "https://careers-tierpoint.icims.com/jobs/3084/senior-client-executive/job",
-      "reason": "not in the region (Nashville, TN)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Senior Client Executive",
-      "url": "https://careers-tierpoint.icims.com/jobs/3079/senior-client-executive/job",
-      "reason": "not in the region (New Jersey City, NJ; New York City, NY)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Senior Client Executive",
-      "url": "https://careers-tierpoint.icims.com/jobs/3059/senior-client-executive/job",
-      "reason": "not in the region (UT; Seattle, WA)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Senior Accountant",
-      "url": "https://careers-tierpoint.icims.com/jobs/3081/senior-accountant/job",
-      "reason": "not in the region (Saint Louis, MO)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Salesforce Platform Lead",
-      "url": "https://careers-tierpoint.icims.com/jobs/3082/salesforce-platform-lead/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Client Executive",
-      "url": "https://careers-tierpoint.icims.com/jobs/3077/client-executive/job",
-      "reason": "not in the region (Kansas City, MO)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Contract Administrator",
-      "url": "https://careers-tierpoint.icims.com/jobs/3078/contract-administrator/job",
-      "reason": "not in the region (Saint Louis, MO)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "MEP Technician II",
-      "url": "https://careers-tierpoint.icims.com/jobs/3057/mep-technician-ii/job",
-      "reason": "not in the region (Dallas, TX)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "Sr Revenue Assurance Analyst",
-      "url": "https://careers-tierpoint.icims.com/jobs/3039/sr-revenue-assurance-analyst/job",
-      "reason": "not in the region (no location)"
-    },
-    {
-      "company": "tierpoint",
-      "title": "MEP Technician II",
-      "url": "https://careers-tierpoint.icims.com/jobs/2962/mep-technician-ii/job",
-      "reason": "not in the region (Saint Louis, MO)"
-    },
-    {
       "company": "wagstaff",
       "title": "CNC Operator-Machinist 2 (2nd Shift 3pm - 11pm)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4335140",
@@ -7254,7 +7129,11 @@
   "failed": [
     {
       "company": "selkirk-sport",
-      "error": "Error: 404 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs/ac0abb85-20b2-48b6-925c-3b01a5d51769"
+      "error": "Error: 404 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs/d499db24-8abe-46ee-b805-3342da1620f1"
+    },
+    {
+      "company": "tierpoint",
+      "error": "Error: 504 https://careers-tierpoint.icims.com/sitemap.xml"
     }
   ],
   "leads": []
