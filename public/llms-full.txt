@@ -2,8 +2,8 @@
 
 Source: https://spokanetechjobs.com
 Licence: CC BY 4.0, attribution to Spokane Tech Jobs
-Generated: 2026-12-17
-Companies: 208. Open roles: 86.
+Generated: 2026-12-18
+Companies: 208. Open roles: 89.
 
 Every field here is sourced from public records. A field that could not be
 sourced is absent rather than estimated.
@@ -1401,7 +1401,7 @@ Founded: 1977
 Website: itron.com
 Phone: (509) 924-9900
 
-Open roles: Sales Specialist, Sr. Manager, Sales - Eastern Territory, Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Data Science, Distributed Intelligence, Intern - Artificial Intelligence
+Open roles: Sales Specialist, Sr. Manager, Sales - Eastern Territory, Intern - Product Marketing & Sales Enablement (Summer 2027), Intern - Artificial Intelligence, Intern - Data Science, Distributed Intelligence
 Page: https://spokanetechjobs.com/companies/itron.html
 
 ## Jubilant HollisterStier
@@ -2125,7 +2125,7 @@ Founded: 1982
 Website: selinc.com
 Phone: (509) 332-1890
 
-Open roles: Mechanical Engineer, Mechanical Engineer, Lead Manufacturing Engineer, Associate Process Engineer, Mechanical/Robotics Engineering Technician I, Process Engineering Intern, Hardware Engineering Technician - Calibration, Power Engineer, Hardware Engineer, Automation Engineer, Process Engineer, Lead Controls Engineer, Welding Engineer, Process Engineering Technician, Process Engineering Technician (Swing Shift), Technical Marketing Program Manager, Power Systems Studies Engineer, Hardware Engineer, Engineering Manager - VI Magnetics, Hardware Engineering Technician, Associate/ Software Engineer - Test Emphasis, Project Engineer - Protection, Process Engineering Technician (Weekend Shift), Power Electronics Engineer - Circuits, Power Engineer - Circuits, Power Engineer Intern, Process Engineering Technician I, Process Engineering Technician I (Swing Shift), Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineer - AI, Distribution Controls Product Engineer, Mechanical Designer, Hardware Engineering Manager, Engineering Support Specialist (Manufacturing Test Infrastructure) (Day Shift), UI/UX Designer Intern, Engineering Intern, VHDL RTL Digital Logic Engineer, Mechanical/Electrical Engineer - Quality, Research Intern - Business Development, Research & Development Project Manager III, Compliance Engineer - Product Ecology, Firmware Engineer - Cybersecurity, Hardware Engineer, Compliance Engineer (EMC), Project Manager II, Mechanical Engineering Technician, Software Engineer Intern, Engineering Intern, Lead Process Engineer, Power Engineer, Associate Project Engineer - Design, Hardware Engineering Intern, Product Engineer, Associate Integration and Automation Engineer, Lead Hardware Engineer, Research Engineer - Power System Protection, Principal Engineer - Cybersecurity, Principal Engineer – Network & Communications, Software Engineer - Full Stack/ C#, Software Engineer (Multiple Locations), Senior Protection Engineer, Application Engineer - Automation, Associate Hardware Engineer
+Open roles: Associate Project Engineer - Design, Process Engineering Technician I (Weekends), Associate Product Engineer, Mechanical Engineer, Mechanical Engineer, Lead Automation Engineer, Lead Manufacturing Engineer, Associate Process Engineer, Mechanical/Robotics Engineering Technician I, Process Engineering Intern, Hardware Engineering Technician - Calibration, Power Engineer, Hardware Engineer, Automation Engineer, Process Engineer, Lead Controls Engineer, Welding Engineer, Process Engineering Technician, Process Engineering Technician (Swing Shift), Power Systems Studies Engineer, Technical Marketing Program Manager, Hardware Engineer, Hardware Engineering Technician, Engineering Manager - VI Magnetics, Project Engineer - Protection, Associate/ Software Engineer - Test Emphasis, Process Engineering Technician (Weekend Shift), Power Engineer - Circuits, Power Electronics Engineer - Circuits, Process Engineering Technician I, Process Engineering Technician I (Swing Shift), Power Engineer Intern, Lead Software Engineer - Full Stack + Kubernetes, Firmware Engineer - AI, Distribution Controls Product Engineer, Mechanical Designer, Hardware Engineering Manager, Engineering Support Specialist (Manufacturing Test Infrastructure) (Day Shift), UI/UX Designer Intern, Engineering Intern, Mechanical/Electrical Engineer - Quality, VHDL RTL Digital Logic Engineer, Research Intern - Business Development, Firmware Engineer - Cybersecurity, Research & Development Project Manager III, Project Manager II, Compliance Engineer (EMC), Hardware Engineer, Compliance Engineer - Product Ecology, Mechanical Engineering Technician, Software Engineer Intern, Engineering Intern, Lead Process Engineer, Power Engineer, Hardware Engineering Intern, Product Engineer, Research Engineer - Power System Protection, Associate Integration and Automation Engineer, Lead Hardware Engineer, Principal Engineer – Network & Communications, Principal Engineer - Cybersecurity, Software Engineer - Full Stack/ C#, Software Engineer (Multiple Locations), Senior Protection Engineer, Application Engineer - Automation, Associate Hardware Engineer
 Page: https://spokanetechjobs.com/companies/schweitzer-engineering-laboratories.html
 
 ## Scout Discoveries
