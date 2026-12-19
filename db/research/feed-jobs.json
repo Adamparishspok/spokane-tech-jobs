@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-18. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-19. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -484,6 +484,74 @@
       "location": "Liberty Lake, Washington"
     },
     {
+      "id": "schweitzer-engineering-laboratories-associate-data-analyst-2026-26093-1",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Associate Data Analyst",
+      "discipline": "Data",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 33,
+      "pay_high": 50,
+      "hourly": true,
+      "summary": "Pullman, WA – This position is located in Pullman, WA. Embrace the charm of small-town living with spacious surroundings, no traffic hassles, and easy access to outdoor adventures in nearby mountains, rivers, and forests. Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Data-Analyst_2026-26093-1",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Data-Analyst_2026-26093-1"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-associate-process-engineer-r-2026-24222",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Associate Process Engineer",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 82000,
+      "pay_high": 122900,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) seeks a curious, scientific-minded, and detail-oriented professional to join our Process Engineering Team in our brand-new printed circuit board factory, supporting swing shift production. Based in Moscow, ID.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Associate-Process-Engineer_2026-24222",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Associate-Process-Engineer_2026-24222"
+      ],
+      "location": "Idaho - Moscow"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-process-engineer-2026-23103-1",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Process Engineer",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 89400,
+      "pay_high": 134100,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing Operations team as a Process Engineer in one of three locations: Nampa, ID ; Lewiston, ID; or Pullman, WA. Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [
+        "Thorough understanding of the materials used in the industry."
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Engineer_2026-23103-1",
+      "posted_at": "2026-12-18T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Engineer_2026-23103-1"
+      ],
+      "location": "Washington - Pullman; Idaho - Lewiston; Idaho - Nampa"
+    },
+    {
       "id": "schweitzer-engineering-laboratories-process-engineering-technician-i-weekends-s-2026-26251",
       "company": "schweitzer-engineering-laboratories",
       "title": "Process Engineering Technician I (Weekends)",
@@ -662,28 +730,6 @@
       "location": "Idaho - Lewiston"
     },
     {
-      "id": "schweitzer-engineering-laboratories-associate-process-engineer-r-2026-24222",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Associate Process Engineer",
-      "discipline": "Engineering",
-      "level": "Junior",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 82000,
-      "pay_high": 122900,
-      "hourly": false,
-      "summary": "Schweitzer Engineering Laboratories (SEL) seeks a curious, scientific-minded, and detail-oriented professional to join our Process Engineering Team in our brand-new printed circuit board factory, supporting swing shift production. Based in Moscow, ID.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Associate-Process-Engineer_2026-24222",
-      "posted_at": "2026-12-15T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Associate-Process-Engineer_2026-24222"
-      ],
-      "location": "Idaho - Moscow"
-    },
-    {
       "id": "schweitzer-engineering-laboratories-process-engineering-intern-n-2026-26145",
       "company": "schweitzer-engineering-laboratories",
       "title": "Process Engineering Intern",
@@ -860,28 +906,6 @@
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Automation-Engineer_2026-23256-1"
       ],
       "location": "Idaho - Lewiston"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-process-engineer-r-2026-24221",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Process Engineer",
-      "discipline": "Engineering",
-      "level": "Mid",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 89400,
-      "pay_high": 134100,
-      "hourly": false,
-      "summary": "We are seeking a curious and detail-oriented professional to join our Process Engineering Team in our printed circuit board factory, supporting production. If you are looking for an opportunity to learn hands-on, provide technical support, innovate, and maintain complex manufacturing processing spanning many… Based in Moscow, ID.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Process-Engineer_2026-24221",
-      "posted_at": "2026-12-09T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Process-Engineer_2026-24221"
-      ],
-      "location": "Idaho - Moscow"
     },
     {
       "id": "schweitzer-engineering-laboratories-power-engineer-r-2026-23013",
@@ -3021,6 +3045,12 @@
     },
     {
       "company": "empire-airlines",
+      "title": "Records Clerk II",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715690",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "empire-airlines",
       "title": "ATR Captain (MAF)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3074716",
       "reason": "not in the region (Midland, TX)"
@@ -3098,28 +3128,10 @@
       "reason": "not a role this board lists"
     },
     {
-      "company": "empire-airlines",
-      "title": "Records Clerk II - Part-time",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715690",
-      "reason": "not a role this board lists"
-    },
-    {
       "company": "encoder-products-company",
       "title": "Technical Regional Sales Representative - Industrial Automation & Motion Control (Central U.S.)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734718",
       "reason": "no pay range on the posting"
-    },
-    {
-      "company": "encoder-products-company",
-      "title": "Buyer",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4554656",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "encoder-products-company",
-      "title": "Purchasing Agent",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4555579",
-      "reason": "not a role this board lists"
     },
     {
       "company": "encoder-products-company",
@@ -3132,6 +3144,66 @@
       "title": "Sr Channel Account Manager(Shanghai)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Shanghai/Sr-Channel-Account-Manager-Shanghai-_RP1039474",
       "reason": "not in the region (Shanghai)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (WA/CO/NV/UT/OR)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Solutions-Engineer--Remote-_RP1038734",
+      "reason": "not in the region (Field-WA; Field-CA; Field-CA BAY; Field-CO; Field-OR; Field-WA SEA; Field-UT; Field-NV)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (CA/WA/OR)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Sr-Solutions-Engineer_RP1039147",
+      "reason": "not in the region (Field-CA; Field-WA; Field-WA SEA; Field-OR; Field-CA BAY)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (CA/WA/OR)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Sr-Solutions-Engineer_RP1039145-1",
+      "reason": "not in the region (Field-CA; Field-WA; Field-WA SEA; Field-OR; Field-CA BAY)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (NY/NJ/PA)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-NY/Senior-Solutions-Engineer_RP1039224",
+      "reason": "not in the region (Field-NY; Field-PA; Field-NJ; Field-MA)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (AZ)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-AZ/Sr-Solutions-Engineer_RP1039149",
+      "reason": "not in the region (Field-AZ)"
+    },
+    {
+      "company": "f5",
+      "title": "Senior Solutions Engineer (WI)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WI/Sr-Solutions-Engineer_RP1039152",
+      "reason": "not in the region (Field-WI)"
+    },
+    {
+      "company": "f5",
+      "title": "Solutions Engineer lll (IL)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-IL/Solutions-Engineer-lll_RP1039029-1",
+      "reason": "not in the region (Field-IL)"
+    },
+    {
+      "company": "f5",
+      "title": "Solutions Engineer lll (MN)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Solutions-Engineer-lll_RP1039031-1",
+      "reason": "not in the region (Field-MN; Field-IA; Field-KS; Field-ND; Field-MO; Field-SD; Field-NE)"
+    },
+    {
+      "company": "f5",
+      "title": "Solutions Engineer lll (CA)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Solutions-Engineer-lll_RP1039028",
+      "reason": "not in the region (Field-CA)"
+    },
+    {
+      "company": "f5",
+      "title": "Solutions Engineer lll (NY)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-NY-Metro/Solutions-Engineer-lll_RP1039030",
+      "reason": "not in the region (Field-NY Metro)"
     },
     {
       "company": "f5",
@@ -4137,66 +4209,6 @@
     },
     {
       "company": "f5",
-      "title": "Senior Solutions Engineer (WA/CO/NV/UT/OR)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Solutions-Engineer--Remote-_RP1038734",
-      "reason": "not in the region (Field-WA; Field-CA; Field-CA BAY; Field-CO; Field-OR; Field-WA SEA; Field-UT; Field-NV)"
-    },
-    {
-      "company": "f5",
-      "title": "Senior Solutions Engineer (CA/WA/OR)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Sr-Solutions-Engineer_RP1039147",
-      "reason": "not in the region (Field-CA; Field-WA; Field-WA SEA; Field-OR; Field-CA BAY)"
-    },
-    {
-      "company": "f5",
-      "title": "Senior Solutions Engineer (CA/WA/OR)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Sr-Solutions-Engineer_RP1039145-1",
-      "reason": "not in the region (Field-CA; Field-WA; Field-WA SEA; Field-OR; Field-CA BAY)"
-    },
-    {
-      "company": "f5",
-      "title": "Senior Solutions Engineer (AZ)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-AZ/Sr-Solutions-Engineer_RP1039149",
-      "reason": "not in the region (Field-AZ)"
-    },
-    {
-      "company": "f5",
-      "title": "Senior Solutions Engineer (WI)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WI/Sr-Solutions-Engineer_RP1039152",
-      "reason": "not in the region (Field-WI)"
-    },
-    {
-      "company": "f5",
-      "title": "Solutions Engineer lll (MN)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Solutions-Engineer-lll_RP1039031-1",
-      "reason": "not in the region (Field-MN; Field-IA; Field-KS; Field-ND; Field-MO; Field-SD; Field-NE)"
-    },
-    {
-      "company": "f5",
-      "title": "Solutions Engineer lll (CA)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Solutions-Engineer-lll_RP1039028",
-      "reason": "not in the region (Field-CA)"
-    },
-    {
-      "company": "f5",
-      "title": "Solutions Engineer lll (IL)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-IL/Solutions-Engineer-lll_RP1039029-1",
-      "reason": "not in the region (Field-IL)"
-    },
-    {
-      "company": "f5",
-      "title": "Solutions Engineer lll (NY)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/New-York/Solutions-Engineer-lll_RP1039030",
-      "reason": "not in the region (New York)"
-    },
-    {
-      "company": "f5",
-      "title": "Senior Solutions Engineer (NY/NJ/PA)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-NY/Senior-Solutions-Engineer_RP1039224",
-      "reason": "not in the region (Field-NY; Field-PA; Field-NJ; Field-MA)"
-    },
-    {
-      "company": "f5",
       "title": "Solutions Architect",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Singapore-Office/Solutions-Architect_RP1038913",
       "reason": "not in the region (Singapore Office)"
@@ -4719,6 +4731,12 @@
     },
     {
       "company": "itron",
+      "title": "Project Operations Admin",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Project-Operations-Admin_JR103213",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "itron",
       "title": "Assistant(e) RH et Formation  - CDD 3 MOIS -F/H/NB",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/France-Macon/Assistant-e--RH-et-Formation--F-H-NB_JR103232",
       "reason": "not in the region (France, Macon)"
@@ -4836,12 +4854,6 @@
       "title": "Intern – Marketing Communications & Sales Enablement (Summer 2027)",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Marketing-Communications---Sales-Enablement--Summer-2027-_JR102950-1",
       "reason": "no pay range on the posting"
-    },
-    {
-      "company": "itron",
-      "title": "Project Operations Admin",
-      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Project-Operations-Admin_JR103213",
-      "reason": "not a role this board lists"
     },
     {
       "company": "itron",
@@ -5163,6 +5175,12 @@
     },
     {
       "company": "lightcast",
+      "title": "Account Executive - 1083",
+      "url": "https://jobs.lever.co/economicmodeling/af58323d-0743-4348-986e-4c8b25022e61",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "lightcast",
       "title": "Account Executive - 1118",
       "url": "https://jobs.lever.co/economicmodeling/ea52914e-987f-41b1-8c6b-bf16f750bd65",
       "reason": "no pay range on the posting"
@@ -5214,12 +5232,6 @@
       "title": "Business Development Representative - 1085 (Remote)",
       "url": "https://jobs.lever.co/economicmodeling/9e895d49-07bb-4ed9-8c24-36de8ac32890",
       "reason": "not in the region (Remote (Work From Home) US; Remote (Work From Home) US)"
-    },
-    {
-      "company": "lightcast",
-      "title": "Commission Analyst - 1101",
-      "url": "https://jobs.lever.co/economicmodeling/85154626-4136-4412-9fb8-dcffb9c7a569",
-      "reason": "not a role this board lists"
     },
     {
       "company": "lightcast",
@@ -5427,12 +5439,6 @@
     },
     {
       "company": "pyrotek",
-      "title": "CNC Programmer",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000167937509-cnc-programmer",
-      "reason": "not in the region (Salisbury, NC, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Assembler ",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000167901599-assembler-",
       "reason": "not in the region (Aurora, OH, United States)"
@@ -5541,12 +5547,6 @@
     },
     {
       "company": "pyrotek",
-      "title": "General Plant Operator",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000163273999-general-plant-operator",
-      "reason": "not in the region (Tulsa, OK, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Machine Operator - 2nd Shift ",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000163238574-machine-operator-2nd-shift-",
       "reason": "not in the region (Aurora, OH, United States)"
@@ -5610,6 +5610,66 @@
       "title": "Opérateur.trice de production (NUIT)",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000135257889-operateur-trice-de-production-nuit-",
       "reason": "not in the region (Drummondville, QC, Canada)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Operador de Security / Security Operator",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Operador-de-Security---Security-Operator_2026-26410",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "SPS Project Engineer II - Protection",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/SPS-Project-Engineer---II-Studies_2026-22374",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Equipment Maintenance Technician II",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Equipment-Maintenance-Technician-II_2026-26273",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Equipment Maintenance Technician II",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Equipment-Maintenance-Technician-II_2026-26274",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Electrical Engineering Intern - Automation",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Georgia---Alpharetta/Electrical-Engineering-Intern---Automation_2026-22686",
+      "reason": "not in the region (Georgia - Alpharetta)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Intern",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1",
+      "reason": "not in the region (Colorado - Lakewood; Texas - Houston; Illinois - Fairview Heights)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Administrative Intern",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Illinois---Fairview-Heights/Administrative-Intern_2026-26438",
+      "reason": "not in the region (Illinois - Fairview Heights)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Buyer II",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Buyer-II_2026-26225",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Materials Supervisor",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Materials-Supervisor_2026-24635",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer - Commissioning",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Project-Engineer---Commissioning_2026-25759",
+      "reason": "not in the region (Idaho - Boise)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6189,12 +6249,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "SPS Project Engineer II - Protection",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/SPS-Project-Engineer---II-Studies_2026-22374",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Manager I - Services",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Australia---Melbourne/Project-Manager-I---Services_2026-25956-1",
       "reason": "not in the region (Australia - Melbourne)"
@@ -6251,12 +6305,6 @@
       "company": "schweitzer-engineering-laboratories",
       "title": "Equipment Maintenance Technician I (Weekends)",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Equipment-Maintenance-Technician-I--Weekends-_2026-23190",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Equipment Maintenance Technician I (Swing Shift)",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Equipment-Maintenance-Technician-I--Swing-Shift-_2026-23188",
       "reason": "not a role this board lists"
     },
     {
@@ -6801,12 +6849,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Technical Marketing Program Manager",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Pennsylvania---King-of-Prussia/Technical-Marketing-Program-Manager_2026-22662-1",
-      "reason": "not in the region (Pennsylvania - King of Prussia)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Associate Integration and Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Test-Engineer_2026-20403-1",
       "reason": "no pay range on the posting"
@@ -6966,12 +7008,6 @@
       "title": "Senior Construction Program Specialist (Class A Licensed Contractor)",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/California---Irvine/Senior-Specialist_2025-19227",
       "reason": "not in the region (California - Irvine; Arizona - Phoenix)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Failure Analysis Laboratory Manager (Laboratory Manager)",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Failure-Analysis-Laboratory-Manager--Laboratory-Manager-_2026-21781",
-      "reason": "not a role this board lists"
     },
     {
       "company": "schweitzer-engineering-laboratories",
