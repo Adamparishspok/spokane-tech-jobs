@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-19. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-20. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -3147,6 +3147,30 @@
     },
     {
       "company": "f5",
+      "title": "Flex Business Development I",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Flex-Business-Development-I_RP1039767-1",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "f5",
+      "title": "Flex Business Development I",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Flex-Business-Development-I_RP1039525",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "f5",
+      "title": "Flex Business Development Rep I",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Flex-Business-Development-Rep-I_RP1039763",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "f5",
+      "title": "Flex Business Development Rep I",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Flex-Business-Development-Rep-I_RP1039766",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "f5",
       "title": "Senior Solutions Engineer (WA/CO/NV/UT/OR)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Solutions-Engineer--Remote-_RP1038734",
       "reason": "not in the region (Field-WA; Field-CA; Field-CA BAY; Field-CO; Field-OR; Field-WA SEA; Field-UT; Field-NV)"
@@ -4914,12 +4938,6 @@
       "title": "Electrical Engineer (Waseca, MN- Onsite)",
       "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Minnesota-Waseca/Electrical-Engineer--Waseca--MN--Onsite-_JR103228-2",
       "reason": "not in the region (United States of America, Minnesota, Waseca)"
-    },
-    {
-      "company": "itron",
-      "title": "Senior Software Engineer",
-      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/Israel-Herzliya/Senior-Software-Engineer_JR103122-1",
-      "reason": "not in the region (Israel, Herzliya)"
     },
     {
       "company": "itron",
