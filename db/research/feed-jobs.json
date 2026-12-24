@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-23. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-24. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -2490,12 +2490,6 @@
     },
     {
       "company": "advanced-input-systems",
-      "title": "IT Systems Developer II",
-      "url": "https://advancedinput.bamboohr.com/careers/254",
-      "reason": "no pay range on the posting"
-    },
-    {
-      "company": "advanced-input-systems",
       "title": "Machine Operator - Screen Printing",
       "url": "https://advancedinput.bamboohr.com/careers/255",
       "reason": "not a role this board lists"
@@ -3084,6 +3078,12 @@
     },
     {
       "company": "empire-airlines",
+      "title": "Maintenance Controller (COE)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4335115",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "empire-airlines",
       "title": "Records Clerk II",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715690",
       "reason": "not a role this board lists"
@@ -3189,6 +3189,12 @@
       "title": "Sr Channel Account Manager(Shanghai)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Shanghai/Sr-Channel-Account-Manager-Shanghai-_RP1039474",
       "reason": "not in the region (Shanghai)"
+    },
+    {
+      "company": "f5",
+      "title": "Principal Territory Account Manager",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MA/Principal-Territory-Account-Manager_RP1039890",
+      "reason": "not in the region (Field-MA)"
     },
     {
       "company": "f5",
@@ -5520,6 +5526,36 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
+      "title": "Manufacturing Supervisor - Third Shift",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Manufacturing-Supervisor---Third-Shift_2026-26444",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Manager II",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Project-Manager-II_2026-25972",
+      "reason": "not in the region (North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Manufacturing Supervisor-Day Shift",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Associate-Manufacturing-Supervisor_2026-24795",
+      "reason": "not in the region (North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Designer I",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Designer-I_2026-26571",
+      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Electronics Technician I / II / III",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Electronics-Technician-I---II---III_2026-24671",
+      "reason": "not in the region (Indiana - West Lafayette)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
       "title": "Production Assember (Nampa, ID)",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Production-Assember--Nampa--ID-_2026-26576",
       "reason": "not in the region (Idaho - Nampa)"
@@ -5898,12 +5934,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Electronics Technician I / II / III",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Electronics-Technician-I---II---III_2026-24671",
-      "reason": "not in the region (Indiana - West Lafayette)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Engineer I - Studies",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Project-Engineer-I---Studies_2026-22948",
       "reason": "not in the region (India - Bengaluru)"
@@ -6033,12 +6063,6 @@
       "title": "Project Controller",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Florida---Wesley-Chapel/Project-Controller_2026-25613",
       "reason": "not in the region (Florida - Wesley Chapel)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Associate Manufacturing Supervisor-Day Shift",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Associate-Manufacturing-Supervisor_2026-24795",
-      "reason": "not in the region (North Carolina - Charlotte)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6333,12 +6357,6 @@
       "title": "Primary Test Technician",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Ohio---Lewis-Center/Primary-Test-Technician_2026-24168",
       "reason": "not in the region (Ohio - Lewis Center)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Electrical Engineering Intern",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/California---Irvine/Electrical-Engineering-Intern_2026-24990-1",
-      "reason": "not in the region (California - Irvine)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
