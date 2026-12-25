@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-24. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-25. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -4296,12 +4296,6 @@
     },
     {
       "company": "f5",
-      "title": "Software Development Engineer III - Salesforce",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/AI-Engineer_RP1038429",
-      "reason": "not in the region (Hyderabad (SEZ))"
-    },
-    {
-      "company": "f5",
       "title": "Sales Manager Enterprise, AI Security",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-NY-Metro/Sales-Manager-Enterprise--AI-Security_RP1039087",
       "reason": "not in the region (Field-NY Metro)"
@@ -4659,12 +4653,6 @@
       "title": "Sr Account Executive",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seoul/Sr-Account-Executive_RP1038634",
       "reason": "not in the region (Seoul)"
-    },
-    {
-      "company": "f5",
-      "title": "Sr Account Executive - Public (Tokyo)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Tokyo/Sr-Account-Executive---Public--Tokyo-_RP1038471-1",
-      "reason": "not in the region (Tokyo)"
     },
     {
       "company": "f5",
@@ -5526,6 +5514,12 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
+      "title": "Program Coordinator - Legal",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Program-Coordinator---Legal_2026-26449",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
       "title": "Manufacturing Supervisor - Third Shift",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Manufacturing-Supervisor---Third-Shift_2026-26444",
       "reason": "not a role this board lists"
@@ -5670,12 +5664,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Specialist I - Commissioning",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Engineer-I---Automation_2026-24952",
-      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Operador de Security / Security Operator",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Operador-de-Security---Security-Operator_2026-26410",
       "reason": "not in the region (Mexico - San Luis Potosi)"
@@ -5745,12 +5733,6 @@
       "title": "Construction Manager II",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Construction-Manager-II_2026-26270",
       "reason": "not a role this board lists"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Manager I",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Manager-I_2026-26357",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -7058,7 +7040,7 @@
   "failed": [
     {
       "company": "selkirk-sport",
-      "error": "Error: 403 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs?page=0&pageSize=100"
+      "error": "Error: 403 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs/f7b4b8e4-4520-4ff5-9e13-c9529108d0f4"
     },
     {
       "company": "tierpoint",
