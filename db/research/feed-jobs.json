@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-25. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-26. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -5574,12 +5574,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Assembler - Charlotte-Day Shift",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Assembler_2025-16200",
-      "reason": "not in the region (North Carolina - Charlotte)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Lead Sales Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/South-Africa---Centurion/Sales-Engineer_2026-22953",
       "reason": "not in the region (South Africa - Centurion)"
@@ -7040,7 +7034,7 @@
   "failed": [
     {
       "company": "selkirk-sport",
-      "error": "Error: 403 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs/f7b4b8e4-4520-4ff5-9e13-c9529108d0f4"
+      "error": "Error: 403 https://ats.rippling.com/api/v2/board/selkirk-sport/jobs?page=0&pageSize=100"
     },
     {
       "company": "tierpoint",
