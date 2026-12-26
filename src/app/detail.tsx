@@ -1696,7 +1696,10 @@ function ClaimProfile({
   };
 
   const settle = async (result: ClaimResult) => {
-    if (result === "claimed") return refresh();
+    if (result === "claimed") {
+      refresh();
+      return;
+    }
     if (result === "no-match") {
       setStep("request");
       return;

@@ -573,7 +573,7 @@ function Root() {
         if (person) return setSelection({ kind: "person", id });
         return setSelection({ kind: "company", id });
       }
-      setSelection({ kind: "company", id });
+      return setSelection({ kind: "company", id });
     },
     [tab, jobs, people],
   );
