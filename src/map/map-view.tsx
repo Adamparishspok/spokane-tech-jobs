@@ -514,7 +514,7 @@ export function MapView({
     /* `frame` is the dependency that matters while Mapbox owns the camera: it
        is what re-reads the live transform. `live` and `size` drive the
        fallback basemap's own projector. */
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react/memo-dependencies, react-hooks/exhaustive-deps
     [mapbox, live, size, frame],
   );
 
@@ -687,6 +687,8 @@ export function MapView({
   /* `flyTo` changes identity with `onCamera`; the listeners above live on a
      ref so they register once. */
   const flyToRef = useRef(flyTo);
+  // Latest-callback ref, written during render on purpose.
+  // oxlint-disable-next-line react/immutability
   flyToRef.current = flyTo;
 
   const nudgeZoom = (delta: number) => {
