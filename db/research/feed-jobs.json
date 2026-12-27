@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-26. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-27. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -2905,6 +2905,12 @@
     {
       "company": "buywander",
       "title": "Product Handler - Stower",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4224911",
+      "reason": "not in the region (West Valley City, UT)"
+    },
+    {
+      "company": "buywander",
+      "title": "Product Handler - Stower",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4224900",
       "reason": "not in the region (Portland, OR)"
     },
@@ -3189,6 +3195,24 @@
       "title": "Sr Channel Account Manager(Shanghai)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Shanghai/Sr-Channel-Account-Manager-Shanghai-_RP1039474",
       "reason": "not in the region (Shanghai)"
+    },
+    {
+      "company": "f5",
+      "title": "Software Development Engineer - III",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer---III_RP1039643",
+      "reason": "not in the region (Hyderabad (SEZ))"
+    },
+    {
+      "company": "f5",
+      "title": "Security Support Engineer Apprentice",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Security-Support-Engineer-Apprentice_RP1039732",
+      "reason": "not in the region (Hyderabad)"
+    },
+    {
+      "company": "f5",
+      "title": "Security Support Engineer Apprentice",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore-Non-SEZ/Security-Support-Engineer-Apprentice_RP1039840",
+      "reason": "not in the region (Bangalore (Non-SEZ))"
     },
     {
       "company": "f5",
@@ -3639,12 +3663,6 @@
       "title": "Software Development Engineer II in Test",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer-II-in-Test_RP1039577",
       "reason": "not in the region (Hyderabad (SEZ))"
-    },
-    {
-      "company": "f5",
-      "title": "Software Development Engineer - III",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad/Software-Development-Engineer---III_RP1039643",
-      "reason": "not in the region (Hyderabad)"
     },
     {
       "company": "f5",
@@ -5511,6 +5529,12 @@
       "title": "Opérateur.trice de production (NUIT)",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000135257889-operateur-trice-de-production-nuit-",
       "reason": "not in the region (Drummondville, QC, Canada)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Support Specialist",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Engineering-Support-Specialist_2026-26113",
+      "reason": "not in the region (North Carolina - Charlotte)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
