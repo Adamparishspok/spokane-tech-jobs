@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-28. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-29. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -184,6 +184,46 @@
         "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Sr-Manager--Sales---Eastern-Territory_JR103215"
       ],
       "location": "United States of America, North Carolina, Raleigh; United States of America, Georgia; United States of America, New York; United States of America, Massachusetts; United States of America, South Carolina; United States of America, Florida; United States of America, Pennsylvania"
+    },
+    {
+      "id": "nuvodia-operations-engineer-nuvo-nuvo-req4377",
+      "company": "nuvodia",
+      "title": "Operations Engineer (NUVO)",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "Hybrid",
+      "pay_low": 24,
+      "pay_high": 38,
+      "hourly": true,
+      "summary": "This position must have excellent organizational skills, a sense of urgency, the ability to make good decisions, and the skills needed to effectively prioritize tasks. Essential Duties / Responsibilities: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.",
+      "responsibilities": [
+        "Works directly with customers, internal team members, and vendors via phone, video conference, onsite, and remote.",
+        "Maintains professional, positive attitude that communicates our brand to clients.",
+        "Responds promptly to customer needs and escalates issues in a timely manner.",
+        "Follows all standard operating procedures and security standards.",
+        "Continues to expand knowledge and experience gaining expertise in various technologies.",
+        "Perform real time threat and vulnerability investigation and analysis on all incoming security notifications.",
+        "Perform real time analysis and resolution of operational notifications related to pro-active monitoring of both systems and network infrastructure.",
+        "Work to correlate and validate alerts to ensure they represent relevant security incidents across the enterprise."
+      ],
+      "requirements": [
+        "Education: Bachelor’s Degree in related field or Four years of equivalent IT experience",
+        "Experience: Two years of related engineering experience including— Responsibilities regarding the routine patching of Server Operating Systems.",
+        "Responsibilities regarding the routine patching of hardware infrastructure including network firewalls, switches and wireless access points.",
+        "Responsibilities regarding the routine version upgrades of business applications.",
+        "Management of enterprise data backup solutions and failure resolution.",
+        "Responsibilities regarding management and resolution of security related alerts and notifications.",
+        "Experience as either a network or systems engineer.",
+        "Work experience in either Fortinet and Cisco Networking technologies (preferred)"
+      ],
+      "apply_url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Sullivan-Valley-Commons/Operations-Engineer--NUVO-_REQ4377",
+      "posted_at": "2026-12-29T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Sullivan-Valley-Commons/Operations-Engineer--NUVO-_REQ4377"
+      ],
+      "location": "Sullivan Valley Commons"
     },
     {
       "id": "nuvodia-help-desk-specialist-iii--iii-req4338",
@@ -451,6 +491,55 @@
         "https://job-boards.greenhouse.io/openeye/jobs/8116408002"
       ],
       "location": "Liberty Lake, Washington"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-engineering-intern-n-2026-25979",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Intern",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Internship",
+      "workplace": "On-site",
+      "pay_low": 24,
+      "pay_high": 33,
+      "hourly": true,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Protection Systems team as an Engineering Intern in Pullman, Wa. The ideal candidate for this position will be able to work part-time during the school year and full-time during the summer. Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-25979",
+      "posted_at": "2026-12-29T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-25979"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-automation-engineer-r-2026-25693",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Automation Engineer",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 89400,
+      "pay_high": 134100,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for a people-oriented Automation Engineer to join our Product Support and Development - Mechanical team in our Manufacturing Division in Moscow, Idaho. Based in Moscow, ID.",
+      "responsibilities": [],
+      "requirements": [
+        "Led small teams and know how to keep things moving",
+        "Worked with robotics, especially Universal Robots Cobots, and vision systems",
+        "Experience supporting design, automation, or general engineering in a manufacturing setting",
+        "Written or run Design of Experiments before"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Automation-Engineer_2026-25693",
+      "posted_at": "2026-12-28T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Automation-Engineer_2026-25693"
+      ],
+      "location": "Idaho - Moscow"
     },
     {
       "id": "schweitzer-engineering-laboratories-engineering-project-manager-iii-i-2026-26565",
@@ -1887,28 +1976,6 @@
       "location": "Washington - Spokane Valley"
     },
     {
-      "id": "schweitzer-engineering-laboratories-engineering-intern-n-2025-18137",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Engineering Intern",
-      "discipline": "Engineering",
-      "level": "Junior",
-      "employment": "Internship",
-      "workplace": "On-site",
-      "pay_low": 24,
-      "pay_high": 33,
-      "hourly": true,
-      "summary": "We are seeking a motivated and curious Engineering Intern to join our team for a hands-on learning experience with real-world engineering challenges. This internship will focus on firmware engineering supporting our Protection Systems Forensics team in Pullman, WA . Based in Pullman, WA.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137",
-      "posted_at": "2026-10-12T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2025-18137"
-      ],
-      "location": "Washington - Pullman"
-    },
-    {
       "id": "schweitzer-engineering-laboratories-lead-process-engineer-r-2026-22586",
       "company": "schweitzer-engineering-laboratories",
       "title": "Lead Process Engineer",
@@ -2537,6 +2604,36 @@
       "title": "Factory Store - Retail Clerk",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730098",
       "reason": "not a role this board lists"
+    },
+    {
+      "company": "buywander",
+      "title": "Material Handler",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268936",
+      "reason": "not in the region (Denver, CO)"
+    },
+    {
+      "company": "buywander",
+      "title": "Customer Service Runner",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691179",
+      "reason": "not in the region (Denver, CO)"
+    },
+    {
+      "company": "buywander",
+      "title": "Product Handler - Picker",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268968",
+      "reason": "not in the region (Denver, CO)"
+    },
+    {
+      "company": "buywander",
+      "title": "Product Grading Associate",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268955",
+      "reason": "not in the region (Denver, CO)"
+    },
+    {
+      "company": "buywander",
+      "title": "Product Handler - Stower",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4268958",
+      "reason": "not in the region (Denver, CO)"
     },
     {
       "company": "buywander",
@@ -3170,6 +3267,12 @@
     },
     {
       "company": "f5",
+      "title": "Key Sales Account Manager - MN",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Key-Sales-Account-Manager_RP1038886",
+      "reason": "not in the region (Field-MN)"
+    },
+    {
+      "company": "f5",
       "title": "Key Account Manager",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Key-Account-Manager_RP1039803",
       "reason": "not in the region (Field-WA)"
@@ -3470,12 +3573,6 @@
     },
     {
       "company": "f5",
-      "title": "Component Engineer III",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Component-Engineer-III_RP1039717",
-      "reason": "no pay range on the posting"
-    },
-    {
-      "company": "f5",
       "title": "Digital Territory Account Manager",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Digital-Territory-Account-Manager_RP1039663",
       "reason": "no pay range on the posting"
@@ -3689,12 +3786,6 @@
       "title": "Principal Account Executive",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Addlestone/Principal-Account-Executive_RP1039113",
       "reason": "not in the region (Addlestone)"
-    },
-    {
-      "company": "f5",
-      "title": "Key Sales Account Manager - MN",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Key-Sales-Account-Manager_RP1038886",
-      "reason": "not in the region (Field-MN)"
     },
     {
       "company": "f5",
@@ -4598,12 +4689,6 @@
     },
     {
       "company": "f5",
-      "title": "Enterprise Sales Executive - AI Security (Tokyo)",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Tokyo/Enterprise-Sales-Executive---AI-Security--Tokyo-_RP1037361",
-      "reason": "not in the region (Tokyo)"
-    },
-    {
-      "company": "f5",
       "title": "Enterprise Architect",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Enterprise-Architect_RP1037634",
       "reason": "not in the region (Seattle; San Jose)"
@@ -4666,6 +4751,12 @@
       "company": "intermax-networks",
       "title": "Technology Sales Professional – Direct Sales (Outside Sales)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4178434",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "itron",
+      "title": "Client Executive",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Client-Executive_JR103312",
       "reason": "no pay range on the posting"
     },
     {
@@ -5095,12 +5186,6 @@
       "reason": "no pay range on the posting"
     },
     {
-      "company": "nrs",
-      "title": "General Application",
-      "url": "https://nrs.bamboohr.com/careers/2",
-      "reason": "not a role this board lists"
-    },
-    {
       "company": "nuvodia",
       "title": "Vice President, Clinical Technology and Integration",
       "url": "https://inlandimaging.wd5.myworkdayjobs.com/Nuvodia_Careers/job/Sullivan-Valley-Commons/Vice-President--Clinical-Technology-and-Integration_REQ4192",
@@ -5258,15 +5343,87 @@
     },
     {
       "company": "pyrotek",
-      "title": "Warehouse Associate",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169176039-warehouse-associate",
-      "reason": "not in the region (Evansville, IN, United States)"
+      "title": "Machine Operator - 1st Shift",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169273149-machine-operator-1st-shift",
+      "reason": "not in the region (Aurora, OH, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "CNC Programmer",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169259768-cnc-programmer",
+      "reason": "not in the region (Salisbury, NC, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Sales Engineer - Acoustics Division ",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169259209-sales-engineer-acoustics-division-",
+      "reason": "no pay range on the posting"
+    },
+    {
+      "company": "pyrotek",
+      "title": "CNC Operator - 2nd Shift",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169258289-cnc-operator-2nd-shift",
+      "reason": "not in the region (Carlisle, PA, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Manufacturing Engineering Technician / CNC & Automation",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169258019-manufacturing-engineering-technician-cnc-automation",
+      "reason": "not in the region (Aurora, OH, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Machine Operator - 2nd Shift ",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169257160-machine-operator-2nd-shift-",
+      "reason": "not in the region (Aurora, OH, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "CNC Machinist - 2nd Shift",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169257229-cnc-machinist-2nd-shift",
+      "reason": "not in the region (Aurora, OH, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "CNC Machinist - 1st Shift",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169257119-cnc-machinist-1st-shift",
+      "reason": "not in the region (Aurora, OH, United States)"
     },
     {
       "company": "pyrotek",
       "title": "CNC Machinist",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000168255190-cnc-machinist",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169254390-cnc-machinist",
       "reason": "not in the region (Tulsa, OK, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Secondary Assembly Specialist",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169256082-secondary-assembly-specialist",
+      "reason": "not in the region (Cortland, NY, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Primary Assembly Specialist",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169255729-primary-assembly-specialist",
+      "reason": "not in the region (Cortland, NY, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Prep Fabrication Specialist",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169254749-prep-fabrication-specialist",
+      "reason": "not in the region (Cortland, NY, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Large Shapes Specialist (Casting)",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169254024-large-shapes-specialist-casting-",
+      "reason": "not in the region (Cortland, NY, United States)"
+    },
+    {
+      "company": "pyrotek",
+      "title": "Warehouse Associate",
+      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169176039-warehouse-associate",
+      "reason": "not in the region (Evansville, IN, United States)"
     },
     {
       "company": "pyrotek",
@@ -5282,45 +5439,9 @@
     },
     {
       "company": "pyrotek",
-      "title": "Primary Assembly Specialist",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000167514869-primary-assembly-specialist",
-      "reason": "not in the region (Cortland, NY, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "CNC Machinist - 2nd Shift",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000167028262-cnc-machinist-2nd-shift",
-      "reason": "not in the region (Aurora, OH, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "CNC Machinist - 1st Shift",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000167029099-cnc-machinist-1st-shift",
-      "reason": "not in the region (Aurora, OH, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Large Shapes Specialist (Casting)",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166965089-large-shapes-specialist-casting-",
-      "reason": "not in the region (Cortland, NY, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Secondary Assembly Specialist",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166721919-secondary-assembly-specialist",
-      "reason": "not in the region (Cortland, NY, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Production Associate II - 3rd Shift",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166721369-production-associate-ii-3rd-shift",
       "reason": "not in the region (Salisbury, NC, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Prep Fabrication Specialist",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166720709-prep-fabrication-specialist",
-      "reason": "not in the region (Cortland, NY, United States)"
     },
     {
       "company": "pyrotek",
@@ -5354,12 +5475,6 @@
     },
     {
       "company": "pyrotek",
-      "title": "Manufacturing Engineering Technician / CNC & Automation",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000165056075-manufacturing-engineering-technician-cnc-automation",
-      "reason": "not in the region (Aurora, OH, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Industrial Electrician",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000164865149-industrial-electrician",
       "reason": "not in the region (Sanborn, NY, United States)"
@@ -5369,18 +5484,6 @@
       "title": "Machine Operator - 2nd/3rd Shift",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000164838550-machine-operator-2nd-3rd-shift",
       "reason": "not in the region (Sanborn, NY, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Machine Operator - 2nd Shift ",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000163238574-machine-operator-2nd-shift-",
-      "reason": "not in the region (Aurora, OH, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Sales Engineer - Acoustics Division ",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000162388479-sales-engineer-acoustics-division-",
-      "reason": "no pay range on the posting"
     },
     {
       "company": "pyrotek",
@@ -5420,27 +5523,63 @@
     },
     {
       "company": "pyrotek",
-      "title": "CNC Operator - 2nd Shift",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000149875859-cnc-operator-2nd-shift",
-      "reason": "not in the region (Carlisle, PA, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Opérateur.trice de production (NUIT)",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000135257889-operateur-trice-de-production-nuit-",
       "reason": "not in the region (Drummondville, QC, Canada)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Project Engineer I (Project Manager)",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-I--Project-Manager-_2026-21858",
+      "title": "Specialist I - Protection",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Specialist-I---Protection_2026-26134",
+      "reason": "not in the region (Colorado - Lakewood)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Integration & Automation Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Pennsylvania---King-of-Prussia/Integration---Automation-Engineer_2026-22621",
+      "reason": "not in the region (Pennsylvania - King of Prussia)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Administrator",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Administrator_2026-24886",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Property Information Specialist",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Information-Specilaist_2026-26310",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Sales Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Sales-Engineer_2026-24215-1",
+      "reason": "not in the region (Texas - Houston; Georgia - Alpharetta; Pennsylvania - King of Prussia; North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Associate  Project Controller",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Controller-III_2026-24954-1",
+      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Finance Intern",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+      "reason": "not in the region (India - Bengaluru)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer II - Automation",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Automation_2026-26426",
       "reason": "not in the region (Mexico - San Luis Potosi)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Property Information Specilaist",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Property-Information-Specilaist_2026-26310",
-      "reason": "not a role this board lists"
+      "title": "Project Engineer I- Automation",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-I--Automation_2026-26464",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5459,12 +5598,6 @@
       "title": "Project Engineer II - Commissioning",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Engineer-I---Protection_2026-21419-1",
       "reason": "not in the region (UAE - Dubai Silicon Oasis)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Engineering Support Specialist",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Engineering-Support-Specialist_2026-26113",
-      "reason": "not in the region (North Carolina - Charlotte)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5567,12 +5700,6 @@
       "title": "Equipment Maintenance Technician (2nd Shift)",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Equipment-Maintenance-Technician--2nd-Shift-_2026-24012-1",
       "reason": "not in the region (Idaho - Nampa)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Sales Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Saudi-Arabia---Khobar/Sales-Engineer_2026-22952",
-      "reason": "not in the region (Saudi Arabia - Khobar)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5717,12 +5844,6 @@
       "title": "Software Engineer - C++/C#/Linux/Security",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineer---C---C--Linux-Security_2026-23998",
       "reason": "not in the region (Idaho - Boise)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Integration & Automation Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Pennsylvania---King-of-Prussia/Integration---Automation-Engineer_2026-22621",
-      "reason": "not in the region (Pennsylvania - King of Prussia)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5966,12 +6087,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Power System Protection Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Illinois---Hawthorn-Woods/Power-System-Protection-Engineer_2026-22671",
-      "reason": "not in the region (Illinois - Hawthorn Woods; Michigan - Plymouth)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Controller",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Florida---Wesley-Chapel/Project-Controller_2026-25613",
       "reason": "not in the region (Florida - Wesley Chapel)"
@@ -6035,12 +6150,6 @@
       "title": "Designer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Arizona---Phoenix/Designer_2026-25621",
       "reason": "not in the region (Arizona - Phoenix)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Sales Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Sales-Engineer_2026-24215-1",
-      "reason": "not in the region (Texas - Houston; Georgia - Alpharetta; Pennsylvania - King of Prussia; North Carolina - Charlotte)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6137,12 +6246,6 @@
       "title": "Recruiter II",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Recruiter-II_2026-24546",
       "reason": "not in the region (India - Bengaluru)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Manager I - Services",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Australia---Melbourne/Project-Manager-I---Services_2026-25956-1",
-      "reason": "not in the region (Australia - Melbourne)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6326,12 +6429,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Project Controller III",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Controller-III_2026-24954-1",
-      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Engineer I - Protection",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Engineer-I---Protection_2026-24961",
       "reason": "not in the region (UAE - Dubai Silicon Oasis)"
@@ -6395,12 +6492,6 @@
       "title": "Project Engineer I - Project Manager",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Australia---Perth/Project-Engineer-I---Project-Manager_2026-24969-1",
       "reason": "not in the region (Australia - Perth)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Finance Intern",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-      "reason": "not in the region (India - Bengaluru)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6788,12 +6879,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Assembler",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Assembler_2026-21842",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Operational Test Technician I",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Operational-Test-Technician-I_2026-21429-1",
       "reason": "not in the region (Mexico - San Luis Potosi; Mexico - Torreon)"
@@ -6848,21 +6933,9 @@
     },
     {
       "company": "wagstaff",
-      "title": "CNC Operator-Machinist (2nd Shift 3 PM - 11 PM)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758532",
-      "reason": "not in the region (Hebron, KY)"
-    },
-    {
-      "company": "wagstaff",
-      "title": "CNC Operator-Machinist 2 (2nd Shift 3:00 PM - 11:00 PM)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758395",
-      "reason": "not in the region (Hebron, KY)"
-    },
-    {
-      "company": "wagstaff",
-      "title": "Product Packager (2nd Shift 3:00 PM - 11:00 PM",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758233",
-      "reason": "not in the region (Hebron, KY)"
+      "title": "Refractory Technician",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761324",
+      "reason": "not a role this board lists"
     },
     {
       "company": "wagstaff",
