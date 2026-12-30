@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-29. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-30. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -491,6 +491,28 @@
         "https://job-boards.greenhouse.io/openeye/jobs/8116408002"
       ],
       "location": "Liberty Lake, Washington"
+    },
+    {
+      "id": "pyrotek-sr-application-developer-on-developer",
+      "company": "pyrotek",
+      "title": "Sr. Application Developer",
+      "discipline": "Engineering",
+      "level": "Senior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 106000,
+      "pay_high": 135000,
+      "hourly": false,
+      "summary": "Join our team and create, improve and innovate the everyday! Build technology that connects the world. Based in Spokane, WA.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://jobs.smartrecruiters.com/Pyrotek3/744000169429284-sr-application-developer",
+      "posted_at": "2026-12-30T18:29:52.453Z",
+      "closes_at": null,
+      "sources": [
+        "https://jobs.smartrecruiters.com/Pyrotek3/744000169429284-sr-application-developer"
+      ],
+      "location": "Spokane, WA, United States"
     },
     {
       "id": "schweitzer-engineering-laboratories-engineering-intern-n-2026-25979",
@@ -1643,37 +1665,6 @@
       "location": "Washington - Pullman"
     },
     {
-      "id": "schweitzer-engineering-laboratories-ui-ux-designer-intern-n-2026-24271",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "UI/UX Designer Intern",
-      "discipline": "Design",
-      "level": "Junior",
-      "employment": "Internship",
-      "workplace": "On-site",
-      "pay_low": 24,
-      "pay_high": 33,
-      "hourly": true,
-      "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a creative & talented User Experience Designer Intern to help invent the future of electric power. We develop critical products that provide the main interface for protecting, controlling, monitoring & analyzing the power grid. Based in Pullman, WA.",
-      "responsibilities": [],
-      "requirements": [
-        "End-to-end design of software products with world-class user experience.",
-        "Participating in an environment of open collaboration, critique, and communication.",
-        "Applying user experience design and validation principles & techniques.",
-        "Applying visual design and communications principles & techniques.",
-        "Developing moderate expertise in at least one SEL-specific problem domain.",
-        "Participating in conducting user experience research and validation.",
-        "Designing solutions to a wide range of complex problems requiring UX creativity and ingenuity.",
-        "Working under general supervision of Design Leads, following established procedures."
-      ],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/UI-UX-Designer-Intern_2026-24271",
-      "posted_at": "2026-11-10T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/UI-UX-Designer-Intern_2026-24271"
-      ],
-      "location": "Washington - Pullman"
-    },
-    {
       "id": "schweitzer-engineering-laboratories-product-engineer-r-2026-23014",
       "company": "schweitzer-engineering-laboratories",
       "title": "Product Engineer",
@@ -1948,32 +1939,6 @@
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Compliance-Engineer---Product-Ecology_2026-23572"
       ],
       "location": "Washington - Pullman"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-software-engineer-intern-n-2026-21231",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Software Engineer Intern",
-      "discipline": "Engineering",
-      "level": "Junior",
-      "employment": "Internship",
-      "workplace": "On-site",
-      "pay_low": 24,
-      "pay_high": 33,
-      "hourly": true,
-      "summary": "The ideal candidate for this role is passionate about creating high quality software that provides value to its users. If you are a current student at an accredited university in the Spokane area looking for an opportunity to develop your software development and programming skills, then this may be the position… Based in Spokane Valley, WA.",
-      "responsibilities": [],
-      "requirements": [
-        "Experience using scripting languages, such as Python, Javascript, Perl, Ruby",
-        "Practical knowledge of developing Microsoft Windows applications",
-        "Experience using revision control and source code management systems such as Git, Mercurial, SVN, and Rational ClearCase"
-      ],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Spokane-Valley/Software-Engineer-Intern_2026-21231",
-      "posted_at": "2026-10-13T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Spokane-Valley/Software-Engineer-Intern_2026-21231"
-      ],
-      "location": "Washington - Spokane Valley"
     },
     {
       "id": "schweitzer-engineering-laboratories-lead-process-engineer-r-2026-22586",
@@ -2413,7 +2378,7 @@
       "location": "Washington - Pullman"
     },
     {
-      "id": "wagstaff-quality-assurance-engineer-4111670",
+      "id": "wagstaff-quality-assurance-engineer-4761835",
       "company": "wagstaff",
       "title": "Quality Assurance Engineer",
       "discipline": "Engineering",
@@ -2435,11 +2400,11 @@
         "Lead and participate in advanced company-wide product quality planning and documentation activities."
       ],
       "requirements": [],
-      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4111670",
-      "posted_at": "2026-10-15T22:08:03.000Z",
+      "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761835",
+      "posted_at": "2026-12-29T22:42:26.000Z",
       "closes_at": null,
       "sources": [
-        "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4111670"
+        "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761835"
       ],
       "location": "Spokane Valley, WA"
     },
@@ -3267,6 +3232,36 @@
     },
     {
       "company": "f5",
+      "title": "Key Sales Account Manager - FL",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-FL/Key-Sales-Account-Manager---FL_RP1039906",
+      "reason": "not in the region (Field-FL)"
+    },
+    {
+      "company": "f5",
+      "title": "Principal Software Development Engineer",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Principal-Software-Development-Engineer_RP1038716",
+      "reason": "not in the region (Hyderabad (SEZ))"
+    },
+    {
+      "company": "f5",
+      "title": "Principal Solutions Engineer",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/UK-Homebase/Principal-Solutions-Engineer_RP1039774-1",
+      "reason": "not in the region (UK Homebase)"
+    },
+    {
+      "company": "f5",
+      "title": "Sr HRBP",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Guadalajara/Sr-HRBP_RP1039796",
+      "reason": "not in the region (Guadalajara)"
+    },
+    {
+      "company": "f5",
+      "title": "Lead Global Alliance Manager – Google Cloud (GCP)",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Lead-Global-Alliance-Manager---Google-Cloud--GCP-_RP1039672",
+      "reason": "not in the region (Seattle; San Jose)"
+    },
+    {
+      "company": "f5",
       "title": "Key Sales Account Manager - MN",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Key-Sales-Account-Manager_RP1038886",
       "reason": "not in the region (Field-MN)"
@@ -3354,12 +3349,6 @@
       "title": "Consultant II",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Riyadh/Consutlant-III_RP1034439",
       "reason": "not in the region (Riyadh)"
-    },
-    {
-      "company": "f5",
-      "title": "Software Development Engineer II - Gainsight",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Software-Development-Engineer-III_RP1038184",
-      "reason": "not in the region (Hyderabad (SEZ))"
     },
     {
       "company": "f5",
@@ -3564,12 +3553,6 @@
       "title": "Senior Security Engineer, AI & Automation",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Dublin/Senior-Security-Engineer--AI---Automation_RP1039768",
       "reason": "not in the region (Dublin; Hyderabad; Cork; Guadalajara)"
-    },
-    {
-      "company": "f5",
-      "title": "Flex Business Development Rep 1",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Spokane-Valley/Flex-Business-Development-Rep-1_RP1039524",
-      "reason": "no pay range on the posting"
     },
     {
       "company": "f5",
@@ -3810,12 +3793,6 @@
       "title": "Sr Technical Program Manager",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Seattle/Sr-Technical-Program-Manager_RP1039476",
       "reason": "not in the region (Seattle)"
-    },
-    {
-      "company": "f5",
-      "title": "Principal Software Development Engineer",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Principal-Software-Development-Engineer_RP1038716",
-      "reason": "not in the region (Hyderabad (SEZ))"
     },
     {
       "company": "f5",
@@ -4755,9 +4732,27 @@
     },
     {
       "company": "itron",
-      "title": "Client Executive",
-      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Client-Executive_JR103312",
-      "reason": "no pay range on the posting"
+      "title": "Principal, Software Engineer - Grid Applications",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Texas-Austin/Principal--Software-Engineer---Grid-Applications_JR103253",
+      "reason": "not in the region (United States of America, Texas, Austin; United States of America, North Carolina, Raleigh; United States of America, California, San Jose)"
+    },
+    {
+      "company": "itron",
+      "title": "Product Management Specialist",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-North-Carolina-Raleigh/Product-Management-Specialist_JR103327",
+      "reason": "not in the region (United States of America, North Carolina, Raleigh)"
+    },
+    {
+      "company": "itron",
+      "title": "Sr. Regulatory Engineer",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/Sr-Regulatory-Engineer_JR102627",
+      "reason": "not in the region (United States of America, South Carolina, West Union)"
+    },
+    {
+      "company": "itron",
+      "title": "Distribution Administrator - Sr Traffic Clerk",
+      "url": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-South-Carolina-West-Union/Distribution-Administrator---Sr-Traffic-Clerk_JR103290",
+      "reason": "not in the region (United States of America, South Carolina, West Union)"
     },
     {
       "company": "itron",
@@ -5439,12 +5434,6 @@
     },
     {
       "company": "pyrotek",
-      "title": "Production Associate II - 3rd Shift",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166721369-production-associate-ii-3rd-shift",
-      "reason": "not in the region (Salisbury, NC, United States)"
-    },
-    {
-      "company": "pyrotek",
       "title": "Process Engineer",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000166513554-process-engineer",
       "reason": "not in the region (Aurora, OH, United States)"
@@ -5472,12 +5461,6 @@
       "title": "Systems Assembler",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000165858229-systems-assembler",
       "reason": "not in the region (Evansville, IN, United States)"
-    },
-    {
-      "company": "pyrotek",
-      "title": "Industrial Electrician",
-      "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000164865149-industrial-electrician",
-      "reason": "not in the region (Sanborn, NY, United States)"
     },
     {
       "company": "pyrotek",
@@ -5526,6 +5509,66 @@
       "title": "Opérateur.trice de production (NUIT)",
       "url": "https://jobs.smartrecruiters.com/Pyrotek3/744000135257889-operateur-trice-de-production-nuit-",
       "reason": "not in the region (Drummondville, QC, Canada)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Power System Automation Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/New-Hampshire---Nashua/Power-System-Automation-Engineer_2026-22220",
+      "reason": "not in the region (New Hampshire - Nashua; Pennsylvania - King of Prussia)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Craftsman I",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Craftsman-I_2025-18388",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer I - Automation",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Automation_2026-24262",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Buyer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Buyer_2026-25624",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer II - Studies",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Studies_2026-26475",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer I  - Protection",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/South-Africa---Centurion/Project-Engineer-I----Protection_2026-26569-1",
+      "reason": "not in the region (South Africa - Centurion)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer II - Automation",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Project-Engineer-II---Automation_2026-26570",
+      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Account Administrator Intern",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/UAE---Dubai-Silicon-Oasis/Account-Administrator-Intern_2026-26598",
+      "reason": "not in the region (UAE - Dubai Silicon Oasis)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Manufacturing Engineering Technician",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Manufacturing-Engineering-Technician_2026-24729",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Automation Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Automation-Engineer_2026-25755",
+      "reason": "not in the region (Idaho - Boise)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5937,12 +5980,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Automation Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Automation-Engineer_2026-25755",
-      "reason": "not in the region (Idaho - Boise)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Electrical Engineering Intern",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Electrical-Engineering-Intern_2026-22773",
       "reason": "not in the region (North Carolina - Charlotte)"
@@ -6035,12 +6072,6 @@
       "company": "schweitzer-engineering-laboratories",
       "title": "Process Improvement Specialist III",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Process-Improvement-Specialist-III_2026-26109",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Equipment Maintenance Technician I",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Equipment-Maintenance-Technician-I_2026-25327",
       "reason": "not a role this board lists"
     },
     {
@@ -6579,12 +6610,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Project Engineer II - Automation",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Automation_2026-24262",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Power Systems Project Manager",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Illinois---Fairview-Heights/Power-Systems-Project-Manager_2026-23914",
       "reason": "not in the region (Illinois - Fairview Heights; Michigan - Plymouth)"
@@ -6705,18 +6730,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Project Engineer II - Protection",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Protection_2026-24311",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Engineer II - Protection",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Protection_2026-24312",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Project Engineer II - Automation",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-II---Automation_2026-24299",
       "reason": "not in the region (Mexico - San Luis Potosi)"
@@ -6756,12 +6769,6 @@
       "title": "Capital Buyer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Capital-Buyer_2026-24104",
       "reason": "not a role this board lists"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Power System Automation Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/New-Hampshire---Nashua/Power-System-Automation-Engineer_2026-22220",
-      "reason": "not in the region (New Hampshire - Nashua; Pennsylvania - King of Prussia)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6879,12 +6886,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Operational Test Technician I",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Operational-Test-Technician-I_2026-21429-1",
-      "reason": "not in the region (Mexico - San Luis Potosi; Mexico - Torreon)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Lifeguard",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lifeguard_2026-22715",
       "reason": "not a role this board lists"
@@ -6933,38 +6934,44 @@
     },
     {
       "company": "wagstaff",
-      "title": "Refractory Technician",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761324",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "wagstaff",
-      "title": "Welder (Swing Shift)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4440537",
+      "title": "CNC Operator Machinist 2 (Swing Shift)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762925",
       "reason": "not a role this board lists"
     },
     {
       "company": "wagstaff",
       "title": "Electrical Panel Builder 2",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594008",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761985",
       "reason": "not a role this board lists"
     },
     {
       "company": "wagstaff",
       "title": "Fabricator 2 - AT (Day Shift)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4483316",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761869",
       "reason": "not a role this board lists"
     },
     {
       "company": "wagstaff",
       "title": "Fabricator 2 - AT (Swing Shift)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4550044",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761850",
       "reason": "not a role this board lists"
     },
     {
       "company": "wagstaff",
       "title": "Quality Assurance Technician (CWI)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4320705",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761794",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "wagstaff",
+      "title": "Welder (Swing Shift)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761760",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "wagstaff",
+      "title": "Refractory Technician",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761324",
       "reason": "not a role this board lists"
     },
     {
