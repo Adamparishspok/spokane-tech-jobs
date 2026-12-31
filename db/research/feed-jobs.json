@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-30. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-31. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -337,45 +337,6 @@
       "location": "Liberty Lake, Washington"
     },
     {
-      "id": "openeye-department-administrator-software-engineering-8952351002",
-      "company": "openeye",
-      "title": "Department Administrator, Software Engineering",
-      "discipline": "Engineering",
-      "level": "Mid",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 25,
-      "pay_high": 30,
-      "hourly": true,
-      "summary": "OpenEye is currently seeking a tech-oriented Department Administrator for our Software Engineering team and will report to our Director - Software Engineering. The ideal candidate will leverage their strong organizational and administrative skills to provide essential support to our highly collaborative team. Based in Liberty Lake, WA.",
-      "responsibilities": [
-        "Providing essential administrative support to the Software Engineering leadership, championing efficient communication, and streamlined operations.",
-        "Responding and helping to resolve Software Engineering employee requests for administrative support.",
-        "Managing Software Engineering department calendars, ensuring delivery of timely reminders and updates for upcoming events.",
-        "Assisting with departmental events including planning, set-up, and clean-up.",
-        "Assisting in the onboarding of new team members and facilitating intra-departmental collaboration.",
-        "Upholding departmental policies, standards, and reporting procedures.",
-        "Collaborating with team members to curate content, news, and updates for the department's periodic newsletter, bolstering engagement and communication.",
-        "Serving as the point of contact for the kitchens, coffee areas, conference rooms, and storage closets in the department vicinity to facilitate an orderly and productive workplace."
-      ],
-      "requirements": [
-        "At least 3 years of experience working in a fast-paced office environment, preferably in an administrative support role.",
-        "Strong computer skills, including proficiency in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook).",
-        "Proven ability to organize, coordinate, and prioritize multiple tasks with excellent time management skills.",
-        "Excellent verbal and written communication skills, with the ability to effectively communicate with professionals at all levels.",
-        "Exceptional attention to detail, problem-solving skills, and ability to work under pressure with minimal supervision.",
-        "A high degree of personal integrity including the ability to manage sensitive or confidential information.",
-        "Ability to adapt to changing work requirements and priorities."
-      ],
-      "apply_url": "https://job-boards.greenhouse.io/openeye/jobs/8952351002",
-      "posted_at": "2026-11-19T21:22:28.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://job-boards.greenhouse.io/openeye/jobs/8952351002"
-      ],
-      "location": "Liberty Lake, Washington"
-    },
-    {
       "id": "openeye-software-qa-specialist-ii-8597515002",
       "company": "openeye",
       "title": "Software QA Specialist II",
@@ -515,6 +476,159 @@
       "location": "Spokane, WA, United States"
     },
     {
+      "id": "schweitzer-engineering-laboratories-lead-manufacturing-test-engineer-r-2026-24755",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Lead Manufacturing Test Engineer",
+      "discipline": "Engineering",
+      "level": "Lead",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 107600,
+      "pay_high": 161500,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is seeking a Lead Manufacturing Test Engineer to provide technical leadership for the board-level functional test engineering teams that support our manufacturing operations across multiple sites. Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [
+        "Bachelor's degree in Engineering or an equivalent combination of education and experience.",
+        "6+ years of engineering and/or engineering management experience.",
+        "Strong technical expertise in electronics manufacturing, production test engineering, or related disciplines.",
+        "Experience with electronics manufacturing test methodologies and production test systems, including PCB-level testing, automated test solutions, or other manufacturing quality and validation technologies.",
+        "Demonstrated success delivering and supporting manufacturing test processes, equipment, or production systems.",
+        "Experience leading engineering projects and cross-functional teams.",
+        "Strong problem-solving skills with the ability to define practical and scalable solutions to complex technical challenges.",
+        "A proven ability to develop employees, build high-performing teams, and lead through growth and change."
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Test-Engineer_2026-24755",
+      "posted_at": "2026-12-31T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Lead-Test-Engineer_2026-24755"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-engineering-project-manager-iii-i-2026-26565",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Project Manager III",
+      "discipline": "Engineering",
+      "level": "Senior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 99500,
+      "pay_high": 130000,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for a driven, people-oriented Engineering Project Manager III to support our Mechanical and Automation Engineering teams. This position is not remote and requires in-person attendance at our Pullman, WA location. Based in Pullman, WA.",
+      "responsibilities": [],
+      "requirements": [
+        "Bachelor's degree in a related field or equivalent experience.",
+        "Experience leading cross-functional teams and coordinating technical projects from initiation through implementation.",
+        "Experience managing project schedules, budgets, resources, risks, and stakeholder communications.",
+        "Working knowledge of Agile project management principles and practices.",
+        "Clear and effective communication skills—written, verbal, and documentation",
+        "Quick to learn new skills and open to taking on new responsibilities",
+        "Works well in team environments",
+        "Must pass a background check and drug test per SEL requirements"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Project-Manager-III_2026-26565",
+      "posted_at": "2026-12-30T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Project-Manager-III_2026-26565"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-mechanical-robotics-engineering-technician-i-i-2026-23070",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Mechanical/Robotics Engineering Technician I",
+      "discipline": "Engineering",
+      "level": "Junior",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 31,
+      "pay_high": 46,
+      "hourly": true,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for a people-oriented person to join our Product Support and Development - Mechanical team in our Manufacturing Division as a Robotics/Mechanical Engineering Technician I in Lewiston, Idaho. Based in Lewiston, ID.",
+      "responsibilities": [],
+      "requirements": [
+        "Automation integration",
+        "Materials and processes",
+        "Mechanics",
+        "Manufacturing engineering",
+        "Electronic manufacturing techniques",
+        "You have strong problem-solving skills",
+        "You have clear and effective communication skills—written, verbal, and documentation",
+        "You are quick to learn new skills and open to taking on new responsibilities"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineering-Technician-I_2026-23070",
+      "posted_at": "2026-12-30T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineering-Technician-I_2026-23070"
+      ],
+      "location": "Idaho - Lewiston; Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-project-manager-ii-r-2026-23842",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Manager II",
+      "discipline": "Operations",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 82000,
+      "pay_high": 122900,
+      "hourly": false,
+      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for someone to join our Manufacturing Operations team as a Project Manager II in Lewiston, ID or Pullman, WA. As a Project Manager II, you will bridge the gap between an organization’s objectives and technical solutions, ensuring that all agreed upon project… Based in Lewiston, ID.",
+      "responsibilities": [],
+      "requirements": [],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Project-Manager_2026-23842",
+      "posted_at": "2026-12-30T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Project-Manager_2026-23842"
+      ],
+      "location": "Idaho - Lewiston; Washington - Pullman"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-firmware-engineer-r-2026-23995",
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Firmware Engineer",
+      "discipline": "Engineering",
+      "level": "Mid",
+      "employment": "Full-time",
+      "workplace": "On-site",
+      "pay_low": 82000,
+      "pay_high": 122900,
+      "hourly": false,
+      "summary": "We're looking for someone passionate about Linux and building the core This position is part of the team responsible for Based in Pullman, WA.",
+      "responsibilities": [
+        "Participate in the design, implementation, and test of firmware/software systems",
+        "Understand hardware and software interactions, and collaborate with hardware, software, and product engineers",
+        "Develop, test, and maintain a Linux based OS, including: - Yocto-based build system - Automated build and test systems - Board bringup and new hardware enablement - Debug issues and security vulnerability mitigation - Integrate software from other teams, including kernel drivers and userspace components",
+        "Mentor Associate Engineers and Technicians",
+        "Follow and apply SEL Values, Principles of Operations, and World Class Manufacturing Principles",
+        "Understand. Create. Simplify.",
+        "Other duties as assigned"
+      ],
+      "requirements": [
+        "B.S. in Electrical Engineering, Computer Science, or equivalent",
+        "Typically 2+ years experience in one or more of the following areas:",
+        "Embedded systems firmware development including: - Real-time firmware design - C and assembly languages",
+        "Embedded Linux systems development including: - C, C++, Python - Other scripting languages",
+        "Strong writing, documentation, and speaking skills",
+        "Ability to learn new skills and assume new responsibilities",
+        "Ability to work cooperatively in a team environment"
+      ],
+      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Firmware-Engineer_2026-23995",
+      "posted_at": "2026-12-30T00:00:00.000Z",
+      "closes_at": null,
+      "sources": [
+        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Firmware-Engineer_2026-23995"
+      ],
+      "location": "Washington - Pullman"
+    },
+    {
       "id": "schweitzer-engineering-laboratories-engineering-intern-n-2026-25979",
       "company": "schweitzer-engineering-laboratories",
       "title": "Engineering Intern",
@@ -562,37 +676,6 @@
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Moscow/Automation-Engineer_2026-25693"
       ],
       "location": "Idaho - Moscow"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-engineering-project-manager-iii-i-2026-26565",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Engineering Project Manager III",
-      "discipline": "Engineering",
-      "level": "Senior",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 99500,
-      "pay_high": 130000,
-      "hourly": false,
-      "summary": "Schweitzer Engineering Laboratories (SEL) is looking for a driven, people-oriented Engineering Project Manager III to support our Mechanical and Automation Engineering teams. This position is not remote and requires in-person attendance at our Pullman, WA location. Based in Pullman, WA.",
-      "responsibilities": [],
-      "requirements": [
-        "Bachelor's degree in a related field or equivalent experience.",
-        "Experience leading cross-functional teams and coordinating technical projects from initiation through implementation.",
-        "Experience managing project schedules, budgets, resources, risks, and stakeholder communications.",
-        "Working knowledge of Agile project management principles and practices.",
-        "Clear and effective communication skills—written, verbal, and documentation",
-        "Quick to learn new skills and open to taking on new responsibilities",
-        "Works well in team environments",
-        "Must pass a background check and drug test per SEL requirements"
-      ],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Project-Manager-III_2026-26565",
-      "posted_at": "2026-12-28T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Project-Manager-III_2026-26565"
-      ],
-      "location": "Washington - Pullman"
     },
     {
       "id": "schweitzer-engineering-laboratories-associate-product-engineer-r-2026-25634",
@@ -979,31 +1062,6 @@
       "location": "Idaho - Moscow"
     },
     {
-      "id": "schweitzer-engineering-laboratories-mechanical-robotics-engineering-technician-i-i-2026-23070",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Mechanical/Robotics Engineering Technician I",
-      "discipline": "Engineering",
-      "level": "Junior",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 31,
-      "pay_high": 46,
-      "hourly": true,
-      "summary": "SEL is looking for a people-oriented Mechanical/Robotics Engineering Technician to join our Product Support and Development - Mechanical team in our Manufacturing Division. Our team develops and integrates mechanical and robotic solutions for our manufacturing facilities that enable us to build our products in a… Based in Lewiston, ID.",
-      "responsibilities": [],
-      "requirements": [
-        "2-year+ technical degree or the equivalent combination of training and work experience Competence with applied physics, geometry, algebra, and basic trigonometry",
-        "CAD experience"
-      ],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineering-Technician-I_2026-23070",
-      "posted_at": "2026-12-14T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Mechanical-Robotics-Engineering-Technician-I_2026-23070"
-      ],
-      "location": "Idaho - Lewiston; Washington - Pullman"
-    },
-    {
       "id": "schweitzer-engineering-laboratories-hardware-engineering-technician-calibration-i-2026-21513",
       "company": "schweitzer-engineering-laboratories",
       "title": "Hardware Engineering Technician - Calibration",
@@ -1165,28 +1223,6 @@
         "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Power-Engineer_2026-23013"
       ],
       "location": "Washington - Pullman"
-    },
-    {
-      "id": "schweitzer-engineering-laboratories-process-engineering-technician-n-2026-24744",
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Process Engineering Technician",
-      "discipline": "Engineering",
-      "level": "Mid",
-      "employment": "Full-time",
-      "workplace": "On-site",
-      "pay_low": 35,
-      "pay_high": 51,
-      "hourly": true,
-      "summary": "Provide immediate technical support to manufacturing and clarify production process specification requirements to ensure accurate and efficient production. Assist in measuring and improving yield, efficiency, and capacity of manufacturing equipment and processes. Based in Post Falls, ID.",
-      "responsibilities": [],
-      "requirements": [],
-      "apply_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Post-Falls/Process-Engineering-Technician_2026-24744",
-      "posted_at": "2026-12-09T00:00:00.000Z",
-      "closes_at": null,
-      "sources": [
-        "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Post-Falls/Process-Engineering-Technician_2026-24744"
-      ],
-      "location": "Idaho - Post Falls"
     },
     {
       "id": "schweitzer-engineering-laboratories-process-engineering-technician-swing-shift-t-2026-25695",
@@ -2401,7 +2437,7 @@
       ],
       "requirements": [],
       "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761835",
-      "posted_at": "2026-12-29T22:42:26.000Z",
+      "posted_at": "2026-12-30T20:57:51.000Z",
       "closes_at": null,
       "sources": [
         "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761835"
@@ -2482,6 +2518,12 @@
     },
     {
       "company": "advanced-input-systems",
+      "title": "Service Technician - Warehouse Associate",
+      "url": "https://advancedinput.bamboohr.com/careers/249",
+      "reason": "not in the region (Las Vegas, Nevada)"
+    },
+    {
+      "company": "advanced-input-systems",
       "title": "Manufacturing Engineering Manager",
       "url": "https://advancedinput.bamboohr.com/careers/250",
       "reason": "no pay range on the posting"
@@ -2539,6 +2581,12 @@
       "title": "General Manager of Uplink ",
       "url": "https://jobs.ashbyhq.com/atomic-financial/940ed135-d0a3-485c-873a-0ed93f8b4672",
       "reason": "not in the region (Remote)"
+    },
+    {
+      "company": "buck-knives",
+      "title": "Shipping Logistics Coordinator Clerk - On Site",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4405493",
+      "reason": "not a role this board lists"
     },
     {
       "company": "buck-knives",
@@ -3118,6 +3166,12 @@
     },
     {
       "company": "empire-airlines",
+      "title": "Fleet Integration & Conformity Manager",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764819",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "empire-airlines",
       "title": "Maintenance Controller (COE)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4335115",
       "reason": "not a role this board lists"
@@ -3232,6 +3286,36 @@
     },
     {
       "company": "f5",
+      "title": "Channel Marketing Partner",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore/Channel-Marketing-Partner_RP1038558-1",
+      "reason": "not in the region (Bangalore)"
+    },
+    {
+      "company": "f5",
+      "title": "Field Marketing Partner III",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Bangalore/Field-Marketing-Partner_RP1038035",
+      "reason": "not in the region (Bangalore)"
+    },
+    {
+      "company": "f5",
+      "title": "Key Account Manager - SoCal",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Key-Account-Manager_RP1038888",
+      "reason": "not in the region (Field-CA; Field-CA BAY)"
+    },
+    {
+      "company": "f5",
+      "title": "Key Account Manager",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Key-Account-Manager_RP1039803",
+      "reason": "not in the region (Field-WA)"
+    },
+    {
+      "company": "f5",
+      "title": "Key Sales Account Manager - IL",
+      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-IL/Key-Sales-Account-Manager---IL_RP1040075",
+      "reason": "not in the region (Field-IL)"
+    },
+    {
+      "company": "f5",
       "title": "Key Sales Account Manager - FL",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-FL/Key-Sales-Account-Manager---FL_RP1039906",
       "reason": "not in the region (Field-FL)"
@@ -3265,12 +3349,6 @@
       "title": "Key Sales Account Manager - MN",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-MN/Key-Sales-Account-Manager_RP1038886",
       "reason": "not in the region (Field-MN)"
-    },
-    {
-      "company": "f5",
-      "title": "Key Account Manager",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-WA/Key-Account-Manager_RP1039803",
-      "reason": "not in the region (Field-WA)"
     },
     {
       "company": "f5",
@@ -3511,12 +3589,6 @@
       "title": "Martech Integrations Engineer (SWE III)",
       "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Hyderabad-SEZ/Martech-Integrations-Engineer--SWE-III-_RP1039784",
       "reason": "not in the region (Hyderabad (SEZ); Bangalore (Non-SEZ))"
-    },
-    {
-      "company": "f5",
-      "title": "Key Account Manager - SoCal",
-      "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs/job/Field-CA/Key-Account-Manager_RP1038888",
-      "reason": "not in the region (Field-CA; Field-CA BAY)"
     },
     {
       "company": "f5",
@@ -5213,14 +5285,14 @@
     {
       "company": "openeye",
       "title": "Sales Engineer",
-      "url": "https://job-boards.greenhouse.io/openeye/jobs/8930143002",
-      "reason": "not in the region (Australia)"
+      "url": "https://job-boards.greenhouse.io/openeye/jobs/8602825002",
+      "reason": "not in the region (Texas, United States)"
     },
     {
       "company": "openeye",
       "title": "Sales Engineer",
-      "url": "https://job-boards.greenhouse.io/openeye/jobs/8602825002",
-      "reason": "not in the region (Texas, United States)"
+      "url": "https://job-boards.greenhouse.io/openeye/jobs/8930143002",
+      "reason": "not in the region (Australia)"
     },
     {
       "company": "openeye",
@@ -5512,6 +5584,60 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
+      "title": "Process Engineering Technician",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Process-Engineering-Technician_2026-24737",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Hardware Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Hardware-Engineer_2026-23007-1",
+      "reason": "not in the region (Idaho - Boise)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Support Specialist (2nd Shift)",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Engineering-Support-Specialist--2nd-Shift-_2026-24882-1",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Engineering Support Specialist",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Engineering-Support-Specialist_2026-24879",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Administrative Assistant",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Administrative-Assistant_2026-26398",
+      "reason": "not in the region (Texas - Houston)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Manufacturing Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Manufacturing-Engineer_2026-24727",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Power System Protection Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Power-System-Protection-Engineer_2026-24511-1",
+      "reason": "not in the region (Colorado - Lakewood; Texas - Plano)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Process Engineering Technician",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Process-Engineering-Technician_2026-23858",
+      "reason": "not in the region (Idaho - Nampa)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Project-Engineer_2026-25974",
+      "reason": "not in the region (North Carolina - Charlotte)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
       "title": "Power System Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/New-Hampshire---Nashua/Power-System-Automation-Engineer_2026-22220",
       "reason": "not in the region (New Hampshire - Nashua; Pennsylvania - King of Prussia)"
@@ -5581,12 +5707,6 @@
       "title": "Integration & Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Pennsylvania---King-of-Prussia/Integration---Automation-Engineer_2026-22621",
       "reason": "not in the region (Pennsylvania - King of Prussia)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Administrator",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Administrator_2026-24886",
-      "reason": "not a role this board lists"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -5716,12 +5836,6 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Administrative Assistant",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Administrative-Assistant_2026-26398",
-      "reason": "not in the region (Texas - Houston)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Aquatics Supervisor",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Aquatics-Supervisor_2026-24505",
       "reason": "not a role this board lists"
@@ -5767,12 +5881,6 @@
       "title": "Manufacturing Supervisor",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/Manufacturing-Supervisor_2026-24971",
       "reason": "not in the region (Indiana - West Lafayette)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Operador de Security / Security Operator",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Operador-de-Security---Security-Operator_2026-26410",
-      "reason": "not in the region (Mexico - San Luis Potosi)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
@@ -6018,12 +6126,6 @@
       "company": "schweitzer-engineering-laboratories",
       "title": "Mental Health Professional",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Lewiston/Clinical-Psychologist_2026-23243",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Equipment Maintenance Technician",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Post-Falls/Equipment-Maintenance-Technician_2026-25707",
       "reason": "not a role this board lists"
     },
     {
@@ -6280,21 +6382,9 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
-      "title": "Project Engineer III - Automation",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Spain---Madrid/Project-Engineer-I---Commissioning_2026-25967",
-      "reason": "not in the region (Spain - Madrid)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
       "title": "Power Systems Automation Engineer",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Texas---Houston/Power-Systems-Automation-Engineer_2026-24152-1",
       "reason": "not in the region (Texas - Houston; Michigan - Plymouth; Colorado - Lakewood; Illinois - Fairview Heights; Minnesota - Minneapolis)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Hardware Engineer",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Hardware-Engineer_2026-23007-1",
-      "reason": "not in the region (Idaho - Boise)"
     },
     {
       "company": "schweitzer-engineering-laboratories",
