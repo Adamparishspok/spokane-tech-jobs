@@ -1,5 +1,5 @@
 {
-  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2026-12-31. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
+  "_about": "Open roles read off directory companies' own job-board feeds by db/fetch-jobs.ts on 2027-01-01. title, pay and posted date are the posting's own; summary, responsibilities and requirements are its own text. discipline, level and workplace are classification. leads are roles Adzuna lists at directory companies, not loaded: each needs finding on the employer's own board first. Regenerated on every run — edit db/fetch-jobs.ts or job-feeds.json, not this file.",
   "jobs": [
     {
       "id": "commerce-architects-senior-software-engineer-241d88659ebf",
@@ -3166,6 +3166,18 @@
     },
     {
       "company": "empire-airlines",
+      "title": "Avionics Technician A&P (GEG)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4481952",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "empire-airlines",
+      "title": "Stores Clerk II (COE)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920043",
+      "reason": "not a role this board lists"
+    },
+    {
+      "company": "empire-airlines",
       "title": "Fleet Integration & Conformity Manager",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764819",
       "reason": "not a role this board lists"
@@ -3174,12 +3186,6 @@
       "company": "empire-airlines",
       "title": "Maintenance Controller (COE)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4335115",
-      "reason": "not a role this board lists"
-    },
-    {
-      "company": "empire-airlines",
-      "title": "Records Clerk II",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715690",
       "reason": "not a role this board lists"
     },
     {
@@ -3241,12 +3247,6 @@
       "title": "A&P Mechanic (GTF)",
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3454359",
       "reason": "not in the region (Great Falls, MT)"
-    },
-    {
-      "company": "empire-airlines",
-      "title": "Stores Clerk II (COE)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3920043",
-      "reason": "not a role this board lists"
     },
     {
       "company": "empire-airlines",
@@ -5584,6 +5584,18 @@
     },
     {
       "company": "schweitzer-engineering-laboratories",
+      "title": "Project Engineer I (Project Engineer)",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Project-Engineer-I--Project-Engineer-_2026-25300",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
+      "title": "Warehouse Clerk",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Mexico---San-Luis-Potosi/Warehouse-Clerk_2026-25849",
+      "reason": "not in the region (Mexico - San Luis Potosi)"
+    },
+    {
+      "company": "schweitzer-engineering-laboratories",
       "title": "Process Engineering Technician",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Nampa/Process-Engineering-Technician_2026-24737",
       "reason": "not in the region (Idaho - Nampa)"
@@ -6451,12 +6463,6 @@
       "title": "Sales intern",
       "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colombia---Bogota/Sales-intern_2026-25126",
       "reason": "not in the region (Colombia - Bogota)"
-    },
-    {
-      "company": "schweitzer-engineering-laboratories",
-      "title": "Project Administrator - Planning Emphasis (MTI Build Team)",
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Project-Administrator---Planning-Emphasis--MTI-Build-Team-_2026-24784",
-      "reason": "not a role this board lists"
     },
     {
       "company": "schweitzer-engineering-laboratories",
